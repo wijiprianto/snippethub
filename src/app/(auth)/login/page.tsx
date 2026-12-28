@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useRef } from 'react';
+import React, { useState, useRef, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 import Link from 'next/link';
 import {
@@ -26,7 +26,11 @@ export default function LoginPage() {
   const [password, setPassword] = useState('');
   const [otpCode, setOtpCode] = useState('');
   const [honeypot, setHoneypot] = useState('');
-  const formLoadedAt = useRef<number>(Date.now());
+  const formLoadedAt = useRef<number | null>(null);
+
+  useEffect(() => {
+    formLoadedAt.current = performance.now();
+  }, []);
 
   const [loading, setLoading] = useState(false);
   const [oauthLoading, setOauthLoading] = useState<'google' | 'github' | null>(null);
@@ -35,7 +39,7 @@ export default function LoginPage() {
   const [infoMsg, setInfoMsg] = useState<string | null>(null);
 
   const runBotAndEmailCheck = (): boolean => {
-    if (honeypot.trim() !== '' || Date.now() - formLoadedAt.current < 1200) {
+    if (honeypot.trim() !== '' || (formLoadedAt.current !== null && performance.now() - formLoadedAt.current < 1200)) {
       setErrorMsg('Aktivitas otomatis terdeteksi. Silakan coba lagi secara manual.');
       return false;
     }
