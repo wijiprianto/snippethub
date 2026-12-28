@@ -1,12 +1,11 @@
 'use client';
 
 import { useEffect } from 'react';
-import { useRouter, usePathname } from 'next/navigation';
+import { useRouter } from 'next/navigation';
 import { createBrowserClient } from '@supabase/ssr';
 
 export default function SessionGuard() {
   const router = useRouter();
-  const pathname = usePathname();
 
   useEffect(() => {
     const supabase = createBrowserClient(
@@ -15,13 +14,11 @@ export default function SessionGuard() {
     );
 
     const verifyUserExists = async () => {
-      // Hanya cek jika sedang tidak di halaman login
-      if (pathname === '/login') return;
+      if (typeof window !== 'undefined' && window.location.pathname === '/login') return;
 
       const { data: { session } } = await supabase.auth.getSession();
       if (!session) return;
 
-      // getUser() menembak langsung ke server Supabase Auth (bukan cache lokal)
       const { data: { user }, error } = await supabase.auth.getUser();
       if (error || !user) {
         await supabase.auth.signOut();
@@ -30,7 +27,6 @@ export default function SessionGuard() {
       }
     };
 
-    // Cek saat pertama load, saat tab kembali aktif, dan setiap 30 detik
     verifyUserExists();
     const onFocus = () => verifyUserExists();
     window.addEventListener('focus', onFocus);
@@ -48,7 +44,7 @@ export default function SessionGuard() {
       clearInterval(interval);
       subscription.unsubscribe();
     };
-  }, [pathname, router]);
+  }, [router]);
 
   return null;
 }
