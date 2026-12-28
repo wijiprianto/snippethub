@@ -131,10 +131,10 @@ export default function LoginPage() {
     }
 
     setLoading(true);
-    const { error } = await supabase.auth.signInWithOtp({
+    const { error } = await supabase.auth.signUp({
       email: email.trim(),
+      password,
       options: {
-        shouldCreateUser: true,
         data: { full_name: fullName.trim() || email.split('@')[0] },
       },
     });
@@ -170,7 +170,7 @@ export default function LoginPage() {
     const { error: verifyError } = await supabase.auth.verifyOtp({
       email: email.trim(),
       token: cleanToken,
-      type: 'email',
+      type: 'signup',
     });
 
     if (verifyError) {
@@ -201,9 +201,9 @@ export default function LoginPage() {
     if (!supabase) return;
 
     setResending(true);
-    const { error } = await supabase.auth.signInWithOtp({
+    const { error } = await supabase.auth.resend({
+      type: 'signup',
       email: email.trim(),
-      options: { shouldCreateUser: true },
     });
     setResending(false);
 
