@@ -184,7 +184,7 @@ function InlineFeedbackForm({
   const [err, setErr] = useState<string | null>(null);
   const [doneId, setDoneId] = useState<string | null>(null);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setErr(null);
     if (detail.trim().length < 8) {
@@ -203,16 +203,25 @@ function InlineFeedbackForm({
     };
 
     try {
+      const res = await fetch('/api/support', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(record),
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        setErr(data.error || 'Gagal menyimpan tiket ke server.');
+        return;
+      }
+    } catch (err: any) {
+      setErr(err?.message || 'Gagal terhubung ke server.');
+      return;
+    }
+
+    try {
       const prev = JSON.parse(localStorage.getItem('snippethub_support_tickets') || '[]');
       localStorage.setItem('snippethub_support_tickets', JSON.stringify([record, ...prev].slice(0, 30)));
-    fetch('/api/support', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(record),
-    }).catch(() => {});
-    } catch {
-      // ignore storage quota error
-    }
+    } catch {}
 
     setDoneId(ticketId);
     onSubmitted({
