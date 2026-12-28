@@ -7,7 +7,6 @@ import {
   ShieldCheck,
   Mail,
   Lock,
-  KeyRound,
   ArrowRight,
   RefreshCw,
   AlertCircle,
@@ -27,6 +26,7 @@ export default function LoginPage() {
   const [otpCode, setOtpCode] = useState('');
   const [honeypot, setHoneypot] = useState('');
   const formLoadedAt = useRef<number | null>(null);
+  const otpInputsRef = useRef<Array<HTMLInputElement | null>>([]);
 
   useEffect(() => {
     formLoadedAt.current = performance.now();
@@ -155,7 +155,7 @@ export default function LoginPage() {
     setInfoMsg(null);
 
     const cleanToken = otpCode.replace(/\s+/g, '');
-    if (cleanToken.length < 6 || cleanToken.length > 8) {
+    if (cleanToken.length !== 8) {
       setErrorMsg('Masukkan 8 digit kode OTP dari email kamu.');
       return;
     }
@@ -441,19 +441,48 @@ export default function LoginPage() {
             </div>
 
             <div>
-              <label className="block text-xs font-medium text-zinc-700 mb-1.5">Kode OTP (8 Digit)</label>
-              <div className="relative">
-                <KeyRound className="w-4 h-4 text-zinc-400 absolute left-3 top-1/2 -translate-y-1/2" />
-                <input
-                  type="text"
-                  inputMode="numeric"
-                  maxLength={8}
-                  required
-                  value={otpCode}
-                  onChange={(e) => setOtpCode(e.target.value.replace(/\D/g, ''))}
-                  placeholder="12345678"
-                  className="w-full pl-9 pr-3 py-2.5 text-center tracking-[0.4em] font-mono text-base font-semibold bg-white border border-zinc-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-600"
-                />
+              <label className="block text-xs font-medium text-zinc-700 mb-2">Kode OTP (8 Digit)</label>
+              <div className="grid grid-cols-8 gap-1.5 sm:gap-2">
+                {Array.from({ length: 8 }).map((_, idx) => (
+                  <input
+                    key={idx}
+                    ref={(el) => {
+                      otpInputsRef.current[idx] = el;
+                    }}
+                    type="text"
+                    inputMode="numeric"
+                    maxLength={1}
+                    aria-label={`Digit OTP ke-${idx + 1}`}
+                    value={otpCode[idx] || ''}
+                    onChange={(e) => {
+                      const digit = e.target.value.replace(/\D/g, '').slice(-1);
+                      const chars = otpCode.padEnd(8, ' ').split('');
+                      chars[idx] = digit || ' ';
+                      const nextCode = chars.join('').replace(/\s+$/g, '');
+                      setOtpCode(nextCode);
+                      if (digit && idx < 7) {
+                        otpInputsRef.current[idx + 1]?.focus();
+                      }
+                    }}
+                    onKeyDown={(e) => {
+                      if (e.key === 'Backspace' && !otpCode[idx] && idx > 0) {
+                        otpInputsRef.current[idx - 1]?.focus();
+                      }
+                    }}
+                    onPaste={(e) => {
+                      e.preventDefault();
+                      const pasted = e.clipboardData
+                        .getData('text')
+                        .replace(/\D/g, '')
+                        .slice(0, 8);
+                      if (!pasted) return;
+                      setOtpCode(pasted);
+                      const focusIdx = Math.min(pasted.length, 7);
+                      otpInputsRef.current[focusIdx]?.focus();
+                    }}
+                    className="h-11 w-full text-center font-mono text-base sm:text-lg font-semibold bg-white border border-zinc-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-600 transition"
+                  />
+                ))}
               </div>
             </div>
 
