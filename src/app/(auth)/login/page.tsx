@@ -146,7 +146,7 @@ export default function LoginPage() {
     }
 
     setStep('verify-otp');
-    setInfoMsg(`Kode OTP 8 digit telah dikirim ke ${email.trim()}. Periksa inbox atau folder spam.`);
+    setInfoMsg(`Kode OTP 6 digit telah dikirim ke ${email.trim()}. Periksa inbox atau folder spam.`);
   };
 
   const handleVerifyOtp = async (e: React.FormEvent) => {
@@ -155,8 +155,8 @@ export default function LoginPage() {
     setInfoMsg(null);
 
     const cleanToken = otpCode.replace(/\s+/g, '');
-    if (cleanToken.length !== 8) {
-      setErrorMsg('Masukkan 8 digit kode OTP dari email kamu.');
+    if (cleanToken.length !== 6) {
+      setErrorMsg('Masukkan 6 digit kode OTP dari email kamu.');
       return;
     }
 
@@ -437,13 +437,13 @@ export default function LoginPage() {
         {step === 'verify-otp' && (
           <form onSubmit={handleVerifyOtp} className="space-y-4">
             <div className="p-3 rounded-xl bg-zinc-50 border border-zinc-200 text-xs text-zinc-600">
-              Masukkan 8 digit kode verifikasi yang dikirim ke <strong className="text-zinc-900">{email}</strong>.
+              Masukkan 6 digit kode verifikasi yang dikirim ke <strong className="text-zinc-900">{email}</strong>.
             </div>
 
             <div>
-              <label className="block text-xs font-medium text-zinc-700 mb-2">Kode OTP (8 Digit)</label>
-              <div className="grid grid-cols-8 gap-1.5 sm:gap-2">
-                {Array.from({ length: 8 }).map((_, idx) => (
+              <label className="block text-xs font-medium text-zinc-700 mb-2">Kode OTP (6 Digit)</label>
+              <div className="grid grid-cols-6 gap-2">
+                {Array.from({ length: 6 }).map((_, idx) => (
                   <input
                     key={idx}
                     ref={(el) => {
@@ -456,11 +456,11 @@ export default function LoginPage() {
                     value={otpCode[idx] || ''}
                     onChange={(e) => {
                       const digit = e.target.value.replace(/\D/g, '').slice(-1);
-                      const chars = otpCode.padEnd(8, ' ').split('');
+                      const chars = otpCode.padEnd(6, ' ').split('');
                       chars[idx] = digit || ' ';
                       const nextCode = chars.join('').replace(/\s+$/g, '');
                       setOtpCode(nextCode);
-                      if (digit && idx < 7) {
+                      if (digit && idx < 5) {
                         otpInputsRef.current[idx + 1]?.focus();
                       }
                     }}
@@ -474,10 +474,10 @@ export default function LoginPage() {
                       const pasted = e.clipboardData
                         .getData('text')
                         .replace(/\D/g, '')
-                        .slice(0, 8);
+                        .slice(0, 6);
                       if (!pasted) return;
                       setOtpCode(pasted);
-                      const focusIdx = Math.min(pasted.length, 7);
+                      const focusIdx = Math.min(pasted.length, 5);
                       otpInputsRef.current[focusIdx]?.focus();
                     }}
                     className="h-11 w-full text-center font-mono text-base sm:text-lg font-semibold bg-white border border-zinc-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-600 transition"
