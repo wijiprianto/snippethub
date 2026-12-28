@@ -205,6 +205,11 @@ function InlineFeedbackForm({
     try {
       const prev = JSON.parse(localStorage.getItem('snippethub_support_tickets') || '[]');
       localStorage.setItem('snippethub_support_tickets', JSON.stringify([record, ...prev].slice(0, 30)));
+    fetch('/api/support', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(record),
+    }).catch(() => {});
     } catch {
       // ignore storage quota error
     }
