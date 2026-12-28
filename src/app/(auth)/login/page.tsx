@@ -146,7 +146,7 @@ export default function LoginPage() {
     }
 
     setStep('verify-otp');
-    setInfoMsg(`Kode OTP 6 digit telah dikirim ke ${email.trim()}. Periksa inbox atau folder spam.`);
+    setInfoMsg(`Kode OTP 8 digit telah dikirim ke ${email.trim()}. Periksa inbox atau folder spam.`);
   };
 
   const handleVerifyOtp = async (e: React.FormEvent) => {
@@ -155,8 +155,8 @@ export default function LoginPage() {
     setInfoMsg(null);
 
     const cleanToken = otpCode.replace(/\s+/g, '');
-    if (cleanToken.length < 6) {
-      setErrorMsg('Masukkan 6 digit kode OTP dari email kamu.');
+    if (cleanToken.length < 6 || cleanToken.length > 8) {
+      setErrorMsg('Masukkan 8 digit kode OTP dari email kamu.');
       return;
     }
 
@@ -437,21 +437,21 @@ export default function LoginPage() {
         {step === 'verify-otp' && (
           <form onSubmit={handleVerifyOtp} className="space-y-4">
             <div className="p-3 rounded-xl bg-zinc-50 border border-zinc-200 text-xs text-zinc-600">
-              Masukkan 6 digit kode verifikasi yang dikirim ke <strong className="text-zinc-900">{email}</strong>.
+              Masukkan 8 digit kode verifikasi yang dikirim ke <strong className="text-zinc-900">{email}</strong>.
             </div>
 
             <div>
-              <label className="block text-xs font-medium text-zinc-700 mb-1.5">Kode OTP (6 Digit)</label>
+              <label className="block text-xs font-medium text-zinc-700 mb-1.5">Kode OTP (8 Digit)</label>
               <div className="relative">
                 <KeyRound className="w-4 h-4 text-zinc-400 absolute left-3 top-1/2 -translate-y-1/2" />
                 <input
                   type="text"
                   inputMode="numeric"
-                  maxLength={6}
+                  maxLength={8}
                   required
                   value={otpCode}
                   onChange={(e) => setOtpCode(e.target.value.replace(/\D/g, ''))}
-                  placeholder="123456"
+                  placeholder="12345678"
                   className="w-full pl-9 pr-3 py-2.5 text-center tracking-[0.4em] font-mono text-base font-semibold bg-white border border-zinc-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-600"
                 />
               </div>
