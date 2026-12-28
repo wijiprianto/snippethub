@@ -119,8 +119,8 @@ export default function LoginPage() {
     setInfoMsg(null);
     if (!runBotAndEmailCheck()) return;
 
-    if (password.length < 8) {
-      setErrorMsg('Kata sandi minimal 8 karakter.');
+    if (password.length < 6) {
+      setErrorMsg('Kata sandi minimal 6 karakter.');
       return;
     }
 
@@ -408,16 +408,16 @@ export default function LoginPage() {
             </div>
 
             <div>
-              <label className="block text-xs font-medium text-zinc-700 mb-1.5">Password (Min. 8 karakter)</label>
+              <label className="block text-xs font-medium text-zinc-700 mb-1.5">Password (Min. 6 karakter)</label>
               <div className="relative">
                 <Lock className="w-4 h-4 text-zinc-400 absolute left-3 top-1/2 -translate-y-1/2" />
                 <input
                   type="password"
                   required
-                  minLength={8}
+                  minLength={6}
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
-                  placeholder="Minimal 8 karakter"
+                  placeholder="Minimal 6 karakter"
                   className="w-full pl-9 pr-3 py-2.5 text-sm bg-white border border-zinc-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-600"
                 />
               </div>
