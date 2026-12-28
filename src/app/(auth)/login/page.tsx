@@ -202,10 +202,7 @@ export default function LoginPage() {
       return;
     }
 
-    const { error: updateError } = await supabase.auth.updateUser({
-      password,
-      data: { full_name: fullName.trim() || email.split('@')[0] },
-    });
+    
     setLoading(false);
 
     if (updateError) {
