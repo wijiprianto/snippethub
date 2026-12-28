@@ -284,20 +284,20 @@ export default function TopNavbar() {
               type="button"
               onClick={() => setProfileOpen((v) => !v)}
               aria-label="Menu akun"
-              className="h-8 pl-1 pr-2 rounded-full bg-white hover:bg-zinc-50 border border-zinc-200 inline-flex items-center gap-1.5 transition cursor-pointer shadow-2xs"
+              className="w-8 h-8 rounded-full bg-white hover:bg-zinc-50 border border-zinc-200 inline-flex items-center justify-center transition cursor-pointer shadow-2xs overflow-hidden"
             >
               {avatarUrl ? (
                 <img
                   src={avatarUrl}
                   alt={displayName}
-                  className="w-6 h-6 rounded-full object-cover"
+                  className="w-full h-full rounded-full object-cover"
                 />
               ) : (
-                <span className="w-6 h-6 rounded-full bg-emerald-600 text-white text-[11px] font-semibold flex items-center justify-center">
+                <span className="w-full h-full rounded-full bg-emerald-600 text-white text-xs font-semibold flex items-center justify-center">
                   {initials}
                 </span>
               )}
-              <ChevronDown className="w-3.5 h-3.5 text-zinc-500" />
+              
             </button>
 
             {profileOpen && (
