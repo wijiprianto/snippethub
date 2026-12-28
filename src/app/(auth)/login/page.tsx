@@ -190,14 +190,12 @@ export default function LoginPage() {
       setErrorMsg(verifyData.error || 'Kode OTP salah atau kedaluwarsa.');
       return;
     }
-
     setLoading(false);
-    setOtpSent(false);
     setOtpCode('');
     setChallengeToken('');
     setPassword('');
-    setMode('signin');
-    setSuccessMsg('Akun berhasil dibuat dan diverifikasi! Silakan masukkan password untuk masuk.');
+    setStep('credentials' as any);
+    setInfoMsg('Akun berhasil dibuat dan diverifikasi! Silakan masukkan password untuk masuk.');
   };
 
   const handleResendOtp = async () => {
