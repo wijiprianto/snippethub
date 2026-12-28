@@ -8,7 +8,11 @@ export async function POST(req: Request) {
     const cleanEmail = String(email || '').trim().toLowerCase();
     const cleanOtp = String(otp || '').trim();
 
-    const decoded = Buffer.from(String(challengeToken || ''), 'base64').toString('utf8');
+    if (!challengeToken || !cleanOtp || cleanOtp.length !== 6) {
+      return NextResponse.json({ error: 'Masukkan 6 digit kode OTP yang valid.' }, { status: 400 });
+    }
+
+    const decoded = Buffer.from(String(challengeToken), 'base64').toString('utf8');
     const [expiresAtStr, expectedSig] = decoded.split(':');
     const expiresAt = Number(expiresAtStr);
 
@@ -21,16 +25,16 @@ export async function POST(req: Request) {
     const actualSig = crypto.createHmac('sha256', secret).update(payload).digest('hex');
 
     if (actualSig !== expectedSig) {
-      return NextResponse.json({ error: 'Kode OTP salah. Periksa kembali 6 digit di email kamu.' }, { status: 400 });
+      return NextResponse.json({ error: 'Kode OTP salah. Akun tidak dibuat.' }, { status: 400 });
     }
 
-    // OTP valid! Baru sekarang buat akun resmi di Supabase Auth
+    // OTP terbukti valid -> baru buat user di Supabase Auth
     const supabaseAdmin = createClient(
       process.env.NEXT_PUBLIC_SUPABASE_URL!,
       process.env.SUPABASE_SERVICE_ROLE_KEY!
     );
 
-    const { error: createError } = await supabaseAdmin.auth.admin.createUser({
+    const { data: created, error: createError } = await supabaseAdmin.auth.admin.createUser({
       email: cleanEmail,
       password,
       email_confirm: true,
@@ -41,7 +45,7 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: createError.message }, { status: 400 });
     }
 
-    return NextResponse.json({ success: true });
+    return NextResponse.json({ success: true, userId: created.user?.id });
   } catch (err: any) {
     return NextResponse.json({ error: err?.message || 'Verifikasi gagal' }, { status: 500 });
   }
