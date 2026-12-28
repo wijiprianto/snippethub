@@ -167,15 +167,24 @@ export default function LoginPage() {
     }
 
     setLoading(true);
-    const { error: verifyError } = await supabase.auth.verifyOtp({
+    let { error: verifyError } = await supabase.auth.verifyOtp({
       email: email.trim(),
       token: cleanToken,
       type: 'signup',
     });
 
     if (verifyError) {
+      const retryEmailOtp = await supabase.auth.verifyOtp({
+        email: email.trim(),
+        token: cleanToken,
+        type: 'email',
+      });
+      verifyError = retryEmailOtp.error;
+    }
+
+    if (verifyError) {
       setLoading(false);
-      setErrorMsg('Kode OTP salah atau sudah kedaluwarsa. Coba kirim ulang kode.');
+      setErrorMsg(`Verifikasi gagal: ${verifyError.message}`);
       return;
     }
 
