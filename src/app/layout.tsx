@@ -1,3 +1,4 @@
+import SessionGuard from '@/components/SessionGuard';
 import { Suspense } from 'react';
 import type { Metadata } from 'next';
 import { Inter, JetBrains_Mono } from 'next/font/google';
@@ -29,6 +30,7 @@ export default function RootLayout({
       <body
         className={`${inter.variable} ${jetbrainsMono.variable} min-h-screen bg-[#FAFAFA] text-zinc-900 font-sans antialiased selection:bg-blue-600 selection:text-white`}
       >
+        <SessionGuard />
         <TopNavbar />
         <CommandPalette />
         <div>{children}
