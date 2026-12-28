@@ -2,7 +2,8 @@
 
 import React, { Suspense, useState, useRef, useEffect } from 'react';
 import Link from 'next/link';
-import { usePathname } from 'next/navigation';
+import { usePathname, useRouter } from 'next/navigation';
+import type { User } from '@supabase/supabase-js';
 import {
   Code2,
   Search,
@@ -16,7 +17,10 @@ import {
   Download,
   ChevronDown,
   Grid,
+  LogOut,
+  User as UserIcon,
 } from 'lucide-react';
+import { createClient } from '@/lib/supabase/client';
 
 const SPECIAL_MODULES = [
   {
@@ -154,11 +158,76 @@ function NavLinks() {
 }
 
 export default function TopNavbar() {
+  const router = useRouter();
+  const [user, setUser] = useState<User | null>(null);
+  const [authReady, setAuthReady] = useState(false);
+  const [profileOpen, setProfileOpen] = useState(false);
+  const profileRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    const supabase = createClient();
+    if (!supabase) {
+      setAuthReady(true);
+      return;
+    }
+
+    supabase.auth.getUser().then(({ data }) => {
+      setUser(data.user ?? null);
+      setAuthReady(true);
+    });
+
+    const {
+      data: { subscription },
+    } = supabase.auth.onAuthStateChange((_event, session) => {
+      setUser(session?.user ?? null);
+      setAuthReady(true);
+    });
+
+    return () => {
+      subscription.unsubscribe();
+    };
+  }, []);
+
+  useEffect(() => {
+    const onClickOutside = (e: MouseEvent) => {
+      if (profileRef.current && !profileRef.current.contains(e.target as Node)) {
+        setProfileOpen(false);
+      }
+    };
+    document.addEventListener('mousedown', onClickOutside);
+    return () => document.removeEventListener('mousedown', onClickOutside);
+  }, []);
+
+  const handleSignOut = async () => {
+    const supabase = createClient();
+    if (supabase) {
+      await supabase.auth.signOut();
+    }
+    setProfileOpen(false);
+    setUser(null);
+    router.push('/login');
+    router.refresh();
+  };
+
   const openCommandPalette = () => {
     window.dispatchEvent(
       new KeyboardEvent('keydown', { key: 'k', ctrlKey: true, metaKey: true })
     );
   };
+
+  const displayName =
+    (user?.user_metadata?.full_name as string | undefined) ||
+    user?.email?.split('@')[0] ||
+    'Account';
+
+  const initials = displayName
+    .split(/\s+/)
+    .filter(Boolean)
+    .slice(0, 2)
+    .map((part) => part[0]?.toUpperCase())
+    .join('') || 'U';
+
+  const avatarUrl = user?.user_metadata?.avatar_url as string | undefined;
 
   return (
     <header className="sticky top-0 z-40 h-14 bg-white/95 backdrop-blur border-b border-zinc-200 px-4 lg:px-6 flex items-center justify-between gap-4">
@@ -207,12 +276,65 @@ export default function TopNavbar() {
           <span>Help</span>
         </Link>
 
-        <Link
-          href="/login"
-          className="h-8 px-3.5 inline-flex items-center justify-center rounded-lg bg-white hover:bg-zinc-50 border border-zinc-200 text-xs font-medium text-zinc-800 shadow-2xs transition"
-        >
-          Sign In
-        </Link>
+        {!authReady ? (
+          <div className="w-8 h-8 rounded-full bg-zinc-100 border border-zinc-200 animate-pulse" />
+        ) : user ? (
+          <div ref={profileRef} className="relative">
+            <button
+              type="button"
+              onClick={() => setProfileOpen((v) => !v)}
+              aria-label="Menu akun"
+              className="h-8 pl-1 pr-2 rounded-full bg-white hover:bg-zinc-50 border border-zinc-200 inline-flex items-center gap-1.5 transition cursor-pointer shadow-2xs"
+            >
+              {avatarUrl ? (
+                <img
+                  src={avatarUrl}
+                  alt={displayName}
+                  className="w-6 h-6 rounded-full object-cover"
+                />
+              ) : (
+                <span className="w-6 h-6 rounded-full bg-emerald-600 text-white text-[11px] font-semibold flex items-center justify-center">
+                  {initials}
+                </span>
+              )}
+              <ChevronDown className="w-3.5 h-3.5 text-zinc-500" />
+            </button>
+
+            {profileOpen && (
+              <div className="absolute right-0 mt-2 w-56 rounded-2xl bg-white border border-zinc-200 shadow-xl p-1.5 z-50">
+                <div className="px-3 py-2 border-b border-zinc-100 mb-1">
+                  <p className="text-xs font-semibold text-zinc-900 truncate">{displayName}</p>
+                  <p className="text-[11px] text-zinc-500 truncate">{user.email}</p>
+                </div>
+
+                <Link
+                  href="/dashboard"
+                  onClick={() => setProfileOpen(false)}
+                  className="flex items-center gap-2 px-3 py-2 rounded-xl text-xs font-medium text-zinc-700 hover:bg-zinc-50 hover:text-zinc-950 transition"
+                >
+                  <UserIcon className="w-3.5 h-3.5 text-zinc-500" />
+                  <span>My Vault & Dashboard</span>
+                </Link>
+
+                <button
+                  type="button"
+                  onClick={handleSignOut}
+                  className="w-full flex items-center gap-2 px-3 py-2 rounded-xl text-xs font-medium text-rose-600 hover:bg-rose-50 transition cursor-pointer mt-0.5"
+                >
+                  <LogOut className="w-3.5 h-3.5" />
+                  <span>Sign Out</span>
+                </button>
+              </div>
+            )}
+          </div>
+        ) : (
+          <Link
+            href="/login"
+            className="h-8 px-3.5 inline-flex items-center justify-center rounded-lg bg-white hover:bg-zinc-50 border border-zinc-200 text-xs font-medium text-zinc-800 shadow-2xs transition"
+          >
+            Sign In
+          </Link>
+        )}
       </div>
     </header>
   );
