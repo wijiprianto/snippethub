@@ -24,6 +24,7 @@ export default function LoginPage() {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [otpCode, setOtpCode] = useState('');
+  const [challengeToken, setChallengeToken] = useState('');
   const [honeypot, setHoneypot] = useState('');
   const formLoadedAt = useRef<number | null>(null);
   const otpInputsRef = useRef<Array<HTMLInputElement | null>>([]);
@@ -131,13 +132,17 @@ export default function LoginPage() {
     }
 
     setLoading(true);
-    const { error } = await supabase.auth.signUp({
-      email: email.trim(),
-      password,
-      options: {
-        data: { full_name: fullName.trim() || email.split('@')[0] },
-      },
+    const res = await fetch('/api/auth/request-otp', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        email: email.trim(),
+        fullName: fullName.trim() || email.split('@')[0],
+      }),
     });
+    const data = await res.json();
+    const error = !res.ok ? { message: data.error || 'Gagal mengirim OTP' } : null;
+    if (data.challengeToken) setChallengeToken(data.challengeToken);
     setLoading(false);
 
     if (error) {
@@ -167,24 +172,33 @@ export default function LoginPage() {
     }
 
     setLoading(true);
-    let { error: verifyError } = await supabase.auth.verifyOtp({
-      email: email.trim(),
-      token: cleanToken,
-      type: 'signup',
-    });
-
-    if (verifyError) {
-      const retryEmailOtp = await supabase.auth.verifyOtp({
+    const verifyRes = await fetch('/api/auth/verify-signup', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
         email: email.trim(),
-        token: cleanToken,
-        type: 'email',
-      });
-      verifyError = retryEmailOtp.error;
+        password,
+        fullName: fullName.trim() || email.split('@')[0],
+        otp: cleanToken,
+        challengeToken,
+      }),
+    });
+    const verifyData = await verifyRes.json();
+
+    if (!verifyRes.ok) {
+      setLoading(false);
+      setErrorMsg(verifyData.error || 'Kode OTP salah atau kedaluwarsa.');
+      return;
     }
 
-    if (verifyError) {
+    const { error: signInError } = await supabase.auth.signInWithPassword({
+      email: email.trim(),
+      password,
+    });
+
+    if (signInError) {
       setLoading(false);
-      setErrorMsg(`Verifikasi gagal: ${verifyError.message}`);
+      setErrorMsg(signInError.message);
       return;
     }
 
@@ -210,10 +224,17 @@ export default function LoginPage() {
     if (!supabase) return;
 
     setResending(true);
-    const { error } = await supabase.auth.resend({
-      type: 'signup',
-      email: email.trim(),
+    const res = await fetch('/api/auth/request-otp', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        email: email.trim(),
+        fullName: fullName.trim() || email.split('@')[0],
+      }),
     });
+    const data = await res.json();
+    const error = !res.ok ? { message: data.error || 'Gagal mengirim ulang OTP' } : null;
+    if (data.challengeToken) setChallengeToken(data.challengeToken);
     setResending(false);
 
     if (error) {
