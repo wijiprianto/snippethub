@@ -204,13 +204,7 @@ export default function LoginPage() {
 
     
     setLoading(false);
-
-    if (updateError) {
-      setErrorMsg(updateError.message);
-      return;
-    }
-
-    router.push('/dashboard');
+router.push('/dashboard');
     router.refresh();
   };
 
