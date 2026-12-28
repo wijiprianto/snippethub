@@ -191,21 +191,13 @@ export default function LoginPage() {
       return;
     }
 
-    const { error: signInError } = await supabase.auth.signInWithPassword({
-      email: email.trim(),
-      password,
-    });
-
-    if (signInError) {
-      setLoading(false);
-      setErrorMsg(signInError.message);
-      return;
-    }
-
-    
     setLoading(false);
-router.push('/dashboard');
-    router.refresh();
+    setOtpSent(false);
+    setOtpCode('');
+    setChallengeToken('');
+    setPassword('');
+    setMode('signin');
+    setSuccessMsg('Akun berhasil dibuat dan diverifikasi! Silakan masukkan password untuk masuk.');
   };
 
   const handleResendOtp = async () => {
