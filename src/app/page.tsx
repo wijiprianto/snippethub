@@ -4,192 +4,242 @@ import React from 'react';
 import Link from 'next/link';
 import {
   ArrowRight,
+  BookOpen,
+  Terminal,
+  CheckCircle2,
+  Play,
   Code2,
-  Smartphone,
   Shield,
   Server,
   Cpu,
   Database,
-  BookOpen,
-  Gamepad2,
-  Sparkles,
+  Smartphone,
 } from 'lucide-react';
 import { INITIAL_CS_MODULES } from '@/lib/csVaultData';
+import { LanguageLogo } from '@/components/LanguageLogo';
 
-const LEARNING_PATHS = [
+const LANGUAGES = [
+  { name: 'Go' },
+  { name: 'Python' },
+  { name: 'PHP' },
+  { name: 'JavaScript' },
+  { name: 'TypeScript' },
+  { name: 'Rust' },
+  { name: 'C++' },
+];
+
+const METHODOLOGY = [
   {
-    title: 'Web Development',
-    desc: 'Pengembangan antarmuka responsif berbasis HTML5 dan Tailwind CSS serta optimasi performa API menggunakan TypeScript.',
-    icon: Code2,
-    accent: 'border-[#A3E635]',
-    badgeBg: 'bg-[#A3E635]',
+    step: 'Langkah 1',
+    title: '01. Pemahaman Konseptual',
+    desc: 'Pelajari landasan teori dan tujuan penggunaan sebelum membaca sintaks program.',
+    icon: BookOpen,
   },
   {
-    title: 'Mobile App Dev',
-    desc: 'Pengelolaan aliran data asinkron pada Flutter (Dart Stream) serta penanganan status API yang aman pada Android (Kotlin) dan iOS (Swift).',
-    icon: Smartphone,
-    accent: 'border-[#22D3EE]',
-    badgeBg: 'bg-[#22D3EE]',
+    step: 'Langkah 2',
+    title: '02. Analisis Baris Kode',
+    desc: 'Tinjau anotasi pada setiap baris krusial serta jalankan kode secara langsung.',
+    icon: Terminal,
   },
   {
-    title: 'Cyber Security',
-    desc: 'Implementasi autentikasi pesan HMAC-SHA256, protokol keamanan transportasi TLS 1.3, dan audit layanan jaringan.',
-    icon: Shield,
-    accent: 'border-[#FACC15]',
-    badgeBg: 'bg-[#FACC15]',
+    step: 'Langkah 3',
+    title: '03. Evaluasi Mandiri',
+    desc: 'Uji penguasaan materi melalui kuis interaktif dan eksperimen pada sandbox.',
+    icon: CheckCircle2,
   },
-  {
-    title: 'Backend & Cloud',
-    desc: 'Penerapan pembatas lalu lintas API (Rate Limiter) dan akselerasi kueri basis data melalui arsitektur caching Redis.',
-    icon: Server,
-    accent: 'border-[#C084FC]',
-    badgeBg: 'bg-[#C084FC]',
-  },
-  {
-    title: 'Logic & Algorithms',
-    desc: 'Penguatan logika pemrograman terstruktur, manipulasi struktur data pohon biner, dan algoritma pencarian rute graf.',
-    icon: Cpu,
-    accent: 'border-[#A3E635]',
-    badgeBg: 'bg-[#A3E635]',
-  },
-  {
-    title: 'Database & System',
-    desc: 'Perancangan skema basis data relasional terstandar dengan relasi entitas yang terukur dan bebas redundansi.',
-    icon: Database,
-    accent: 'border-[#22D3EE]',
-    badgeBg: 'bg-[#22D3EE]',
-  },
+];
+
+const TRACK_PILLS = [
+  { title: 'Web Development', icon: Code2 },
+  { title: 'Mobile App Dev', icon: Smartphone },
+  { title: 'Cyber Security', icon: Shield },
+  { title: 'Backend & Cloud', icon: Server },
+  { title: 'Logic & Algorithms', icon: Cpu },
+  { title: 'Database & System', icon: Database },
 ];
 
 export default function HomePage() {
   const featuredModules = INITIAL_CS_MODULES.slice(0, 4);
 
   return (
-    <main className="max-w-[1440px] mx-auto w-full px-4 sm:px-8 py-8 space-y-10">
-      <section className="brutal-card-lime p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-        <article className="lg:col-span-8 space-y-4">
-          <p className="inline-flex items-center gap-2 bg-black text-[#A3E635] border-2 border-[#A3E635] px-3 py-1 font-mono text-xs font-black uppercase">
-            <Sparkles className="w-3.5 h-3.5" />
-            REPOSITORI PEMBELAJARAN PEMROGRAMAN & ARSITEKTUR SISTEM
-          </p>
+    <main className="max-w-[1280px] mx-auto w-full px-4 sm:px-8 py-10 space-y-12">
+      {/* Hero Section */}
+      <section className="space-y-6 pb-8 border-b border-zinc-200">
+        <div className="space-y-3 max-w-3xl">
+          <nav
+            aria-label="Breadcrumb"
+            className="flex items-center gap-2 text-xs font-medium text-zinc-400"
+          >
+            <span>Overview</span>
+            <span>/</span>
+            <span className="text-zinc-600">Welcome to SnippetHub</span>
+          </nav>
 
-          <h1 className="text-2xl sm:text-4xl font-black uppercase tracking-tight text-white leading-tight">
-            Pahami Konsep Rekayasa Perangkat Lunak Melalui{' '}
-            <span className="text-[#A3E635]">Cuplikan Kode Terstruktur</span>
+          <h1 className="text-3xl sm:text-4xl font-bold tracking-tight text-zinc-950 leading-[1.18]">
+            Pahami Konsep Rekayasa Perangkat Lunak Melalui Cuplikan Kode Terstruktur
           </h1>
 
-          <p className="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-2xl">
-            Setiap modul dilengkapi penjelasan konseptual yang lugas, contoh implementasi lintas bahasa pemrograman, serta lingkungan eksekusi dan visualisasi diagram secara langsung.
+          <p className="text-sm sm:text-base text-zinc-600 leading-relaxed max-w-2xl">
+            Repositori pembelajaran pemrograman multi-bahasa yang dilengkapi penjelasan konseptual lugas, anotasi kode, visualisasi diagram, serta sandbox eksekusi langsung.
           </p>
+        </div>
 
-          <nav className="flex flex-wrap items-center gap-3 pt-2" aria-label="Aksi Utama">
-            <Link
-              href="/dashboard"
-              className="inline-flex items-center gap-2 bg-[#A3E635] hover:bg-[#bef264] text-black font-mono text-xs sm:text-sm font-black uppercase px-5 py-3 brutal-btn"
-            >
-              <BookOpen className="w-4 h-4 stroke-[2.5]" />
-              JELAJAHI SEMUA MATERI
-              <ArrowRight className="w-4 h-4 stroke-[2.5]" />
-            </Link>
-
-            <Link
-              href="/playground"
-              className="inline-flex items-center gap-2 bg-[#FACC15] hover:bg-[#fde047] text-black font-mono text-xs sm:text-sm font-black uppercase px-5 py-3 brutal-btn"
-            >
-              <Gamepad2 className="w-4 h-4 stroke-[2.5]" />
-              KUIS & PLAYGROUND
-            </Link>
-          </nav>
-        </article>
-
-        <aside className="lg:col-span-4 bg-black border-2 border-white p-5 space-y-3 shadow-[4px_4px_0px_0px_#22D3EE]">
-          <h2 className="font-mono text-xs font-black uppercase text-[#22D3EE] border-b border-zinc-800 pb-2">
-            METODOLOGI PEMBELAJARAN
-          </h2>
-          <ol className="space-y-3 text-xs text-zinc-300">
-            <li>
-              <strong className="font-mono font-black text-[#A3E635] block">01. PEMAHAMAN KONSEPTUAL</strong>
-              <span>Pelajari landasan teori dan tujuan penggunaan sebelum membaca sintaks program.</span>
-            </li>
-            <li>
-              <strong className="font-mono font-black text-[#FACC15] block">02. ANALISIS BARIS KODE</strong>
-              <span>Tinjau anotasi pada setiap baris krusial serta jalankan kode secara langsung.</span>
-            </li>
-            <li>
-              <strong className="font-mono font-black text-[#22D3EE] block">03. EVALUASI MANDIRI</strong>
-              <span>Uji penguasaan materi melalui kuis interaktif dan eksperimen pada sandbox.</span>
-            </li>
-          </ol>
-        </aside>
-      </section>
-
-      <section className="space-y-4">
-        <header className="flex items-center justify-between">
-          <h2 className="font-mono text-sm sm:text-base font-black uppercase text-white">
-            BIDANG SPESIALISASI UTAMA
-          </h2>
+        {/* Primary Action Buttons */}
+        <div className="flex flex-wrap items-center gap-3">
           <Link
             href="/dashboard"
-            className="font-mono text-xs font-black text-[#A3E635] hover:underline uppercase"
+            className="inline-flex items-center gap-2 h-10 px-4 rounded-lg bg-zinc-900 hover:bg-zinc-800 text-white text-xs sm:text-sm font-medium shadow-2xs transition"
           >
-            LIHAT SELURUH KATALOG →
+            Jelajahi Semua Materi
+            <ArrowRight className="w-4 h-4" />
           </Link>
-        </header>
 
-        <section className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-          {LEARNING_PATHS.map((path) => {
-            const Icon = path.icon;
-            return (
-              <Link
-                key={path.title}
-                href={`/dashboard?track=${encodeURIComponent(path.title)}`}
-                className={`group bg-[#121215] border-2 ${path.accent} p-5 shadow-[4px_4px_0px_0px_#ffffff] hover:-translate-y-0.5 transition flex flex-col justify-between gap-3`}
-              >
-                <header className="flex items-center justify-between gap-3">
-                  <span className="flex items-center gap-3">
-                    <span className={`p-2 ${path.badgeBg} text-black border border-white`}>
-                      <Icon className="w-5 h-5 stroke-[2.5]" />
-                    </span>
-                    <h3 className="font-mono text-sm font-black uppercase text-white group-hover:text-[#A3E635] transition">
-                      {path.title}
-                    </h3>
-                  </span>
-                  <ArrowRight className="w-4 h-4 text-zinc-400 group-hover:text-white group-hover:translate-x-0.5 transition" />
-                </header>
-                <p className="text-xs text-zinc-300 leading-relaxed">{path.desc}</p>
-              </Link>
-            );
-          })}
-        </section>
+          <Link
+            href="/playground"
+            className="inline-flex items-center gap-2 h-10 px-4 rounded-lg bg-white hover:bg-zinc-50 text-zinc-800 border border-zinc-200 text-xs sm:text-sm font-medium shadow-2xs transition"
+          >
+            Kuis &amp; Playground
+          </Link>
+
+          <Link
+            href="/onboarding"
+            className="inline-flex items-center gap-1.5 h-10 px-3 rounded-lg text-zinc-600 hover:text-zinc-950 hover:bg-zinc-100/80 text-xs sm:text-sm font-medium transition"
+          >
+            <Play className="w-3.5 h-3.5 text-zinc-500" />
+            Mulai Cepat
+          </Link>
+        </div>
+
+        {/* Language Quick-Filter Pills */}
+        <div className="pt-2 flex flex-wrap items-center gap-2">
+          {LANGUAGES.map((lang) => (
+            <Link
+              key={lang.name}
+              href={`/dashboard?q=${encodeURIComponent(lang.name)}`}
+              className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white hover:bg-zinc-50 border border-zinc-200 text-xs font-medium text-zinc-700 hover:border-zinc-300 shadow-2xs transition"
+            >
+              <LanguageLogo language={lang.name} className="w-4 h-4" />
+              {lang.name}
+            </Link>
+          ))}
+        </div>
       </section>
 
+      {/* Metodologi Pembelajaran */}
       <section className="space-y-4">
-        <h2 className="font-mono text-sm sm:text-base font-black uppercase text-white">
-          MATERI PILIHAN
-        </h2>
-        <section className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          {featuredModules.map((mod) => (
+        <div>
+          <h2 className="text-lg font-semibold tracking-tight text-zinc-950">
+            Metodologi Pembelajaran
+          </h2>
+          <p className="text-xs text-zinc-500 mt-0.5">
+            Langkah terstruktur untuk menguasai konsep dan sintaksis
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+          {METHODOLOGY.map((item) => {
+            const Icon = item.icon;
+            return (
+              <article
+                key={item.title}
+                className="bg-white rounded-xl border border-zinc-200 p-5 shadow-2xs flex flex-col justify-between gap-4"
+              >
+                <div className="space-y-2">
+                  <div className="flex items-start justify-between gap-3">
+                    <h3 className="text-sm font-semibold text-zinc-950">
+                      {item.title}
+                    </h3>
+                    <span className="p-1.5 rounded-md bg-zinc-50 border border-zinc-200 text-zinc-500 shrink-0">
+                      <Icon className="w-3.5 h-3.5" />
+                    </span>
+                  </div>
+                  <p className="text-xs text-zinc-600 leading-relaxed">
+                    {item.desc}
+                  </p>
+                </div>
+
+                <span className="text-[11px] font-medium text-zinc-400">
+                  {item.step}
+                </span>
+              </article>
+            );
+          })}
+        </div>
+      </section>
+
+      {/* Modul Pilihan & Materi Populer */}
+      <section className="space-y-4">
+        <div className="flex items-center justify-between gap-4">
+          <div>
+            <h2 className="text-lg font-semibold tracking-tight text-zinc-950">
+              Modul Pilihan &amp; Materi Populer
+            </h2>
+            <p className="text-xs text-zinc-500 mt-0.5">
+              Cuplikan kode siap uji lintas bidang rekayasa perangkat lunak
+            </p>
+          </div>
+
+          <Link
+            href="/dashboard"
+            className="inline-flex items-center gap-1 text-xs font-medium text-zinc-700 hover:text-zinc-950 transition shrink-0"
+          >
+            Lihat Seluruh Katalog
+            <ArrowRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          {featuredModules.map((mod, idx) => (
             <Link
               key={mod.id}
               href={`/workspace/${mod.slug}?track=${encodeURIComponent(mod.track)}`}
-              className="bg-[#121215] border-2 border-white p-5 shadow-[4px_4px_0px_0px_#A3E635] hover:border-[#A3E635] transition flex flex-col justify-between gap-3"
+              className="group bg-white rounded-xl border border-zinc-200 hover:border-zinc-300 p-5 shadow-2xs hover:shadow-sm transition flex flex-col justify-between gap-4"
             >
-              <header className="flex items-center justify-between gap-2">
-                <span className="bg-[#FACC15] text-black font-mono text-[10px] font-black uppercase px-2 py-0.5">
-                  {mod.track}
-                </span>
-                <span className="font-mono text-[11px] font-bold text-[#22D3EE]">
-                  {mod.language.toUpperCase()}
-                </span>
-              </header>
-              <h3 className="font-black text-base text-white uppercase">{mod.title}</h3>
-              <p className="text-xs text-zinc-300 leading-relaxed">{mod.explanation}</p>
-              <footer className="pt-2 font-mono text-xs font-black text-[#A3E635]">
-                [ BUKA RUANG BELAJAR → ]
-              </footer>
+              <div className="space-y-2.5">
+                <div className="flex items-center justify-between gap-2">
+                  <span className="font-mono text-[11px] font-medium text-zinc-400">
+                    Modul 0{idx + 1}
+                  </span>
+                  <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-md bg-blue-50 text-blue-700 border border-blue-100 font-mono text-[11px] font-medium">
+                    <LanguageLogo language={mod.language} className="w-3.5 h-3.5" />
+                    {mod.language}
+                  </span>
+                </div>
+
+                <h3 className="text-sm font-semibold text-zinc-950 group-hover:text-blue-600 transition line-clamp-2">
+                  {mod.title}
+                </h3>
+
+                <p className="text-xs text-zinc-500 leading-relaxed line-clamp-3">
+                  {mod.explanation}
+                </p>
+              </div>
+
+              <div className="pt-2 border-t border-zinc-100 flex items-center justify-between text-xs font-medium text-zinc-800 group-hover:text-blue-600 transition">
+                <span>Buka Modul</span>
+                <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
+              </div>
             </Link>
           ))}
-        </section>
+        </div>
+
+        {/* Bidang Spesialisasi Compact Strip */}
+        <div className="pt-4 flex flex-wrap items-center gap-2">
+          <span className="text-xs font-medium text-zinc-400 mr-1">Tracks:</span>
+          {TRACK_PILLS.map((track) => {
+            const Icon = track.icon;
+            return (
+              <Link
+                key={track.title}
+                href={`/dashboard?track=${encodeURIComponent(track.title)}`}
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-zinc-100/80 hover:bg-zinc-200/70 text-xs font-medium text-zinc-700 transition"
+              >
+                <Icon className="w-3.5 h-3.5 text-zinc-500" />
+                {track.title}
+              </Link>
+            );
+          })}
+        </div>
       </section>
     </main>
   );

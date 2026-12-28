@@ -2,13 +2,14 @@
 
 import React, { useMemo, useState } from 'react';
 import {
-  Gamepad2,
   CheckCircle2,
   XCircle,
   RotateCcw,
   Lightbulb,
   Trophy,
   SlidersHorizontal,
+  ArrowRight,
+  FileCode2,
 } from 'lucide-react';
 import { QUIZ_QUESTIONS } from '@/lib/csVaultData';
 
@@ -103,49 +104,57 @@ export default function QuizArenaPage() {
   };
 
   return (
-    <main className="max-w-[1200px] mx-auto w-full p-5 space-y-5">
-      <header className="brutal-card-lime p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-        <hgroup>
-          <p className="inline-flex items-center gap-1.5 bg-black text-[#A3E635] border border-[#A3E635] px-2 py-0.5 font-mono text-[10px] font-black uppercase mb-1">
-            <Gamepad2 className="w-3.5 h-3.5" />
-            ARENA EVALUASI & PEROLEHAN POIN
+    <div className="max-w-[1440px] mx-auto w-full flex flex-col lg:flex-row min-h-[calc(100vh-56px)]">
+      {/* Left Sidebar: Quiz List & Filter Controls */}
+      <aside className="w-full lg:w-[270px] shrink-0 bg-white border-b lg:border-b-0 lg:border-r border-zinc-200 p-4 space-y-6">
+        <div className="space-y-2">
+          <p className="px-2 text-[11px] font-semibold uppercase tracking-wider text-zinc-400">
+            Quiz Challenges ({filteredQuestions.length})
           </p>
-          <h1 className="text-xl sm:text-2xl font-black uppercase text-white">
-            Kuis Evaluasi Berdasarkan Bidang, Bahasa & Level
-          </h1>
-          <p className="text-xs text-zinc-300 mt-1">
-            Setiap tingkat kesulitan memiliki bobot poin berbeda: <strong className="text-[#A3E635]">Pemula (+10)</strong>,{' '}
-            <strong className="text-[#22D3EE]">Menengah (+20)</strong>, dan{' '}
-            <strong className="text-[#FACC15]">Mahir (+30)</strong>.
+          <div className="max-h-60 overflow-y-auto space-y-0.5 pr-1">
+            {filteredQuestions.map((q, idx) => {
+              const active = idx === currentIdx && !finished;
+              return (
+                <button
+                  key={q.id}
+                  onClick={() => {
+                    setCurrentIdx(idx);
+                    setSelectedOption(null);
+                    setFinished(false);
+                  }}
+                  className={`w-full text-left px-2.5 py-2 rounded-r-lg border-l-2 transition cursor-pointer ${
+                    active
+                      ? 'border-blue-600 bg-blue-50/70 text-blue-950'
+                      : 'border-transparent text-zinc-600 hover:bg-zinc-50'
+                  }`}
+                >
+                  <span
+                    className={`block text-[11px] font-semibold ${
+                      active ? 'text-blue-700' : 'text-zinc-800'
+                    }`}
+                  >
+                    Quiz {String(idx + 1).padStart(2, '0')} • +{q.points} XP
+                  </span>
+                  <span className="block text-[11px] text-zinc-500 truncate">{q.question}</span>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+
+        {/* Filter Controls */}
+        <div className="pt-4 border-t border-zinc-200 space-y-3">
+          <p className="flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-zinc-400">
+            <SlidersHorizontal className="w-3.5 h-3.5" />
+            Filter Evaluasi
           </p>
-        </hgroup>
 
-        <aside className="bg-black border-2 border-[#FACC15] px-4 py-3 text-right shrink-0 shadow-[3px_3px_0px_0px_#ffffff]">
-          <span className="flex items-center justify-end gap-1.5 font-mono text-[10px] font-black uppercase text-[#FACC15]">
-            <Trophy className="w-3.5 h-3.5" />
-            TOTAL POIN SESI
-          </span>
-          <strong className="block font-mono text-2xl font-black text-white">
-            {totalPoints} <span className="text-xs text-zinc-400">/ {maxPossiblePoints} PTS</span>
-          </strong>
-        </aside>
-      </header>
-
-      <section className="brutal-card p-4 space-y-3" aria-label="Pengaturan Filter Kuis">
-        <header className="flex items-center gap-2 font-mono text-xs font-black uppercase text-[#22D3EE]">
-          <SlidersHorizontal className="w-3.5 h-3.5" />
-          KONFIGURASI SOAL EVALUASI ({filteredQuestions.length} SOAL TERSEDIA)
-        </header>
-
-        <fieldset className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-          <label className="block">
-            <span className="block font-mono text-[10px] font-black uppercase text-zinc-400 mb-1">
-              1. Pilih Bidang Spesialisasi
-            </span>
+          <label className="block space-y-1">
+            <span className="text-xs font-medium text-zinc-700">Bidang Spesialisasi</span>
             <select
               value={selectedTrack}
               onChange={(e) => handleTrackChange(e.target.value)}
-              className="w-full bg-black border-2 border-zinc-700 px-3 py-2 font-mono text-xs font-bold text-white focus:border-[#A3E635] focus:outline-none"
+              className="w-full h-8 rounded-lg bg-zinc-50 border border-zinc-200 px-2.5 text-xs text-zinc-800 focus:border-blue-500 focus:outline-none"
             >
               {TRACK_OPTIONS.map((t) => (
                 <option key={t} value={t}>
@@ -155,14 +164,12 @@ export default function QuizArenaPage() {
             </select>
           </label>
 
-          <label className="block">
-            <span className="block font-mono text-[10px] font-black uppercase text-zinc-400 mb-1">
-              2. Pilih Bahasa / Teknologi
-            </span>
+          <label className="block space-y-1">
+            <span className="text-xs font-medium text-zinc-700">Bahasa / Teknologi</span>
             <select
               value={selectedLang}
               onChange={(e) => handleLangChange(e.target.value)}
-              className="w-full bg-black border-2 border-zinc-700 px-3 py-2 font-mono text-xs font-bold text-white focus:border-[#A3E635] focus:outline-none"
+              className="w-full h-8 rounded-lg bg-zinc-50 border border-zinc-200 px-2.5 text-xs text-zinc-800 focus:border-blue-500 focus:outline-none"
             >
               {availableLanguages.map((l) => (
                 <option key={l} value={l}>
@@ -172,39 +179,84 @@ export default function QuizArenaPage() {
             </select>
           </label>
 
-          <label className="block">
-            <span className="block font-mono text-[10px] font-black uppercase text-zinc-400 mb-1">
-              3. Pilih Tingkat Kesulitan (Level)
-            </span>
+          <label className="block space-y-1">
+            <span className="text-xs font-medium text-zinc-700">Tingkat Kesulitan</span>
             <select
               value={selectedLevel}
               onChange={(e) => handleLevelChange(e.target.value)}
-              className="w-full bg-black border-2 border-zinc-700 px-3 py-2 font-mono text-xs font-bold text-white focus:border-[#A3E635] focus:outline-none"
+              className="w-full h-8 rounded-lg bg-zinc-50 border border-zinc-200 px-2.5 text-xs text-zinc-800 focus:border-blue-500 focus:outline-none"
             >
               {LEVEL_OPTIONS.map((lv) => (
                 <option key={lv} value={lv}>
                   {lv === 'Pemula'
-                    ? 'Pemula (+10 Poin)'
+                    ? 'Pemula (+10 XP)'
                     : lv === 'Menengah'
-                    ? 'Menengah (+20 Poin)'
+                    ? 'Menengah (+20 XP)'
                     : lv === 'Mahir'
-                    ? 'Mahir (+30 Poin)'
+                    ? 'Mahir (+30 XP)'
                     : lv}
                 </option>
               ))}
             </select>
           </label>
-        </fieldset>
-      </section>
+        </div>
+      </aside>
 
-      <section className="brutal-card p-6 space-y-5">
-        {filteredQuestions.length === 0 ? (
-          <article className="text-center py-8 space-y-3">
-            <p className="font-mono text-sm font-black uppercase text-[#FACC15]">
-              TIDAK ADA SOAL UNTUK KOMBINASI FILTER TERSEBUT
+      {/* Main Content Area */}
+      <main className="flex-1 p-5 sm:p-8 space-y-6">
+        <header className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 border-b border-zinc-200">
+          <div className="space-y-1">
+            <nav className="flex items-center gap-1.5 text-xs text-zinc-400">
+              <span>Playground</span>
+              <span>/</span>
+              <span>Interactive Challenges</span>
+              {currentQuestion && !finished && (
+                <>
+                  <span>/</span>
+                  <span className="text-zinc-700 font-medium">
+                    Quiz #{String(currentIdx + 1).padStart(2, '0')}
+                  </span>
+                </>
+              )}
+            </nav>
+
+            <h1 className="text-2xl font-bold tracking-tight text-zinc-950">
+              Quiz &amp; Interactive Evaluation
+            </h1>
+
+            <p className="text-xs text-zinc-500">
+              Pemula (+10 XP) • Menengah (+20 XP) • Mahir (+30 XP)
             </p>
-            <p className="text-xs text-zinc-300">
-              Silakan ubah pilihan level atau bahasa ke opsi semua untuk menampilkan soal yang tersedia.
+          </div>
+
+          <div className="flex items-center gap-3">
+            <div className="px-3.5 py-2 rounded-xl bg-amber-50 border border-amber-200 flex items-center gap-2">
+              <Trophy className="w-4 h-4 text-amber-600" />
+              <div className="text-xs">
+                <span className="text-amber-800 font-medium">Score: </span>
+                <strong className="font-mono text-amber-950">
+                  {totalPoints} / {maxPossiblePoints} XP
+                </strong>
+              </div>
+            </div>
+
+            <button
+              onClick={resetProgress}
+              className="h-9 px-3 rounded-lg bg-white hover:bg-zinc-50 border border-zinc-200 text-xs font-medium text-zinc-700 inline-flex items-center gap-1.5 transition cursor-pointer"
+            >
+              <RotateCcw className="w-3.5 h-3.5 text-zinc-500" />
+              Reset
+            </button>
+          </div>
+        </header>
+
+        {filteredQuestions.length === 0 ? (
+          <div className="bg-white rounded-xl border border-zinc-200 p-10 text-center space-y-3">
+            <p className="text-sm font-semibold text-zinc-900">
+              Tidak ada soal untuk kombinasi filter tersebut
+            </p>
+            <p className="text-xs text-zinc-500">
+              Ubah pilihan bahasa atau tingkat kesulitan di panel kiri untuk menampilkan soal.
             </p>
             <button
               onClick={() => {
@@ -212,126 +264,158 @@ export default function QuizArenaPage() {
                 setSelectedLevel('Semua Level');
                 resetProgress();
               }}
-              className="bg-[#A3E635] text-black font-mono text-xs font-black uppercase px-4 py-2 brutal-btn"
+              className="h-9 px-4 rounded-lg bg-zinc-900 text-white text-xs font-medium cursor-pointer"
             >
-              ATUR ULANG FILTER
+              Atur Ulang Filter
             </button>
-          </article>
+          </div>
         ) : finished ? (
-          <article className="text-center py-8 space-y-4">
-            <p className="inline-block bg-[#A3E635] text-black font-mono text-xs font-black uppercase px-3 py-1 border-2 border-white">
-              EVALUASI SELESAI
-            </p>
-            <h2 className="text-2xl sm:text-3xl font-black text-white uppercase">
-              Perolehan Poin: {totalPoints} / {maxPossiblePoints} Poin
+          <div className="bg-white rounded-xl border border-zinc-200 p-10 text-center space-y-4 max-w-xl mx-auto shadow-2xs">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-semibold">
+              <CheckCircle2 className="w-3.5 h-3.5" />
+              Evaluasi Selesai
+            </span>
+
+            <h2 className="text-2xl font-bold text-zinc-950">
+              Perolehan Skor: {totalPoints} / {maxPossiblePoints} XP
             </h2>
-            <p className="font-mono text-xs text-[#22D3EE] font-bold">
-              JAWABAN BENAR: {correctCount} DARI {filteredQuestions.length} PERTANYAAN
+
+            <p className="text-xs text-zinc-600">
+              Anda menjawab benar <strong>{correctCount}</strong> dari{' '}
+              <strong>{filteredQuestions.length}</strong> pertanyaan.
             </p>
-            <p className="text-xs sm:text-sm text-zinc-300 max-w-md mx-auto leading-relaxed">
-              {totalPoints === maxPossiblePoints
-                ? 'Sangat baik. Seluruh pertanyaan pada kategori dan level yang dipilih berhasil dijawab dengan sempurna.'
-                : 'Anda dapat mengulang sesi evaluasi ini atau mencoba kombinasi bahasa dan tingkat kesulitan lainnya.'}
-            </p>
+
             <button
               onClick={resetProgress}
-              className="inline-flex items-center gap-2 bg-[#FACC15] text-black font-mono text-xs font-black uppercase px-5 py-3 brutal-btn"
+              className="inline-flex items-center gap-1.5 h-9 px-4 rounded-lg bg-zinc-900 hover:bg-zinc-800 text-white text-xs font-medium transition cursor-pointer"
             >
-              <RotateCcw className="w-4 h-4" />
-              ULANGI KUIS INI
+              <RotateCcw className="w-3.5 h-3.5" />
+              Ulangi Sesi Kuis
             </button>
-          </article>
+          </div>
         ) : (
-          <article className="space-y-5">
-            <header className="flex flex-wrap items-center justify-between gap-2 border-b-2 border-zinc-800 pb-3">
-              <span className="flex flex-wrap items-center gap-2">
-                <span className="bg-[#22D3EE] text-black font-mono text-xs font-black uppercase px-2.5 py-0.5 border border-white">
-                  SOAL {currentIdx + 1} / {filteredQuestions.length}
+          <div className="grid grid-cols-1 xl:grid-cols-12 gap-5 items-start">
+            {/* Left Question Card */}
+            <article className="xl:col-span-7 bg-white rounded-xl border border-zinc-200 p-6 shadow-2xs space-y-5">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <span className="text-[11px] font-mono font-semibold uppercase tracking-wider text-blue-600">
+                  Challenge #{String(currentIdx + 1).padStart(2, '0')} of {filteredQuestions.length}
                 </span>
-                <span className="bg-black text-white border border-zinc-600 font-mono text-[11px] font-bold px-2 py-0.5">
-                  {currentQuestion.track} • {currentQuestion.language}
-                </span>
-              </span>
 
-              <span className="bg-[#FACC15] text-black font-mono text-xs font-black uppercase px-2.5 py-0.5 border border-white">
-                LEVEL: {currentQuestion.level} (+{currentQuestion.points} POIN)
-              </span>
-            </header>
+                <div className="flex items-center gap-1.5">
+                  <span className="px-2 py-0.5 rounded-md bg-zinc-100 text-zinc-700 text-[11px] font-medium">
+                    {currentQuestion.track}
+                  </span>
+                  <span className="px-2 py-0.5 rounded-md bg-sky-50 text-sky-700 font-mono text-[11px] font-medium">
+                    {currentQuestion.language}
+                  </span>
+                  <span className="px-2 py-0.5 rounded-md bg-amber-50 text-amber-800 text-[11px] font-medium">
+                    {currentQuestion.level} (+{currentQuestion.points} XP)
+                  </span>
+                </div>
+              </div>
 
-            <h2 className="text-base sm:text-lg font-black text-white leading-snug">
-              {currentQuestion.question}
-            </h2>
+              <h2 className="text-base sm:text-lg font-semibold text-zinc-950 leading-snug">
+                {currentQuestion.question}
+              </h2>
 
-            {currentQuestion.codeSnippet && (
-              <pre className="bg-black border-2 border-zinc-700 p-3.5 font-mono text-xs text-[#A3E635] overflow-x-auto">
-                {currentQuestion.codeSnippet}
-              </pre>
-            )}
+              <div className="space-y-2.5">
+                {currentQuestion.options.map((opt: string, idx: number) => {
+                  const isAnswered = selectedOption !== null;
+                  const isCorrect = idx === currentQuestion.correctIndex;
+                  const isSelected = idx === selectedOption;
 
-            <fieldset className="space-y-2.5">
-              {currentQuestion.options.map((opt: string, idx: number) => {
-                const isAnswered = selectedOption !== null;
-                const isCorrect = idx === currentQuestion.correctIndex;
-                const isSelected = idx === selectedOption;
-
-                let btnStyle = 'bg-black text-zinc-200 border-zinc-700 hover:border-white';
-                if (isAnswered) {
-                  if (isCorrect) {
-                    btnStyle = 'bg-[#A3E635] text-black border-white font-black';
-                  } else if (isSelected) {
-                    btnStyle = 'bg-rose-600 text-white border-white font-bold';
-                  } else {
-                    btnStyle = 'bg-black text-zinc-500 border-zinc-800';
+                  let cardStyle =
+                    'bg-white text-zinc-800 border-zinc-200 hover:border-zinc-300 hover:bg-zinc-50';
+                  if (isAnswered) {
+                    if (isCorrect) {
+                      cardStyle =
+                        'bg-emerald-50/80 text-emerald-950 border-emerald-500 font-medium';
+                    } else if (isSelected) {
+                      cardStyle = 'bg-rose-50/80 text-rose-950 border-rose-400 font-medium';
+                    } else {
+                      cardStyle = 'bg-zinc-50/50 text-zinc-400 border-zinc-200';
+                    }
                   }
-                }
 
-                return (
-                  <button
-                    key={idx}
-                    onClick={() => handleChooseOption(idx)}
-                    disabled={isAnswered}
-                    className={`w-full text-left p-3.5 border-2 font-mono text-xs transition flex items-center justify-between gap-3 ${btnStyle}`}
-                  >
-                    <span>
-                      {String.fromCharCode(65 + idx)}. {opt}
-                    </span>
-                    {isAnswered && isCorrect && <CheckCircle2 className="w-4 h-4 shrink-0" />}
-                    {isAnswered && isSelected && !isCorrect && (
-                      <XCircle className="w-4 h-4 shrink-0" />
-                    )}
-                  </button>
-                );
-              })}
-            </fieldset>
+                  return (
+                    <button
+                      key={idx}
+                      onClick={() => handleChooseOption(idx)}
+                      disabled={isAnswered}
+                      className={`w-full text-left px-4 py-3 rounded-xl border text-xs sm:text-[13px] transition flex items-center justify-between gap-3 cursor-pointer ${cardStyle}`}
+                    >
+                      <span className="flex items-center gap-2.5">
+                        <span className="font-mono font-semibold text-zinc-500">
+                          {String.fromCharCode(65 + idx)}.
+                        </span>
+                        <span>{opt}</span>
+                      </span>
+                      {isAnswered && isCorrect && (
+                        <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
+                      )}
+                      {isAnswered && isSelected && !isCorrect && (
+                        <XCircle className="w-4 h-4 text-rose-600 shrink-0" />
+                      )}
+                    </button>
+                  );
+                })}
+              </div>
 
-            {selectedOption !== null && (
-              <aside className="bg-[#121215] border-2 border-[#FACC15] p-4 space-y-3">
-                <h3 className="flex items-center gap-2 font-mono text-xs font-black uppercase text-[#FACC15]">
-                  <Lightbulb className="w-4 h-4" />
-                  PEMBAHASAN KONSEP (
-                  {selectedOption === currentQuestion.correctIndex
-                    ? `+${currentQuestion.points} POIN DIPEROLEH`
-                    : '+0 POIN'}
-                  )
-                </h3>
-                <p className="text-xs text-zinc-200 leading-relaxed">
-                  {currentQuestion.simpleExplanation}
-                </p>
-                <footer className="flex justify-end">
-                  <button
-                    onClick={handleNextQuestion}
-                    className="bg-[#A3E635] text-black font-mono text-xs font-black uppercase px-4 py-2 brutal-btn"
-                  >
-                    {currentIdx + 1 < filteredQuestions.length
-                      ? 'PERTANYAAN BERIKUTNYA →'
-                      : 'LIHAT REKAP POIN →'}
-                  </button>
-                </footer>
-              </aside>
-            )}
-          </article>
+              {selectedOption !== null && (
+                <div className="rounded-xl bg-blue-50/60 border border-blue-200 p-4 space-y-3">
+                  <div className="flex items-center gap-2 text-xs font-semibold text-blue-900">
+                    <Lightbulb className="w-4 h-4 text-blue-600" />
+                    Pembahasan Konsep (
+                    {selectedOption === currentQuestion.correctIndex
+                      ? `+${currentQuestion.points} XP`
+                      : '+0 XP'}
+                    )
+                  </div>
+                  <p className="text-xs text-zinc-700 leading-relaxed">
+                    {currentQuestion.simpleExplanation}
+                  </p>
+                  <div className="flex justify-end">
+                    <button
+                      onClick={handleNextQuestion}
+                      className="inline-flex items-center gap-1.5 h-8 px-4 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-xs font-medium transition cursor-pointer"
+                    >
+                      {currentIdx + 1 < filteredQuestions.length
+                        ? 'Pertanyaan Berikutnya'
+                        : 'Lihat Rekap Skor'}
+                      <ArrowRight className="w-3.5 h-3.5" />
+                    </button>
+                  </div>
+                </div>
+              )}
+            </article>
+
+            {/* Right Code Reference Card */}
+            <aside className="xl:col-span-5 rounded-xl bg-[#0F172A] border border-slate-800 shadow-sm overflow-hidden">
+              <div className="h-10 px-3.5 bg-[#1E293B]/70 border-b border-slate-800 flex items-center justify-between">
+                <span className="inline-flex items-center gap-1.5 font-mono text-xs text-slate-200">
+                  <FileCode2 className="w-3.5 h-3.5 text-sky-400" />
+                  snippet_context.{currentQuestion.language.toLowerCase()}
+                </span>
+                <span className="px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-400 font-mono text-[10px]">
+                  ● Context Ready
+                </span>
+              </div>
+
+              <div className="p-4 font-mono text-xs text-slate-200 leading-6 overflow-x-auto">
+                {currentQuestion.codeSnippet ? (
+                  <pre className="whitespace-pre">{currentQuestion.codeSnippet}</pre>
+                ) : (
+                  <p className="text-slate-400">
+                    // Pertanyaan konseptual untuk {currentQuestion.track} ({currentQuestion.language}).
+                    {'\n'}// Pilih jawaban pada kartu di sebelah kiri untuk melihat penjelasan detail.
+                  </p>
+                )}
+              </div>
+            </aside>
+          </div>
         )}
-      </section>
-    </main>
+      </main>
+    </div>
   );
 }

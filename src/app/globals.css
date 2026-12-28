@@ -1,8 +1,8 @@
-﻿@import "tailwindcss";
+@import "tailwindcss";
 
 :root {
-  --background: #09090b;
-  --foreground: #fafafa;
+  --background: #fafafa;
+  --foreground: #18181b;
 }
 
 @theme inline {
@@ -12,71 +12,29 @@
 
 html,
 body {
-  background-color: #09090b;
-  color: #fafafa;
+  background-color: #fafafa;
+  color: #18181b;
 }
 
 ::-webkit-scrollbar {
-  width: 10px;
-  height: 10px;
+  width: 8px;
+  height: 8px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #09090b;
-  border-left: 1px solid #27272a;
-  border-top: 1px solid #27272a;
+  background: #f4f4f5;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #a3e635;
-  border: 2px solid #09090b;
+  background: #d4d4d8;
+  border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #bef264;
+  background: #a1a1aa;
 }
 
 * {
   scrollbar-width: thin;
-  scrollbar-color: #a3e635 #09090b;
-}
-
-.brutal-card {
-  background-color: #121215;
-  border: 2px solid #ffffff;
-  box-shadow: 4px 4px 0px 0px #ffffff;
-}
-
-.brutal-card-lime {
-  background-color: #121215;
-  border: 2px solid #a3e635;
-  box-shadow: 6px 6px 0px 0px #a3e635;
-}
-
-.brutal-card-cyan {
-  background-color: #121215;
-  border: 2px solid #22d3ee;
-  box-shadow: 6px 6px 0px 0px #22d3ee;
-}
-
-.brutal-card-yellow {
-  background-color: #121215;
-  border: 2px solid #facc15;
-  box-shadow: 6px 6px 0px 0px #facc15;
-}
-
-.brutal-btn {
-  border: 2px solid #ffffff;
-  box-shadow: 4px 4px 0px 0px #ffffff;
-  transition: transform 0.12s ease, box-shadow 0.12s ease;
-}
-
-.brutal-btn:hover {
-  transform: translate(-1px, -1px);
-  box-shadow: 5px 5px 0px 0px #ffffff;
-}
-
-.brutal-btn:active {
-  transform: translate(2px, 2px);
-  box-shadow: 1px 1px 0px 0px #ffffff;
+  scrollbar-color: #d4d4d8 #f4f4f5;
 }

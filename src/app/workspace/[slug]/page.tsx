@@ -9,15 +9,48 @@ import {
   Check,
   Terminal,
   Code2,
-  FolderTree,
-  ChevronRight,
-  Lightbulb,
-  ExternalLink,
+  Zap,
+  Compass,
+  Share2,
+  FileCode2,
+  CheckCircle2,
+  Eye,
 } from 'lucide-react';
 import UiSandboxIframe from '@/components/renderers/UiSandboxIframe';
 import MermaidRenderer from '@/components/renderers/MermaidRenderer';
 import ErdCanvasRenderer from '@/components/renderers/ErdCanvasRenderer';
+import { LanguageLogo } from '@/components/LanguageLogo';
 import { CsModuleItem, INITIAL_CS_MODULES } from '@/lib/csVaultData';
+
+const SIDEBAR_LANGUAGES = [
+  { name: 'Go' },
+  { name: 'Python' },
+  { name: 'PHP' },
+  { name: 'JavaScript' },
+  { name: 'TypeScript' },
+  { name: 'Rust' },
+];
+
+function getFileExtension(language: string): string {
+  const map: Record<string, string> = {
+    go: 'go',
+    python: 'py',
+    php: 'php',
+    javascript: 'js',
+    typescript: 'ts',
+    rust: 'rs',
+    'c++': 'cpp',
+    java: 'java',
+    dart: 'dart',
+    kotlin: 'kt',
+    swift: 'swift',
+    html: 'html',
+    bash: 'sh',
+    dbml: 'dbml',
+    mermaid: 'mmd',
+  };
+  return map[language.toLowerCase()] || 'txt';
+}
 
 function WorkspaceContent() {
   const params = useParams<{ slug: string }>();
@@ -26,10 +59,14 @@ function WorkspaceContent() {
 
   const [modules, setModules] = useState<CsModuleItem[]>(INITIAL_CS_MODULES);
   const [activeBlock, setActiveBlock] = useState<CsModuleItem>(INITIAL_CS_MODULES[0]);
+  const [visualTab, setVisualTab] = useState<'code' | 'preview'>('code');
   const [copied, setCopied] = useState(false);
+  const [shared, setShared] = useState(false);
   const [isRunning, setIsRunning] = useState(false);
+  const [execStatus, setExecStatus] = useState<'idle' | 'success' | 'error'>('idle');
+  const [execTimeMs, setExecTimeMs] = useState<number | null>(null);
   const [logs, setLogs] = useState<string[]>([
-    '$ mode baca materi aktif — pelajari konsep dan jalankan contoh kode.',
+    'Ready - klik "Run Code" untuk mengeksekusi atau merender modul ini.',
   ]);
 
   useEffect(() => {
@@ -47,6 +84,7 @@ function WorkspaceContent() {
 
         setModules(scopedModules.length > 0 ? scopedModules : all);
         setActiveBlock(found);
+        setVisualTab('code');
       })
       .catch(() => {
         const found =
@@ -58,6 +96,7 @@ function WorkspaceContent() {
 
         setModules(scopedModules.length > 0 ? scopedModules : INITIAL_CS_MODULES);
         setActiveBlock(found);
+        setVisualTab('code');
       });
     return () => {
       active = false;
@@ -66,7 +105,10 @@ function WorkspaceContent() {
 
   const handleSelectBlock = (block: CsModuleItem) => {
     setActiveBlock(block);
-    setLogs([`$ memuat referensi materi: ${block.title}`]);
+    setVisualTab('code');
+    setExecStatus('idle');
+    setExecTimeMs(null);
+    setLogs([`Loaded module: ${block.title}`]);
   };
 
   const handleCopyCode = () => {
@@ -75,17 +117,28 @@ function WorkspaceContent() {
     setTimeout(() => setCopied(false), 1800);
   };
 
+  const handleShareUrl = () => {
+    if (typeof window !== 'undefined') {
+      navigator.clipboard.writeText(window.location.href);
+      setShared(true);
+      setTimeout(() => setShared(false), 1800);
+    }
+  };
+
   const handleRunExample = async () => {
     if (activeBlock.mode !== 'terminal_run') {
-      setLogs((prev) => [
-        ...prev,
-        `[VISUALISASI] Pratinjau "${activeBlock.title}" ditampilkan pada panel kanan.`,
+      setVisualTab('preview');
+      setExecStatus('success');
+      setLogs([
+        `[PREVIEW] Pratinjau interaktif "${activeBlock.title}" ditampilkan pada panel kanan.`,
       ]);
       return;
     }
 
     setIsRunning(true);
-    setLogs((prev) => [...prev, `$ ${activeBlock.cli}`]);
+    setExecStatus('idle');
+    setLogs([`[INFO] Running ${activeBlock.cli}...`]);
+    const startedAt = performance.now();
 
     try {
       const res = await fetch('/api/execute', {
@@ -97,227 +150,405 @@ function WorkspaceContent() {
         }),
       });
       const data = await res.json();
-      if (data.stdout) setLogs((prev) => [...prev, data.stdout.trim()]);
-      if (data.stderr) setLogs((prev) => [...prev, `[GALAT] ${data.stderr.trim()}`]);
-      if (data.error) setLogs((prev) => [...prev, `[GALAT] ${data.error}`]);
+      const elapsed = Math.max(12, Math.round(performance.now() - startedAt));
+      setExecTimeMs(elapsed);
+
+      const nextLogs: string[] = [`[INFO] Command: ${activeBlock.cli}`];
+      if (data.stdout) nextLogs.push(data.stdout.trim());
+      if (data.stderr) nextLogs.push(`[STDERR] ${data.stderr.trim()}`);
+      if (data.error) {
+        nextLogs.push(`[ERROR] ${data.error}`);
+        setExecStatus('error');
+      } else {
+        nextLogs.push('\nProcess finished with exit code 0');
+        setExecStatus('success');
+      }
+      setLogs(nextLogs);
     } catch {
-      setLogs((prev) => [...prev, '[GALAT] Gagal terhubung ke layanan eksekusi.']);
+      setExecStatus('error');
+      setLogs(['[ERROR] Gagal terhubung ke layanan eksekusi kode.']);
     } finally {
       setIsRunning(false);
     }
   };
 
+  const isVisualModule = activeBlock.mode !== 'terminal_run';
   const codeLines = activeBlock.code.split('\n');
-  const backToTrackUrl = `/dashboard?track=${encodeURIComponent(activeBlock.track)}`;
+  const annotationEntries = Object.entries(activeBlock.annotations || {});
+  const fileName = `${activeBlock.slug.replace(/-/g, '_')}.${getFileExtension(activeBlock.language)}`;
 
   return (
-    <main className="flex flex-col max-w-[1600px] mx-auto w-full lg:h-[calc(100vh-64px)] lg:overflow-hidden">
-      <header className="shrink-0 px-4 py-2 border-b-2 border-white bg-[#121215] flex flex-wrap items-center justify-between gap-3">
-        <nav className="flex items-center gap-1.5 font-mono text-xs text-zinc-400" aria-label="Breadcrumb">
-          <Link href="/dashboard" className="hover:text-[#A3E635] uppercase font-bold">
-            MATERI & KODE
-          </Link>
-          <ChevronRight className="w-3.5 h-3.5 text-white" />
-          <Link href={backToTrackUrl} className="hover:text-[#A3E635] uppercase font-bold">
-            {activeBlock.track}
-          </Link>
-          <ChevronRight className="w-3.5 h-3.5 text-white" />
-          <strong className="text-[#FACC15] font-black">{activeBlock.title}</strong>
-        </nav>
+    <div className="flex flex-col lg:flex-row min-h-[calc(100vh-56px)] lg:h-[calc(100vh-56px)] lg:overflow-hidden bg-[#FAFAFA]">
+      {/* Column 1: Left Navigation Sidebar */}
+      <aside className="w-full lg:w-[250px] shrink-0 bg-white border-b lg:border-b-0 lg:border-r border-zinc-200 flex flex-col justify-between overflow-y-auto">
+        <div className="p-3.5 space-y-6">
+          <div className="space-y-1">
+            <p className="px-2.5 text-[10px] font-semibold uppercase tracking-wider text-zinc-400">
+              Getting Started
+            </p>
+            <Link
+              href="/onboarding"
+              className="flex items-center gap-2 px-2.5 py-1.5 rounded-lg text-xs text-zinc-600 hover:bg-zinc-100 hover:text-zinc-950 transition"
+            >
+              <Zap className="w-3.5 h-3.5 text-zinc-400" />
+              Quick Start
+            </Link>
+            <Link
+              href="/dashboard"
+              className="flex items-center gap-2 px-2.5 py-1.5 rounded-lg text-xs text-zinc-600 hover:bg-zinc-100 hover:text-zinc-950 transition"
+            >
+              <Compass className="w-3.5 h-3.5 text-zinc-400" />
+              Core Concepts
+            </Link>
+          </div>
 
-        <Link
-          href="/sandbox"
-          className="flex items-center gap-1.5 px-3 py-1 border-2 border-white bg-[#22D3EE] hover:bg-[#67e8f9] text-black font-mono text-xs font-black uppercase transition"
-        >
-          <ExternalLink className="w-3.5 h-3.5" />
-          COBA UBAH DI SANDBOX BEBAS
-        </Link>
-      </header>
-
-      <section className="flex-1 min-h-0 grid grid-cols-1 lg:grid-cols-12 gap-3.5 p-3.5">
-        <aside className="lg:col-span-3 brutal-card flex flex-col min-h-0 overflow-hidden">
-          <header className="shrink-0 flex items-center justify-between gap-2 font-mono text-[11px] font-black uppercase tracking-wider text-[#FACC15] px-3 py-2.5 bg-black border-b-2 border-white">
-            <span className="flex items-center gap-2 truncate">
-              <FolderTree className="w-3.5 h-3.5 shrink-0" />
-              {trackFilter ? trackFilter : 'DAFTAR MATERI'} ({modules.length})
-            </span>
-            {trackFilter && (
-              <Link
-                href={`/workspace/${activeBlock.slug}`}
-                className="text-[10px] text-[#22D3EE] hover:underline shrink-0"
-              >
-                SEMUA
-              </Link>
-            )}
-          </header>
-          <nav className="flex-1 overflow-y-auto p-2.5 space-y-1.5" aria-label="Pilih Modul">
-            {modules.map((item) => (
-              <button
-                key={item.id}
-                onClick={() => handleSelectBlock(item)}
-                className={`w-full text-left px-3 py-2 font-mono text-xs border-2 transition ${
-                  activeBlock.id === item.id
-                    ? 'bg-[#22D3EE] text-black border-white font-black shadow-[2px_2px_0px_0px_#ffffff]'
-                    : 'bg-black text-zinc-300 border-zinc-800 hover:border-white'
-                }`}
-              >
-                <span className="block text-[10px] opacity-75">
-                  {item.track} • {item.language.toUpperCase()}
-                </span>
-                <span className="block truncate">{item.title}</span>
-              </button>
-            ))}
-          </nav>
-        </aside>
-
-        <article className="lg:col-span-5 brutal-card flex flex-col min-h-0 overflow-hidden">
-          <header className="shrink-0 p-3 border-b-2 border-white space-y-2 bg-black">
-            <section className="flex items-center justify-between gap-2">
-              <h1 className="font-mono text-xs sm:text-sm font-black text-white truncate">
-                {activeBlock.title}
-              </h1>
-              <span className="font-mono text-[10px] font-black uppercase text-black bg-[#A3E635] border border-white px-2 py-0.5 shrink-0">
-                {activeBlock.language.toUpperCase()} • BACA SAJA
-              </span>
-            </section>
-
-            <section className="px-2.5 py-1.5 bg-[#121215] border-2 border-zinc-700 flex items-center justify-between gap-2">
-              <code className="text-xs text-[#A3E635] font-mono truncate">
-                $ {activeBlock.cli}
-              </code>
-              <span className="flex items-center gap-1.5 shrink-0">
-                <button
-                  onClick={handleCopyCode}
-                  className="flex items-center gap-1 font-mono text-[11px] font-bold uppercase text-white bg-black border border-white px-2 py-1 hover:bg-zinc-900"
+          <div className="space-y-1">
+            <div className="px-2.5 flex items-center justify-between">
+              <p className="text-[10px] font-semibold uppercase tracking-wider text-zinc-400">
+                Modules ({modules.length})
+              </p>
+              {trackFilter && (
+                <Link
+                  href={`/workspace/${activeBlock.slug}`}
+                  className="text-[10px] font-medium text-blue-600 hover:underline"
                 >
-                  {copied ? (
-                    <Check className="w-3 h-3 text-[#A3E635]" />
-                  ) : (
-                    <Copy className="w-3 h-3" />
-                  )}
-                  {copied ? 'KODE TERSALIN' : 'SALIN KODE'}
-                </button>
-                <button
-                  onClick={handleRunExample}
-                  disabled={isRunning}
-                  className="flex items-center gap-1 bg-[#A3E635] hover:bg-[#bef264] disabled:opacity-50 text-black font-mono text-[11px] font-black uppercase px-3 py-1 border border-white"
-                >
-                  <Play className="w-3 h-3 fill-black" />
-                  {isRunning ? 'PROSES...' : 'JALANKAN CONTOH'}
-                </button>
-              </span>
-            </section>
-          </header>
-
-          <section className="flex-1 min-h-0 overflow-y-auto bg-[#09090B] flex flex-col">
-            <aside className="p-3.5 bg-[#121215] border-b-2 border-zinc-800 space-y-2">
-              <h2 className="flex items-center gap-1.5 font-mono text-[11px] font-black uppercase text-[#FACC15]">
-                <Lightbulb className="w-3.5 h-3.5" />
-                PENJELASAN KONSEPTUAL
-              </h2>
-              <p className="text-xs text-zinc-200 leading-relaxed">{activeBlock.explanation}</p>
-              {activeBlock.keyTakeaways?.length > 0 && (
-                <ul className="space-y-1 pt-1">
-                  {activeBlock.keyTakeaways.map((point, idx) => (
-                    <li key={idx} className="text-[11px] text-zinc-400 flex items-start gap-1.5">
-                      <span className="text-[#A3E635] font-bold">•</span>
-                      <span>{point}</span>
-                    </li>
-                  ))}
-                </ul>
+                  All
+                </Link>
               )}
-            </aside>
+            </div>
 
-            <ol className="p-3 font-mono text-xs space-y-1 select-text">
-              {codeLines.map((line, idx) => {
-                const lineNum = idx + 1;
-                const callout = activeBlock.annotations[lineNum];
+            <nav className="space-y-0.5 pt-1" aria-label="Pilih Modul">
+              {modules.map((item, idx) => {
+                const isActive = activeBlock.id === item.id;
                 return (
-                  <li
-                    key={lineNum}
-                    className={`flex items-start justify-between gap-3 px-2 py-0.5 ${
-                      callout ? 'bg-zinc-900 border-l-4 border-[#FACC15]' : 'hover:bg-zinc-900/60'
+                  <button
+                    key={item.id}
+                    onClick={() => handleSelectBlock(item)}
+                    className={`w-full text-left px-2.5 py-2 rounded-r-lg border-l-2 transition flex items-start gap-2.5 cursor-pointer ${
+                      isActive
+                        ? 'border-blue-600 bg-blue-50/70 text-blue-950'
+                        : 'border-transparent text-zinc-600 hover:bg-zinc-50 hover:text-zinc-950'
                     }`}
                   >
-                    <span className="flex items-start gap-3 min-w-0">
-                      <span className="text-zinc-600 w-5 text-right select-none shrink-0">
-                        {lineNum}
+                    <Code2
+                      className={`w-3.5 h-3.5 mt-0.5 shrink-0 ${
+                        isActive ? 'text-blue-600' : 'text-zinc-400'
+                      }`}
+                    />
+                    <div className="min-w-0">
+                      <span
+                        className={`block text-[11px] font-semibold ${
+                          isActive ? 'text-blue-700' : 'text-zinc-700'
+                        }`}
+                      >
+                        Modul {String(idx + 1).padStart(2, '0')}
                       </span>
-                      <pre className="text-zinc-100 whitespace-pre-wrap break-all leading-5">
-                        {line}
-                      </pre>
-                    </span>
-
-                    {callout && (
-                      <aside className="shrink-0 max-w-[180px] bg-[#FACC15] text-black border border-white text-[10px] font-sans font-bold px-2 py-0.5 leading-snug">
-                        ← {callout}
-                      </aside>
-                    )}
-                  </li>
+                      <span className="block text-[11px] text-zinc-500 truncate">
+                        {item.title}
+                      </span>
+                    </div>
+                  </button>
                 );
               })}
-            </ol>
-          </section>
+            </nav>
+          </div>
 
-          <footer className="shrink-0 px-3 py-1.5 bg-black border-t-2 border-white flex items-center justify-between text-[11px] font-mono font-bold text-zinc-400">
-            <span className="truncate">{activeBlock.domain}</span>
-            <span className="text-[#22D3EE] shrink-0">{activeBlock.stackInfo}</span>
-          </footer>
-        </article>
-
-        <section className="lg:col-span-4 flex flex-col gap-3.5 min-h-0 overflow-hidden">
-          <figure className="flex-1 min-h-0 brutal-card-cyan overflow-hidden m-0">
-            {activeBlock.mode === 'ui_preview' && (
-              <UiSandboxIframe
-                htmlCode={activeBlock.code}
-                onConsoleLog={(msg) => setLogs((prev) => [...prev, msg])}
-              />
-            )}
-            {activeBlock.mode === 'diagram_mermaid' && (
-              <MermaidRenderer chartDefinition={activeBlock.code} />
-            )}
-            {activeBlock.mode === 'diagram_erd' && (
-              <ErdCanvasRenderer dbmlCode={activeBlock.code} />
-            )}
-            {activeBlock.mode === 'terminal_run' && (
-              <article className="h-full bg-[#09090B] p-5 flex flex-col items-center justify-center text-center overflow-y-auto">
-                <span className="p-2.5 bg-[#22D3EE] text-black border-2 border-white mb-2.5">
-                  <Code2 className="w-7 h-7 stroke-[2.5]" />
-                </span>
-                <h2 className="font-mono text-xs font-black uppercase text-white">
-                  PANEL EKSEKUSI CONTOH ({activeBlock.language.toUpperCase()})
-                </h2>
-                <p className="text-xs text-zinc-400 mt-1 max-w-xs">
-                  Tekan <strong className="text-[#A3E635] font-bold">JALANKAN CONTOH</strong> untuk mengeksekusi referensi kode ini, atau salin ke Sandbox Bebas untuk bereksperimen.
-                </p>
-              </article>
-            )}
-          </figure>
-
-          <aside className="h-44 shrink-0 brutal-card-lime flex flex-col overflow-hidden">
-            <header className="shrink-0 px-3 py-1.5 bg-black border-b-2 border-white flex items-center justify-between">
-              <h2 className="flex items-center gap-2 font-mono text-xs font-black uppercase text-white">
-                <Terminal className="w-3.5 h-3.5 text-[#A3E635]" />
-                KELUARAN KONSOL (STDOUT)
-              </h2>
-              <button
-                onClick={() => setLogs([])}
-                className="font-mono text-[11px] font-bold uppercase text-zinc-400 hover:text-white"
-              >
-                [ BERSIHKAN ]
-              </button>
-            </header>
-            <output className="flex-1 p-2.5 bg-[#09090B] font-mono text-xs text-[#A3E635] overflow-y-auto space-y-1 block">
-              {logs.map((line, i) => (
-                <p key={i} className="leading-relaxed">
-                  {line}
-                </p>
+          <div className="space-y-1">
+            <p className="px-2.5 text-[10px] font-semibold uppercase tracking-wider text-zinc-400">
+              Languages
+            </p>
+            <div className="space-y-0.5 pt-1">
+              {SIDEBAR_LANGUAGES.map((lang) => (
+                <Link
+                  key={lang.name}
+                  href={`/dashboard?q=${encodeURIComponent(lang.name)}`}
+                  className="flex items-center gap-2.5 px-2.5 py-1.5 rounded-lg text-xs text-zinc-600 hover:bg-zinc-100/80 hover:text-zinc-950 transition"
+                >
+                  <LanguageLogo language={lang.name} className="w-4 h-4" />
+                  <span>{lang.name}</span>
+                </Link>
               ))}
-            </output>
-          </aside>
-        </section>
-      </section>
-    </main>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      {/* Column 2 & 3 Container */}
+      <div className="flex-1 min-w-0 flex flex-col overflow-y-auto lg:overflow-hidden bg-white">
+        <header className="shrink-0 px-6 py-5 border-b border-zinc-200 flex flex-col xl:flex-row xl:items-center justify-between gap-4 bg-white">
+          <div className="space-y-1.5">
+            <nav className="flex items-center gap-1.5 text-xs text-zinc-400">
+              <Link href="/dashboard" className="hover:text-zinc-700">
+                Modules
+              </Link>
+              <span>/</span>
+              <Link
+                href={`/dashboard?track=${encodeURIComponent(activeBlock.track)}`}
+                className="hover:text-zinc-700"
+              >
+                {activeBlock.track}
+              </Link>
+              <span>/</span>
+              <span className="text-zinc-600 font-medium">{activeBlock.id}</span>
+            </nav>
+
+            <h1 className="text-xl sm:text-2xl font-bold tracking-tight text-zinc-950">
+              {activeBlock.title}
+            </h1>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-sky-50 border border-sky-200 text-sky-700 font-mono text-xs font-medium">
+              <LanguageLogo language={activeBlock.language} className="w-3.5 h-3.5" />
+              {activeBlock.language}
+            </span>
+
+            <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-medium">
+              <CheckCircle2 className="w-3.5 h-3.5" />
+              Verified Snippet
+            </span>
+
+            <span className="px-2.5 py-1 rounded-md bg-zinc-100 border border-zinc-200 text-zinc-700 text-xs font-medium">
+              {activeBlock.domain}
+            </span>
+
+            <button
+              onClick={handleShareUrl}
+              className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-white hover:bg-zinc-50 border border-zinc-200 text-zinc-700 text-xs font-medium transition cursor-pointer"
+            >
+              <Share2 className="w-3.5 h-3.5 text-zinc-500" />
+              {shared ? 'Copied' : 'Share'}
+            </button>
+          </div>
+        </header>
+
+        <div className="flex-1 min-h-0 grid grid-cols-1 xl:grid-cols-12">
+          {/* Column 2: Documentation Reading Pane */}
+          <article className="xl:col-span-5 p-6 space-y-6 overflow-y-auto border-b xl:border-b-0 xl:border-r border-zinc-200 bg-white">
+            <section className="space-y-2">
+              <h2 className="text-sm font-semibold text-zinc-950">Overview</h2>
+              <p className="text-xs sm:text-[13px] text-zinc-600 leading-relaxed">
+                {activeBlock.explanation}
+              </p>
+            </section>
+
+            {activeBlock.keyTakeaways?.length > 0 && (
+              <section className="space-y-2">
+                <h2 className="text-sm font-semibold text-zinc-950">Steps &amp; Key Concepts</h2>
+                <ol className="space-y-2 text-xs sm:text-[13px] text-zinc-600 list-decimal list-inside">
+                  {activeBlock.keyTakeaways.map((point, idx) => (
+                    <li key={idx} className="leading-relaxed">
+                      {point}
+                    </li>
+                  ))}
+                </ol>
+              </section>
+            )}
+
+            {annotationEntries.length > 0 && (
+              <section className="space-y-2.5">
+                <h2 className="text-sm font-semibold text-zinc-950">Code Walkthrough</h2>
+                <div className="rounded-xl border border-zinc-200 overflow-hidden">
+                  <table className="w-full text-left border-collapse text-xs">
+                    <thead>
+                      <tr className="bg-zinc-50 border-b border-zinc-200 text-zinc-500">
+                        <th className="py-2 px-3 font-medium w-20">Line</th>
+                        <th className="py-2 px-3 font-medium">Description</th>
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-zinc-200">
+                      {annotationEntries.map(([lineNum, note]) => (
+                        <tr key={lineNum} className="hover:bg-zinc-50/70">
+                          <td className="py-2.5 px-3 font-mono font-medium text-blue-600 align-top">
+                            L{lineNum}
+                          </td>
+                          <td className="py-2.5 px-3 text-zinc-700 leading-relaxed">
+                            {note}
+                          </td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </section>
+            )}
+
+            <section className="space-y-2">
+              <h2 className="text-sm font-semibold text-zinc-950">Environment notes</h2>
+              <ul className="space-y-1.5 text-xs text-zinc-600 list-disc list-inside">
+                <li>
+                  CLI Command:{' '}
+                  <code className="font-mono text-[11px] bg-zinc-100 px-1.5 py-0.5 rounded text-zinc-800">
+                    {activeBlock.cli}
+                  </code>
+                </li>
+                <li>
+                  {isVisualModule
+                    ? 'Gunakan tab Source Code untuk membaca kode atau Live Preview untuk melihat hasil render.'
+                    : 'Gunakan tombol Run Code di panel kanan untuk menguji eksekusi langsung.'}
+                </li>
+                <li>
+                  Ingin memodifikasi kode secara bebas?{' '}
+                  <Link href="/sandbox" className="text-blue-600 hover:underline font-medium">
+                    Buka di Sandbox
+                  </Link>
+                  .
+                </li>
+              </ul>
+            </section>
+          </article>
+
+          {/* Column 3: Code Editor & Live Preview / Output Console */}
+          <section className="xl:col-span-7 p-4 sm:p-5 bg-[#F8FAFC] flex flex-col gap-4 min-h-[540px] lg:min-h-0">
+            <div className="flex-1 min-h-0 rounded-xl bg-[#0F172A] border border-slate-800 shadow-sm flex flex-col overflow-hidden">
+              <div className="shrink-0 h-11 px-3.5 bg-[#1E293B]/70 border-b border-slate-800 flex items-center justify-between gap-2">
+                <div className="flex items-center gap-1.5">
+                  <button
+                    type="button"
+                    onClick={() => setVisualTab('code')}
+                    className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md font-mono text-xs transition cursor-pointer ${
+                      !isVisualModule || visualTab === 'code'
+                        ? 'bg-[#0F172A] border border-slate-700/80 text-slate-100'
+                        : 'text-slate-400 hover:text-slate-200'
+                    }`}
+                  >
+                    <FileCode2 className="w-3.5 h-3.5 text-sky-400" />
+                    {fileName}
+                  </button>
+
+                  {isVisualModule && (
+                    <button
+                      type="button"
+                      onClick={() => setVisualTab('preview')}
+                      className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-medium transition cursor-pointer ${
+                        visualTab === 'preview'
+                          ? 'bg-blue-600 text-white'
+                          : 'bg-slate-800/80 text-slate-300 hover:text-white'
+                      }`}
+                    >
+                      <Eye className="w-3.5 h-3.5" />
+                      Live Preview
+                    </button>
+                  )}
+                </div>
+
+                <div className="flex items-center gap-2">
+                  <button
+                    onClick={handleCopyCode}
+                    title="Salin kode"
+                    className="h-7 px-2.5 rounded-md bg-slate-800 hover:bg-slate-700 text-slate-200 font-mono text-[11px] inline-flex items-center gap-1 transition cursor-pointer"
+                  >
+                    {copied ? (
+                      <Check className="w-3.5 h-3.5 text-emerald-400" />
+                    ) : (
+                      <Copy className="w-3.5 h-3.5" />
+                    )}
+                    <span className="hidden sm:inline">{copied ? 'Copied' : 'Copy'}</span>
+                  </button>
+
+                  <button
+                    onClick={handleRunExample}
+                    disabled={isRunning}
+                    className="h-7 px-3 rounded-md bg-emerald-500 hover:bg-emerald-400 disabled:opacity-50 text-slate-950 font-semibold text-xs inline-flex items-center gap-1.5 shadow-xs transition cursor-pointer"
+                  >
+                    <Play className="w-3 h-3 fill-slate-950" />
+                    {isRunning
+                      ? 'Running...'
+                      : isVisualModule
+                      ? 'Render Preview'
+                      : 'Run Code'}
+                  </button>
+                </div>
+              </div>
+
+              {isVisualModule && visualTab === 'preview' ? (
+                <div className="flex-1 min-h-0 bg-white overflow-hidden">
+                  {activeBlock.mode === 'ui_preview' && (
+                    <UiSandboxIframe
+                      htmlCode={activeBlock.code}
+                      onConsoleLog={(msg) => setLogs((prev) => [...prev, msg])}
+                    />
+                  )}
+                  {activeBlock.mode === 'diagram_mermaid' && (
+                    <MermaidRenderer chartDefinition={activeBlock.code} />
+                  )}
+                  {activeBlock.mode === 'diagram_erd' && (
+                    <ErdCanvasRenderer dbmlCode={activeBlock.code} />
+                  )}
+                </div>
+              ) : (
+                <div className="flex-1 min-h-0 overflow-auto p-4 font-mono text-xs leading-6">
+                  {activeBlock.code?.trim() ? (
+                    <div className="space-y-0.5 select-text">
+                      {codeLines.map((line, idx) => {
+                        const lineNum = idx + 1;
+                        const hasNote = Boolean(activeBlock.annotations?.[lineNum]);
+                        return (
+                          <div
+                            key={lineNum}
+                            className={`flex items-start gap-4 px-2 rounded ${
+                              hasNote ? 'bg-sky-500/10' : 'hover:bg-slate-800/40'
+                            }`}
+                          >
+                            <span className="w-6 text-right text-slate-500 select-none shrink-0">
+                              {lineNum}
+                            </span>
+                            <pre className="text-slate-100 whitespace-pre overflow-x-visible">
+                              {line || ' '}
+                            </pre>
+                          </div>
+                        );
+                      })}
+                    </div>
+                  ) : (
+                    <p className="text-slate-400">
+                      // Cuplikan kode untuk modul ini belum tersedia.
+                    </p>
+                  )}
+                </div>
+              )}
+            </div>
+
+            {/* Bottom Dark Output Console Card */}
+            <div className="h-44 shrink-0 rounded-xl bg-[#0F172A] border border-slate-800 shadow-sm flex flex-col overflow-hidden">
+              <div className="shrink-0 h-9 px-3.5 bg-[#1E293B]/70 border-b border-slate-800 flex items-center justify-between gap-2">
+                <div className="flex items-center gap-2 text-xs font-medium text-slate-300">
+                  <Terminal className="w-3.5 h-3.5 text-slate-400" />
+                  <span>Output Console</span>
+                </div>
+
+                <div className="flex items-center gap-2">
+                  {execStatus === 'success' && (
+                    <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 font-mono text-[10px]">
+                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
+                      Success (exit: 0)
+                    </span>
+                  )}
+                  {execStatus === 'error' && (
+                    <span className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-rose-500/15 border border-rose-500/30 text-rose-400 font-mono text-[10px]">
+                      Error (exit: 1)
+                    </span>
+                  )}
+                  {execTimeMs !== null && (
+                    <span className="px-2 py-0.5 rounded-full bg-slate-800 text-slate-300 font-mono text-[10px]">
+                      {execTimeMs}ms
+                    </span>
+                  )}
+                </div>
+              </div>
+
+              <div className="flex-1 overflow-y-auto p-3.5 font-mono text-xs text-slate-300 space-y-1 leading-relaxed">
+                {logs.map((entry, idx) => (
+                  <pre key={idx} className="whitespace-pre-wrap break-words">
+                    {entry}
+                  </pre>
+                ))}
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
   );
 }
 
@@ -325,9 +556,9 @@ export default function WorkspacePage() {
   return (
     <Suspense
       fallback={
-        <p className="p-8 font-mono text-xs font-black uppercase text-[#A3E635]">
-          MEMUAT_RUANG_BELAJAR...
-        </p>
+        <div className="p-8 text-xs font-medium text-zinc-500">
+          Memuat workspace pembelajaran...
+        </div>
       }
     >
       <WorkspaceContent />

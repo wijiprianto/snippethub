@@ -1,100 +1,174 @@
 'use client';
 
 import React, { useState } from 'react';
-import { Send, CheckCircle2 } from 'lucide-react';
+import { Send, Terminal, CheckCircle2, Clock } from 'lucide-react';
 
 export default function ApiTesterPanel() {
-  const [method, setMethod] = useState<'POST' | 'GET'>('POST');
+  const [method, setMethod] = useState<'GET' | 'POST' | 'PUT' | 'DELETE'>('POST');
   const [endpoint, setEndpoint] = useState('/api/auth/login');
-  const [payload, setPayload] = useState(
-    JSON.stringify({ username: 'wiji_dev', password: 'secret123' }, null, 2)
+  const [requestBody, setRequestBody] = useState(
+    JSON.stringify(
+      {
+        username: 'wiji_dev',
+        password: 'secret123',
+      },
+      null,
+      2
+    )
   );
-  const [response, setResponse] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
+  const [response, setResponse] = useState<{
+    status: number;
+    durationMs: number;
+    body: string;
+  } | null>(null);
 
-  const handleSendRequest = () => {
+  const handleSend = () => {
     setLoading(true);
+    const started = performance.now();
+
     setTimeout(() => {
-      setResponse(
-        JSON.stringify(
-          {
-            status: 200,
-            message: 'Authenticated successfully',
-            access_token: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.snippethub.token',
+      let parsed: Record<string, unknown> = {};
+      try {
+        parsed = requestBody.trim() ? JSON.parse(requestBody) : {};
+      } catch {
+        setResponse({
+          status: 400,
+          durationMs: Math.max(8, Math.round(performance.now() - started)),
+          body: JSON.stringify(
+            {
+              status: 'error',
+              message: 'Invalid JSON payload format',
+            },
+            null,
+            2
+          ),
+        });
+        setLoading(false);
+        return;
+      }
+
+      const isValidLogin =
+        endpoint.includes('/auth/login') &&
+        parsed.username === 'wiji_dev' &&
+        parsed.password === 'secret123';
+
+      const status = endpoint.includes('/auth/login') ? (isValidLogin ? 200 : 401) : 200;
+      const body = isValidLogin
+        ? {
+            status: 'success',
+            access_token: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.snippethub.demo',
+            token_type: 'bearer',
             expires_in: 3600,
-          },
-          null,
-          2
-        )
-      );
+          }
+        : endpoint.includes('/auth/login')
+        ? {
+            status: 'unauthorized',
+            detail: 'Kredensial tidak valid (coba wiji_dev / secret123)',
+          }
+        : {
+            status: 'ok',
+            method,
+            endpoint,
+            echo: parsed,
+          };
+
+      setResponse({
+        status,
+        durationMs: Math.max(12, Math.round(performance.now() - started)),
+        body: JSON.stringify(body, null, 2),
+      });
       setLoading(false);
-    }, 300);
+    }, 220);
   };
 
   return (
-    <div className="flex flex-col h-full bg-[#09090B]">
-      <div className="px-3 py-2 bg-black border-b-2 border-white flex items-center justify-between">
-        <span className="font-mono text-xs font-black uppercase text-[#22D3EE]">
-          LIVE_API_TESTER
-        </span>
-        <span className="font-mono text-[10px] font-bold bg-[#A3E635] text-black px-2 py-0.5">
-          MOCK_SERVER_READY
+    <div className="h-full flex flex-col bg-white text-zinc-900">
+      {/* Header */}
+      <div className="px-4 py-3 border-b border-zinc-100 flex items-center justify-between gap-2">
+        <div className="flex items-center gap-2 text-xs font-semibold text-zinc-900">
+          <Terminal className="w-4 h-4 text-emerald-600" />
+          <span>Live API Tester</span>
+        </div>
+        <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 font-mono text-[10px] font-medium">
+          <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+          Mock Server Ready
         </span>
       </div>
 
-      <div className="p-4 space-y-4 flex-1 overflow-auto">
-        {/* URL Bar */}
-        <div className="flex gap-2">
+      {/* Body */}
+      <div className="flex-1 p-4 space-y-4 overflow-y-auto">
+        {/* Method + URL + Send */}
+        <div className="flex items-center gap-2">
           <select
             value={method}
-            onChange={(e) => setMethod(e.target.value as 'POST' | 'GET')}
-            className="bg-black border-2 border-white px-2.5 py-2 font-mono text-xs font-black text-[#A3E635] focus:outline-none"
+            onChange={(e) => setMethod(e.target.value as typeof method)}
+            className="h-9 px-2.5 rounded-xl bg-zinc-50 border border-zinc-200 font-mono text-xs font-semibold text-zinc-800 focus:outline-none focus:border-emerald-500 cursor-pointer"
           >
-            <option value="POST">POST</option>
             <option value="GET">GET</option>
+            <option value="POST">POST</option>
+            <option value="PUT">PUT</option>
+            <option value="DELETE">DELETE</option>
           </select>
+
           <input
             type="text"
             value={endpoint}
             onChange={(e) => setEndpoint(e.target.value)}
-            className="flex-1 bg-black border-2 border-zinc-700 px-3 py-2 font-mono text-xs text-white focus:border-white focus:outline-none"
+            className="flex-1 min-w-0 h-9 px-3 rounded-xl bg-zinc-50 border border-zinc-200 font-mono text-xs text-zinc-900 focus:outline-none focus:bg-white focus:border-emerald-500 transition"
           />
+
           <button
-            onClick={handleSendRequest}
+            type="button"
+            onClick={handleSend}
             disabled={loading}
-            className="flex items-center gap-1.5 bg-[#A3E635] hover:bg-[#bef264] text-black font-mono text-xs font-black uppercase px-3.5 py-2 brutal-btn"
+            className="h-9 px-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 disabled:opacity-50 text-slate-950 text-xs font-semibold inline-flex items-center gap-1.5 transition cursor-pointer shrink-0"
           >
             <Send className="w-3.5 h-3.5" />
-            {loading ? 'SEND...' : 'SEND'}
+            <span>{loading ? 'Sending...' : 'Send'}</span>
           </button>
         </div>
 
         {/* Request Payload */}
-        {method === 'POST' && (
-          <div>
-            <label className="block font-mono text-[11px] font-black uppercase text-[#FACC15] mb-1.5">
-              REQUEST BODY (JSON)
-            </label>
-            <textarea
-              value={payload}
-              onChange={(e) => setPayload(e.target.value)}
-              rows={5}
-              className="w-full bg-black border-2 border-zinc-700 p-3 font-mono text-xs text-zinc-200 focus:border-white focus:outline-none"
-            />
-          </div>
-        )}
+        <div className="space-y-1.5">
+          <label className="block text-[11px] font-semibold uppercase tracking-wider text-zinc-500">
+            Request Body (JSON)
+          </label>
+          <textarea
+            rows={7}
+            value={requestBody}
+            onChange={(e) => setRequestBody(e.target.value)}
+            spellCheck={false}
+            className="w-full rounded-xl bg-[#0B1120] border border-slate-800 p-3.5 font-mono text-xs text-slate-200 leading-relaxed focus:outline-none focus:border-emerald-500 resize-y"
+          />
+        </div>
 
         {/* Response Output */}
         {response && (
-          <div>
-            <div className="flex items-center justify-between font-mono text-[11px] font-black uppercase mb-1.5">
-              <span className="text-zinc-400">RESPONSE</span>
-              <span className="flex items-center gap-1 text-[#A3E635]">
-                <CheckCircle2 className="w-3.5 h-3.5" /> 200 OK (14ms)
+          <div className="space-y-1.5">
+            <div className="flex items-center justify-between text-[11px]">
+              <span className="font-semibold uppercase tracking-wider text-zinc-500">
+                Response
               </span>
+              <div className="flex items-center gap-2 font-mono">
+                <span
+                  className={
+                    response.status < 300
+                      ? 'inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-emerald-50 border border-emerald-200 text-emerald-700 font-semibold'
+                      : 'inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-rose-50 border border-rose-200 text-rose-700 font-semibold'
+                  }
+                >
+                  <CheckCircle2 className="w-3 h-3" />
+                  {response.status} {response.status === 200 ? 'OK' : 'Error'}
+                </span>
+                <span className="inline-flex items-center gap-1 text-zinc-400">
+                  <Clock className="w-3 h-3" />
+                  {response.durationMs}ms
+                </span>
+              </div>
             </div>
-            <pre className="bg-black border-2 border-[#A3E635] p-3 font-mono text-xs text-[#A3E635] overflow-x-auto">
-              {response}
+            <pre className="rounded-xl bg-[#0B1120] border border-slate-800 p-3.5 font-mono text-xs text-emerald-300 overflow-x-auto leading-relaxed">
+              {response.body}
             </pre>
           </div>
         )}

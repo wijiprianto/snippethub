@@ -34,17 +34,19 @@ const TRACE_STEPS = [
   },
 ];
 
-const FLOWCHART_DEF = `flowchart TD
-    A[Start: low = 0, high = n - 1] --> B{low <= high ?}
-    B -- Tidak --> C[Return -1 Not Found]
-    B -- Ya --> D[mid = low + high / 2]
-    D --> E{arr mid == target ?}
-    E -- Ya --> F[Return mid]
-    E -- Tidak --> G{arr mid < target ?}
-    G -- Ya --> H[low = mid + 1]
-    G -- Tidak --> I[high = mid - 1]
-    H --> B
-    I --> B`;
+const FLOWCHART_DEF = [
+  'flowchart TD',
+  '    A[Start: low = 0, high = n - 1] --> B{low <= high ?}',
+  '    B -- Tidak --> C[Return -1 Not Found]',
+  '    B -- Ya --> D[mid = low + high / 2]',
+  '    D --> E{arr mid == target ?}',
+  '    E -- Ya --> F[Return mid]',
+  '    E -- Tidak --> G{arr mid < target ?}',
+  '    G -- Ya --> H[low = mid + 1]',
+  '    G -- Tidak --> I[high = mid - 1]',
+  '    H --> B',
+  '    I --> B',
+].join('\n');
 
 const PYTHON_LINES = [
   'def binary_search(arr, target):',
@@ -62,50 +64,54 @@ export default function AlgorithmVisualizerPage() {
   const currentTrace = TRACE_STEPS[stepIndex];
 
   return (
-    <div className="flex-1 max-w-[1600px] mx-auto w-full p-4 grid grid-cols-1 lg:grid-cols-12 gap-4">
-      <aside className="lg:col-span-3 brutal-card p-4 space-y-4">
-        <div className="flex items-center gap-2 font-mono text-xs font-black uppercase text-[#FB923C] border-b-2 border-zinc-800 pb-2">
-          <Activity className="w-4 h-4" />
-          EXECUTION STATE (TRACE)
+    <div className="flex-1 max-w-[1600px] mx-auto w-full p-5 grid grid-cols-1 lg:grid-cols-12 gap-5">
+      <aside className="lg:col-span-3 bg-white rounded-2xl border border-zinc-200 shadow-2xs p-5 space-y-5">
+        <div className="flex items-center gap-2 text-xs font-semibold text-zinc-900 border-b border-zinc-100 pb-3">
+          <Activity className="w-4 h-4 text-emerald-600" />
+          <span>Execution State (Trace)</span>
         </div>
 
-        <div className="space-y-2 text-xs">
-          <div className="font-mono text-zinc-400 font-bold">INPUT ARRAY:</div>
-          <div className="font-mono bg-black border-2 border-zinc-700 p-2.5 text-white">
-            [2, 5, 8, 12, 16, 23, 38, 56]
+        <div className="space-y-3 text-xs">
+          <div>
+            <div className="text-[11px] font-medium text-zinc-500 mb-1.5">Input Array</div>
+            <div className="font-mono bg-zinc-50 border border-zinc-200 rounded-xl px-3 py-2 text-zinc-800">
+              [2, 5, 8, 12, 16, 23, 38, 56]
+            </div>
           </div>
-          <div className="font-mono text-zinc-400 font-bold pt-1">TARGET:</div>
-          <div className="font-mono bg-[#FACC15] border-2 border-white px-3 py-1.5 text-black font-black">
-            23
+          <div>
+            <div className="text-[11px] font-medium text-zinc-500 mb-1.5">Target Nilai</div>
+            <div className="font-mono bg-amber-50 border border-amber-200 rounded-xl px-3 py-2 text-amber-900 font-semibold">
+              23
+            </div>
           </div>
         </div>
 
-        <div className="space-y-2 pt-2 border-t-2 border-zinc-800 font-mono text-xs">
-          <div className="flex justify-between bg-black border border-zinc-700 px-3 py-2">
-            <span className="text-zinc-400">low</span>
-            <span className="text-[#22D3EE] font-black">{currentTrace.low}</span>
+        <div className="space-y-2 pt-3 border-t border-zinc-100 font-mono text-xs">
+          <div className="flex items-center justify-between bg-zinc-50 border border-zinc-200/80 rounded-xl px-3 py-2">
+            <span className="text-zinc-500">low</span>
+            <span className="text-zinc-900 font-semibold">{currentTrace.low}</span>
           </div>
-          <div className="flex justify-between bg-black border border-zinc-700 px-3 py-2">
-            <span className="text-zinc-400">high</span>
-            <span className="text-[#22D3EE] font-black">{currentTrace.high}</span>
+          <div className="flex items-center justify-between bg-zinc-50 border border-zinc-200/80 rounded-xl px-3 py-2">
+            <span className="text-zinc-500">high</span>
+            <span className="text-zinc-900 font-semibold">{currentTrace.high}</span>
           </div>
-          <div className="flex justify-between bg-black border-2 border-[#FB923C] px-3 py-2">
-            <span className="text-zinc-300">mid (arr[{currentTrace.mid}])</span>
-            <span className="text-[#FB923C] font-black">{currentTrace.midVal}</span>
+          <div className="flex items-center justify-between bg-emerald-50 border border-emerald-200 rounded-xl px-3 py-2">
+            <span className="text-emerald-800">mid (arr[{currentTrace.mid}])</span>
+            <span className="text-emerald-700 font-semibold">{currentTrace.midVal}</span>
           </div>
         </div>
 
         <div className="flex gap-2 pt-2">
           <button
             onClick={() => setStepIndex((prev) => (prev + 1) % TRACE_STEPS.length)}
-            className="flex-1 flex items-center justify-center gap-1.5 bg-[#A3E635] hover:bg-[#bef264] text-black font-mono text-xs font-black uppercase py-2.5 brutal-btn"
+            className="flex-1 flex items-center justify-center gap-1.5 bg-zinc-900 hover:bg-zinc-800 text-white text-xs font-medium py-2.5 px-3 rounded-xl transition cursor-pointer"
           >
-            <StepForward className="w-4 h-4" />
-            STEP ({stepIndex + 1}/{TRACE_STEPS.length})
+            <StepForward className="w-4 h-4 text-emerald-400" />
+            <span>Step ({stepIndex + 1}/{TRACE_STEPS.length})</span>
           </button>
           <button
             onClick={() => setStepIndex(0)}
-            className="p-2.5 bg-black border-2 border-white text-white hover:bg-zinc-900"
+            className="p-2.5 bg-zinc-50 hover:bg-zinc-100 border border-zinc-200 text-zinc-700 rounded-xl transition cursor-pointer"
             title="Reset Trace"
           >
             <RotateCcw className="w-4 h-4" />
@@ -113,30 +119,30 @@ export default function AlgorithmVisualizerPage() {
         </div>
       </aside>
 
-      <section className="lg:col-span-4 brutal-card flex flex-col overflow-hidden">
-        <div className="px-4 py-2.5 bg-black border-b-2 border-white flex items-center justify-between">
-          <span className="font-mono text-xs font-black text-white">
+      <section className="lg:col-span-4 bg-white rounded-2xl border border-zinc-200 shadow-2xs flex flex-col overflow-hidden">
+        <div className="px-4 py-3 bg-[#0F172A] border-b border-slate-800 flex items-center justify-between">
+          <span className="font-mono text-xs font-medium text-slate-200">
             binary_search.py
           </span>
-          <span className="font-mono text-[11px] font-black bg-[#FB923C] text-black px-2 py-0.5">
+          <span className="font-mono text-[11px] font-medium bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 px-2 py-0.5 rounded-md">
             O(log n)
           </span>
         </div>
 
-        <div className="flex-1 p-4 bg-[#09090B] font-mono text-xs space-y-1">
+        <div className="flex-1 p-4 bg-[#0B1120] font-mono text-xs space-y-1">
           {PYTHON_LINES.map((line, idx) => {
             const lineNumber = idx + 1;
             const isHighlighted = lineNumber === currentTrace.activeLine;
             return (
               <div
                 key={lineNumber}
-                className={`px-3 py-1.5 flex items-center gap-3 transition ${
+                className={
                   isHighlighted
-                    ? 'bg-[#FB923C] text-black font-bold border-2 border-white'
-                    : 'text-zinc-300'
-                }`}
+                    ? 'px-3 py-1.5 rounded-lg flex items-center gap-3 bg-emerald-500/20 text-emerald-200 border border-emerald-400/40 font-medium transition'
+                    : 'px-3 py-1.5 rounded-lg flex items-center gap-3 text-slate-400 transition'
+                }
               >
-                <span className={isHighlighted ? 'text-black w-4' : 'text-zinc-600 w-4'}>
+                <span className={isHighlighted ? 'text-emerald-400 w-4' : 'text-slate-600 w-4'}>
                   {lineNumber}
                 </span>
                 <pre className="overflow-x-auto">{line}</pre>
@@ -145,17 +151,17 @@ export default function AlgorithmVisualizerPage() {
           })}
         </div>
 
-        <div className="p-3.5 bg-black border-t-2 border-white font-mono text-xs text-[#FACC15]">
+        <div className="p-3.5 bg-amber-50 border-t border-amber-200/80 text-xs text-amber-900 leading-relaxed">
           {currentTrace.note}
         </div>
       </section>
 
-      <section className="lg:col-span-5 min-h-[450px] flex flex-col gap-2">
-        <div className="flex items-center gap-2 font-mono text-xs font-black uppercase text-white px-1">
-          <GitBranch className="w-4 h-4 text-[#22D3EE]" />
-          FLOWCHART ALGORITMA (MERMAID)
+      <section className="lg:col-span-5 min-h-[450px] bg-white rounded-2xl border border-zinc-200 shadow-2xs flex flex-col overflow-hidden">
+        <div className="px-4 py-3 border-b border-zinc-100 flex items-center gap-2 text-xs font-semibold text-zinc-800">
+          <GitBranch className="w-4 h-4 text-emerald-600" />
+          <span>Flowchart Algoritma (Mermaid)</span>
         </div>
-        <div className="flex-1 brutal-card-cyan">
+        <div className="flex-1">
           <MermaidRenderer chartDefinition={FLOWCHART_DEF} />
         </div>
       </section>

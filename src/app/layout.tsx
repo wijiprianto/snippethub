@@ -1,8 +1,12 @@
-﻿import type { Metadata } from 'next';
+import { Suspense } from 'react';
+import type { Metadata } from 'next';
 import { Inter, JetBrains_Mono } from 'next/font/google';
 import './globals.css';
 import TopNavbar from '@/components/layout/TopNavbar';
+import Footer from '@/components/layout/Footer';
+import CommandPalette from '@/components/layout/CommandPalette';
 
+import SupportWidget from '@/components/SupportWidget';
 const inter = Inter({ subsets: ['latin'], variable: '--font-sans' });
 const jetbrainsMono = JetBrains_Mono({
   subsets: ['latin'],
@@ -21,12 +25,17 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="id" className="dark">
+    <html lang="id">
       <body
-        className={`${inter.variable} ${jetbrainsMono.variable} min-h-screen bg-[#09090b] text-zinc-100 antialiased selection:bg-[#A3E635] selection:text-black`}
+        className={`${inter.variable} ${jetbrainsMono.variable} min-h-screen bg-[#FAFAFA] text-zinc-900 font-sans antialiased selection:bg-blue-600 selection:text-white`}
       >
         <TopNavbar />
-        <main>{children}</main>
+        <CommandPalette />
+        <div>{children}
+        <Footer /></div>
+              <Suspense fallback={null}>
+          <SupportWidget />
+        </Suspense>
       </body>
     </html>
   );

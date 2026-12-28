@@ -1,95 +1,219 @@
 'use client';
 
-import React, { Suspense, useState } from 'react';
+import React, { Suspense, useState, useRef, useEffect } from 'react';
 import Link from 'next/link';
-import { usePathname, useRouter } from 'next/navigation';
-import { Terminal, Search, BookOpen, Gamepad2, Home, Code2 } from 'lucide-react';
+import { usePathname } from 'next/navigation';
+import {
+  Code2,
+  Search,
+  Database,
+  Box,
+  LayoutTemplate,
+  Gamepad2,
+  HelpCircle,
+  Layers,
+  GitBranch,
+  Download,
+  ChevronDown,
+  Grid,
+} from 'lucide-react';
+
+const SPECIAL_MODULES = [
+  {
+    href: '/algorithm/binary-search',
+    matchPrefix: '/algorithm',
+    label: 'Algorithm Trace',
+    desc: 'Step-by-step execution & Mermaid flowchart',
+    icon: GitBranch,
+  },
+  {
+    href: '/chain/oauth2-auth-flow',
+    matchPrefix: '/chain',
+    label: 'Stack Chain',
+    desc: 'Alur CLI, Backend API & UI terhubung',
+    icon: Layers,
+  },
+  {
+    href: '/database/ecommerce-erd',
+    matchPrefix: '/database',
+    label: 'Database ERD',
+    desc: 'Editor DBML live & generator SQL seed',
+    icon: Database,
+  },
+  {
+    href: '/export/ecommerce-stack',
+    matchPrefix: '/export',
+    label: 'Export Hub',
+    desc: 'Bundle arsitektur & unduh paket .ZIP',
+    icon: Download,
+  },
+];
 
 function NavLinks() {
   const pathname = usePathname();
+  const [modulesOpen, setModulesOpen] = useState(false);
+  const dropdownRef = useRef<HTMLLIElement | null>(null);
+
+  useEffect(() => {
+    const onClickOutside = (e: MouseEvent) => {
+      if (dropdownRef.current && !dropdownRef.current.contains(e.target as Node)) {
+        setModulesOpen(false);
+      }
+    };
+    document.addEventListener('mousedown', onClickOutside);
+    return () => document.removeEventListener('mousedown', onClickOutside);
+  }, []);
 
   const navLinks = [
-    { href: '/', label: 'Beranda', icon: Home },
-    { href: '/dashboard', label: 'Materi & Kode', icon: BookOpen },
-    { href: '/playground', label: 'Kuis & Poin', icon: Gamepad2 },
-    { href: '/sandbox', label: 'Sandbox Bebas', icon: Code2 },
+    { href: '/dashboard', label: 'Vault', icon: Database },
+    { href: '/sandbox', label: 'Sandbox', icon: Box },
+    { href: '/workspace/glassmorphic-navbar', label: 'Workspace', icon: LayoutTemplate },
+    { href: '/playground', label: 'Playground', icon: Gamepad2 },
   ];
 
+  const isModuleActive = SPECIAL_MODULES.some((m) => pathname?.startsWith(m.matchPrefix));
+
   return (
-    <ul className="hidden md:flex items-center gap-1.5">
+    <ul className="hidden md:flex items-center gap-1">
       {navLinks.map((item) => {
         const Icon = item.icon;
         const isActive =
-          item.href === '/'
-            ? pathname === '/'
+          item.href === '/workspace/glassmorphic-navbar'
+            ? pathname?.startsWith('/workspace')
             : pathname?.startsWith(item.href);
 
         return (
           <li key={item.href}>
             <Link
               href={item.href}
-              className={`flex items-center gap-1.5 px-3 py-1.5 font-mono text-xs font-black uppercase border-2 transition ${
+              className={
                 isActive
-                  ? 'bg-[#A3E635] text-black border-white shadow-[2px_2px_0px_0px_#ffffff]'
-                  : 'bg-[#121215] text-zinc-300 border-zinc-700 hover:border-white hover:text-white'
-              }`}
+                  ? 'flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-[13px] bg-zinc-100 text-zinc-950 font-semibold transition'
+                  : 'flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-[13px] font-medium text-zinc-600 hover:text-zinc-950 hover:bg-zinc-100/70 transition'
+              }
             >
-              <Icon className="w-3.5 h-3.5" />
+              <Icon className="w-3.5 h-3.5 text-zinc-500" />
               {item.label}
             </Link>
           </li>
         );
       })}
+
+      <li ref={dropdownRef} className="relative">
+        <button
+          type="button"
+          onClick={() => setModulesOpen((v) => !v)}
+          className={
+            isModuleActive || modulesOpen
+              ? 'flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-[13px] bg-zinc-100 text-zinc-950 font-semibold transition cursor-pointer'
+              : 'flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-[13px] font-medium text-zinc-600 hover:text-zinc-950 hover:bg-zinc-100/70 transition cursor-pointer'
+          }
+        >
+          <Grid className="w-3.5 h-3.5 text-zinc-500" />
+          <span>Modules</span>
+          <ChevronDown
+            className={
+              modulesOpen
+                ? 'w-3.5 h-3.5 text-zinc-500 rotate-180 transition-transform'
+                : 'w-3.5 h-3.5 text-zinc-500 transition-transform'
+            }
+          />
+        </button>
+
+        {modulesOpen && (
+          <div className="absolute left-0 mt-2 w-72 rounded-2xl bg-white border border-zinc-200 shadow-xl p-1.5 z-50 space-y-0.5">
+            {SPECIAL_MODULES.map((mod) => {
+              const Icon = mod.icon;
+              const active = pathname?.startsWith(mod.matchPrefix);
+              return (
+                <Link
+                  key={mod.href}
+                  href={mod.href}
+                  onClick={() => setModulesOpen(false)}
+                  className={
+                    active
+                      ? 'flex items-start gap-3 p-2.5 rounded-xl bg-zinc-100 text-zinc-950 transition'
+                      : 'flex items-start gap-3 p-2.5 rounded-xl hover:bg-zinc-50 text-zinc-800 transition'
+                  }
+                >
+                  <div className="w-7 h-7 rounded-lg bg-zinc-100 border border-zinc-200/80 flex items-center justify-center shrink-0 mt-0.5">
+                    <Icon className="w-3.5 h-3.5 text-emerald-600" />
+                  </div>
+                  <div className="min-w-0">
+                    <p className="text-xs font-semibold text-zinc-900">{mod.label}</p>
+                    <p className="text-[11px] text-zinc-500 leading-snug">{mod.desc}</p>
+                  </div>
+                </Link>
+              );
+            })}
+          </div>
+        )}
+      </li>
     </ul>
   );
 }
 
 export default function TopNavbar() {
-  const router = useRouter();
-  const [searchText, setSearchText] = useState('');
-
-  const handleSearch = (e: React.FormEvent) => {
-    e.preventDefault();
-    const q = searchText.trim();
-    router.push(q ? `/dashboard?q=${encodeURIComponent(q)}` : '/dashboard');
+  const openCommandPalette = () => {
+    window.dispatchEvent(
+      new KeyboardEvent('keydown', { key: 'k', ctrlKey: true, metaKey: true })
+    );
   };
 
   return (
-    <header className="sticky top-0 z-40 h-16 bg-[#09090B] border-b-2 border-white px-4 lg:px-6 flex items-center justify-between gap-4">
-      <nav className="flex items-center gap-4 lg:gap-6" aria-label="Navigasi Utama">
-        <Link href="/" className="flex items-center gap-2.5 group shrink-0">
-          <span className="w-8 h-8 bg-[#A3E635] border-2 border-white shadow-[2px_2px_0px_0px_#ffffff] flex items-center justify-center">
-            <Terminal className="w-4 h-4 text-black stroke-[3]" />
+    <header className="sticky top-0 z-40 h-14 bg-white/95 backdrop-blur border-b border-zinc-200 px-4 lg:px-6 flex items-center justify-between gap-4">
+      <div className="flex items-center gap-6">
+        <Link href="/" className="flex items-center gap-2.5 shrink-0">
+          <span className="w-7 h-7 rounded-lg bg-zinc-900 text-white flex items-center justify-center shadow-xs">
+            <Code2 className="w-4 h-4 stroke-[2.2]" />
           </span>
-          <strong className="font-mono font-black tracking-tight text-white text-sm sm:text-base uppercase">
-            SNIPPET<span className="text-[#A3E635]">HUB</span>
-          </strong>
+          <span className="font-semibold tracking-tight text-zinc-950 text-[15px]">
+            SnippetHub
+          </span>
+          <span className="text-[11px] font-mono font-medium text-zinc-500 bg-zinc-100 border border-zinc-200 px-1.5 py-0.5 rounded-md">
+            v2.1
+          </span>
         </Link>
 
-        <Suspense fallback={null}>
-          <NavLinks />
-        </Suspense>
-      </nav>
+        <div className="hidden lg:block h-5 w-px bg-zinc-200" />
 
-      <form onSubmit={handleSearch} className="flex items-center gap-2 w-full max-w-xs sm:max-w-sm">
-        <label className="relative flex-1">
-          <Search className="w-3.5 h-3.5 text-[#A3E635] absolute left-3 top-1/2 -translate-y-1/2" />
-          <input
-            type="search"
-            value={searchText}
-            onChange={(e) => setSearchText(e.target.value)}
-            placeholder="Cari materi atau bahasa..."
-            aria-label="Cari materi"
-            className="w-full h-9 bg-[#121215] border-2 border-white pl-8 pr-3 font-mono text-xs text-white placeholder:text-zinc-500 focus:border-[#A3E635] focus:outline-none"
-          />
-        </label>
-        <button
-          type="submit"
-          className="h-9 px-3 bg-[#FACC15] text-black font-mono text-xs font-black uppercase border-2 border-white hover:bg-[#fde047]"
+        <div className="flex items-center gap-3">
+          <button
+            type="button"
+            onClick={openCommandPalette}
+            className="flex items-center justify-between gap-6 h-8 w-56 sm:w-64 px-3 rounded-lg bg-zinc-50 hover:bg-zinc-100/80 border border-zinc-200 text-xs text-zinc-400 transition cursor-pointer"
+          >
+            <span className="flex items-center gap-2 truncate">
+              <Search className="w-3.5 h-3.5 text-zinc-400 shrink-0" />
+              <span className="truncate">Search snippets, modules, docs...</span>
+            </span>
+            <kbd className="font-mono text-[10px] font-medium text-zinc-500 bg-white border border-zinc-200 px-1.5 py-0.5 rounded">
+              \u2318K
+            </kbd>
+          </button>
+
+          <Suspense fallback={null}>
+            <NavLinks />
+          </Suspense>
+        </div>
+      </div>
+
+      <div className="flex items-center gap-2.5">
+        <Link
+          href="/help"
+          className="h-8 px-2.5 rounded-lg text-zinc-600 hover:text-zinc-950 hover:bg-zinc-100 text-xs font-medium inline-flex items-center gap-1.5 transition"
         >
-          CARI
-        </button>
-      </form>
-</header>
+          <HelpCircle className="w-3.5 h-3.5" />
+          <span>Help</span>
+        </Link>
+
+        <Link
+          href="/login"
+          className="h-8 px-3.5 inline-flex items-center justify-center rounded-lg bg-white hover:bg-zinc-50 border border-zinc-200 text-xs font-medium text-zinc-800 shadow-2xs transition"
+        >
+          Sign In
+        </Link>
+      </div>
+    </header>
   );
 }
