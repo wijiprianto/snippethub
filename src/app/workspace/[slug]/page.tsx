@@ -345,7 +345,7 @@ function WorkspaceContent() {
               {activeBlock.language}
             </span>
 
-            <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-medium">
+            <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-medium animate-pulse-ring">
               <CheckCircle2 className="w-3.5 h-3.5" />
               Verified Snippet
             </span>
@@ -587,9 +587,15 @@ function WorkspaceContent() {
 
               <div className="flex-1 overflow-y-auto p-3.5 font-mono text-xs text-slate-300 space-y-1 leading-relaxed">
                 {logs.map((entry, idx) => (
-                  <pre key={idx} className="whitespace-pre-wrap break-words">
+                  <motion.pre
+                    key={`${idx}-${entry.slice(0, 12)}`}
+                    initial={{ opacity: 0, x: -6 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    transition={{ duration: 0.2, delay: Math.min(idx * 0.03, 0.25) }}
+                    className="whitespace-pre-wrap break-words"
+                  >
                     {entry}
-                  </pre>
+                  </motion.pre>
                 ))}
               </div>
             </div>

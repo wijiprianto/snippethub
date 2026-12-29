@@ -333,7 +333,8 @@ const uniqueLanguages = languageFacets.map((item) => item.key);
               return (
                 <Link
                   key={mod.id}
-                  href={workspaceHref}
+                style={{ animationDelay: `${Math.min(idx * 35, 420)}ms` }}
+                href={workspaceHref}
                   className="group bg-white rounded-xl border border-zinc-200 hover:border-zinc-300 p-5 shadow-2xs hover:shadow-sm transition flex flex-col justify-between gap-4"
                 >
                   <div className="space-y-3">

@@ -92,11 +92,18 @@ function NavLinks() {
               href={item.href}
               className={
                 isActive
-                  ? 'flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-[13px] bg-zinc-100 text-zinc-950 font-semibold transition'
-                  : 'flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-[13px] font-medium text-zinc-600 hover:text-zinc-950 hover:bg-zinc-100/70 transition'
+                  ? 'relative flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-[13px] text-zinc-950 font-semibold transition'
+                  : 'relative flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-[13px] font-medium text-zinc-600 hover:text-zinc-950 hover:bg-zinc-100/60 transition'
               }
             >
-              <Icon className="w-3.5 h-3.5 text-zinc-500" />
+              {isActive && (
+                <motion.span
+                  layoutId="navbar-active-pill"
+                  transition={{ type: 'spring', stiffness: 420, damping: 32 }}
+                  className="absolute inset-0 rounded-lg bg-zinc-100 border border-zinc-200/80 -z-10"
+                />
+              )}
+              <Icon className={`w-3.5 h-3.5 ${isActive ? 'text-emerald-600' : 'text-zinc-500'}`} />
               {item.label}
             </Link>
           </li>
