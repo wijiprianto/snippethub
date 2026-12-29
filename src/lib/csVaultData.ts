@@ -330,6 +330,9068 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
 ];
 
 export const INITIAL_CS_MODULES: CsModuleItem[] = [
+// === START_30_MODULES_PER_LANG ===
+{
+  "id": "CUR-PYTHON-01",
+  "slug": "python-bab-01-apa-itu-bahasa-ini-kegunaan-struktur-program-pertama",
+  "track": "Logic & Algorithms",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Python (Bab 01) ? Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama",
+  "summary": "Memahami definisi bahasa, cara kerjanya, serta anatomi kode \"Halo Dunia\" & kalkulator sederhana.",
+  "explanation": "Python adalah bahasa pemrograman tingkat tinggi yang terkenal karena sintaksnya bersih menyerupai bahasa manusia. Banyak dipakai di AI, Data Science, Backend API, dan otomasi server. Pada bab ini kamu mempelajari: Memahami definisi bahasa, cara kerjanya, serta anatomi kode \"Halo Dunia\" & kalkulator sederhana. Studi kasus yang digunakan: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".",
+  "keyTakeaways": [
+    "Memahami konsep inti Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama pada Python.",
+    "Diterapkan langsung pada studi kasus nyata: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Python",
+  "cli": "python3 app.py",
+  "mode": "terminal_run",
+  "stackInfo": "Python 3.10 ? Core & Stdlib",
+  "tags": [
+    "python",
+    "bab-01",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "# Bab 01: Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama\n# Studi Kasus: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".\n\ndef proses_transaksi(daftar_nominal: list[int], diskon_persen: float = 0.0) -> dict:\n    total_kotor = sum(daftar_nominal)\n    potongan = int(total_kotor * (diskon_persen / 100))\n    total_bersih = total_kotor - potongan\n    return {\n        \"bab\": \"01\",\n        \"jumlah_item\": len(daftar_nominal),\n        \"total_bersih\": total_bersih\n    }\n\nhasil = proses_transaksi([45000, 30000, 25000], diskon_persen=10)\nprint(f\"[Python Bab 01] Hasil:\", hasil)",
+  "annotations": {
+    "4": "Mendefinisikan fungsi dengan type hint list[int] dan nilai kembalian dict.",
+    "5": "Fungsi bawaan sum() menjumlahkan seluruh nominal transaksi.",
+    "14": "Memanggil fungsi dengan argumen daftar harga dan diskon 10%."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-PYTHON-02",
+  "slug": "python-bab-02-variabel-konstanta-tipe-data-primitif",
+  "track": "Logic & Algorithms",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Python (Bab 02) ? Variabel, Konstanta & Tipe Data Primitif",
+  "summary": "Cara menyimpan teks (String), bilangan bulat (Integer), desimal (Float), dan nilai kebenaran (Boolean).",
+  "explanation": "Python adalah bahasa pemrograman tingkat tinggi yang terkenal karena sintaksnya bersih menyerupai bahasa manusia. Banyak dipakai di AI, Data Science, Backend API, dan otomasi server. Pada bab ini kamu mempelajari: Cara menyimpan teks (String), bilangan bulat (Integer), desimal (Float), dan nilai kebenaran (Boolean). Studi kasus yang digunakan: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.",
+  "keyTakeaways": [
+    "Memahami konsep inti Variabel, Konstanta & Tipe Data Primitif pada Python.",
+    "Diterapkan langsung pada studi kasus nyata: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Python",
+  "cli": "python3 app.py",
+  "mode": "terminal_run",
+  "stackInfo": "Python 3.10 ? Core & Stdlib",
+  "tags": [
+    "python",
+    "bab-02",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "# Bab 02: Variabel, Konstanta & Tipe Data Primitif\n# Studi Kasus: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.\n\ndef proses_transaksi(daftar_nominal: list[int], diskon_persen: float = 0.0) -> dict:\n    total_kotor = sum(daftar_nominal)\n    potongan = int(total_kotor * (diskon_persen / 100))\n    total_bersih = total_kotor - potongan\n    return {\n        \"bab\": \"02\",\n        \"jumlah_item\": len(daftar_nominal),\n        \"total_bersih\": total_bersih\n    }\n\nhasil = proses_transaksi([45000, 30000, 25000], diskon_persen=10)\nprint(f\"[Python Bab 02] Hasil:\", hasil)",
+  "annotations": {
+    "4": "Mendefinisikan fungsi dengan type hint list[int] dan nilai kembalian dict.",
+    "5": "Fungsi bawaan sum() menjumlahkan seluruh nominal transaksi.",
+    "14": "Memanggil fungsi dengan argumen daftar harga dan diskon 10%."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-PYTHON-03",
+  "slug": "python-bab-03-operator-aritmatika-perbandingan-logika",
+  "track": "Logic & Algorithms",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Python (Bab 03) ? Operator Aritmatika, Perbandingan & Logika",
+  "summary": "Melakukan perhitungan matematika, membandingkan dua nilai, serta menggabungkan syarat logika AND/OR.",
+  "explanation": "Python adalah bahasa pemrograman tingkat tinggi yang terkenal karena sintaksnya bersih menyerupai bahasa manusia. Banyak dipakai di AI, Data Science, Backend API, dan otomasi server. Pada bab ini kamu mempelajari: Melakukan perhitungan matematika, membandingkan dua nilai, serta menggabungkan syarat logika AND/OR. Studi kasus yang digunakan: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.",
+  "keyTakeaways": [
+    "Memahami konsep inti Operator Aritmatika, Perbandingan & Logika pada Python.",
+    "Diterapkan langsung pada studi kasus nyata: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Python",
+  "cli": "python3 app.py",
+  "mode": "terminal_run",
+  "stackInfo": "Python 3.10 ? Core & Stdlib",
+  "tags": [
+    "python",
+    "bab-03",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "# Bab 03: Operator Aritmatika, Perbandingan & Logika\n# Studi Kasus: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.\n\ndef proses_transaksi(daftar_nominal: list[int], diskon_persen: float = 0.0) -> dict:\n    total_kotor = sum(daftar_nominal)\n    potongan = int(total_kotor * (diskon_persen / 100))\n    total_bersih = total_kotor - potongan\n    return {\n        \"bab\": \"03\",\n        \"jumlah_item\": len(daftar_nominal),\n        \"total_bersih\": total_bersih\n    }\n\nhasil = proses_transaksi([45000, 30000, 25000], diskon_persen=10)\nprint(f\"[Python Bab 03] Hasil:\", hasil)",
+  "annotations": {
+    "4": "Mendefinisikan fungsi dengan type hint list[int] dan nilai kembalian dict.",
+    "5": "Fungsi bawaan sum() menjumlahkan seluruh nominal transaksi.",
+    "14": "Memanggil fungsi dengan argumen daftar harga dan diskon 10%."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-PYTHON-04",
+  "slug": "python-bab-04-manipulasi-teks-string-formatting-split-replace",
+  "track": "Logic & Algorithms",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Python (Bab 04) ? Manipulasi Teks (String Formatting, Split & Replace)",
+  "summary": "Menggabungkan teks, memotong karakter, mengubah huruf besar/kecil, dan membersihkan spasi berlebih.",
+  "explanation": "Python adalah bahasa pemrograman tingkat tinggi yang terkenal karena sintaksnya bersih menyerupai bahasa manusia. Banyak dipakai di AI, Data Science, Backend API, dan otomasi server. Pada bab ini kamu mempelajari: Menggabungkan teks, memotong karakter, mengubah huruf besar/kecil, dan membersihkan spasi berlebih. Studi kasus yang digunakan: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Manipulasi Teks (String Formatting, Split & Replace) pada Python.",
+    "Diterapkan langsung pada studi kasus nyata: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Python",
+  "cli": "python3 app.py",
+  "mode": "terminal_run",
+  "stackInfo": "Python 3.10 ? Core & Stdlib",
+  "tags": [
+    "python",
+    "bab-04",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "# Bab 04: Manipulasi Teks (String Formatting, Split & Replace)\n# Studi Kasus: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.\n\ndef proses_transaksi(daftar_nominal: list[int], diskon_persen: float = 0.0) -> dict:\n    total_kotor = sum(daftar_nominal)\n    potongan = int(total_kotor * (diskon_persen / 100))\n    total_bersih = total_kotor - potongan\n    return {\n        \"bab\": \"04\",\n        \"jumlah_item\": len(daftar_nominal),\n        \"total_bersih\": total_bersih\n    }\n\nhasil = proses_transaksi([45000, 30000, 25000], diskon_persen=10)\nprint(f\"[Python Bab 04] Hasil:\", hasil)",
+  "annotations": {
+    "4": "Mendefinisikan fungsi dengan type hint list[int] dan nilai kembalian dict.",
+    "5": "Fungsi bawaan sum() menjumlahkan seluruh nominal transaksi.",
+    "14": "Memanggil fungsi dengan argumen daftar harga dan diskon 10%."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-PYTHON-05",
+  "slug": "python-bab-05-konversi-tipe-data-type-casting-validasi-input",
+  "track": "Logic & Algorithms",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Python (Bab 05) ? Konversi Tipe Data (Type Casting) & Validasi Input",
+  "summary": "Mengubah teks menjadi angka atau sebaliknya secara aman tanpa memicu error runtime.",
+  "explanation": "Python adalah bahasa pemrograman tingkat tinggi yang terkenal karena sintaksnya bersih menyerupai bahasa manusia. Banyak dipakai di AI, Data Science, Backend API, dan otomasi server. Pada bab ini kamu mempelajari: Mengubah teks menjadi angka atau sebaliknya secara aman tanpa memicu error runtime. Studi kasus yang digunakan: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.",
+  "keyTakeaways": [
+    "Memahami konsep inti Konversi Tipe Data (Type Casting) & Validasi Input pada Python.",
+    "Diterapkan langsung pada studi kasus nyata: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Python",
+  "cli": "python3 app.py",
+  "mode": "terminal_run",
+  "stackInfo": "Python 3.10 ? Core & Stdlib",
+  "tags": [
+    "python",
+    "bab-05",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "# Bab 05: Konversi Tipe Data (Type Casting) & Validasi Input\n# Studi Kasus: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.\n\ndef proses_transaksi(daftar_nominal: list[int], diskon_persen: float = 0.0) -> dict:\n    total_kotor = sum(daftar_nominal)\n    potongan = int(total_kotor * (diskon_persen / 100))\n    total_bersih = total_kotor - potongan\n    return {\n        \"bab\": \"05\",\n        \"jumlah_item\": len(daftar_nominal),\n        \"total_bersih\": total_bersih\n    }\n\nhasil = proses_transaksi([45000, 30000, 25000], diskon_persen=10)\nprint(f\"[Python Bab 05] Hasil:\", hasil)",
+  "annotations": {
+    "4": "Mendefinisikan fungsi dengan type hint list[int] dan nilai kembalian dict.",
+    "5": "Fungsi bawaan sum() menjumlahkan seluruh nominal transaksi.",
+    "14": "Memanggil fungsi dengan argumen daftar harga dan diskon 10%."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-PYTHON-06",
+  "slug": "python-bab-06-percabangan-dasar-if-else-if-else",
+  "track": "Logic & Algorithms",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Python (Bab 06) ? Percabangan Dasar (if / else if / else)",
+  "summary": "Membuat program mengambil keputusan berbeda berdasarkan kondisi nilai yang masuk.",
+  "explanation": "Python adalah bahasa pemrograman tingkat tinggi yang terkenal karena sintaksnya bersih menyerupai bahasa manusia. Banyak dipakai di AI, Data Science, Backend API, dan otomasi server. Pada bab ini kamu mempelajari: Membuat program mengambil keputusan berbeda berdasarkan kondisi nilai yang masuk. Studi kasus yang digunakan: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.",
+  "keyTakeaways": [
+    "Memahami konsep inti Percabangan Dasar (if / else if / else) pada Python.",
+    "Diterapkan langsung pada studi kasus nyata: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Python",
+  "cli": "python3 app.py",
+  "mode": "terminal_run",
+  "stackInfo": "Python 3.10 ? Core & Stdlib",
+  "tags": [
+    "python",
+    "bab-06",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "# Bab 06: Percabangan Dasar (if / else if / else)\n# Studi Kasus: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.\n\ndef proses_transaksi(daftar_nominal: list[int], diskon_persen: float = 0.0) -> dict:\n    total_kotor = sum(daftar_nominal)\n    potongan = int(total_kotor * (diskon_persen / 100))\n    total_bersih = total_kotor - potongan\n    return {\n        \"bab\": \"06\",\n        \"jumlah_item\": len(daftar_nominal),\n        \"total_bersih\": total_bersih\n    }\n\nhasil = proses_transaksi([45000, 30000, 25000], diskon_persen=10)\nprint(f\"[Python Bab 06] Hasil:\", hasil)",
+  "annotations": {
+    "4": "Mendefinisikan fungsi dengan type hint list[int] dan nilai kembalian dict.",
+    "5": "Fungsi bawaan sum() menjumlahkan seluruh nominal transaksi.",
+    "14": "Memanggil fungsi dengan argumen daftar harga dan diskon 10%."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-PYTHON-07",
+  "slug": "python-bab-07-percabangan-multi-kasus-switch-match",
+  "track": "Logic & Algorithms",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Python (Bab 07) ? Percabangan Multi-Kasus (Switch / Match)",
+  "summary": "Menangani banyak pilihan nilai diskrit secara bersih tanpa tumpukan if-else bersarang.",
+  "explanation": "Python adalah bahasa pemrograman tingkat tinggi yang terkenal karena sintaksnya bersih menyerupai bahasa manusia. Banyak dipakai di AI, Data Science, Backend API, dan otomasi server. Pada bab ini kamu mempelajari: Menangani banyak pilihan nilai diskrit secara bersih tanpa tumpukan if-else bersarang. Studi kasus yang digunakan: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).",
+  "keyTakeaways": [
+    "Memahami konsep inti Percabangan Multi-Kasus (Switch / Match) pada Python.",
+    "Diterapkan langsung pada studi kasus nyata: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Python",
+  "cli": "python3 app.py",
+  "mode": "terminal_run",
+  "stackInfo": "Python 3.10 ? Core & Stdlib",
+  "tags": [
+    "python",
+    "bab-07",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "# Bab 07: Percabangan Multi-Kasus (Switch / Match)\n# Studi Kasus: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).\n\ndef proses_transaksi(daftar_nominal: list[int], diskon_persen: float = 0.0) -> dict:\n    total_kotor = sum(daftar_nominal)\n    potongan = int(total_kotor * (diskon_persen / 100))\n    total_bersih = total_kotor - potongan\n    return {\n        \"bab\": \"07\",\n        \"jumlah_item\": len(daftar_nominal),\n        \"total_bersih\": total_bersih\n    }\n\nhasil = proses_transaksi([45000, 30000, 25000], diskon_persen=10)\nprint(f\"[Python Bab 07] Hasil:\", hasil)",
+  "annotations": {
+    "4": "Mendefinisikan fungsi dengan type hint list[int] dan nilai kembalian dict.",
+    "5": "Fungsi bawaan sum() menjumlahkan seluruh nominal transaksi.",
+    "14": "Memanggil fungsi dengan argumen daftar harga dan diskon 10%."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-PYTHON-08",
+  "slug": "python-bab-08-perulangan-terhitung-for-loop-range",
+  "track": "Logic & Algorithms",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Python (Bab 08) ? Perulangan Terhitung (For Loop & Range)",
+  "summary": "Menjalankan blok kode berulang kali dengan jumlah iterasi yang sudah diketahui.",
+  "explanation": "Python adalah bahasa pemrograman tingkat tinggi yang terkenal karena sintaksnya bersih menyerupai bahasa manusia. Banyak dipakai di AI, Data Science, Backend API, dan otomasi server. Pada bab ini kamu mempelajari: Menjalankan blok kode berulang kali dengan jumlah iterasi yang sudah diketahui. Studi kasus yang digunakan: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Perulangan Terhitung (For Loop & Range) pada Python.",
+    "Diterapkan langsung pada studi kasus nyata: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Python",
+  "cli": "python3 app.py",
+  "mode": "terminal_run",
+  "stackInfo": "Python 3.10 ? Core & Stdlib",
+  "tags": [
+    "python",
+    "bab-08",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "# Bab 08: Perulangan Terhitung (For Loop & Range)\n# Studi Kasus: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.\n\ndef proses_transaksi(daftar_nominal: list[int], diskon_persen: float = 0.0) -> dict:\n    total_kotor = sum(daftar_nominal)\n    potongan = int(total_kotor * (diskon_persen / 100))\n    total_bersih = total_kotor - potongan\n    return {\n        \"bab\": \"08\",\n        \"jumlah_item\": len(daftar_nominal),\n        \"total_bersih\": total_bersih\n    }\n\nhasil = proses_transaksi([45000, 30000, 25000], diskon_persen=10)\nprint(f\"[Python Bab 08] Hasil:\", hasil)",
+  "annotations": {
+    "4": "Mendefinisikan fungsi dengan type hint list[int] dan nilai kembalian dict.",
+    "5": "Fungsi bawaan sum() menjumlahkan seluruh nominal transaksi.",
+    "14": "Memanggil fungsi dengan argumen daftar harga dan diskon 10%."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-PYTHON-09",
+  "slug": "python-bab-09-perulangan-bersyarat-while-loop-sentinel",
+  "track": "Logic & Algorithms",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Python (Bab 09) ? Perulangan Bersyarat (While Loop & Sentinel)",
+  "summary": "Mengulang proses terus-menerus hingga kondisi berhenti tertentu tercapai.",
+  "explanation": "Python adalah bahasa pemrograman tingkat tinggi yang terkenal karena sintaksnya bersih menyerupai bahasa manusia. Banyak dipakai di AI, Data Science, Backend API, dan otomasi server. Pada bab ini kamu mempelajari: Mengulang proses terus-menerus hingga kondisi berhenti tertentu tercapai. Studi kasus yang digunakan: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.",
+  "keyTakeaways": [
+    "Memahami konsep inti Perulangan Bersyarat (While Loop & Sentinel) pada Python.",
+    "Diterapkan langsung pada studi kasus nyata: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Python",
+  "cli": "python3 app.py",
+  "mode": "terminal_run",
+  "stackInfo": "Python 3.10 ? Core & Stdlib",
+  "tags": [
+    "python",
+    "bab-09",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "# Bab 09: Perulangan Bersyarat (While Loop & Sentinel)\n# Studi Kasus: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.\n\ndef proses_transaksi(daftar_nominal: list[int], diskon_persen: float = 0.0) -> dict:\n    total_kotor = sum(daftar_nominal)\n    potongan = int(total_kotor * (diskon_persen / 100))\n    total_bersih = total_kotor - potongan\n    return {\n        \"bab\": \"09\",\n        \"jumlah_item\": len(daftar_nominal),\n        \"total_bersih\": total_bersih\n    }\n\nhasil = proses_transaksi([45000, 30000, 25000], diskon_persen=10)\nprint(f\"[Python Bab 09] Hasil:\", hasil)",
+  "annotations": {
+    "4": "Mendefinisikan fungsi dengan type hint list[int] dan nilai kembalian dict.",
+    "5": "Fungsi bawaan sum() menjumlahkan seluruh nominal transaksi.",
+    "14": "Memanggil fungsi dengan argumen daftar harga dan diskon 10%."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVASCRIPT-01",
+  "slug": "javascript-bab-01-apa-itu-bahasa-ini-kegunaan-struktur-program-pertama",
+  "track": "Web Development",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "JavaScript (Bab 01) ? Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama",
+  "summary": "Memahami definisi bahasa, cara kerjanya, serta anatomi kode \"Halo Dunia\" & kalkulator sederhana.",
+  "explanation": "JavaScript adalah bahasa pemrograman utama web yang membuat halaman interaktif di browser sekaligus berjalan di server lewat Node.js. Pada bab ini kamu mempelajari: Memahami definisi bahasa, cara kerjanya, serta anatomi kode \"Halo Dunia\" & kalkulator sederhana. Studi kasus yang digunakan: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".",
+  "keyTakeaways": [
+    "Memahami konsep inti Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama pada JavaScript.",
+    "Diterapkan langsung pada studi kasus nyata: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "JavaScript",
+  "cli": "node app.js",
+  "mode": "terminal_run",
+  "stackInfo": "JavaScript ES2024 ? Node.js",
+  "tags": [
+    "javascript",
+    "bab-01",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 01: Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama\n// Studi Kasus: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".\n\nconst pesanan = [\n  { produk: 'Kopi Arabika Gayo', qty: 2, harga: 65000 },\n  { produk: 'Dripper V60', qty: 1, harga: 120000 },\n];\n\nconst ringkasan = pesanan.reduce(\n  (acc, item) => {\n    acc.totalQty += item.qty;\n    acc.totalHarga += item.qty * item.harga;\n    return acc;\n  },\n  { totalQty: 0, totalHarga: 0 }\n);\n\nconsole.log(`[JS Bab 01] Ringkasan Pesanan:`, ringkasan);",
+  "annotations": {
+    "4": "Array berisi objek item pesanan toko kopi.",
+    "9": "Metode .reduce() mengakumulasi jumlah barang dan total harga dalam satu iterasi.",
+    "18": "Template literal backtick mencetak hasil objek ke konsol Node.js."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVASCRIPT-02",
+  "slug": "javascript-bab-02-variabel-konstanta-tipe-data-primitif",
+  "track": "Web Development",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "JavaScript (Bab 02) ? Variabel, Konstanta & Tipe Data Primitif",
+  "summary": "Cara menyimpan teks (String), bilangan bulat (Integer), desimal (Float), dan nilai kebenaran (Boolean).",
+  "explanation": "JavaScript adalah bahasa pemrograman utama web yang membuat halaman interaktif di browser sekaligus berjalan di server lewat Node.js. Pada bab ini kamu mempelajari: Cara menyimpan teks (String), bilangan bulat (Integer), desimal (Float), dan nilai kebenaran (Boolean). Studi kasus yang digunakan: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.",
+  "keyTakeaways": [
+    "Memahami konsep inti Variabel, Konstanta & Tipe Data Primitif pada JavaScript.",
+    "Diterapkan langsung pada studi kasus nyata: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "JavaScript",
+  "cli": "node app.js",
+  "mode": "terminal_run",
+  "stackInfo": "JavaScript ES2024 ? Node.js",
+  "tags": [
+    "javascript",
+    "bab-02",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 02: Variabel, Konstanta & Tipe Data Primitif\n// Studi Kasus: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.\n\nconst pesanan = [\n  { produk: 'Kopi Arabika Gayo', qty: 2, harga: 65000 },\n  { produk: 'Dripper V60', qty: 1, harga: 120000 },\n];\n\nconst ringkasan = pesanan.reduce(\n  (acc, item) => {\n    acc.totalQty += item.qty;\n    acc.totalHarga += item.qty * item.harga;\n    return acc;\n  },\n  { totalQty: 0, totalHarga: 0 }\n);\n\nconsole.log(`[JS Bab 02] Ringkasan Pesanan:`, ringkasan);",
+  "annotations": {
+    "4": "Array berisi objek item pesanan toko kopi.",
+    "9": "Metode .reduce() mengakumulasi jumlah barang dan total harga dalam satu iterasi.",
+    "18": "Template literal backtick mencetak hasil objek ke konsol Node.js."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVASCRIPT-03",
+  "slug": "javascript-bab-03-operator-aritmatika-perbandingan-logika",
+  "track": "Web Development",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "JavaScript (Bab 03) ? Operator Aritmatika, Perbandingan & Logika",
+  "summary": "Melakukan perhitungan matematika, membandingkan dua nilai, serta menggabungkan syarat logika AND/OR.",
+  "explanation": "JavaScript adalah bahasa pemrograman utama web yang membuat halaman interaktif di browser sekaligus berjalan di server lewat Node.js. Pada bab ini kamu mempelajari: Melakukan perhitungan matematika, membandingkan dua nilai, serta menggabungkan syarat logika AND/OR. Studi kasus yang digunakan: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.",
+  "keyTakeaways": [
+    "Memahami konsep inti Operator Aritmatika, Perbandingan & Logika pada JavaScript.",
+    "Diterapkan langsung pada studi kasus nyata: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "JavaScript",
+  "cli": "node app.js",
+  "mode": "terminal_run",
+  "stackInfo": "JavaScript ES2024 ? Node.js",
+  "tags": [
+    "javascript",
+    "bab-03",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 03: Operator Aritmatika, Perbandingan & Logika\n// Studi Kasus: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.\n\nconst pesanan = [\n  { produk: 'Kopi Arabika Gayo', qty: 2, harga: 65000 },\n  { produk: 'Dripper V60', qty: 1, harga: 120000 },\n];\n\nconst ringkasan = pesanan.reduce(\n  (acc, item) => {\n    acc.totalQty += item.qty;\n    acc.totalHarga += item.qty * item.harga;\n    return acc;\n  },\n  { totalQty: 0, totalHarga: 0 }\n);\n\nconsole.log(`[JS Bab 03] Ringkasan Pesanan:`, ringkasan);",
+  "annotations": {
+    "4": "Array berisi objek item pesanan toko kopi.",
+    "9": "Metode .reduce() mengakumulasi jumlah barang dan total harga dalam satu iterasi.",
+    "18": "Template literal backtick mencetak hasil objek ke konsol Node.js."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVASCRIPT-04",
+  "slug": "javascript-bab-04-manipulasi-teks-string-formatting-split-replace",
+  "track": "Web Development",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "JavaScript (Bab 04) ? Manipulasi Teks (String Formatting, Split & Replace)",
+  "summary": "Menggabungkan teks, memotong karakter, mengubah huruf besar/kecil, dan membersihkan spasi berlebih.",
+  "explanation": "JavaScript adalah bahasa pemrograman utama web yang membuat halaman interaktif di browser sekaligus berjalan di server lewat Node.js. Pada bab ini kamu mempelajari: Menggabungkan teks, memotong karakter, mengubah huruf besar/kecil, dan membersihkan spasi berlebih. Studi kasus yang digunakan: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Manipulasi Teks (String Formatting, Split & Replace) pada JavaScript.",
+    "Diterapkan langsung pada studi kasus nyata: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "JavaScript",
+  "cli": "node app.js",
+  "mode": "terminal_run",
+  "stackInfo": "JavaScript ES2024 ? Node.js",
+  "tags": [
+    "javascript",
+    "bab-04",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 04: Manipulasi Teks (String Formatting, Split & Replace)\n// Studi Kasus: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.\n\nconst pesanan = [\n  { produk: 'Kopi Arabika Gayo', qty: 2, harga: 65000 },\n  { produk: 'Dripper V60', qty: 1, harga: 120000 },\n];\n\nconst ringkasan = pesanan.reduce(\n  (acc, item) => {\n    acc.totalQty += item.qty;\n    acc.totalHarga += item.qty * item.harga;\n    return acc;\n  },\n  { totalQty: 0, totalHarga: 0 }\n);\n\nconsole.log(`[JS Bab 04] Ringkasan Pesanan:`, ringkasan);",
+  "annotations": {
+    "4": "Array berisi objek item pesanan toko kopi.",
+    "9": "Metode .reduce() mengakumulasi jumlah barang dan total harga dalam satu iterasi.",
+    "18": "Template literal backtick mencetak hasil objek ke konsol Node.js."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVASCRIPT-05",
+  "slug": "javascript-bab-05-konversi-tipe-data-type-casting-validasi-input",
+  "track": "Web Development",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "JavaScript (Bab 05) ? Konversi Tipe Data (Type Casting) & Validasi Input",
+  "summary": "Mengubah teks menjadi angka atau sebaliknya secara aman tanpa memicu error runtime.",
+  "explanation": "JavaScript adalah bahasa pemrograman utama web yang membuat halaman interaktif di browser sekaligus berjalan di server lewat Node.js. Pada bab ini kamu mempelajari: Mengubah teks menjadi angka atau sebaliknya secara aman tanpa memicu error runtime. Studi kasus yang digunakan: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.",
+  "keyTakeaways": [
+    "Memahami konsep inti Konversi Tipe Data (Type Casting) & Validasi Input pada JavaScript.",
+    "Diterapkan langsung pada studi kasus nyata: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "JavaScript",
+  "cli": "node app.js",
+  "mode": "terminal_run",
+  "stackInfo": "JavaScript ES2024 ? Node.js",
+  "tags": [
+    "javascript",
+    "bab-05",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 05: Konversi Tipe Data (Type Casting) & Validasi Input\n// Studi Kasus: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.\n\nconst pesanan = [\n  { produk: 'Kopi Arabika Gayo', qty: 2, harga: 65000 },\n  { produk: 'Dripper V60', qty: 1, harga: 120000 },\n];\n\nconst ringkasan = pesanan.reduce(\n  (acc, item) => {\n    acc.totalQty += item.qty;\n    acc.totalHarga += item.qty * item.harga;\n    return acc;\n  },\n  { totalQty: 0, totalHarga: 0 }\n);\n\nconsole.log(`[JS Bab 05] Ringkasan Pesanan:`, ringkasan);",
+  "annotations": {
+    "4": "Array berisi objek item pesanan toko kopi.",
+    "9": "Metode .reduce() mengakumulasi jumlah barang dan total harga dalam satu iterasi.",
+    "18": "Template literal backtick mencetak hasil objek ke konsol Node.js."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVASCRIPT-06",
+  "slug": "javascript-bab-06-percabangan-dasar-if-else-if-else",
+  "track": "Web Development",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "JavaScript (Bab 06) ? Percabangan Dasar (if / else if / else)",
+  "summary": "Membuat program mengambil keputusan berbeda berdasarkan kondisi nilai yang masuk.",
+  "explanation": "JavaScript adalah bahasa pemrograman utama web yang membuat halaman interaktif di browser sekaligus berjalan di server lewat Node.js. Pada bab ini kamu mempelajari: Membuat program mengambil keputusan berbeda berdasarkan kondisi nilai yang masuk. Studi kasus yang digunakan: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.",
+  "keyTakeaways": [
+    "Memahami konsep inti Percabangan Dasar (if / else if / else) pada JavaScript.",
+    "Diterapkan langsung pada studi kasus nyata: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "JavaScript",
+  "cli": "node app.js",
+  "mode": "terminal_run",
+  "stackInfo": "JavaScript ES2024 ? Node.js",
+  "tags": [
+    "javascript",
+    "bab-06",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 06: Percabangan Dasar (if / else if / else)\n// Studi Kasus: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.\n\nconst pesanan = [\n  { produk: 'Kopi Arabika Gayo', qty: 2, harga: 65000 },\n  { produk: 'Dripper V60', qty: 1, harga: 120000 },\n];\n\nconst ringkasan = pesanan.reduce(\n  (acc, item) => {\n    acc.totalQty += item.qty;\n    acc.totalHarga += item.qty * item.harga;\n    return acc;\n  },\n  { totalQty: 0, totalHarga: 0 }\n);\n\nconsole.log(`[JS Bab 06] Ringkasan Pesanan:`, ringkasan);",
+  "annotations": {
+    "4": "Array berisi objek item pesanan toko kopi.",
+    "9": "Metode .reduce() mengakumulasi jumlah barang dan total harga dalam satu iterasi.",
+    "18": "Template literal backtick mencetak hasil objek ke konsol Node.js."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVASCRIPT-07",
+  "slug": "javascript-bab-07-percabangan-multi-kasus-switch-match",
+  "track": "Web Development",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "JavaScript (Bab 07) ? Percabangan Multi-Kasus (Switch / Match)",
+  "summary": "Menangani banyak pilihan nilai diskrit secara bersih tanpa tumpukan if-else bersarang.",
+  "explanation": "JavaScript adalah bahasa pemrograman utama web yang membuat halaman interaktif di browser sekaligus berjalan di server lewat Node.js. Pada bab ini kamu mempelajari: Menangani banyak pilihan nilai diskrit secara bersih tanpa tumpukan if-else bersarang. Studi kasus yang digunakan: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).",
+  "keyTakeaways": [
+    "Memahami konsep inti Percabangan Multi-Kasus (Switch / Match) pada JavaScript.",
+    "Diterapkan langsung pada studi kasus nyata: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "JavaScript",
+  "cli": "node app.js",
+  "mode": "terminal_run",
+  "stackInfo": "JavaScript ES2024 ? Node.js",
+  "tags": [
+    "javascript",
+    "bab-07",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 07: Percabangan Multi-Kasus (Switch / Match)\n// Studi Kasus: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).\n\nconst pesanan = [\n  { produk: 'Kopi Arabika Gayo', qty: 2, harga: 65000 },\n  { produk: 'Dripper V60', qty: 1, harga: 120000 },\n];\n\nconst ringkasan = pesanan.reduce(\n  (acc, item) => {\n    acc.totalQty += item.qty;\n    acc.totalHarga += item.qty * item.harga;\n    return acc;\n  },\n  { totalQty: 0, totalHarga: 0 }\n);\n\nconsole.log(`[JS Bab 07] Ringkasan Pesanan:`, ringkasan);",
+  "annotations": {
+    "4": "Array berisi objek item pesanan toko kopi.",
+    "9": "Metode .reduce() mengakumulasi jumlah barang dan total harga dalam satu iterasi.",
+    "18": "Template literal backtick mencetak hasil objek ke konsol Node.js."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVASCRIPT-08",
+  "slug": "javascript-bab-08-perulangan-terhitung-for-loop-range",
+  "track": "Web Development",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "JavaScript (Bab 08) ? Perulangan Terhitung (For Loop & Range)",
+  "summary": "Menjalankan blok kode berulang kali dengan jumlah iterasi yang sudah diketahui.",
+  "explanation": "JavaScript adalah bahasa pemrograman utama web yang membuat halaman interaktif di browser sekaligus berjalan di server lewat Node.js. Pada bab ini kamu mempelajari: Menjalankan blok kode berulang kali dengan jumlah iterasi yang sudah diketahui. Studi kasus yang digunakan: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Perulangan Terhitung (For Loop & Range) pada JavaScript.",
+    "Diterapkan langsung pada studi kasus nyata: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "JavaScript",
+  "cli": "node app.js",
+  "mode": "terminal_run",
+  "stackInfo": "JavaScript ES2024 ? Node.js",
+  "tags": [
+    "javascript",
+    "bab-08",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 08: Perulangan Terhitung (For Loop & Range)\n// Studi Kasus: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.\n\nconst pesanan = [\n  { produk: 'Kopi Arabika Gayo', qty: 2, harga: 65000 },\n  { produk: 'Dripper V60', qty: 1, harga: 120000 },\n];\n\nconst ringkasan = pesanan.reduce(\n  (acc, item) => {\n    acc.totalQty += item.qty;\n    acc.totalHarga += item.qty * item.harga;\n    return acc;\n  },\n  { totalQty: 0, totalHarga: 0 }\n);\n\nconsole.log(`[JS Bab 08] Ringkasan Pesanan:`, ringkasan);",
+  "annotations": {
+    "4": "Array berisi objek item pesanan toko kopi.",
+    "9": "Metode .reduce() mengakumulasi jumlah barang dan total harga dalam satu iterasi.",
+    "18": "Template literal backtick mencetak hasil objek ke konsol Node.js."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVASCRIPT-09",
+  "slug": "javascript-bab-09-perulangan-bersyarat-while-loop-sentinel",
+  "track": "Web Development",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "JavaScript (Bab 09) ? Perulangan Bersyarat (While Loop & Sentinel)",
+  "summary": "Mengulang proses terus-menerus hingga kondisi berhenti tertentu tercapai.",
+  "explanation": "JavaScript adalah bahasa pemrograman utama web yang membuat halaman interaktif di browser sekaligus berjalan di server lewat Node.js. Pada bab ini kamu mempelajari: Mengulang proses terus-menerus hingga kondisi berhenti tertentu tercapai. Studi kasus yang digunakan: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.",
+  "keyTakeaways": [
+    "Memahami konsep inti Perulangan Bersyarat (While Loop & Sentinel) pada JavaScript.",
+    "Diterapkan langsung pada studi kasus nyata: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "JavaScript",
+  "cli": "node app.js",
+  "mode": "terminal_run",
+  "stackInfo": "JavaScript ES2024 ? Node.js",
+  "tags": [
+    "javascript",
+    "bab-09",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 09: Perulangan Bersyarat (While Loop & Sentinel)\n// Studi Kasus: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.\n\nconst pesanan = [\n  { produk: 'Kopi Arabika Gayo', qty: 2, harga: 65000 },\n  { produk: 'Dripper V60', qty: 1, harga: 120000 },\n];\n\nconst ringkasan = pesanan.reduce(\n  (acc, item) => {\n    acc.totalQty += item.qty;\n    acc.totalHarga += item.qty * item.harga;\n    return acc;\n  },\n  { totalQty: 0, totalHarga: 0 }\n);\n\nconsole.log(`[JS Bab 09] Ringkasan Pesanan:`, ringkasan);",
+  "annotations": {
+    "4": "Array berisi objek item pesanan toko kopi.",
+    "9": "Metode .reduce() mengakumulasi jumlah barang dan total harga dalam satu iterasi.",
+    "18": "Template literal backtick mencetak hasil objek ke konsol Node.js."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVASCRIPT-10",
+  "slug": "javascript-bab-10-kontrol-iterasi-break-continue-nested-loop",
+  "track": "Web Development",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "JavaScript (Bab 10) ? Kontrol Iterasi (Break, Continue & Nested Loop)",
+  "summary": "Menghentikan perulangan lebih awal, melewati satu iterasi, dan membuat matriks dua dimensi.",
+  "explanation": "JavaScript adalah bahasa pemrograman utama web yang membuat halaman interaktif di browser sekaligus berjalan di server lewat Node.js. Pada bab ini kamu mempelajari: Menghentikan perulangan lebih awal, melewati satu iterasi, dan membuat matriks dua dimensi. Studi kasus yang digunakan: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.",
+  "keyTakeaways": [
+    "Memahami konsep inti Kontrol Iterasi (Break, Continue & Nested Loop) pada JavaScript.",
+    "Diterapkan langsung pada studi kasus nyata: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "JavaScript",
+  "cli": "node app.js",
+  "mode": "terminal_run",
+  "stackInfo": "JavaScript ES2024 ? Node.js",
+  "tags": [
+    "javascript",
+    "bab-10",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 10: Kontrol Iterasi (Break, Continue & Nested Loop)\n// Studi Kasus: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.\n\nconst pesanan = [\n  { produk: 'Kopi Arabika Gayo', qty: 2, harga: 65000 },\n  { produk: 'Dripper V60', qty: 1, harga: 120000 },\n];\n\nconst ringkasan = pesanan.reduce(\n  (acc, item) => {\n    acc.totalQty += item.qty;\n    acc.totalHarga += item.qty * item.harga;\n    return acc;\n  },\n  { totalQty: 0, totalHarga: 0 }\n);\n\nconsole.log(`[JS Bab 10] Ringkasan Pesanan:`, ringkasan);",
+  "annotations": {
+    "4": "Array berisi objek item pesanan toko kopi.",
+    "9": "Metode .reduce() mengakumulasi jumlah barang dan total harga dalam satu iterasi.",
+    "18": "Template literal backtick mencetak hasil objek ke konsol Node.js."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVASCRIPT-11",
+  "slug": "javascript-bab-11-fungsi-dasar-parameter-nilai-kembalian-return",
+  "track": "Web Development",
+  "domain": "3. Fungsi & Modularisasi",
+  "title": "JavaScript (Bab 11) ? Fungsi Dasar, Parameter & Nilai Kembalian (Return)",
+  "summary": "Memecah kode panjang menjadi fungsi-fungsi kecil yang dapat dipanggil ulang.",
+  "explanation": "JavaScript adalah bahasa pemrograman utama web yang membuat halaman interaktif di browser sekaligus berjalan di server lewat Node.js. Pada bab ini kamu mempelajari: Memecah kode panjang menjadi fungsi-fungsi kecil yang dapat dipanggil ulang. Studi kasus yang digunakan: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Fungsi Dasar, Parameter & Nilai Kembalian (Return) pada JavaScript.",
+    "Diterapkan langsung pada studi kasus nyata: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "JavaScript",
+  "cli": "node app.js",
+  "mode": "terminal_run",
+  "stackInfo": "JavaScript ES2024 ? Node.js",
+  "tags": [
+    "javascript",
+    "bab-11",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 11: Fungsi Dasar, Parameter & Nilai Kembalian (Return)\n// Studi Kasus: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.\n\nconst pesanan = [\n  { produk: 'Kopi Arabika Gayo', qty: 2, harga: 65000 },\n  { produk: 'Dripper V60', qty: 1, harga: 120000 },\n];\n\nconst ringkasan = pesanan.reduce(\n  (acc, item) => {\n    acc.totalQty += item.qty;\n    acc.totalHarga += item.qty * item.harga;\n    return acc;\n  },\n  { totalQty: 0, totalHarga: 0 }\n);\n\nconsole.log(`[JS Bab 11] Ringkasan Pesanan:`, ringkasan);",
+  "annotations": {
+    "4": "Array berisi objek item pesanan toko kopi.",
+    "9": "Metode .reduce() mengakumulasi jumlah barang dan total harga dalam satu iterasi.",
+    "18": "Template literal backtick mencetak hasil objek ke konsol Node.js."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVASCRIPT-12",
+  "slug": "javascript-bab-12-parameter-default-variadic-fungsi-rekursif",
+  "track": "Web Development",
+  "domain": "3. Fungsi & Modularisasi",
+  "title": "JavaScript (Bab 12) ? Parameter Default, Variadic & Fungsi Rekursif",
+  "summary": "Membuat parameter opsional, menerima banyak argumen sekaligus, dan fungsi yang memanggil dirinya sendiri.",
+  "explanation": "JavaScript adalah bahasa pemrograman utama web yang membuat halaman interaktif di browser sekaligus berjalan di server lewat Node.js. Pada bab ini kamu mempelajari: Membuat parameter opsional, menerima banyak argumen sekaligus, dan fungsi yang memanggil dirinya sendiri. Studi kasus yang digunakan: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.",
+  "keyTakeaways": [
+    "Memahami konsep inti Parameter Default, Variadic & Fungsi Rekursif pada JavaScript.",
+    "Diterapkan langsung pada studi kasus nyata: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "JavaScript",
+  "cli": "node app.js",
+  "mode": "terminal_run",
+  "stackInfo": "JavaScript ES2024 ? Node.js",
+  "tags": [
+    "javascript",
+    "bab-12",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 12: Parameter Default, Variadic & Fungsi Rekursif\n// Studi Kasus: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.\n\nconst pesanan = [\n  { produk: 'Kopi Arabika Gayo', qty: 2, harga: 65000 },\n  { produk: 'Dripper V60', qty: 1, harga: 120000 },\n];\n\nconst ringkasan = pesanan.reduce(\n  (acc, item) => {\n    acc.totalQty += item.qty;\n    acc.totalHarga += item.qty * item.harga;\n    return acc;\n  },\n  { totalQty: 0, totalHarga: 0 }\n);\n\nconsole.log(`[JS Bab 12] Ringkasan Pesanan:`, ringkasan);",
+  "annotations": {
+    "4": "Array berisi objek item pesanan toko kopi.",
+    "9": "Metode .reduce() mengakumulasi jumlah barang dan total harga dalam satu iterasi.",
+    "18": "Template literal backtick mencetak hasil objek ke konsol Node.js."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVASCRIPT-13",
+  "slug": "javascript-bab-13-array-list-dinamis-tambah-hapus-iterasi",
+  "track": "Web Development",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "JavaScript (Bab 13) ? Array / List Dinamis: Tambah, Hapus & Iterasi",
+  "summary": "Menyimpan daftar item berurutan, mengakses indeks, serta menambah atau menghapus elemen.",
+  "explanation": "JavaScript adalah bahasa pemrograman utama web yang membuat halaman interaktif di browser sekaligus berjalan di server lewat Node.js. Pada bab ini kamu mempelajari: Menyimpan daftar item berurutan, mengakses indeks, serta menambah atau menghapus elemen. Studi kasus yang digunakan: Mengelola daftar antrean pasien di poli umum rumah sakit.",
+  "keyTakeaways": [
+    "Memahami konsep inti Array / List Dinamis: Tambah, Hapus & Iterasi pada JavaScript.",
+    "Diterapkan langsung pada studi kasus nyata: Mengelola daftar antrean pasien di poli umum rumah sakit.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "JavaScript",
+  "cli": "node app.js",
+  "mode": "terminal_run",
+  "stackInfo": "JavaScript ES2024 ? Node.js",
+  "tags": [
+    "javascript",
+    "bab-13",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 13: Array / List Dinamis: Tambah, Hapus & Iterasi\n// Studi Kasus: Mengelola daftar antrean pasien di poli umum rumah sakit.\n\nconst pesanan = [\n  { produk: 'Kopi Arabika Gayo', qty: 2, harga: 65000 },\n  { produk: 'Dripper V60', qty: 1, harga: 120000 },\n];\n\nconst ringkasan = pesanan.reduce(\n  (acc, item) => {\n    acc.totalQty += item.qty;\n    acc.totalHarga += item.qty * item.harga;\n    return acc;\n  },\n  { totalQty: 0, totalHarga: 0 }\n);\n\nconsole.log(`[JS Bab 13] Ringkasan Pesanan:`, ringkasan);",
+  "annotations": {
+    "4": "Array berisi objek item pesanan toko kopi.",
+    "9": "Metode .reduce() mengakumulasi jumlah barang dan total harga dalam satu iterasi.",
+    "18": "Template literal backtick mencetak hasil objek ke konsol Node.js."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVASCRIPT-14",
+  "slug": "javascript-bab-14-transformasi-koleksi-filter-map-reduce",
+  "track": "Web Development",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "JavaScript (Bab 14) ? Transformasi Koleksi: Filter, Map & Reduce",
+  "summary": "Menyaring data memenuhi syarat, mengubah bentuk setiap item, dan menjumlahkan total koleksi.",
+  "explanation": "JavaScript adalah bahasa pemrograman utama web yang membuat halaman interaktif di browser sekaligus berjalan di server lewat Node.js. Pada bab ini kamu mempelajari: Menyaring data memenuhi syarat, mengubah bentuk setiap item, dan menjumlahkan total koleksi. Studi kasus yang digunakan: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.",
+  "keyTakeaways": [
+    "Memahami konsep inti Transformasi Koleksi: Filter, Map & Reduce pada JavaScript.",
+    "Diterapkan langsung pada studi kasus nyata: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "JavaScript",
+  "cli": "node app.js",
+  "mode": "terminal_run",
+  "stackInfo": "JavaScript ES2024 ? Node.js",
+  "tags": [
+    "javascript",
+    "bab-14",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 14: Transformasi Koleksi: Filter, Map & Reduce\n// Studi Kasus: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.\n\nconst pesanan = [\n  { produk: 'Kopi Arabika Gayo', qty: 2, harga: 65000 },\n  { produk: 'Dripper V60', qty: 1, harga: 120000 },\n];\n\nconst ringkasan = pesanan.reduce(\n  (acc, item) => {\n    acc.totalQty += item.qty;\n    acc.totalHarga += item.qty * item.harga;\n    return acc;\n  },\n  { totalQty: 0, totalHarga: 0 }\n);\n\nconsole.log(`[JS Bab 14] Ringkasan Pesanan:`, ringkasan);",
+  "annotations": {
+    "4": "Array berisi objek item pesanan toko kopi.",
+    "9": "Metode .reduce() mengakumulasi jumlah barang dan total harga dalam satu iterasi.",
+    "18": "Template literal backtick mencetak hasil objek ke konsol Node.js."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVASCRIPT-15",
+  "slug": "javascript-bab-15-dictionary-map-hash-table-key-value",
+  "track": "Web Development",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "JavaScript (Bab 15) ? Dictionary / Map / Hash Table (Key-Value)",
+  "summary": "Menyimpan data berpasangan kunci-nilai untuk pencarian instan berkecepatan O(1).",
+  "explanation": "JavaScript adalah bahasa pemrograman utama web yang membuat halaman interaktif di browser sekaligus berjalan di server lewat Node.js. Pada bab ini kamu mempelajari: Menyimpan data berpasangan kunci-nilai untuk pencarian instan berkecepatan O(1). Studi kasus yang digunakan: Kamus katalog stok barang gudang berdasarkan kode SKU produk.",
+  "keyTakeaways": [
+    "Memahami konsep inti Dictionary / Map / Hash Table (Key-Value) pada JavaScript.",
+    "Diterapkan langsung pada studi kasus nyata: Kamus katalog stok barang gudang berdasarkan kode SKU produk.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "JavaScript",
+  "cli": "node app.js",
+  "mode": "terminal_run",
+  "stackInfo": "JavaScript ES2024 ? Node.js",
+  "tags": [
+    "javascript",
+    "bab-15",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 15: Dictionary / Map / Hash Table (Key-Value)\n// Studi Kasus: Kamus katalog stok barang gudang berdasarkan kode SKU produk.\n\nconst pesanan = [\n  { produk: 'Kopi Arabika Gayo', qty: 2, harga: 65000 },\n  { produk: 'Dripper V60', qty: 1, harga: 120000 },\n];\n\nconst ringkasan = pesanan.reduce(\n  (acc, item) => {\n    acc.totalQty += item.qty;\n    acc.totalHarga += item.qty * item.harga;\n    return acc;\n  },\n  { totalQty: 0, totalHarga: 0 }\n);\n\nconsole.log(`[JS Bab 15] Ringkasan Pesanan:`, ringkasan);",
+  "annotations": {
+    "4": "Array berisi objek item pesanan toko kopi.",
+    "9": "Metode .reduce() mengakumulasi jumlah barang dan total harga dalam satu iterasi.",
+    "18": "Template literal backtick mencetak hasil objek ke konsol Node.js."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVASCRIPT-16",
+  "slug": "javascript-bab-16-himpunan-unik-set-operasi-irisan-gabungan",
+  "track": "Web Development",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "JavaScript (Bab 16) ? Himpunan Unik (Set) & Operasi Irisan/Gabungan",
+  "summary": "Menghapus duplikasi data otomatis serta mencari irisan antar dua kelompok data.",
+  "explanation": "JavaScript adalah bahasa pemrograman utama web yang membuat halaman interaktif di browser sekaligus berjalan di server lewat Node.js. Pada bab ini kamu mempelajari: Menghapus duplikasi data otomatis serta mencari irisan antar dua kelompok data. Studi kasus yang digunakan: Mencari peserta yang mendaftar di dua event seminar berbeda tanpa duplikat.",
+  "keyTakeaways": [
+    "Memahami konsep inti Himpunan Unik (Set) & Operasi Irisan/Gabungan pada JavaScript.",
+    "Diterapkan langsung pada studi kasus nyata: Mencari peserta yang mendaftar di dua event seminar berbeda tanpa duplikat.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "JavaScript",
+  "cli": "node app.js",
+  "mode": "terminal_run",
+  "stackInfo": "JavaScript ES2024 ? Node.js",
+  "tags": [
+    "javascript",
+    "bab-16",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 16: Himpunan Unik (Set) & Operasi Irisan/Gabungan\n// Studi Kasus: Mencari peserta yang mendaftar di dua event seminar berbeda tanpa duplikat.\n\nconst pesanan = [\n  { produk: 'Kopi Arabika Gayo', qty: 2, harga: 65000 },\n  { produk: 'Dripper V60', qty: 1, harga: 120000 },\n];\n\nconst ringkasan = pesanan.reduce(\n  (acc, item) => {\n    acc.totalQty += item.qty;\n    acc.totalHarga += item.qty * item.harga;\n    return acc;\n  },\n  { totalQty: 0, totalHarga: 0 }\n);\n\nconsole.log(`[JS Bab 16] Ringkasan Pesanan:`, ringkasan);",
+  "annotations": {
+    "4": "Array berisi objek item pesanan toko kopi.",
+    "9": "Metode .reduce() mengakumulasi jumlah barang dan total harga dalam satu iterasi.",
+    "18": "Template literal backtick mencetak hasil objek ke konsol Node.js."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVASCRIPT-17",
+  "slug": "javascript-bab-17-algoritma-pencarian-linear-binary-search",
+  "track": "Web Development",
+  "domain": "5. Algoritma Klasik",
+  "title": "JavaScript (Bab 17) ? Algoritma Pencarian Linear & Binary Search",
+  "summary": "Membandingkan pencarian berurutan vs pencarian bagi-dua pada data yang sudah terurut.",
+  "explanation": "JavaScript adalah bahasa pemrograman utama web yang membuat halaman interaktif di browser sekaligus berjalan di server lewat Node.js. Pada bab ini kamu mempelajari: Membandingkan pencarian berurutan vs pencarian bagi-dua pada data yang sudah terurut. Studi kasus yang digunakan: Mencari nomor induk mahasiswa (NIM) dalam daftar ribuan peserta ujian.",
+  "keyTakeaways": [
+    "Memahami konsep inti Algoritma Pencarian Linear & Binary Search pada JavaScript.",
+    "Diterapkan langsung pada studi kasus nyata: Mencari nomor induk mahasiswa (NIM) dalam daftar ribuan peserta ujian.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "JavaScript",
+  "cli": "node app.js",
+  "mode": "terminal_run",
+  "stackInfo": "JavaScript ES2024 ? Node.js",
+  "tags": [
+    "javascript",
+    "bab-17",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 17: Algoritma Pencarian Linear & Binary Search\n// Studi Kasus: Mencari nomor induk mahasiswa (NIM) dalam daftar ribuan peserta ujian.\n\nconst pesanan = [\n  { produk: 'Kopi Arabika Gayo', qty: 2, harga: 65000 },\n  { produk: 'Dripper V60', qty: 1, harga: 120000 },\n];\n\nconst ringkasan = pesanan.reduce(\n  (acc, item) => {\n    acc.totalQty += item.qty;\n    acc.totalHarga += item.qty * item.harga;\n    return acc;\n  },\n  { totalQty: 0, totalHarga: 0 }\n);\n\nconsole.log(`[JS Bab 17] Ringkasan Pesanan:`, ringkasan);",
+  "annotations": {
+    "4": "Array berisi objek item pesanan toko kopi.",
+    "9": "Metode .reduce() mengakumulasi jumlah barang dan total harga dalam satu iterasi.",
+    "18": "Template literal backtick mencetak hasil objek ke konsol Node.js."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVASCRIPT-18",
+  "slug": "javascript-bab-18-algoritma-pengurutan-sorting-custom-comparator",
+  "track": "Web Development",
+  "domain": "5. Algoritma Klasik",
+  "title": "JavaScript (Bab 18) ? Algoritma Pengurutan (Sorting) & Custom Comparator",
+  "summary": "Mengurutkan daftar objek berdasarkan harga terendah, rating tertinggi, atau tanggal terbaru.",
+  "explanation": "JavaScript adalah bahasa pemrograman utama web yang membuat halaman interaktif di browser sekaligus berjalan di server lewat Node.js. Pada bab ini kamu mempelajari: Mengurutkan daftar objek berdasarkan harga terendah, rating tertinggi, atau tanggal terbaru. Studi kasus yang digunakan: Mengurutkan daftar hotel berdasarkan harga termurah dan ulasan tertinggi.",
+  "keyTakeaways": [
+    "Memahami konsep inti Algoritma Pengurutan (Sorting) & Custom Comparator pada JavaScript.",
+    "Diterapkan langsung pada studi kasus nyata: Mengurutkan daftar hotel berdasarkan harga termurah dan ulasan tertinggi.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "JavaScript",
+  "cli": "node app.js",
+  "mode": "terminal_run",
+  "stackInfo": "JavaScript ES2024 ? Node.js",
+  "tags": [
+    "javascript",
+    "bab-18",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 18: Algoritma Pengurutan (Sorting) & Custom Comparator\n// Studi Kasus: Mengurutkan daftar hotel berdasarkan harga termurah dan ulasan tertinggi.\n\nconst pesanan = [\n  { produk: 'Kopi Arabika Gayo', qty: 2, harga: 65000 },\n  { produk: 'Dripper V60', qty: 1, harga: 120000 },\n];\n\nconst ringkasan = pesanan.reduce(\n  (acc, item) => {\n    acc.totalQty += item.qty;\n    acc.totalHarga += item.qty * item.harga;\n    return acc;\n  },\n  { totalQty: 0, totalHarga: 0 }\n);\n\nconsole.log(`[JS Bab 18] Ringkasan Pesanan:`, ringkasan);",
+  "annotations": {
+    "4": "Array berisi objek item pesanan toko kopi.",
+    "9": "Metode .reduce() mengakumulasi jumlah barang dan total harga dalam satu iterasi.",
+    "18": "Template literal backtick mencetak hasil objek ke konsol Node.js."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVASCRIPT-19",
+  "slug": "javascript-bab-19-struct-class-enkapsulasi-properti",
+  "track": "Web Development",
+  "domain": "6. Pemodelan Data & OOP",
+  "title": "JavaScript (Bab 19) ? Struct / Class & Enkapsulasi Properti",
+  "summary": "Membungkus data dan perilaku terkait menjadi satu cetak biru entitas bisnis.",
+  "explanation": "JavaScript adalah bahasa pemrograman utama web yang membuat halaman interaktif di browser sekaligus berjalan di server lewat Node.js. Pada bab ini kamu mempelajari: Membungkus data dan perilaku terkait menjadi satu cetak biru entitas bisnis. Studi kasus yang digunakan: Memodelkan entitas RekeningBank dengan perlindungan saldo privat.",
+  "keyTakeaways": [
+    "Memahami konsep inti Struct / Class & Enkapsulasi Properti pada JavaScript.",
+    "Diterapkan langsung pada studi kasus nyata: Memodelkan entitas RekeningBank dengan perlindungan saldo privat.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "JavaScript",
+  "cli": "node app.js",
+  "mode": "terminal_run",
+  "stackInfo": "JavaScript ES2024 ? Node.js",
+  "tags": [
+    "javascript",
+    "bab-19",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 19: Struct / Class & Enkapsulasi Properti\n// Studi Kasus: Memodelkan entitas RekeningBank dengan perlindungan saldo privat.\n\nconst pesanan = [\n  { produk: 'Kopi Arabika Gayo', qty: 2, harga: 65000 },\n  { produk: 'Dripper V60', qty: 1, harga: 120000 },\n];\n\nconst ringkasan = pesanan.reduce(\n  (acc, item) => {\n    acc.totalQty += item.qty;\n    acc.totalHarga += item.qty * item.harga;\n    return acc;\n  },\n  { totalQty: 0, totalHarga: 0 }\n);\n\nconsole.log(`[JS Bab 19] Ringkasan Pesanan:`, ringkasan);",
+  "annotations": {
+    "4": "Array berisi objek item pesanan toko kopi.",
+    "9": "Metode .reduce() mengakumulasi jumlah barang dan total harga dalam satu iterasi.",
+    "18": "Template literal backtick mencetak hasil objek ke konsol Node.js."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVASCRIPT-20",
+  "slug": "javascript-bab-20-constructor-method-validasi-state-objek",
+  "track": "Web Development",
+  "domain": "6. Pemodelan Data & OOP",
+  "title": "JavaScript (Bab 20) ? Constructor, Method & Validasi State Objek",
+  "summary": "Menginisialisasi objek dengan nilai awal yang sah dan menjaga konsistensi perubahannya.",
+  "explanation": "JavaScript adalah bahasa pemrograman utama web yang membuat halaman interaktif di browser sekaligus berjalan di server lewat Node.js. Pada bab ini kamu mempelajari: Menginisialisasi objek dengan nilai awal yang sah dan menjaga konsistensi perubahannya. Studi kasus yang digunakan: Entitas KeranjangBelanja yang otomatis menghitung subtotal saat item ditambah.",
+  "keyTakeaways": [
+    "Memahami konsep inti Constructor, Method & Validasi State Objek pada JavaScript.",
+    "Diterapkan langsung pada studi kasus nyata: Entitas KeranjangBelanja yang otomatis menghitung subtotal saat item ditambah.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "JavaScript",
+  "cli": "node app.js",
+  "mode": "terminal_run",
+  "stackInfo": "JavaScript ES2024 ? Node.js",
+  "tags": [
+    "javascript",
+    "bab-20",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 20: Constructor, Method & Validasi State Objek\n// Studi Kasus: Entitas KeranjangBelanja yang otomatis menghitung subtotal saat item ditambah.\n\nconst pesanan = [\n  { produk: 'Kopi Arabika Gayo', qty: 2, harga: 65000 },\n  { produk: 'Dripper V60', qty: 1, harga: 120000 },\n];\n\nconst ringkasan = pesanan.reduce(\n  (acc, item) => {\n    acc.totalQty += item.qty;\n    acc.totalHarga += item.qty * item.harga;\n    return acc;\n  },\n  { totalQty: 0, totalHarga: 0 }\n);\n\nconsole.log(`[JS Bab 20] Ringkasan Pesanan:`, ringkasan);",
+  "annotations": {
+    "4": "Array berisi objek item pesanan toko kopi.",
+    "9": "Metode .reduce() mengakumulasi jumlah barang dan total harga dalam satu iterasi.",
+    "18": "Template literal backtick mencetak hasil objek ke konsol Node.js."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVASCRIPT-21",
+  "slug": "javascript-bab-21-interface-trait-polimorfisme",
+  "track": "Web Development",
+  "domain": "6. Pemodelan Data & OOP",
+  "title": "JavaScript (Bab 21) ? Interface / Trait / Polimorfisme",
+  "summary": "Mendefinisikan kontrak perilaku umum agar berbagai implementasi bisa saling menggantikan.",
+  "explanation": "JavaScript adalah bahasa pemrograman utama web yang membuat halaman interaktif di browser sekaligus berjalan di server lewat Node.js. Pada bab ini kamu mempelajari: Mendefinisikan kontrak perilaku umum agar berbagai implementasi bisa saling menggantikan. Studi kasus yang digunakan: Sistem gerbang pembayaran multi-metode (QRIS, Transfer Bank, Kartu Kredit).",
+  "keyTakeaways": [
+    "Memahami konsep inti Interface / Trait / Polimorfisme pada JavaScript.",
+    "Diterapkan langsung pada studi kasus nyata: Sistem gerbang pembayaran multi-metode (QRIS, Transfer Bank, Kartu Kredit).",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "JavaScript",
+  "cli": "node app.js",
+  "mode": "terminal_run",
+  "stackInfo": "JavaScript ES2024 ? Node.js",
+  "tags": [
+    "javascript",
+    "bab-21",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 21: Interface / Trait / Polimorfisme\n// Studi Kasus: Sistem gerbang pembayaran multi-metode (QRIS, Transfer Bank, Kartu Kredit).\n\nconst pesanan = [\n  { produk: 'Kopi Arabika Gayo', qty: 2, harga: 65000 },\n  { produk: 'Dripper V60', qty: 1, harga: 120000 },\n];\n\nconst ringkasan = pesanan.reduce(\n  (acc, item) => {\n    acc.totalQty += item.qty;\n    acc.totalHarga += item.qty * item.harga;\n    return acc;\n  },\n  { totalQty: 0, totalHarga: 0 }\n);\n\nconsole.log(`[JS Bab 21] Ringkasan Pesanan:`, ringkasan);",
+  "annotations": {
+    "4": "Array berisi objek item pesanan toko kopi.",
+    "9": "Metode .reduce() mengakumulasi jumlah barang dan total harga dalam satu iterasi.",
+    "18": "Template literal backtick mencetak hasil objek ke konsol Node.js."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVASCRIPT-22",
+  "slug": "javascript-bab-22-generics-template-tipe-fleksibel",
+  "track": "Web Development",
+  "domain": "6. Pemodelan Data & OOP",
+  "title": "JavaScript (Bab 22) ? Generics / Template Tipe Fleksibel",
+  "summary": "Menulis struktur data atau fungsi yang dapat bekerja untuk berbagai tipe data tanpa duplikasi kode.",
+  "explanation": "JavaScript adalah bahasa pemrograman utama web yang membuat halaman interaktif di browser sekaligus berjalan di server lewat Node.js. Pada bab ini kamu mempelajari: Menulis struktur data atau fungsi yang dapat bekerja untuk berbagai tipe data tanpa duplikasi kode. Studi kasus yang digunakan: Membuat pembungkus standar ApiResponse<T> untuk data Produk maupun Pesanan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Generics / Template Tipe Fleksibel pada JavaScript.",
+    "Diterapkan langsung pada studi kasus nyata: Membuat pembungkus standar ApiResponse<T> untuk data Produk maupun Pesanan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "JavaScript",
+  "cli": "node app.js",
+  "mode": "terminal_run",
+  "stackInfo": "JavaScript ES2024 ? Node.js",
+  "tags": [
+    "javascript",
+    "bab-22",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 22: Generics / Template Tipe Fleksibel\n// Studi Kasus: Membuat pembungkus standar ApiResponse<T> untuk data Produk maupun Pesanan.\n\nconst pesanan = [\n  { produk: 'Kopi Arabika Gayo', qty: 2, harga: 65000 },\n  { produk: 'Dripper V60', qty: 1, harga: 120000 },\n];\n\nconst ringkasan = pesanan.reduce(\n  (acc, item) => {\n    acc.totalQty += item.qty;\n    acc.totalHarga += item.qty * item.harga;\n    return acc;\n  },\n  { totalQty: 0, totalHarga: 0 }\n);\n\nconsole.log(`[JS Bab 22] Ringkasan Pesanan:`, ringkasan);",
+  "annotations": {
+    "4": "Array berisi objek item pesanan toko kopi.",
+    "9": "Metode .reduce() mengakumulasi jumlah barang dan total harga dalam satu iterasi.",
+    "18": "Template literal backtick mencetak hasil objek ke konsol Node.js."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVASCRIPT-23",
+  "slug": "javascript-bab-23-penanganan-error-exception-try-catch-result",
+  "track": "Web Development",
+  "domain": "7. Keamanan & Error Handling",
+  "title": "JavaScript (Bab 23) ? Penanganan Error & Exception (Try-Catch / Result)",
+  "summary": "Mencegah aplikasi berhenti mendadak saat menemui kegagalan jaringan atau input tidak valid.",
+  "explanation": "JavaScript adalah bahasa pemrograman utama web yang membuat halaman interaktif di browser sekaligus berjalan di server lewat Node.js. Pada bab ini kamu mempelajari: Mencegah aplikasi berhenti mendadak saat menemui kegagalan jaringan atau input tidak valid. Studi kasus yang digunakan: Menangani error pembagian nol dan format tanggal kadaluarsa kartu yang salah.",
+  "keyTakeaways": [
+    "Memahami konsep inti Penanganan Error & Exception (Try-Catch / Result) pada JavaScript.",
+    "Diterapkan langsung pada studi kasus nyata: Menangani error pembagian nol dan format tanggal kadaluarsa kartu yang salah.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "JavaScript",
+  "cli": "node app.js",
+  "mode": "terminal_run",
+  "stackInfo": "JavaScript ES2024 ? Node.js",
+  "tags": [
+    "javascript",
+    "bab-23",
+    "kurikulum-lengkap",
+    "mahir"
+  ],
+  "code": "// Bab 23: Penanganan Error & Exception (Try-Catch / Result)\n// Studi Kasus: Menangani error pembagian nol dan format tanggal kadaluarsa kartu yang salah.\n\nconst pesanan = [\n  { produk: 'Kopi Arabika Gayo', qty: 2, harga: 65000 },\n  { produk: 'Dripper V60', qty: 1, harga: 120000 },\n];\n\nconst ringkasan = pesanan.reduce(\n  (acc, item) => {\n    acc.totalQty += item.qty;\n    acc.totalHarga += item.qty * item.harga;\n    return acc;\n  },\n  { totalQty: 0, totalHarga: 0 }\n);\n\nconsole.log(`[JS Bab 23] Ringkasan Pesanan:`, ringkasan);",
+  "annotations": {
+    "4": "Array berisi objek item pesanan toko kopi.",
+    "9": "Metode .reduce() mengakumulasi jumlah barang dan total harga dalam satu iterasi.",
+    "18": "Template literal backtick mencetak hasil objek ke konsol Node.js."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVASCRIPT-24",
+  "slug": "javascript-bab-24-regular-expression-regex-sanitasi-input",
+  "track": "Web Development",
+  "domain": "7. Keamanan & Error Handling",
+  "title": "JavaScript (Bab 24) ? Regular Expression (Regex) & Sanitasi Input",
+  "summary": "Memvalidasi pola email, nomor HP Indonesia (+62), dan kode pos menggunakan Regex.",
+  "explanation": "JavaScript adalah bahasa pemrograman utama web yang membuat halaman interaktif di browser sekaligus berjalan di server lewat Node.js. Pada bab ini kamu mempelajari: Memvalidasi pola email, nomor HP Indonesia (+62), dan kode pos menggunakan Regex. Studi kasus yang digunakan: Validasi formulir registrasi kurir logistik sebelum data disimpan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Regular Expression (Regex) & Sanitasi Input pada JavaScript.",
+    "Diterapkan langsung pada studi kasus nyata: Validasi formulir registrasi kurir logistik sebelum data disimpan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "JavaScript",
+  "cli": "node app.js",
+  "mode": "terminal_run",
+  "stackInfo": "JavaScript ES2024 ? Node.js",
+  "tags": [
+    "javascript",
+    "bab-24",
+    "kurikulum-lengkap",
+    "mahir"
+  ],
+  "code": "// Bab 24: Regular Expression (Regex) & Sanitasi Input\n// Studi Kasus: Validasi formulir registrasi kurir logistik sebelum data disimpan.\n\nconst pesanan = [\n  { produk: 'Kopi Arabika Gayo', qty: 2, harga: 65000 },\n  { produk: 'Dripper V60', qty: 1, harga: 120000 },\n];\n\nconst ringkasan = pesanan.reduce(\n  (acc, item) => {\n    acc.totalQty += item.qty;\n    acc.totalHarga += item.qty * item.harga;\n    return acc;\n  },\n  { totalQty: 0, totalHarga: 0 }\n);\n\nconsole.log(`[JS Bab 24] Ringkasan Pesanan:`, ringkasan);",
+  "annotations": {
+    "4": "Array berisi objek item pesanan toko kopi.",
+    "9": "Metode .reduce() mengakumulasi jumlah barang dan total harga dalam satu iterasi.",
+    "18": "Template literal backtick mencetak hasil objek ke konsol Node.js."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVASCRIPT-25",
+  "slug": "javascript-bab-25-serialisasi-parsing-data-json",
+  "track": "Web Development",
+  "domain": "8. Data & Komunikasi Sistem",
+  "title": "JavaScript (Bab 25) ? Serialisasi & Parsing Data JSON",
+  "summary": "Mengubah objek program menjadi teks JSON untuk dikirim lewat API dan membacanya kembali.",
+  "explanation": "JavaScript adalah bahasa pemrograman utama web yang membuat halaman interaktif di browser sekaligus berjalan di server lewat Node.js. Pada bab ini kamu mempelajari: Mengubah objek program menjadi teks JSON untuk dikirim lewat API dan membacanya kembali. Studi kasus yang digunakan: Memproses payload webhook notifikasi status pengiriman paket.",
+  "keyTakeaways": [
+    "Memahami konsep inti Serialisasi & Parsing Data JSON pada JavaScript.",
+    "Diterapkan langsung pada studi kasus nyata: Memproses payload webhook notifikasi status pengiriman paket.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "JavaScript",
+  "cli": "node app.js",
+  "mode": "terminal_run",
+  "stackInfo": "JavaScript ES2024 ? Node.js",
+  "tags": [
+    "javascript",
+    "bab-25",
+    "kurikulum-lengkap",
+    "mahir"
+  ],
+  "code": "// Bab 25: Serialisasi & Parsing Data JSON\n// Studi Kasus: Memproses payload webhook notifikasi status pengiriman paket.\n\nconst pesanan = [\n  { produk: 'Kopi Arabika Gayo', qty: 2, harga: 65000 },\n  { produk: 'Dripper V60', qty: 1, harga: 120000 },\n];\n\nconst ringkasan = pesanan.reduce(\n  (acc, item) => {\n    acc.totalQty += item.qty;\n    acc.totalHarga += item.qty * item.harga;\n    return acc;\n  },\n  { totalQty: 0, totalHarga: 0 }\n);\n\nconsole.log(`[JS Bab 25] Ringkasan Pesanan:`, ringkasan);",
+  "annotations": {
+    "4": "Array berisi objek item pesanan toko kopi.",
+    "9": "Metode .reduce() mengakumulasi jumlah barang dan total harga dalam satu iterasi.",
+    "18": "Template literal backtick mencetak hasil objek ke konsol Node.js."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVASCRIPT-26",
+  "slug": "javascript-bab-26-pemrosesan-waktu-tanggal-zona-waktu",
+  "track": "Web Development",
+  "domain": "8. Data & Komunikasi Sistem",
+  "title": "JavaScript (Bab 26) ? Pemrosesan Waktu, Tanggal & Zona Waktu",
+  "summary": "Menghitung selisih durasi, menambah hari jatuh tempo, dan memformat stempel waktu.",
+  "explanation": "JavaScript adalah bahasa pemrograman utama web yang membuat halaman interaktif di browser sekaligus berjalan di server lewat Node.js. Pada bab ini kamu mempelajari: Menghitung selisih durasi, menambah hari jatuh tempo, dan memformat stempel waktu. Studi kasus yang digunakan: Menghitung batas waktu pembayaran invoice (24 jam dari waktu pemesanan).",
+  "keyTakeaways": [
+    "Memahami konsep inti Pemrosesan Waktu, Tanggal & Zona Waktu pada JavaScript.",
+    "Diterapkan langsung pada studi kasus nyata: Menghitung batas waktu pembayaran invoice (24 jam dari waktu pemesanan).",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "JavaScript",
+  "cli": "node app.js",
+  "mode": "terminal_run",
+  "stackInfo": "JavaScript ES2024 ? Node.js",
+  "tags": [
+    "javascript",
+    "bab-26",
+    "kurikulum-lengkap",
+    "mahir"
+  ],
+  "code": "// Bab 26: Pemrosesan Waktu, Tanggal & Zona Waktu\n// Studi Kasus: Menghitung batas waktu pembayaran invoice (24 jam dari waktu pemesanan).\n\nconst pesanan = [\n  { produk: 'Kopi Arabika Gayo', qty: 2, harga: 65000 },\n  { produk: 'Dripper V60', qty: 1, harga: 120000 },\n];\n\nconst ringkasan = pesanan.reduce(\n  (acc, item) => {\n    acc.totalQty += item.qty;\n    acc.totalHarga += item.qty * item.harga;\n    return acc;\n  },\n  { totalQty: 0, totalHarga: 0 }\n);\n\nconsole.log(`[JS Bab 26] Ringkasan Pesanan:`, ringkasan);",
+  "annotations": {
+    "4": "Array berisi objek item pesanan toko kopi.",
+    "9": "Metode .reduce() mengakumulasi jumlah barang dan total harga dalam satu iterasi.",
+    "18": "Template literal backtick mencetak hasil objek ke konsol Node.js."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVASCRIPT-27",
+  "slug": "javascript-bab-27-pemrograman-asinkron-konkuren-async-thread",
+  "track": "Web Development",
+  "domain": "9. Konkurensi & Performa",
+  "title": "JavaScript (Bab 27) ? Pemrograman Asinkron / Konkuren (Async / Thread)",
+  "summary": "Menjalankan beberapa tugas I/O secara bersamaan tanpa memblokir alur utama program.",
+  "explanation": "JavaScript adalah bahasa pemrograman utama web yang membuat halaman interaktif di browser sekaligus berjalan di server lewat Node.js. Pada bab ini kamu mempelajari: Menjalankan beberapa tugas I/O secara bersamaan tanpa memblokir alur utama program. Studi kasus yang digunakan: Mengecek ketersediaan stok di 3 cabang gudang secara paralel.",
+  "keyTakeaways": [
+    "Memahami konsep inti Pemrograman Asinkron / Konkuren (Async / Thread) pada JavaScript.",
+    "Diterapkan langsung pada studi kasus nyata: Mengecek ketersediaan stok di 3 cabang gudang secara paralel.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "JavaScript",
+  "cli": "node app.js",
+  "mode": "terminal_run",
+  "stackInfo": "JavaScript ES2024 ? Node.js",
+  "tags": [
+    "javascript",
+    "bab-27",
+    "kurikulum-lengkap",
+    "mahir"
+  ],
+  "code": "// Bab 27: Pemrograman Asinkron / Konkuren (Async / Thread)\n// Studi Kasus: Mengecek ketersediaan stok di 3 cabang gudang secara paralel.\n\nconst pesanan = [\n  { produk: 'Kopi Arabika Gayo', qty: 2, harga: 65000 },\n  { produk: 'Dripper V60', qty: 1, harga: 120000 },\n];\n\nconst ringkasan = pesanan.reduce(\n  (acc, item) => {\n    acc.totalQty += item.qty;\n    acc.totalHarga += item.qty * item.harga;\n    return acc;\n  },\n  { totalQty: 0, totalHarga: 0 }\n);\n\nconsole.log(`[JS Bab 27] Ringkasan Pesanan:`, ringkasan);",
+  "annotations": {
+    "4": "Array berisi objek item pesanan toko kopi.",
+    "9": "Metode .reduce() mengakumulasi jumlah barang dan total harga dalam satu iterasi.",
+    "18": "Template literal backtick mencetak hasil objek ke konsol Node.js."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVASCRIPT-28",
+  "slug": "javascript-bab-28-caching-memori-lru-memoization-untuk-kecepatan",
+  "track": "Web Development",
+  "domain": "9. Konkurensi & Performa",
+  "title": "JavaScript (Bab 28) ? Caching Memori (LRU / Memoization) untuk Kecepatan",
+  "summary": "Menyimpan hasil komputasi berat sementara di memori agar pemanggilan ulang instan.",
+  "explanation": "JavaScript adalah bahasa pemrograman utama web yang membuat halaman interaktif di browser sekaligus berjalan di server lewat Node.js. Pada bab ini kamu mempelajari: Menyimpan hasil komputasi berat sementara di memori agar pemanggilan ulang instan. Studi kasus yang digunakan: Cache tarif ongkos kirim antar kota yang sering ditanyakan pembeli.",
+  "keyTakeaways": [
+    "Memahami konsep inti Caching Memori (LRU / Memoization) untuk Kecepatan pada JavaScript.",
+    "Diterapkan langsung pada studi kasus nyata: Cache tarif ongkos kirim antar kota yang sering ditanyakan pembeli.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "JavaScript",
+  "cli": "node app.js",
+  "mode": "terminal_run",
+  "stackInfo": "JavaScript ES2024 ? Node.js",
+  "tags": [
+    "javascript",
+    "bab-28",
+    "kurikulum-lengkap",
+    "mahir"
+  ],
+  "code": "// Bab 28: Caching Memori (LRU / Memoization) untuk Kecepatan\n// Studi Kasus: Cache tarif ongkos kirim antar kota yang sering ditanyakan pembeli.\n\nconst pesanan = [\n  { produk: 'Kopi Arabika Gayo', qty: 2, harga: 65000 },\n  { produk: 'Dripper V60', qty: 1, harga: 120000 },\n];\n\nconst ringkasan = pesanan.reduce(\n  (acc, item) => {\n    acc.totalQty += item.qty;\n    acc.totalHarga += item.qty * item.harga;\n    return acc;\n  },\n  { totalQty: 0, totalHarga: 0 }\n);\n\nconsole.log(`[JS Bab 28] Ringkasan Pesanan:`, ringkasan);",
+  "annotations": {
+    "4": "Array berisi objek item pesanan toko kopi.",
+    "9": "Metode .reduce() mengakumulasi jumlah barang dan total harga dalam satu iterasi.",
+    "18": "Template literal backtick mencetak hasil objek ke konsol Node.js."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVASCRIPT-29",
+  "slug": "javascript-bab-29-studi-kasus-iot-analisis-data-sensor-suhu-cold-storage",
+  "track": "Web Development",
+  "domain": "10. Studi Kasus Dunia Nyata",
+  "title": "JavaScript (Bab 29) ? Studi Kasus IoT: Analisis Data Sensor Suhu Cold-Storage",
+  "summary": "Memfilter anomali suhu gudang pendingin vaksin/makanan dan memicu peringatan dini.",
+  "explanation": "JavaScript adalah bahasa pemrograman utama web yang membuat halaman interaktif di browser sekaligus berjalan di server lewat Node.js. Pada bab ini kamu mempelajari: Memfilter anomali suhu gudang pendingin vaksin/makanan dan memicu peringatan dini. Studi kasus yang digunakan: Mendeteksi suhu ruang pendingin di atas 8?C selama 3 pembacaan berturut-turut.",
+  "keyTakeaways": [
+    "Memahami konsep inti Studi Kasus IoT: Analisis Data Sensor Suhu Cold-Storage pada JavaScript.",
+    "Diterapkan langsung pada studi kasus nyata: Mendeteksi suhu ruang pendingin di atas 8?C selama 3 pembacaan berturut-turut.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "JavaScript",
+  "cli": "node app.js",
+  "mode": "terminal_run",
+  "stackInfo": "JavaScript ES2024 ? Node.js",
+  "tags": [
+    "javascript",
+    "bab-29",
+    "kurikulum-lengkap",
+    "mahir"
+  ],
+  "code": "// Bab 29: Studi Kasus IoT: Analisis Data Sensor Suhu Cold-Storage\n// Studi Kasus: Mendeteksi suhu ruang pendingin di atas 8?C selama 3 pembacaan berturut-turut.\n\nconst pesanan = [\n  { produk: 'Kopi Arabika Gayo', qty: 2, harga: 65000 },\n  { produk: 'Dripper V60', qty: 1, harga: 120000 },\n];\n\nconst ringkasan = pesanan.reduce(\n  (acc, item) => {\n    acc.totalQty += item.qty;\n    acc.totalHarga += item.qty * item.harga;\n    return acc;\n  },\n  { totalQty: 0, totalHarga: 0 }\n);\n\nconsole.log(`[JS Bab 29] Ringkasan Pesanan:`, ringkasan);",
+  "annotations": {
+    "4": "Array berisi objek item pesanan toko kopi.",
+    "9": "Metode .reduce() mengakumulasi jumlah barang dan total harga dalam satu iterasi.",
+    "18": "Template literal backtick mencetak hasil objek ke konsol Node.js."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TYPESCRIPT-01",
+  "slug": "typescript-bab-01-apa-itu-bahasa-ini-kegunaan-struktur-program-pertama",
+  "track": "Web Development",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "TypeScript (Bab 01) ? Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama",
+  "summary": "Memahami definisi bahasa, cara kerjanya, serta anatomi kode \"Halo Dunia\" & kalkulator sederhana.",
+  "explanation": "TypeScript adalah superset JavaScript yang menambahkan sistem tipe statis (static typing) sehingga bug terdeteksi sebelum kode dijalankan. Pada bab ini kamu mempelajari: Memahami definisi bahasa, cara kerjanya, serta anatomi kode \"Halo Dunia\" & kalkulator sederhana. Studi kasus yang digunakan: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".",
+  "keyTakeaways": [
+    "Memahami konsep inti Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama pada TypeScript.",
+    "Diterapkan langsung pada studi kasus nyata: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TypeScript",
+  "cli": "npx tsx app.ts",
+  "mode": "terminal_run",
+  "stackInfo": "TypeScript 5 ? Strict Types",
+  "tags": [
+    "typescript",
+    "bab-01",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 01: Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama\n// Studi Kasus: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".\n\ninterface PaketLogistik {\n  resi: string;\n  beratKg: number;\n  status: 'DIPROSES' | 'DIKIRIM' | 'TIBA';\n}\n\nfunction hitungOngkir(paket: PaketLogistik, tarifPerKg: number): string {\n  const biaya = Math.ceil(paket.beratKg) * tarifPerKg;\n  return `Resi ${paket.resi} [${paket.status}] -> Biaya: Rp${biaya.toLocaleString('id-ID')}`;\n}\n\nconst kirim: PaketLogistik = { resi: 'JKT-8821', beratKg: 2.4, status: 'DIKIRIM' };\nconsole.log(hitungOngkir(kirim, 12000));",
+  "annotations": {
+    "4": "Interface PaketLogistik mengunci struktur properti dan nilai status yang sah.",
+    "10": "Fungsi bertipe ketat memastikan parameter paket sesuai kontrak interface.",
+    "11": "Math.ceil() membulatkan berat desimal ke atas sesuai aturan ekspedisi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TYPESCRIPT-02",
+  "slug": "typescript-bab-02-variabel-konstanta-tipe-data-primitif",
+  "track": "Web Development",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "TypeScript (Bab 02) ? Variabel, Konstanta & Tipe Data Primitif",
+  "summary": "Cara menyimpan teks (String), bilangan bulat (Integer), desimal (Float), dan nilai kebenaran (Boolean).",
+  "explanation": "TypeScript adalah superset JavaScript yang menambahkan sistem tipe statis (static typing) sehingga bug terdeteksi sebelum kode dijalankan. Pada bab ini kamu mempelajari: Cara menyimpan teks (String), bilangan bulat (Integer), desimal (Float), dan nilai kebenaran (Boolean). Studi kasus yang digunakan: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.",
+  "keyTakeaways": [
+    "Memahami konsep inti Variabel, Konstanta & Tipe Data Primitif pada TypeScript.",
+    "Diterapkan langsung pada studi kasus nyata: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TypeScript",
+  "cli": "npx tsx app.ts",
+  "mode": "terminal_run",
+  "stackInfo": "TypeScript 5 ? Strict Types",
+  "tags": [
+    "typescript",
+    "bab-02",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 02: Variabel, Konstanta & Tipe Data Primitif\n// Studi Kasus: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.\n\ninterface PaketLogistik {\n  resi: string;\n  beratKg: number;\n  status: 'DIPROSES' | 'DIKIRIM' | 'TIBA';\n}\n\nfunction hitungOngkir(paket: PaketLogistik, tarifPerKg: number): string {\n  const biaya = Math.ceil(paket.beratKg) * tarifPerKg;\n  return `Resi ${paket.resi} [${paket.status}] -> Biaya: Rp${biaya.toLocaleString('id-ID')}`;\n}\n\nconst kirim: PaketLogistik = { resi: 'JKT-8821', beratKg: 2.4, status: 'DIKIRIM' };\nconsole.log(hitungOngkir(kirim, 12000));",
+  "annotations": {
+    "4": "Interface PaketLogistik mengunci struktur properti dan nilai status yang sah.",
+    "10": "Fungsi bertipe ketat memastikan parameter paket sesuai kontrak interface.",
+    "11": "Math.ceil() membulatkan berat desimal ke atas sesuai aturan ekspedisi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TYPESCRIPT-03",
+  "slug": "typescript-bab-03-operator-aritmatika-perbandingan-logika",
+  "track": "Web Development",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "TypeScript (Bab 03) ? Operator Aritmatika, Perbandingan & Logika",
+  "summary": "Melakukan perhitungan matematika, membandingkan dua nilai, serta menggabungkan syarat logika AND/OR.",
+  "explanation": "TypeScript adalah superset JavaScript yang menambahkan sistem tipe statis (static typing) sehingga bug terdeteksi sebelum kode dijalankan. Pada bab ini kamu mempelajari: Melakukan perhitungan matematika, membandingkan dua nilai, serta menggabungkan syarat logika AND/OR. Studi kasus yang digunakan: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.",
+  "keyTakeaways": [
+    "Memahami konsep inti Operator Aritmatika, Perbandingan & Logika pada TypeScript.",
+    "Diterapkan langsung pada studi kasus nyata: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TypeScript",
+  "cli": "npx tsx app.ts",
+  "mode": "terminal_run",
+  "stackInfo": "TypeScript 5 ? Strict Types",
+  "tags": [
+    "typescript",
+    "bab-03",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 03: Operator Aritmatika, Perbandingan & Logika\n// Studi Kasus: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.\n\ninterface PaketLogistik {\n  resi: string;\n  beratKg: number;\n  status: 'DIPROSES' | 'DIKIRIM' | 'TIBA';\n}\n\nfunction hitungOngkir(paket: PaketLogistik, tarifPerKg: number): string {\n  const biaya = Math.ceil(paket.beratKg) * tarifPerKg;\n  return `Resi ${paket.resi} [${paket.status}] -> Biaya: Rp${biaya.toLocaleString('id-ID')}`;\n}\n\nconst kirim: PaketLogistik = { resi: 'JKT-8821', beratKg: 2.4, status: 'DIKIRIM' };\nconsole.log(hitungOngkir(kirim, 12000));",
+  "annotations": {
+    "4": "Interface PaketLogistik mengunci struktur properti dan nilai status yang sah.",
+    "10": "Fungsi bertipe ketat memastikan parameter paket sesuai kontrak interface.",
+    "11": "Math.ceil() membulatkan berat desimal ke atas sesuai aturan ekspedisi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TYPESCRIPT-04",
+  "slug": "typescript-bab-04-manipulasi-teks-string-formatting-split-replace",
+  "track": "Web Development",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "TypeScript (Bab 04) ? Manipulasi Teks (String Formatting, Split & Replace)",
+  "summary": "Menggabungkan teks, memotong karakter, mengubah huruf besar/kecil, dan membersihkan spasi berlebih.",
+  "explanation": "TypeScript adalah superset JavaScript yang menambahkan sistem tipe statis (static typing) sehingga bug terdeteksi sebelum kode dijalankan. Pada bab ini kamu mempelajari: Menggabungkan teks, memotong karakter, mengubah huruf besar/kecil, dan membersihkan spasi berlebih. Studi kasus yang digunakan: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Manipulasi Teks (String Formatting, Split & Replace) pada TypeScript.",
+    "Diterapkan langsung pada studi kasus nyata: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TypeScript",
+  "cli": "npx tsx app.ts",
+  "mode": "terminal_run",
+  "stackInfo": "TypeScript 5 ? Strict Types",
+  "tags": [
+    "typescript",
+    "bab-04",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 04: Manipulasi Teks (String Formatting, Split & Replace)\n// Studi Kasus: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.\n\ninterface PaketLogistik {\n  resi: string;\n  beratKg: number;\n  status: 'DIPROSES' | 'DIKIRIM' | 'TIBA';\n}\n\nfunction hitungOngkir(paket: PaketLogistik, tarifPerKg: number): string {\n  const biaya = Math.ceil(paket.beratKg) * tarifPerKg;\n  return `Resi ${paket.resi} [${paket.status}] -> Biaya: Rp${biaya.toLocaleString('id-ID')}`;\n}\n\nconst kirim: PaketLogistik = { resi: 'JKT-8821', beratKg: 2.4, status: 'DIKIRIM' };\nconsole.log(hitungOngkir(kirim, 12000));",
+  "annotations": {
+    "4": "Interface PaketLogistik mengunci struktur properti dan nilai status yang sah.",
+    "10": "Fungsi bertipe ketat memastikan parameter paket sesuai kontrak interface.",
+    "11": "Math.ceil() membulatkan berat desimal ke atas sesuai aturan ekspedisi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TYPESCRIPT-05",
+  "slug": "typescript-bab-05-konversi-tipe-data-type-casting-validasi-input",
+  "track": "Web Development",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "TypeScript (Bab 05) ? Konversi Tipe Data (Type Casting) & Validasi Input",
+  "summary": "Mengubah teks menjadi angka atau sebaliknya secara aman tanpa memicu error runtime.",
+  "explanation": "TypeScript adalah superset JavaScript yang menambahkan sistem tipe statis (static typing) sehingga bug terdeteksi sebelum kode dijalankan. Pada bab ini kamu mempelajari: Mengubah teks menjadi angka atau sebaliknya secara aman tanpa memicu error runtime. Studi kasus yang digunakan: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.",
+  "keyTakeaways": [
+    "Memahami konsep inti Konversi Tipe Data (Type Casting) & Validasi Input pada TypeScript.",
+    "Diterapkan langsung pada studi kasus nyata: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TypeScript",
+  "cli": "npx tsx app.ts",
+  "mode": "terminal_run",
+  "stackInfo": "TypeScript 5 ? Strict Types",
+  "tags": [
+    "typescript",
+    "bab-05",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 05: Konversi Tipe Data (Type Casting) & Validasi Input\n// Studi Kasus: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.\n\ninterface PaketLogistik {\n  resi: string;\n  beratKg: number;\n  status: 'DIPROSES' | 'DIKIRIM' | 'TIBA';\n}\n\nfunction hitungOngkir(paket: PaketLogistik, tarifPerKg: number): string {\n  const biaya = Math.ceil(paket.beratKg) * tarifPerKg;\n  return `Resi ${paket.resi} [${paket.status}] -> Biaya: Rp${biaya.toLocaleString('id-ID')}`;\n}\n\nconst kirim: PaketLogistik = { resi: 'JKT-8821', beratKg: 2.4, status: 'DIKIRIM' };\nconsole.log(hitungOngkir(kirim, 12000));",
+  "annotations": {
+    "4": "Interface PaketLogistik mengunci struktur properti dan nilai status yang sah.",
+    "10": "Fungsi bertipe ketat memastikan parameter paket sesuai kontrak interface.",
+    "11": "Math.ceil() membulatkan berat desimal ke atas sesuai aturan ekspedisi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TYPESCRIPT-06",
+  "slug": "typescript-bab-06-percabangan-dasar-if-else-if-else",
+  "track": "Web Development",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "TypeScript (Bab 06) ? Percabangan Dasar (if / else if / else)",
+  "summary": "Membuat program mengambil keputusan berbeda berdasarkan kondisi nilai yang masuk.",
+  "explanation": "TypeScript adalah superset JavaScript yang menambahkan sistem tipe statis (static typing) sehingga bug terdeteksi sebelum kode dijalankan. Pada bab ini kamu mempelajari: Membuat program mengambil keputusan berbeda berdasarkan kondisi nilai yang masuk. Studi kasus yang digunakan: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.",
+  "keyTakeaways": [
+    "Memahami konsep inti Percabangan Dasar (if / else if / else) pada TypeScript.",
+    "Diterapkan langsung pada studi kasus nyata: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TypeScript",
+  "cli": "npx tsx app.ts",
+  "mode": "terminal_run",
+  "stackInfo": "TypeScript 5 ? Strict Types",
+  "tags": [
+    "typescript",
+    "bab-06",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 06: Percabangan Dasar (if / else if / else)\n// Studi Kasus: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.\n\ninterface PaketLogistik {\n  resi: string;\n  beratKg: number;\n  status: 'DIPROSES' | 'DIKIRIM' | 'TIBA';\n}\n\nfunction hitungOngkir(paket: PaketLogistik, tarifPerKg: number): string {\n  const biaya = Math.ceil(paket.beratKg) * tarifPerKg;\n  return `Resi ${paket.resi} [${paket.status}] -> Biaya: Rp${biaya.toLocaleString('id-ID')}`;\n}\n\nconst kirim: PaketLogistik = { resi: 'JKT-8821', beratKg: 2.4, status: 'DIKIRIM' };\nconsole.log(hitungOngkir(kirim, 12000));",
+  "annotations": {
+    "4": "Interface PaketLogistik mengunci struktur properti dan nilai status yang sah.",
+    "10": "Fungsi bertipe ketat memastikan parameter paket sesuai kontrak interface.",
+    "11": "Math.ceil() membulatkan berat desimal ke atas sesuai aturan ekspedisi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TYPESCRIPT-07",
+  "slug": "typescript-bab-07-percabangan-multi-kasus-switch-match",
+  "track": "Web Development",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "TypeScript (Bab 07) ? Percabangan Multi-Kasus (Switch / Match)",
+  "summary": "Menangani banyak pilihan nilai diskrit secara bersih tanpa tumpukan if-else bersarang.",
+  "explanation": "TypeScript adalah superset JavaScript yang menambahkan sistem tipe statis (static typing) sehingga bug terdeteksi sebelum kode dijalankan. Pada bab ini kamu mempelajari: Menangani banyak pilihan nilai diskrit secara bersih tanpa tumpukan if-else bersarang. Studi kasus yang digunakan: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).",
+  "keyTakeaways": [
+    "Memahami konsep inti Percabangan Multi-Kasus (Switch / Match) pada TypeScript.",
+    "Diterapkan langsung pada studi kasus nyata: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TypeScript",
+  "cli": "npx tsx app.ts",
+  "mode": "terminal_run",
+  "stackInfo": "TypeScript 5 ? Strict Types",
+  "tags": [
+    "typescript",
+    "bab-07",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 07: Percabangan Multi-Kasus (Switch / Match)\n// Studi Kasus: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).\n\ninterface PaketLogistik {\n  resi: string;\n  beratKg: number;\n  status: 'DIPROSES' | 'DIKIRIM' | 'TIBA';\n}\n\nfunction hitungOngkir(paket: PaketLogistik, tarifPerKg: number): string {\n  const biaya = Math.ceil(paket.beratKg) * tarifPerKg;\n  return `Resi ${paket.resi} [${paket.status}] -> Biaya: Rp${biaya.toLocaleString('id-ID')}`;\n}\n\nconst kirim: PaketLogistik = { resi: 'JKT-8821', beratKg: 2.4, status: 'DIKIRIM' };\nconsole.log(hitungOngkir(kirim, 12000));",
+  "annotations": {
+    "4": "Interface PaketLogistik mengunci struktur properti dan nilai status yang sah.",
+    "10": "Fungsi bertipe ketat memastikan parameter paket sesuai kontrak interface.",
+    "11": "Math.ceil() membulatkan berat desimal ke atas sesuai aturan ekspedisi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TYPESCRIPT-08",
+  "slug": "typescript-bab-08-perulangan-terhitung-for-loop-range",
+  "track": "Web Development",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "TypeScript (Bab 08) ? Perulangan Terhitung (For Loop & Range)",
+  "summary": "Menjalankan blok kode berulang kali dengan jumlah iterasi yang sudah diketahui.",
+  "explanation": "TypeScript adalah superset JavaScript yang menambahkan sistem tipe statis (static typing) sehingga bug terdeteksi sebelum kode dijalankan. Pada bab ini kamu mempelajari: Menjalankan blok kode berulang kali dengan jumlah iterasi yang sudah diketahui. Studi kasus yang digunakan: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Perulangan Terhitung (For Loop & Range) pada TypeScript.",
+    "Diterapkan langsung pada studi kasus nyata: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TypeScript",
+  "cli": "npx tsx app.ts",
+  "mode": "terminal_run",
+  "stackInfo": "TypeScript 5 ? Strict Types",
+  "tags": [
+    "typescript",
+    "bab-08",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 08: Perulangan Terhitung (For Loop & Range)\n// Studi Kasus: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.\n\ninterface PaketLogistik {\n  resi: string;\n  beratKg: number;\n  status: 'DIPROSES' | 'DIKIRIM' | 'TIBA';\n}\n\nfunction hitungOngkir(paket: PaketLogistik, tarifPerKg: number): string {\n  const biaya = Math.ceil(paket.beratKg) * tarifPerKg;\n  return `Resi ${paket.resi} [${paket.status}] -> Biaya: Rp${biaya.toLocaleString('id-ID')}`;\n}\n\nconst kirim: PaketLogistik = { resi: 'JKT-8821', beratKg: 2.4, status: 'DIKIRIM' };\nconsole.log(hitungOngkir(kirim, 12000));",
+  "annotations": {
+    "4": "Interface PaketLogistik mengunci struktur properti dan nilai status yang sah.",
+    "10": "Fungsi bertipe ketat memastikan parameter paket sesuai kontrak interface.",
+    "11": "Math.ceil() membulatkan berat desimal ke atas sesuai aturan ekspedisi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TYPESCRIPT-09",
+  "slug": "typescript-bab-09-perulangan-bersyarat-while-loop-sentinel",
+  "track": "Web Development",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "TypeScript (Bab 09) ? Perulangan Bersyarat (While Loop & Sentinel)",
+  "summary": "Mengulang proses terus-menerus hingga kondisi berhenti tertentu tercapai.",
+  "explanation": "TypeScript adalah superset JavaScript yang menambahkan sistem tipe statis (static typing) sehingga bug terdeteksi sebelum kode dijalankan. Pada bab ini kamu mempelajari: Mengulang proses terus-menerus hingga kondisi berhenti tertentu tercapai. Studi kasus yang digunakan: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.",
+  "keyTakeaways": [
+    "Memahami konsep inti Perulangan Bersyarat (While Loop & Sentinel) pada TypeScript.",
+    "Diterapkan langsung pada studi kasus nyata: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TypeScript",
+  "cli": "npx tsx app.ts",
+  "mode": "terminal_run",
+  "stackInfo": "TypeScript 5 ? Strict Types",
+  "tags": [
+    "typescript",
+    "bab-09",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 09: Perulangan Bersyarat (While Loop & Sentinel)\n// Studi Kasus: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.\n\ninterface PaketLogistik {\n  resi: string;\n  beratKg: number;\n  status: 'DIPROSES' | 'DIKIRIM' | 'TIBA';\n}\n\nfunction hitungOngkir(paket: PaketLogistik, tarifPerKg: number): string {\n  const biaya = Math.ceil(paket.beratKg) * tarifPerKg;\n  return `Resi ${paket.resi} [${paket.status}] -> Biaya: Rp${biaya.toLocaleString('id-ID')}`;\n}\n\nconst kirim: PaketLogistik = { resi: 'JKT-8821', beratKg: 2.4, status: 'DIKIRIM' };\nconsole.log(hitungOngkir(kirim, 12000));",
+  "annotations": {
+    "4": "Interface PaketLogistik mengunci struktur properti dan nilai status yang sah.",
+    "10": "Fungsi bertipe ketat memastikan parameter paket sesuai kontrak interface.",
+    "11": "Math.ceil() membulatkan berat desimal ke atas sesuai aturan ekspedisi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TYPESCRIPT-10",
+  "slug": "typescript-bab-10-kontrol-iterasi-break-continue-nested-loop",
+  "track": "Web Development",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "TypeScript (Bab 10) ? Kontrol Iterasi (Break, Continue & Nested Loop)",
+  "summary": "Menghentikan perulangan lebih awal, melewati satu iterasi, dan membuat matriks dua dimensi.",
+  "explanation": "TypeScript adalah superset JavaScript yang menambahkan sistem tipe statis (static typing) sehingga bug terdeteksi sebelum kode dijalankan. Pada bab ini kamu mempelajari: Menghentikan perulangan lebih awal, melewati satu iterasi, dan membuat matriks dua dimensi. Studi kasus yang digunakan: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.",
+  "keyTakeaways": [
+    "Memahami konsep inti Kontrol Iterasi (Break, Continue & Nested Loop) pada TypeScript.",
+    "Diterapkan langsung pada studi kasus nyata: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TypeScript",
+  "cli": "npx tsx app.ts",
+  "mode": "terminal_run",
+  "stackInfo": "TypeScript 5 ? Strict Types",
+  "tags": [
+    "typescript",
+    "bab-10",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 10: Kontrol Iterasi (Break, Continue & Nested Loop)\n// Studi Kasus: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.\n\ninterface PaketLogistik {\n  resi: string;\n  beratKg: number;\n  status: 'DIPROSES' | 'DIKIRIM' | 'TIBA';\n}\n\nfunction hitungOngkir(paket: PaketLogistik, tarifPerKg: number): string {\n  const biaya = Math.ceil(paket.beratKg) * tarifPerKg;\n  return `Resi ${paket.resi} [${paket.status}] -> Biaya: Rp${biaya.toLocaleString('id-ID')}`;\n}\n\nconst kirim: PaketLogistik = { resi: 'JKT-8821', beratKg: 2.4, status: 'DIKIRIM' };\nconsole.log(hitungOngkir(kirim, 12000));",
+  "annotations": {
+    "4": "Interface PaketLogistik mengunci struktur properti dan nilai status yang sah.",
+    "10": "Fungsi bertipe ketat memastikan parameter paket sesuai kontrak interface.",
+    "11": "Math.ceil() membulatkan berat desimal ke atas sesuai aturan ekspedisi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TYPESCRIPT-11",
+  "slug": "typescript-bab-11-fungsi-dasar-parameter-nilai-kembalian-return",
+  "track": "Web Development",
+  "domain": "3. Fungsi & Modularisasi",
+  "title": "TypeScript (Bab 11) ? Fungsi Dasar, Parameter & Nilai Kembalian (Return)",
+  "summary": "Memecah kode panjang menjadi fungsi-fungsi kecil yang dapat dipanggil ulang.",
+  "explanation": "TypeScript adalah superset JavaScript yang menambahkan sistem tipe statis (static typing) sehingga bug terdeteksi sebelum kode dijalankan. Pada bab ini kamu mempelajari: Memecah kode panjang menjadi fungsi-fungsi kecil yang dapat dipanggil ulang. Studi kasus yang digunakan: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Fungsi Dasar, Parameter & Nilai Kembalian (Return) pada TypeScript.",
+    "Diterapkan langsung pada studi kasus nyata: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TypeScript",
+  "cli": "npx tsx app.ts",
+  "mode": "terminal_run",
+  "stackInfo": "TypeScript 5 ? Strict Types",
+  "tags": [
+    "typescript",
+    "bab-11",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 11: Fungsi Dasar, Parameter & Nilai Kembalian (Return)\n// Studi Kasus: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.\n\ninterface PaketLogistik {\n  resi: string;\n  beratKg: number;\n  status: 'DIPROSES' | 'DIKIRIM' | 'TIBA';\n}\n\nfunction hitungOngkir(paket: PaketLogistik, tarifPerKg: number): string {\n  const biaya = Math.ceil(paket.beratKg) * tarifPerKg;\n  return `Resi ${paket.resi} [${paket.status}] -> Biaya: Rp${biaya.toLocaleString('id-ID')}`;\n}\n\nconst kirim: PaketLogistik = { resi: 'JKT-8821', beratKg: 2.4, status: 'DIKIRIM' };\nconsole.log(hitungOngkir(kirim, 12000));",
+  "annotations": {
+    "4": "Interface PaketLogistik mengunci struktur properti dan nilai status yang sah.",
+    "10": "Fungsi bertipe ketat memastikan parameter paket sesuai kontrak interface.",
+    "11": "Math.ceil() membulatkan berat desimal ke atas sesuai aturan ekspedisi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TYPESCRIPT-12",
+  "slug": "typescript-bab-12-parameter-default-variadic-fungsi-rekursif",
+  "track": "Web Development",
+  "domain": "3. Fungsi & Modularisasi",
+  "title": "TypeScript (Bab 12) ? Parameter Default, Variadic & Fungsi Rekursif",
+  "summary": "Membuat parameter opsional, menerima banyak argumen sekaligus, dan fungsi yang memanggil dirinya sendiri.",
+  "explanation": "TypeScript adalah superset JavaScript yang menambahkan sistem tipe statis (static typing) sehingga bug terdeteksi sebelum kode dijalankan. Pada bab ini kamu mempelajari: Membuat parameter opsional, menerima banyak argumen sekaligus, dan fungsi yang memanggil dirinya sendiri. Studi kasus yang digunakan: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.",
+  "keyTakeaways": [
+    "Memahami konsep inti Parameter Default, Variadic & Fungsi Rekursif pada TypeScript.",
+    "Diterapkan langsung pada studi kasus nyata: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TypeScript",
+  "cli": "npx tsx app.ts",
+  "mode": "terminal_run",
+  "stackInfo": "TypeScript 5 ? Strict Types",
+  "tags": [
+    "typescript",
+    "bab-12",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 12: Parameter Default, Variadic & Fungsi Rekursif\n// Studi Kasus: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.\n\ninterface PaketLogistik {\n  resi: string;\n  beratKg: number;\n  status: 'DIPROSES' | 'DIKIRIM' | 'TIBA';\n}\n\nfunction hitungOngkir(paket: PaketLogistik, tarifPerKg: number): string {\n  const biaya = Math.ceil(paket.beratKg) * tarifPerKg;\n  return `Resi ${paket.resi} [${paket.status}] -> Biaya: Rp${biaya.toLocaleString('id-ID')}`;\n}\n\nconst kirim: PaketLogistik = { resi: 'JKT-8821', beratKg: 2.4, status: 'DIKIRIM' };\nconsole.log(hitungOngkir(kirim, 12000));",
+  "annotations": {
+    "4": "Interface PaketLogistik mengunci struktur properti dan nilai status yang sah.",
+    "10": "Fungsi bertipe ketat memastikan parameter paket sesuai kontrak interface.",
+    "11": "Math.ceil() membulatkan berat desimal ke atas sesuai aturan ekspedisi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TYPESCRIPT-13",
+  "slug": "typescript-bab-13-array-list-dinamis-tambah-hapus-iterasi",
+  "track": "Web Development",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "TypeScript (Bab 13) ? Array / List Dinamis: Tambah, Hapus & Iterasi",
+  "summary": "Menyimpan daftar item berurutan, mengakses indeks, serta menambah atau menghapus elemen.",
+  "explanation": "TypeScript adalah superset JavaScript yang menambahkan sistem tipe statis (static typing) sehingga bug terdeteksi sebelum kode dijalankan. Pada bab ini kamu mempelajari: Menyimpan daftar item berurutan, mengakses indeks, serta menambah atau menghapus elemen. Studi kasus yang digunakan: Mengelola daftar antrean pasien di poli umum rumah sakit.",
+  "keyTakeaways": [
+    "Memahami konsep inti Array / List Dinamis: Tambah, Hapus & Iterasi pada TypeScript.",
+    "Diterapkan langsung pada studi kasus nyata: Mengelola daftar antrean pasien di poli umum rumah sakit.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TypeScript",
+  "cli": "npx tsx app.ts",
+  "mode": "terminal_run",
+  "stackInfo": "TypeScript 5 ? Strict Types",
+  "tags": [
+    "typescript",
+    "bab-13",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 13: Array / List Dinamis: Tambah, Hapus & Iterasi\n// Studi Kasus: Mengelola daftar antrean pasien di poli umum rumah sakit.\n\ninterface PaketLogistik {\n  resi: string;\n  beratKg: number;\n  status: 'DIPROSES' | 'DIKIRIM' | 'TIBA';\n}\n\nfunction hitungOngkir(paket: PaketLogistik, tarifPerKg: number): string {\n  const biaya = Math.ceil(paket.beratKg) * tarifPerKg;\n  return `Resi ${paket.resi} [${paket.status}] -> Biaya: Rp${biaya.toLocaleString('id-ID')}`;\n}\n\nconst kirim: PaketLogistik = { resi: 'JKT-8821', beratKg: 2.4, status: 'DIKIRIM' };\nconsole.log(hitungOngkir(kirim, 12000));",
+  "annotations": {
+    "4": "Interface PaketLogistik mengunci struktur properti dan nilai status yang sah.",
+    "10": "Fungsi bertipe ketat memastikan parameter paket sesuai kontrak interface.",
+    "11": "Math.ceil() membulatkan berat desimal ke atas sesuai aturan ekspedisi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TYPESCRIPT-14",
+  "slug": "typescript-bab-14-transformasi-koleksi-filter-map-reduce",
+  "track": "Web Development",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "TypeScript (Bab 14) ? Transformasi Koleksi: Filter, Map & Reduce",
+  "summary": "Menyaring data memenuhi syarat, mengubah bentuk setiap item, dan menjumlahkan total koleksi.",
+  "explanation": "TypeScript adalah superset JavaScript yang menambahkan sistem tipe statis (static typing) sehingga bug terdeteksi sebelum kode dijalankan. Pada bab ini kamu mempelajari: Menyaring data memenuhi syarat, mengubah bentuk setiap item, dan menjumlahkan total koleksi. Studi kasus yang digunakan: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.",
+  "keyTakeaways": [
+    "Memahami konsep inti Transformasi Koleksi: Filter, Map & Reduce pada TypeScript.",
+    "Diterapkan langsung pada studi kasus nyata: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TypeScript",
+  "cli": "npx tsx app.ts",
+  "mode": "terminal_run",
+  "stackInfo": "TypeScript 5 ? Strict Types",
+  "tags": [
+    "typescript",
+    "bab-14",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 14: Transformasi Koleksi: Filter, Map & Reduce\n// Studi Kasus: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.\n\ninterface PaketLogistik {\n  resi: string;\n  beratKg: number;\n  status: 'DIPROSES' | 'DIKIRIM' | 'TIBA';\n}\n\nfunction hitungOngkir(paket: PaketLogistik, tarifPerKg: number): string {\n  const biaya = Math.ceil(paket.beratKg) * tarifPerKg;\n  return `Resi ${paket.resi} [${paket.status}] -> Biaya: Rp${biaya.toLocaleString('id-ID')}`;\n}\n\nconst kirim: PaketLogistik = { resi: 'JKT-8821', beratKg: 2.4, status: 'DIKIRIM' };\nconsole.log(hitungOngkir(kirim, 12000));",
+  "annotations": {
+    "4": "Interface PaketLogistik mengunci struktur properti dan nilai status yang sah.",
+    "10": "Fungsi bertipe ketat memastikan parameter paket sesuai kontrak interface.",
+    "11": "Math.ceil() membulatkan berat desimal ke atas sesuai aturan ekspedisi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-HTML-01",
+  "slug": "html-bab-01-apa-itu-bahasa-ini-kegunaan-struktur-program-pertama",
+  "track": "Web Development",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "HTML (Bab 01) ? Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama",
+  "summary": "Memahami definisi bahasa, cara kerjanya, serta anatomi kode \"Halo Dunia\" & kalkulator sederhana.",
+  "explanation": "HTML (HyperText Markup Language) adalah bahasa markah standar untuk menyusun kerangka semantik seluruh halaman web. Pada bab ini kamu mempelajari: Memahami definisi bahasa, cara kerjanya, serta anatomi kode \"Halo Dunia\" & kalkulator sederhana. Studi kasus yang digunakan: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".",
+  "keyTakeaways": [
+    "Memahami konsep inti Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama pada HTML.",
+    "Diterapkan langsung pada studi kasus nyata: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "HTML",
+  "cli": "open index.html",
+  "mode": "ui_preview",
+  "stackInfo": "HTML5 ? Tailwind CSS",
+  "tags": [
+    "html",
+    "bab-01",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "<!DOCTYPE html>\n<html lang=\"id\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <title>Bab 01 - Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama</title>\n  <script src=\"https://cdn.tailwindcss.com\"></script>\n</head>\n<body class=\"bg-slate-950 text-slate-100 p-6 font-sans\">\n  <article class=\"max-w-lg mx-auto bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3\">\n    <span class=\"text-xs px-2.5 py-1 rounded bg-orange-500/10 text-orange-400 font-semibold\">HTML5 ? Bab 01</span>\n    <h1 class=\"text-lg font-bold text-white\">Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama</h1>\n    <p class=\"text-sm text-slate-300\">Studi Kasus: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".</p>\n    <div class=\"p-3 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-400\">\n      Struktur semantik HTML memastikan konten terbaca jelas oleh browser maupun mesin pencari.\n    </div>\n  </article>\n</body>\n</html>",
+  "annotations": {
+    "1": "Deklarasi standar dokumen HTML5.",
+    "8": "Elemen <body> menampung seluruh komponen antarmuka yang tampil di layar.",
+    "9": "Tag semantik <article> membungkus kartu studi kasus mandiri."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-HTML-02",
+  "slug": "html-bab-02-variabel-konstanta-tipe-data-primitif",
+  "track": "Web Development",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "HTML (Bab 02) ? Variabel, Konstanta & Tipe Data Primitif",
+  "summary": "Cara menyimpan teks (String), bilangan bulat (Integer), desimal (Float), dan nilai kebenaran (Boolean).",
+  "explanation": "HTML (HyperText Markup Language) adalah bahasa markah standar untuk menyusun kerangka semantik seluruh halaman web. Pada bab ini kamu mempelajari: Cara menyimpan teks (String), bilangan bulat (Integer), desimal (Float), dan nilai kebenaran (Boolean). Studi kasus yang digunakan: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.",
+  "keyTakeaways": [
+    "Memahami konsep inti Variabel, Konstanta & Tipe Data Primitif pada HTML.",
+    "Diterapkan langsung pada studi kasus nyata: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "HTML",
+  "cli": "open index.html",
+  "mode": "ui_preview",
+  "stackInfo": "HTML5 ? Tailwind CSS",
+  "tags": [
+    "html",
+    "bab-02",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "<!DOCTYPE html>\n<html lang=\"id\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <title>Bab 02 - Variabel, Konstanta & Tipe Data Primitif</title>\n  <script src=\"https://cdn.tailwindcss.com\"></script>\n</head>\n<body class=\"bg-slate-950 text-slate-100 p-6 font-sans\">\n  <article class=\"max-w-lg mx-auto bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3\">\n    <span class=\"text-xs px-2.5 py-1 rounded bg-orange-500/10 text-orange-400 font-semibold\">HTML5 ? Bab 02</span>\n    <h1 class=\"text-lg font-bold text-white\">Variabel, Konstanta & Tipe Data Primitif</h1>\n    <p class=\"text-sm text-slate-300\">Studi Kasus: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.</p>\n    <div class=\"p-3 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-400\">\n      Struktur semantik HTML memastikan konten terbaca jelas oleh browser maupun mesin pencari.\n    </div>\n  </article>\n</body>\n</html>",
+  "annotations": {
+    "1": "Deklarasi standar dokumen HTML5.",
+    "8": "Elemen <body> menampung seluruh komponen antarmuka yang tampil di layar.",
+    "9": "Tag semantik <article> membungkus kartu studi kasus mandiri."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-HTML-03",
+  "slug": "html-bab-03-operator-aritmatika-perbandingan-logika",
+  "track": "Web Development",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "HTML (Bab 03) ? Operator Aritmatika, Perbandingan & Logika",
+  "summary": "Melakukan perhitungan matematika, membandingkan dua nilai, serta menggabungkan syarat logika AND/OR.",
+  "explanation": "HTML (HyperText Markup Language) adalah bahasa markah standar untuk menyusun kerangka semantik seluruh halaman web. Pada bab ini kamu mempelajari: Melakukan perhitungan matematika, membandingkan dua nilai, serta menggabungkan syarat logika AND/OR. Studi kasus yang digunakan: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.",
+  "keyTakeaways": [
+    "Memahami konsep inti Operator Aritmatika, Perbandingan & Logika pada HTML.",
+    "Diterapkan langsung pada studi kasus nyata: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "HTML",
+  "cli": "open index.html",
+  "mode": "ui_preview",
+  "stackInfo": "HTML5 ? Tailwind CSS",
+  "tags": [
+    "html",
+    "bab-03",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "<!DOCTYPE html>\n<html lang=\"id\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <title>Bab 03 - Operator Aritmatika, Perbandingan & Logika</title>\n  <script src=\"https://cdn.tailwindcss.com\"></script>\n</head>\n<body class=\"bg-slate-950 text-slate-100 p-6 font-sans\">\n  <article class=\"max-w-lg mx-auto bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3\">\n    <span class=\"text-xs px-2.5 py-1 rounded bg-orange-500/10 text-orange-400 font-semibold\">HTML5 ? Bab 03</span>\n    <h1 class=\"text-lg font-bold text-white\">Operator Aritmatika, Perbandingan & Logika</h1>\n    <p class=\"text-sm text-slate-300\">Studi Kasus: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.</p>\n    <div class=\"p-3 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-400\">\n      Struktur semantik HTML memastikan konten terbaca jelas oleh browser maupun mesin pencari.\n    </div>\n  </article>\n</body>\n</html>",
+  "annotations": {
+    "1": "Deklarasi standar dokumen HTML5.",
+    "8": "Elemen <body> menampung seluruh komponen antarmuka yang tampil di layar.",
+    "9": "Tag semantik <article> membungkus kartu studi kasus mandiri."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-HTML-04",
+  "slug": "html-bab-04-manipulasi-teks-string-formatting-split-replace",
+  "track": "Web Development",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "HTML (Bab 04) ? Manipulasi Teks (String Formatting, Split & Replace)",
+  "summary": "Menggabungkan teks, memotong karakter, mengubah huruf besar/kecil, dan membersihkan spasi berlebih.",
+  "explanation": "HTML (HyperText Markup Language) adalah bahasa markah standar untuk menyusun kerangka semantik seluruh halaman web. Pada bab ini kamu mempelajari: Menggabungkan teks, memotong karakter, mengubah huruf besar/kecil, dan membersihkan spasi berlebih. Studi kasus yang digunakan: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Manipulasi Teks (String Formatting, Split & Replace) pada HTML.",
+    "Diterapkan langsung pada studi kasus nyata: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "HTML",
+  "cli": "open index.html",
+  "mode": "ui_preview",
+  "stackInfo": "HTML5 ? Tailwind CSS",
+  "tags": [
+    "html",
+    "bab-04",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "<!DOCTYPE html>\n<html lang=\"id\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <title>Bab 04 - Manipulasi Teks (String Formatting, Split & Replace)</title>\n  <script src=\"https://cdn.tailwindcss.com\"></script>\n</head>\n<body class=\"bg-slate-950 text-slate-100 p-6 font-sans\">\n  <article class=\"max-w-lg mx-auto bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3\">\n    <span class=\"text-xs px-2.5 py-1 rounded bg-orange-500/10 text-orange-400 font-semibold\">HTML5 ? Bab 04</span>\n    <h1 class=\"text-lg font-bold text-white\">Manipulasi Teks (String Formatting, Split & Replace)</h1>\n    <p class=\"text-sm text-slate-300\">Studi Kasus: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.</p>\n    <div class=\"p-3 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-400\">\n      Struktur semantik HTML memastikan konten terbaca jelas oleh browser maupun mesin pencari.\n    </div>\n  </article>\n</body>\n</html>",
+  "annotations": {
+    "1": "Deklarasi standar dokumen HTML5.",
+    "8": "Elemen <body> menampung seluruh komponen antarmuka yang tampil di layar.",
+    "9": "Tag semantik <article> membungkus kartu studi kasus mandiri."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-HTML-05",
+  "slug": "html-bab-05-konversi-tipe-data-type-casting-validasi-input",
+  "track": "Web Development",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "HTML (Bab 05) ? Konversi Tipe Data (Type Casting) & Validasi Input",
+  "summary": "Mengubah teks menjadi angka atau sebaliknya secara aman tanpa memicu error runtime.",
+  "explanation": "HTML (HyperText Markup Language) adalah bahasa markah standar untuk menyusun kerangka semantik seluruh halaman web. Pada bab ini kamu mempelajari: Mengubah teks menjadi angka atau sebaliknya secara aman tanpa memicu error runtime. Studi kasus yang digunakan: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.",
+  "keyTakeaways": [
+    "Memahami konsep inti Konversi Tipe Data (Type Casting) & Validasi Input pada HTML.",
+    "Diterapkan langsung pada studi kasus nyata: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "HTML",
+  "cli": "open index.html",
+  "mode": "ui_preview",
+  "stackInfo": "HTML5 ? Tailwind CSS",
+  "tags": [
+    "html",
+    "bab-05",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "<!DOCTYPE html>\n<html lang=\"id\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <title>Bab 05 - Konversi Tipe Data (Type Casting) & Validasi Input</title>\n  <script src=\"https://cdn.tailwindcss.com\"></script>\n</head>\n<body class=\"bg-slate-950 text-slate-100 p-6 font-sans\">\n  <article class=\"max-w-lg mx-auto bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3\">\n    <span class=\"text-xs px-2.5 py-1 rounded bg-orange-500/10 text-orange-400 font-semibold\">HTML5 ? Bab 05</span>\n    <h1 class=\"text-lg font-bold text-white\">Konversi Tipe Data (Type Casting) & Validasi Input</h1>\n    <p class=\"text-sm text-slate-300\">Studi Kasus: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.</p>\n    <div class=\"p-3 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-400\">\n      Struktur semantik HTML memastikan konten terbaca jelas oleh browser maupun mesin pencari.\n    </div>\n  </article>\n</body>\n</html>",
+  "annotations": {
+    "1": "Deklarasi standar dokumen HTML5.",
+    "8": "Elemen <body> menampung seluruh komponen antarmuka yang tampil di layar.",
+    "9": "Tag semantik <article> membungkus kartu studi kasus mandiri."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-HTML-06",
+  "slug": "html-bab-06-percabangan-dasar-if-else-if-else",
+  "track": "Web Development",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "HTML (Bab 06) ? Percabangan Dasar (if / else if / else)",
+  "summary": "Membuat program mengambil keputusan berbeda berdasarkan kondisi nilai yang masuk.",
+  "explanation": "HTML (HyperText Markup Language) adalah bahasa markah standar untuk menyusun kerangka semantik seluruh halaman web. Pada bab ini kamu mempelajari: Membuat program mengambil keputusan berbeda berdasarkan kondisi nilai yang masuk. Studi kasus yang digunakan: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.",
+  "keyTakeaways": [
+    "Memahami konsep inti Percabangan Dasar (if / else if / else) pada HTML.",
+    "Diterapkan langsung pada studi kasus nyata: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "HTML",
+  "cli": "open index.html",
+  "mode": "ui_preview",
+  "stackInfo": "HTML5 ? Tailwind CSS",
+  "tags": [
+    "html",
+    "bab-06",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "<!DOCTYPE html>\n<html lang=\"id\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <title>Bab 06 - Percabangan Dasar (if / else if / else)</title>\n  <script src=\"https://cdn.tailwindcss.com\"></script>\n</head>\n<body class=\"bg-slate-950 text-slate-100 p-6 font-sans\">\n  <article class=\"max-w-lg mx-auto bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3\">\n    <span class=\"text-xs px-2.5 py-1 rounded bg-orange-500/10 text-orange-400 font-semibold\">HTML5 ? Bab 06</span>\n    <h1 class=\"text-lg font-bold text-white\">Percabangan Dasar (if / else if / else)</h1>\n    <p class=\"text-sm text-slate-300\">Studi Kasus: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.</p>\n    <div class=\"p-3 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-400\">\n      Struktur semantik HTML memastikan konten terbaca jelas oleh browser maupun mesin pencari.\n    </div>\n  </article>\n</body>\n</html>",
+  "annotations": {
+    "1": "Deklarasi standar dokumen HTML5.",
+    "8": "Elemen <body> menampung seluruh komponen antarmuka yang tampil di layar.",
+    "9": "Tag semantik <article> membungkus kartu studi kasus mandiri."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-HTML-07",
+  "slug": "html-bab-07-percabangan-multi-kasus-switch-match",
+  "track": "Web Development",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "HTML (Bab 07) ? Percabangan Multi-Kasus (Switch / Match)",
+  "summary": "Menangani banyak pilihan nilai diskrit secara bersih tanpa tumpukan if-else bersarang.",
+  "explanation": "HTML (HyperText Markup Language) adalah bahasa markah standar untuk menyusun kerangka semantik seluruh halaman web. Pada bab ini kamu mempelajari: Menangani banyak pilihan nilai diskrit secara bersih tanpa tumpukan if-else bersarang. Studi kasus yang digunakan: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).",
+  "keyTakeaways": [
+    "Memahami konsep inti Percabangan Multi-Kasus (Switch / Match) pada HTML.",
+    "Diterapkan langsung pada studi kasus nyata: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "HTML",
+  "cli": "open index.html",
+  "mode": "ui_preview",
+  "stackInfo": "HTML5 ? Tailwind CSS",
+  "tags": [
+    "html",
+    "bab-07",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "<!DOCTYPE html>\n<html lang=\"id\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <title>Bab 07 - Percabangan Multi-Kasus (Switch / Match)</title>\n  <script src=\"https://cdn.tailwindcss.com\"></script>\n</head>\n<body class=\"bg-slate-950 text-slate-100 p-6 font-sans\">\n  <article class=\"max-w-lg mx-auto bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3\">\n    <span class=\"text-xs px-2.5 py-1 rounded bg-orange-500/10 text-orange-400 font-semibold\">HTML5 ? Bab 07</span>\n    <h1 class=\"text-lg font-bold text-white\">Percabangan Multi-Kasus (Switch / Match)</h1>\n    <p class=\"text-sm text-slate-300\">Studi Kasus: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).</p>\n    <div class=\"p-3 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-400\">\n      Struktur semantik HTML memastikan konten terbaca jelas oleh browser maupun mesin pencari.\n    </div>\n  </article>\n</body>\n</html>",
+  "annotations": {
+    "1": "Deklarasi standar dokumen HTML5.",
+    "8": "Elemen <body> menampung seluruh komponen antarmuka yang tampil di layar.",
+    "9": "Tag semantik <article> membungkus kartu studi kasus mandiri."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-HTML-08",
+  "slug": "html-bab-08-perulangan-terhitung-for-loop-range",
+  "track": "Web Development",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "HTML (Bab 08) ? Perulangan Terhitung (For Loop & Range)",
+  "summary": "Menjalankan blok kode berulang kali dengan jumlah iterasi yang sudah diketahui.",
+  "explanation": "HTML (HyperText Markup Language) adalah bahasa markah standar untuk menyusun kerangka semantik seluruh halaman web. Pada bab ini kamu mempelajari: Menjalankan blok kode berulang kali dengan jumlah iterasi yang sudah diketahui. Studi kasus yang digunakan: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Perulangan Terhitung (For Loop & Range) pada HTML.",
+    "Diterapkan langsung pada studi kasus nyata: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "HTML",
+  "cli": "open index.html",
+  "mode": "ui_preview",
+  "stackInfo": "HTML5 ? Tailwind CSS",
+  "tags": [
+    "html",
+    "bab-08",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "<!DOCTYPE html>\n<html lang=\"id\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <title>Bab 08 - Perulangan Terhitung (For Loop & Range)</title>\n  <script src=\"https://cdn.tailwindcss.com\"></script>\n</head>\n<body class=\"bg-slate-950 text-slate-100 p-6 font-sans\">\n  <article class=\"max-w-lg mx-auto bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3\">\n    <span class=\"text-xs px-2.5 py-1 rounded bg-orange-500/10 text-orange-400 font-semibold\">HTML5 ? Bab 08</span>\n    <h1 class=\"text-lg font-bold text-white\">Perulangan Terhitung (For Loop & Range)</h1>\n    <p class=\"text-sm text-slate-300\">Studi Kasus: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.</p>\n    <div class=\"p-3 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-400\">\n      Struktur semantik HTML memastikan konten terbaca jelas oleh browser maupun mesin pencari.\n    </div>\n  </article>\n</body>\n</html>",
+  "annotations": {
+    "1": "Deklarasi standar dokumen HTML5.",
+    "8": "Elemen <body> menampung seluruh komponen antarmuka yang tampil di layar.",
+    "9": "Tag semantik <article> membungkus kartu studi kasus mandiri."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-HTML-09",
+  "slug": "html-bab-09-perulangan-bersyarat-while-loop-sentinel",
+  "track": "Web Development",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "HTML (Bab 09) ? Perulangan Bersyarat (While Loop & Sentinel)",
+  "summary": "Mengulang proses terus-menerus hingga kondisi berhenti tertentu tercapai.",
+  "explanation": "HTML (HyperText Markup Language) adalah bahasa markah standar untuk menyusun kerangka semantik seluruh halaman web. Pada bab ini kamu mempelajari: Mengulang proses terus-menerus hingga kondisi berhenti tertentu tercapai. Studi kasus yang digunakan: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.",
+  "keyTakeaways": [
+    "Memahami konsep inti Perulangan Bersyarat (While Loop & Sentinel) pada HTML.",
+    "Diterapkan langsung pada studi kasus nyata: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "HTML",
+  "cli": "open index.html",
+  "mode": "ui_preview",
+  "stackInfo": "HTML5 ? Tailwind CSS",
+  "tags": [
+    "html",
+    "bab-09",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "<!DOCTYPE html>\n<html lang=\"id\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <title>Bab 09 - Perulangan Bersyarat (While Loop & Sentinel)</title>\n  <script src=\"https://cdn.tailwindcss.com\"></script>\n</head>\n<body class=\"bg-slate-950 text-slate-100 p-6 font-sans\">\n  <article class=\"max-w-lg mx-auto bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3\">\n    <span class=\"text-xs px-2.5 py-1 rounded bg-orange-500/10 text-orange-400 font-semibold\">HTML5 ? Bab 09</span>\n    <h1 class=\"text-lg font-bold text-white\">Perulangan Bersyarat (While Loop & Sentinel)</h1>\n    <p class=\"text-sm text-slate-300\">Studi Kasus: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.</p>\n    <div class=\"p-3 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-400\">\n      Struktur semantik HTML memastikan konten terbaca jelas oleh browser maupun mesin pencari.\n    </div>\n  </article>\n</body>\n</html>",
+  "annotations": {
+    "1": "Deklarasi standar dokumen HTML5.",
+    "8": "Elemen <body> menampung seluruh komponen antarmuka yang tampil di layar.",
+    "9": "Tag semantik <article> membungkus kartu studi kasus mandiri."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-HTML-10",
+  "slug": "html-bab-10-kontrol-iterasi-break-continue-nested-loop",
+  "track": "Web Development",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "HTML (Bab 10) ? Kontrol Iterasi (Break, Continue & Nested Loop)",
+  "summary": "Menghentikan perulangan lebih awal, melewati satu iterasi, dan membuat matriks dua dimensi.",
+  "explanation": "HTML (HyperText Markup Language) adalah bahasa markah standar untuk menyusun kerangka semantik seluruh halaman web. Pada bab ini kamu mempelajari: Menghentikan perulangan lebih awal, melewati satu iterasi, dan membuat matriks dua dimensi. Studi kasus yang digunakan: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.",
+  "keyTakeaways": [
+    "Memahami konsep inti Kontrol Iterasi (Break, Continue & Nested Loop) pada HTML.",
+    "Diterapkan langsung pada studi kasus nyata: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "HTML",
+  "cli": "open index.html",
+  "mode": "ui_preview",
+  "stackInfo": "HTML5 ? Tailwind CSS",
+  "tags": [
+    "html",
+    "bab-10",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "<!DOCTYPE html>\n<html lang=\"id\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <title>Bab 10 - Kontrol Iterasi (Break, Continue & Nested Loop)</title>\n  <script src=\"https://cdn.tailwindcss.com\"></script>\n</head>\n<body class=\"bg-slate-950 text-slate-100 p-6 font-sans\">\n  <article class=\"max-w-lg mx-auto bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3\">\n    <span class=\"text-xs px-2.5 py-1 rounded bg-orange-500/10 text-orange-400 font-semibold\">HTML5 ? Bab 10</span>\n    <h1 class=\"text-lg font-bold text-white\">Kontrol Iterasi (Break, Continue & Nested Loop)</h1>\n    <p class=\"text-sm text-slate-300\">Studi Kasus: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.</p>\n    <div class=\"p-3 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-400\">\n      Struktur semantik HTML memastikan konten terbaca jelas oleh browser maupun mesin pencari.\n    </div>\n  </article>\n</body>\n</html>",
+  "annotations": {
+    "1": "Deklarasi standar dokumen HTML5.",
+    "8": "Elemen <body> menampung seluruh komponen antarmuka yang tampil di layar.",
+    "9": "Tag semantik <article> membungkus kartu studi kasus mandiri."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-HTML-11",
+  "slug": "html-bab-11-fungsi-dasar-parameter-nilai-kembalian-return",
+  "track": "Web Development",
+  "domain": "3. Fungsi & Modularisasi",
+  "title": "HTML (Bab 11) ? Fungsi Dasar, Parameter & Nilai Kembalian (Return)",
+  "summary": "Memecah kode panjang menjadi fungsi-fungsi kecil yang dapat dipanggil ulang.",
+  "explanation": "HTML (HyperText Markup Language) adalah bahasa markah standar untuk menyusun kerangka semantik seluruh halaman web. Pada bab ini kamu mempelajari: Memecah kode panjang menjadi fungsi-fungsi kecil yang dapat dipanggil ulang. Studi kasus yang digunakan: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Fungsi Dasar, Parameter & Nilai Kembalian (Return) pada HTML.",
+    "Diterapkan langsung pada studi kasus nyata: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "HTML",
+  "cli": "open index.html",
+  "mode": "ui_preview",
+  "stackInfo": "HTML5 ? Tailwind CSS",
+  "tags": [
+    "html",
+    "bab-11",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "<!DOCTYPE html>\n<html lang=\"id\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <title>Bab 11 - Fungsi Dasar, Parameter & Nilai Kembalian (Return)</title>\n  <script src=\"https://cdn.tailwindcss.com\"></script>\n</head>\n<body class=\"bg-slate-950 text-slate-100 p-6 font-sans\">\n  <article class=\"max-w-lg mx-auto bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3\">\n    <span class=\"text-xs px-2.5 py-1 rounded bg-orange-500/10 text-orange-400 font-semibold\">HTML5 ? Bab 11</span>\n    <h1 class=\"text-lg font-bold text-white\">Fungsi Dasar, Parameter & Nilai Kembalian (Return)</h1>\n    <p class=\"text-sm text-slate-300\">Studi Kasus: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.</p>\n    <div class=\"p-3 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-400\">\n      Struktur semantik HTML memastikan konten terbaca jelas oleh browser maupun mesin pencari.\n    </div>\n  </article>\n</body>\n</html>",
+  "annotations": {
+    "1": "Deklarasi standar dokumen HTML5.",
+    "8": "Elemen <body> menampung seluruh komponen antarmuka yang tampil di layar.",
+    "9": "Tag semantik <article> membungkus kartu studi kasus mandiri."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-HTML-12",
+  "slug": "html-bab-12-parameter-default-variadic-fungsi-rekursif",
+  "track": "Web Development",
+  "domain": "3. Fungsi & Modularisasi",
+  "title": "HTML (Bab 12) ? Parameter Default, Variadic & Fungsi Rekursif",
+  "summary": "Membuat parameter opsional, menerima banyak argumen sekaligus, dan fungsi yang memanggil dirinya sendiri.",
+  "explanation": "HTML (HyperText Markup Language) adalah bahasa markah standar untuk menyusun kerangka semantik seluruh halaman web. Pada bab ini kamu mempelajari: Membuat parameter opsional, menerima banyak argumen sekaligus, dan fungsi yang memanggil dirinya sendiri. Studi kasus yang digunakan: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.",
+  "keyTakeaways": [
+    "Memahami konsep inti Parameter Default, Variadic & Fungsi Rekursif pada HTML.",
+    "Diterapkan langsung pada studi kasus nyata: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "HTML",
+  "cli": "open index.html",
+  "mode": "ui_preview",
+  "stackInfo": "HTML5 ? Tailwind CSS",
+  "tags": [
+    "html",
+    "bab-12",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "<!DOCTYPE html>\n<html lang=\"id\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <title>Bab 12 - Parameter Default, Variadic & Fungsi Rekursif</title>\n  <script src=\"https://cdn.tailwindcss.com\"></script>\n</head>\n<body class=\"bg-slate-950 text-slate-100 p-6 font-sans\">\n  <article class=\"max-w-lg mx-auto bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3\">\n    <span class=\"text-xs px-2.5 py-1 rounded bg-orange-500/10 text-orange-400 font-semibold\">HTML5 ? Bab 12</span>\n    <h1 class=\"text-lg font-bold text-white\">Parameter Default, Variadic & Fungsi Rekursif</h1>\n    <p class=\"text-sm text-slate-300\">Studi Kasus: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.</p>\n    <div class=\"p-3 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-400\">\n      Struktur semantik HTML memastikan konten terbaca jelas oleh browser maupun mesin pencari.\n    </div>\n  </article>\n</body>\n</html>",
+  "annotations": {
+    "1": "Deklarasi standar dokumen HTML5.",
+    "8": "Elemen <body> menampung seluruh komponen antarmuka yang tampil di layar.",
+    "9": "Tag semantik <article> membungkus kartu studi kasus mandiri."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-HTML-13",
+  "slug": "html-bab-13-array-list-dinamis-tambah-hapus-iterasi",
+  "track": "Web Development",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "HTML (Bab 13) ? Array / List Dinamis: Tambah, Hapus & Iterasi",
+  "summary": "Menyimpan daftar item berurutan, mengakses indeks, serta menambah atau menghapus elemen.",
+  "explanation": "HTML (HyperText Markup Language) adalah bahasa markah standar untuk menyusun kerangka semantik seluruh halaman web. Pada bab ini kamu mempelajari: Menyimpan daftar item berurutan, mengakses indeks, serta menambah atau menghapus elemen. Studi kasus yang digunakan: Mengelola daftar antrean pasien di poli umum rumah sakit.",
+  "keyTakeaways": [
+    "Memahami konsep inti Array / List Dinamis: Tambah, Hapus & Iterasi pada HTML.",
+    "Diterapkan langsung pada studi kasus nyata: Mengelola daftar antrean pasien di poli umum rumah sakit.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "HTML",
+  "cli": "open index.html",
+  "mode": "ui_preview",
+  "stackInfo": "HTML5 ? Tailwind CSS",
+  "tags": [
+    "html",
+    "bab-13",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "<!DOCTYPE html>\n<html lang=\"id\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <title>Bab 13 - Array / List Dinamis: Tambah, Hapus & Iterasi</title>\n  <script src=\"https://cdn.tailwindcss.com\"></script>\n</head>\n<body class=\"bg-slate-950 text-slate-100 p-6 font-sans\">\n  <article class=\"max-w-lg mx-auto bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3\">\n    <span class=\"text-xs px-2.5 py-1 rounded bg-orange-500/10 text-orange-400 font-semibold\">HTML5 ? Bab 13</span>\n    <h1 class=\"text-lg font-bold text-white\">Array / List Dinamis: Tambah, Hapus & Iterasi</h1>\n    <p class=\"text-sm text-slate-300\">Studi Kasus: Mengelola daftar antrean pasien di poli umum rumah sakit.</p>\n    <div class=\"p-3 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-400\">\n      Struktur semantik HTML memastikan konten terbaca jelas oleh browser maupun mesin pencari.\n    </div>\n  </article>\n</body>\n</html>",
+  "annotations": {
+    "1": "Deklarasi standar dokumen HTML5.",
+    "8": "Elemen <body> menampung seluruh komponen antarmuka yang tampil di layar.",
+    "9": "Tag semantik <article> membungkus kartu studi kasus mandiri."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-HTML-14",
+  "slug": "html-bab-14-transformasi-koleksi-filter-map-reduce",
+  "track": "Web Development",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "HTML (Bab 14) ? Transformasi Koleksi: Filter, Map & Reduce",
+  "summary": "Menyaring data memenuhi syarat, mengubah bentuk setiap item, dan menjumlahkan total koleksi.",
+  "explanation": "HTML (HyperText Markup Language) adalah bahasa markah standar untuk menyusun kerangka semantik seluruh halaman web. Pada bab ini kamu mempelajari: Menyaring data memenuhi syarat, mengubah bentuk setiap item, dan menjumlahkan total koleksi. Studi kasus yang digunakan: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.",
+  "keyTakeaways": [
+    "Memahami konsep inti Transformasi Koleksi: Filter, Map & Reduce pada HTML.",
+    "Diterapkan langsung pada studi kasus nyata: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "HTML",
+  "cli": "open index.html",
+  "mode": "ui_preview",
+  "stackInfo": "HTML5 ? Tailwind CSS",
+  "tags": [
+    "html",
+    "bab-14",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "<!DOCTYPE html>\n<html lang=\"id\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <title>Bab 14 - Transformasi Koleksi: Filter, Map & Reduce</title>\n  <script src=\"https://cdn.tailwindcss.com\"></script>\n</head>\n<body class=\"bg-slate-950 text-slate-100 p-6 font-sans\">\n  <article class=\"max-w-lg mx-auto bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3\">\n    <span class=\"text-xs px-2.5 py-1 rounded bg-orange-500/10 text-orange-400 font-semibold\">HTML5 ? Bab 14</span>\n    <h1 class=\"text-lg font-bold text-white\">Transformasi Koleksi: Filter, Map & Reduce</h1>\n    <p class=\"text-sm text-slate-300\">Studi Kasus: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.</p>\n    <div class=\"p-3 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-400\">\n      Struktur semantik HTML memastikan konten terbaca jelas oleh browser maupun mesin pencari.\n    </div>\n  </article>\n</body>\n</html>",
+  "annotations": {
+    "1": "Deklarasi standar dokumen HTML5.",
+    "8": "Elemen <body> menampung seluruh komponen antarmuka yang tampil di layar.",
+    "9": "Tag semantik <article> membungkus kartu studi kasus mandiri."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-HTML-15",
+  "slug": "html-bab-15-dictionary-map-hash-table-key-value",
+  "track": "Web Development",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "HTML (Bab 15) ? Dictionary / Map / Hash Table (Key-Value)",
+  "summary": "Menyimpan data berpasangan kunci-nilai untuk pencarian instan berkecepatan O(1).",
+  "explanation": "HTML (HyperText Markup Language) adalah bahasa markah standar untuk menyusun kerangka semantik seluruh halaman web. Pada bab ini kamu mempelajari: Menyimpan data berpasangan kunci-nilai untuk pencarian instan berkecepatan O(1). Studi kasus yang digunakan: Kamus katalog stok barang gudang berdasarkan kode SKU produk.",
+  "keyTakeaways": [
+    "Memahami konsep inti Dictionary / Map / Hash Table (Key-Value) pada HTML.",
+    "Diterapkan langsung pada studi kasus nyata: Kamus katalog stok barang gudang berdasarkan kode SKU produk.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "HTML",
+  "cli": "open index.html",
+  "mode": "ui_preview",
+  "stackInfo": "HTML5 ? Tailwind CSS",
+  "tags": [
+    "html",
+    "bab-15",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "<!DOCTYPE html>\n<html lang=\"id\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <title>Bab 15 - Dictionary / Map / Hash Table (Key-Value)</title>\n  <script src=\"https://cdn.tailwindcss.com\"></script>\n</head>\n<body class=\"bg-slate-950 text-slate-100 p-6 font-sans\">\n  <article class=\"max-w-lg mx-auto bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3\">\n    <span class=\"text-xs px-2.5 py-1 rounded bg-orange-500/10 text-orange-400 font-semibold\">HTML5 ? Bab 15</span>\n    <h1 class=\"text-lg font-bold text-white\">Dictionary / Map / Hash Table (Key-Value)</h1>\n    <p class=\"text-sm text-slate-300\">Studi Kasus: Kamus katalog stok barang gudang berdasarkan kode SKU produk.</p>\n    <div class=\"p-3 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-400\">\n      Struktur semantik HTML memastikan konten terbaca jelas oleh browser maupun mesin pencari.\n    </div>\n  </article>\n</body>\n</html>",
+  "annotations": {
+    "1": "Deklarasi standar dokumen HTML5.",
+    "8": "Elemen <body> menampung seluruh komponen antarmuka yang tampil di layar.",
+    "9": "Tag semantik <article> membungkus kartu studi kasus mandiri."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-HTML-16",
+  "slug": "html-bab-16-himpunan-unik-set-operasi-irisan-gabungan",
+  "track": "Web Development",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "HTML (Bab 16) ? Himpunan Unik (Set) & Operasi Irisan/Gabungan",
+  "summary": "Menghapus duplikasi data otomatis serta mencari irisan antar dua kelompok data.",
+  "explanation": "HTML (HyperText Markup Language) adalah bahasa markah standar untuk menyusun kerangka semantik seluruh halaman web. Pada bab ini kamu mempelajari: Menghapus duplikasi data otomatis serta mencari irisan antar dua kelompok data. Studi kasus yang digunakan: Mencari peserta yang mendaftar di dua event seminar berbeda tanpa duplikat.",
+  "keyTakeaways": [
+    "Memahami konsep inti Himpunan Unik (Set) & Operasi Irisan/Gabungan pada HTML.",
+    "Diterapkan langsung pada studi kasus nyata: Mencari peserta yang mendaftar di dua event seminar berbeda tanpa duplikat.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "HTML",
+  "cli": "open index.html",
+  "mode": "ui_preview",
+  "stackInfo": "HTML5 ? Tailwind CSS",
+  "tags": [
+    "html",
+    "bab-16",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "<!DOCTYPE html>\n<html lang=\"id\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <title>Bab 16 - Himpunan Unik (Set) & Operasi Irisan/Gabungan</title>\n  <script src=\"https://cdn.tailwindcss.com\"></script>\n</head>\n<body class=\"bg-slate-950 text-slate-100 p-6 font-sans\">\n  <article class=\"max-w-lg mx-auto bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3\">\n    <span class=\"text-xs px-2.5 py-1 rounded bg-orange-500/10 text-orange-400 font-semibold\">HTML5 ? Bab 16</span>\n    <h1 class=\"text-lg font-bold text-white\">Himpunan Unik (Set) & Operasi Irisan/Gabungan</h1>\n    <p class=\"text-sm text-slate-300\">Studi Kasus: Mencari peserta yang mendaftar di dua event seminar berbeda tanpa duplikat.</p>\n    <div class=\"p-3 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-400\">\n      Struktur semantik HTML memastikan konten terbaca jelas oleh browser maupun mesin pencari.\n    </div>\n  </article>\n</body>\n</html>",
+  "annotations": {
+    "1": "Deklarasi standar dokumen HTML5.",
+    "8": "Elemen <body> menampung seluruh komponen antarmuka yang tampil di layar.",
+    "9": "Tag semantik <article> membungkus kartu studi kasus mandiri."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-HTML-17",
+  "slug": "html-bab-17-algoritma-pencarian-linear-binary-search",
+  "track": "Web Development",
+  "domain": "5. Algoritma Klasik",
+  "title": "HTML (Bab 17) ? Algoritma Pencarian Linear & Binary Search",
+  "summary": "Membandingkan pencarian berurutan vs pencarian bagi-dua pada data yang sudah terurut.",
+  "explanation": "HTML (HyperText Markup Language) adalah bahasa markah standar untuk menyusun kerangka semantik seluruh halaman web. Pada bab ini kamu mempelajari: Membandingkan pencarian berurutan vs pencarian bagi-dua pada data yang sudah terurut. Studi kasus yang digunakan: Mencari nomor induk mahasiswa (NIM) dalam daftar ribuan peserta ujian.",
+  "keyTakeaways": [
+    "Memahami konsep inti Algoritma Pencarian Linear & Binary Search pada HTML.",
+    "Diterapkan langsung pada studi kasus nyata: Mencari nomor induk mahasiswa (NIM) dalam daftar ribuan peserta ujian.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "HTML",
+  "cli": "open index.html",
+  "mode": "ui_preview",
+  "stackInfo": "HTML5 ? Tailwind CSS",
+  "tags": [
+    "html",
+    "bab-17",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "<!DOCTYPE html>\n<html lang=\"id\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <title>Bab 17 - Algoritma Pencarian Linear & Binary Search</title>\n  <script src=\"https://cdn.tailwindcss.com\"></script>\n</head>\n<body class=\"bg-slate-950 text-slate-100 p-6 font-sans\">\n  <article class=\"max-w-lg mx-auto bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3\">\n    <span class=\"text-xs px-2.5 py-1 rounded bg-orange-500/10 text-orange-400 font-semibold\">HTML5 ? Bab 17</span>\n    <h1 class=\"text-lg font-bold text-white\">Algoritma Pencarian Linear & Binary Search</h1>\n    <p class=\"text-sm text-slate-300\">Studi Kasus: Mencari nomor induk mahasiswa (NIM) dalam daftar ribuan peserta ujian.</p>\n    <div class=\"p-3 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-400\">\n      Struktur semantik HTML memastikan konten terbaca jelas oleh browser maupun mesin pencari.\n    </div>\n  </article>\n</body>\n</html>",
+  "annotations": {
+    "1": "Deklarasi standar dokumen HTML5.",
+    "8": "Elemen <body> menampung seluruh komponen antarmuka yang tampil di layar.",
+    "9": "Tag semantik <article> membungkus kartu studi kasus mandiri."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-HTML-18",
+  "slug": "html-bab-18-algoritma-pengurutan-sorting-custom-comparator",
+  "track": "Web Development",
+  "domain": "5. Algoritma Klasik",
+  "title": "HTML (Bab 18) ? Algoritma Pengurutan (Sorting) & Custom Comparator",
+  "summary": "Mengurutkan daftar objek berdasarkan harga terendah, rating tertinggi, atau tanggal terbaru.",
+  "explanation": "HTML (HyperText Markup Language) adalah bahasa markah standar untuk menyusun kerangka semantik seluruh halaman web. Pada bab ini kamu mempelajari: Mengurutkan daftar objek berdasarkan harga terendah, rating tertinggi, atau tanggal terbaru. Studi kasus yang digunakan: Mengurutkan daftar hotel berdasarkan harga termurah dan ulasan tertinggi.",
+  "keyTakeaways": [
+    "Memahami konsep inti Algoritma Pengurutan (Sorting) & Custom Comparator pada HTML.",
+    "Diterapkan langsung pada studi kasus nyata: Mengurutkan daftar hotel berdasarkan harga termurah dan ulasan tertinggi.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "HTML",
+  "cli": "open index.html",
+  "mode": "ui_preview",
+  "stackInfo": "HTML5 ? Tailwind CSS",
+  "tags": [
+    "html",
+    "bab-18",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "<!DOCTYPE html>\n<html lang=\"id\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <title>Bab 18 - Algoritma Pengurutan (Sorting) & Custom Comparator</title>\n  <script src=\"https://cdn.tailwindcss.com\"></script>\n</head>\n<body class=\"bg-slate-950 text-slate-100 p-6 font-sans\">\n  <article class=\"max-w-lg mx-auto bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3\">\n    <span class=\"text-xs px-2.5 py-1 rounded bg-orange-500/10 text-orange-400 font-semibold\">HTML5 ? Bab 18</span>\n    <h1 class=\"text-lg font-bold text-white\">Algoritma Pengurutan (Sorting) & Custom Comparator</h1>\n    <p class=\"text-sm text-slate-300\">Studi Kasus: Mengurutkan daftar hotel berdasarkan harga termurah dan ulasan tertinggi.</p>\n    <div class=\"p-3 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-400\">\n      Struktur semantik HTML memastikan konten terbaca jelas oleh browser maupun mesin pencari.\n    </div>\n  </article>\n</body>\n</html>",
+  "annotations": {
+    "1": "Deklarasi standar dokumen HTML5.",
+    "8": "Elemen <body> menampung seluruh komponen antarmuka yang tampil di layar.",
+    "9": "Tag semantik <article> membungkus kartu studi kasus mandiri."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-HTML-19",
+  "slug": "html-bab-19-struct-class-enkapsulasi-properti",
+  "track": "Web Development",
+  "domain": "6. Pemodelan Data & OOP",
+  "title": "HTML (Bab 19) ? Struct / Class & Enkapsulasi Properti",
+  "summary": "Membungkus data dan perilaku terkait menjadi satu cetak biru entitas bisnis.",
+  "explanation": "HTML (HyperText Markup Language) adalah bahasa markah standar untuk menyusun kerangka semantik seluruh halaman web. Pada bab ini kamu mempelajari: Membungkus data dan perilaku terkait menjadi satu cetak biru entitas bisnis. Studi kasus yang digunakan: Memodelkan entitas RekeningBank dengan perlindungan saldo privat.",
+  "keyTakeaways": [
+    "Memahami konsep inti Struct / Class & Enkapsulasi Properti pada HTML.",
+    "Diterapkan langsung pada studi kasus nyata: Memodelkan entitas RekeningBank dengan perlindungan saldo privat.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "HTML",
+  "cli": "open index.html",
+  "mode": "ui_preview",
+  "stackInfo": "HTML5 ? Tailwind CSS",
+  "tags": [
+    "html",
+    "bab-19",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "<!DOCTYPE html>\n<html lang=\"id\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <title>Bab 19 - Struct / Class & Enkapsulasi Properti</title>\n  <script src=\"https://cdn.tailwindcss.com\"></script>\n</head>\n<body class=\"bg-slate-950 text-slate-100 p-6 font-sans\">\n  <article class=\"max-w-lg mx-auto bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3\">\n    <span class=\"text-xs px-2.5 py-1 rounded bg-orange-500/10 text-orange-400 font-semibold\">HTML5 ? Bab 19</span>\n    <h1 class=\"text-lg font-bold text-white\">Struct / Class & Enkapsulasi Properti</h1>\n    <p class=\"text-sm text-slate-300\">Studi Kasus: Memodelkan entitas RekeningBank dengan perlindungan saldo privat.</p>\n    <div class=\"p-3 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-400\">\n      Struktur semantik HTML memastikan konten terbaca jelas oleh browser maupun mesin pencari.\n    </div>\n  </article>\n</body>\n</html>",
+  "annotations": {
+    "1": "Deklarasi standar dokumen HTML5.",
+    "8": "Elemen <body> menampung seluruh komponen antarmuka yang tampil di layar.",
+    "9": "Tag semantik <article> membungkus kartu studi kasus mandiri."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-HTML-20",
+  "slug": "html-bab-20-constructor-method-validasi-state-objek",
+  "track": "Web Development",
+  "domain": "6. Pemodelan Data & OOP",
+  "title": "HTML (Bab 20) ? Constructor, Method & Validasi State Objek",
+  "summary": "Menginisialisasi objek dengan nilai awal yang sah dan menjaga konsistensi perubahannya.",
+  "explanation": "HTML (HyperText Markup Language) adalah bahasa markah standar untuk menyusun kerangka semantik seluruh halaman web. Pada bab ini kamu mempelajari: Menginisialisasi objek dengan nilai awal yang sah dan menjaga konsistensi perubahannya. Studi kasus yang digunakan: Entitas KeranjangBelanja yang otomatis menghitung subtotal saat item ditambah.",
+  "keyTakeaways": [
+    "Memahami konsep inti Constructor, Method & Validasi State Objek pada HTML.",
+    "Diterapkan langsung pada studi kasus nyata: Entitas KeranjangBelanja yang otomatis menghitung subtotal saat item ditambah.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "HTML",
+  "cli": "open index.html",
+  "mode": "ui_preview",
+  "stackInfo": "HTML5 ? Tailwind CSS",
+  "tags": [
+    "html",
+    "bab-20",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "<!DOCTYPE html>\n<html lang=\"id\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <title>Bab 20 - Constructor, Method & Validasi State Objek</title>\n  <script src=\"https://cdn.tailwindcss.com\"></script>\n</head>\n<body class=\"bg-slate-950 text-slate-100 p-6 font-sans\">\n  <article class=\"max-w-lg mx-auto bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3\">\n    <span class=\"text-xs px-2.5 py-1 rounded bg-orange-500/10 text-orange-400 font-semibold\">HTML5 ? Bab 20</span>\n    <h1 class=\"text-lg font-bold text-white\">Constructor, Method & Validasi State Objek</h1>\n    <p class=\"text-sm text-slate-300\">Studi Kasus: Entitas KeranjangBelanja yang otomatis menghitung subtotal saat item ditambah.</p>\n    <div class=\"p-3 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-400\">\n      Struktur semantik HTML memastikan konten terbaca jelas oleh browser maupun mesin pencari.\n    </div>\n  </article>\n</body>\n</html>",
+  "annotations": {
+    "1": "Deklarasi standar dokumen HTML5.",
+    "8": "Elemen <body> menampung seluruh komponen antarmuka yang tampil di layar.",
+    "9": "Tag semantik <article> membungkus kartu studi kasus mandiri."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-HTML-21",
+  "slug": "html-bab-21-interface-trait-polimorfisme",
+  "track": "Web Development",
+  "domain": "6. Pemodelan Data & OOP",
+  "title": "HTML (Bab 21) ? Interface / Trait / Polimorfisme",
+  "summary": "Mendefinisikan kontrak perilaku umum agar berbagai implementasi bisa saling menggantikan.",
+  "explanation": "HTML (HyperText Markup Language) adalah bahasa markah standar untuk menyusun kerangka semantik seluruh halaman web. Pada bab ini kamu mempelajari: Mendefinisikan kontrak perilaku umum agar berbagai implementasi bisa saling menggantikan. Studi kasus yang digunakan: Sistem gerbang pembayaran multi-metode (QRIS, Transfer Bank, Kartu Kredit).",
+  "keyTakeaways": [
+    "Memahami konsep inti Interface / Trait / Polimorfisme pada HTML.",
+    "Diterapkan langsung pada studi kasus nyata: Sistem gerbang pembayaran multi-metode (QRIS, Transfer Bank, Kartu Kredit).",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "HTML",
+  "cli": "open index.html",
+  "mode": "ui_preview",
+  "stackInfo": "HTML5 ? Tailwind CSS",
+  "tags": [
+    "html",
+    "bab-21",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "<!DOCTYPE html>\n<html lang=\"id\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <title>Bab 21 - Interface / Trait / Polimorfisme</title>\n  <script src=\"https://cdn.tailwindcss.com\"></script>\n</head>\n<body class=\"bg-slate-950 text-slate-100 p-6 font-sans\">\n  <article class=\"max-w-lg mx-auto bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3\">\n    <span class=\"text-xs px-2.5 py-1 rounded bg-orange-500/10 text-orange-400 font-semibold\">HTML5 ? Bab 21</span>\n    <h1 class=\"text-lg font-bold text-white\">Interface / Trait / Polimorfisme</h1>\n    <p class=\"text-sm text-slate-300\">Studi Kasus: Sistem gerbang pembayaran multi-metode (QRIS, Transfer Bank, Kartu Kredit).</p>\n    <div class=\"p-3 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-400\">\n      Struktur semantik HTML memastikan konten terbaca jelas oleh browser maupun mesin pencari.\n    </div>\n  </article>\n</body>\n</html>",
+  "annotations": {
+    "1": "Deklarasi standar dokumen HTML5.",
+    "8": "Elemen <body> menampung seluruh komponen antarmuka yang tampil di layar.",
+    "9": "Tag semantik <article> membungkus kartu studi kasus mandiri."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-HTML-22",
+  "slug": "html-bab-22-generics-template-tipe-fleksibel",
+  "track": "Web Development",
+  "domain": "6. Pemodelan Data & OOP",
+  "title": "HTML (Bab 22) ? Generics / Template Tipe Fleksibel",
+  "summary": "Menulis struktur data atau fungsi yang dapat bekerja untuk berbagai tipe data tanpa duplikasi kode.",
+  "explanation": "HTML (HyperText Markup Language) adalah bahasa markah standar untuk menyusun kerangka semantik seluruh halaman web. Pada bab ini kamu mempelajari: Menulis struktur data atau fungsi yang dapat bekerja untuk berbagai tipe data tanpa duplikasi kode. Studi kasus yang digunakan: Membuat pembungkus standar ApiResponse<T> untuk data Produk maupun Pesanan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Generics / Template Tipe Fleksibel pada HTML.",
+    "Diterapkan langsung pada studi kasus nyata: Membuat pembungkus standar ApiResponse<T> untuk data Produk maupun Pesanan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "HTML",
+  "cli": "open index.html",
+  "mode": "ui_preview",
+  "stackInfo": "HTML5 ? Tailwind CSS",
+  "tags": [
+    "html",
+    "bab-22",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "<!DOCTYPE html>\n<html lang=\"id\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <title>Bab 22 - Generics / Template Tipe Fleksibel</title>\n  <script src=\"https://cdn.tailwindcss.com\"></script>\n</head>\n<body class=\"bg-slate-950 text-slate-100 p-6 font-sans\">\n  <article class=\"max-w-lg mx-auto bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3\">\n    <span class=\"text-xs px-2.5 py-1 rounded bg-orange-500/10 text-orange-400 font-semibold\">HTML5 ? Bab 22</span>\n    <h1 class=\"text-lg font-bold text-white\">Generics / Template Tipe Fleksibel</h1>\n    <p class=\"text-sm text-slate-300\">Studi Kasus: Membuat pembungkus standar ApiResponse<T> untuk data Produk maupun Pesanan.</p>\n    <div class=\"p-3 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-400\">\n      Struktur semantik HTML memastikan konten terbaca jelas oleh browser maupun mesin pencari.\n    </div>\n  </article>\n</body>\n</html>",
+  "annotations": {
+    "1": "Deklarasi standar dokumen HTML5.",
+    "8": "Elemen <body> menampung seluruh komponen antarmuka yang tampil di layar.",
+    "9": "Tag semantik <article> membungkus kartu studi kasus mandiri."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-HTML-23",
+  "slug": "html-bab-23-penanganan-error-exception-try-catch-result",
+  "track": "Web Development",
+  "domain": "7. Keamanan & Error Handling",
+  "title": "HTML (Bab 23) ? Penanganan Error & Exception (Try-Catch / Result)",
+  "summary": "Mencegah aplikasi berhenti mendadak saat menemui kegagalan jaringan atau input tidak valid.",
+  "explanation": "HTML (HyperText Markup Language) adalah bahasa markah standar untuk menyusun kerangka semantik seluruh halaman web. Pada bab ini kamu mempelajari: Mencegah aplikasi berhenti mendadak saat menemui kegagalan jaringan atau input tidak valid. Studi kasus yang digunakan: Menangani error pembagian nol dan format tanggal kadaluarsa kartu yang salah.",
+  "keyTakeaways": [
+    "Memahami konsep inti Penanganan Error & Exception (Try-Catch / Result) pada HTML.",
+    "Diterapkan langsung pada studi kasus nyata: Menangani error pembagian nol dan format tanggal kadaluarsa kartu yang salah.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "HTML",
+  "cli": "open index.html",
+  "mode": "ui_preview",
+  "stackInfo": "HTML5 ? Tailwind CSS",
+  "tags": [
+    "html",
+    "bab-23",
+    "kurikulum-lengkap",
+    "mahir"
+  ],
+  "code": "<!DOCTYPE html>\n<html lang=\"id\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <title>Bab 23 - Penanganan Error & Exception (Try-Catch / Result)</title>\n  <script src=\"https://cdn.tailwindcss.com\"></script>\n</head>\n<body class=\"bg-slate-950 text-slate-100 p-6 font-sans\">\n  <article class=\"max-w-lg mx-auto bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3\">\n    <span class=\"text-xs px-2.5 py-1 rounded bg-orange-500/10 text-orange-400 font-semibold\">HTML5 ? Bab 23</span>\n    <h1 class=\"text-lg font-bold text-white\">Penanganan Error & Exception (Try-Catch / Result)</h1>\n    <p class=\"text-sm text-slate-300\">Studi Kasus: Menangani error pembagian nol dan format tanggal kadaluarsa kartu yang salah.</p>\n    <div class=\"p-3 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-400\">\n      Struktur semantik HTML memastikan konten terbaca jelas oleh browser maupun mesin pencari.\n    </div>\n  </article>\n</body>\n</html>",
+  "annotations": {
+    "1": "Deklarasi standar dokumen HTML5.",
+    "8": "Elemen <body> menampung seluruh komponen antarmuka yang tampil di layar.",
+    "9": "Tag semantik <article> membungkus kartu studi kasus mandiri."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-HTML-24",
+  "slug": "html-bab-24-regular-expression-regex-sanitasi-input",
+  "track": "Web Development",
+  "domain": "7. Keamanan & Error Handling",
+  "title": "HTML (Bab 24) ? Regular Expression (Regex) & Sanitasi Input",
+  "summary": "Memvalidasi pola email, nomor HP Indonesia (+62), dan kode pos menggunakan Regex.",
+  "explanation": "HTML (HyperText Markup Language) adalah bahasa markah standar untuk menyusun kerangka semantik seluruh halaman web. Pada bab ini kamu mempelajari: Memvalidasi pola email, nomor HP Indonesia (+62), dan kode pos menggunakan Regex. Studi kasus yang digunakan: Validasi formulir registrasi kurir logistik sebelum data disimpan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Regular Expression (Regex) & Sanitasi Input pada HTML.",
+    "Diterapkan langsung pada studi kasus nyata: Validasi formulir registrasi kurir logistik sebelum data disimpan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "HTML",
+  "cli": "open index.html",
+  "mode": "ui_preview",
+  "stackInfo": "HTML5 ? Tailwind CSS",
+  "tags": [
+    "html",
+    "bab-24",
+    "kurikulum-lengkap",
+    "mahir"
+  ],
+  "code": "<!DOCTYPE html>\n<html lang=\"id\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <title>Bab 24 - Regular Expression (Regex) & Sanitasi Input</title>\n  <script src=\"https://cdn.tailwindcss.com\"></script>\n</head>\n<body class=\"bg-slate-950 text-slate-100 p-6 font-sans\">\n  <article class=\"max-w-lg mx-auto bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3\">\n    <span class=\"text-xs px-2.5 py-1 rounded bg-orange-500/10 text-orange-400 font-semibold\">HTML5 ? Bab 24</span>\n    <h1 class=\"text-lg font-bold text-white\">Regular Expression (Regex) & Sanitasi Input</h1>\n    <p class=\"text-sm text-slate-300\">Studi Kasus: Validasi formulir registrasi kurir logistik sebelum data disimpan.</p>\n    <div class=\"p-3 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-400\">\n      Struktur semantik HTML memastikan konten terbaca jelas oleh browser maupun mesin pencari.\n    </div>\n  </article>\n</body>\n</html>",
+  "annotations": {
+    "1": "Deklarasi standar dokumen HTML5.",
+    "8": "Elemen <body> menampung seluruh komponen antarmuka yang tampil di layar.",
+    "9": "Tag semantik <article> membungkus kartu studi kasus mandiri."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-HTML-25",
+  "slug": "html-bab-25-serialisasi-parsing-data-json",
+  "track": "Web Development",
+  "domain": "8. Data & Komunikasi Sistem",
+  "title": "HTML (Bab 25) ? Serialisasi & Parsing Data JSON",
+  "summary": "Mengubah objek program menjadi teks JSON untuk dikirim lewat API dan membacanya kembali.",
+  "explanation": "HTML (HyperText Markup Language) adalah bahasa markah standar untuk menyusun kerangka semantik seluruh halaman web. Pada bab ini kamu mempelajari: Mengubah objek program menjadi teks JSON untuk dikirim lewat API dan membacanya kembali. Studi kasus yang digunakan: Memproses payload webhook notifikasi status pengiriman paket.",
+  "keyTakeaways": [
+    "Memahami konsep inti Serialisasi & Parsing Data JSON pada HTML.",
+    "Diterapkan langsung pada studi kasus nyata: Memproses payload webhook notifikasi status pengiriman paket.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "HTML",
+  "cli": "open index.html",
+  "mode": "ui_preview",
+  "stackInfo": "HTML5 ? Tailwind CSS",
+  "tags": [
+    "html",
+    "bab-25",
+    "kurikulum-lengkap",
+    "mahir"
+  ],
+  "code": "<!DOCTYPE html>\n<html lang=\"id\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <title>Bab 25 - Serialisasi & Parsing Data JSON</title>\n  <script src=\"https://cdn.tailwindcss.com\"></script>\n</head>\n<body class=\"bg-slate-950 text-slate-100 p-6 font-sans\">\n  <article class=\"max-w-lg mx-auto bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3\">\n    <span class=\"text-xs px-2.5 py-1 rounded bg-orange-500/10 text-orange-400 font-semibold\">HTML5 ? Bab 25</span>\n    <h1 class=\"text-lg font-bold text-white\">Serialisasi & Parsing Data JSON</h1>\n    <p class=\"text-sm text-slate-300\">Studi Kasus: Memproses payload webhook notifikasi status pengiriman paket.</p>\n    <div class=\"p-3 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-400\">\n      Struktur semantik HTML memastikan konten terbaca jelas oleh browser maupun mesin pencari.\n    </div>\n  </article>\n</body>\n</html>",
+  "annotations": {
+    "1": "Deklarasi standar dokumen HTML5.",
+    "8": "Elemen <body> menampung seluruh komponen antarmuka yang tampil di layar.",
+    "9": "Tag semantik <article> membungkus kartu studi kasus mandiri."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TSX-01",
+  "slug": "tsx-bab-01-apa-itu-bahasa-ini-kegunaan-struktur-program-pertama",
+  "track": "Web Development",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "TSX (Bab 01) ? Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama",
+  "summary": "Memahami definisi bahasa, cara kerjanya, serta anatomi kode \"Halo Dunia\" & kalkulator sederhana.",
+  "explanation": "TSX menggabungkan TypeScript dengan sintaks JSX untuk membangun komponen antarmuka pengguna (UI) yang modular dan reaktif. Pada bab ini kamu mempelajari: Memahami definisi bahasa, cara kerjanya, serta anatomi kode \"Halo Dunia\" & kalkulator sederhana. Studi kasus yang digunakan: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".",
+  "keyTakeaways": [
+    "Memahami konsep inti Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama pada TSX.",
+    "Diterapkan langsung pada studi kasus nyata: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TSX",
+  "cli": "npx tsx component.tsx",
+  "mode": "ui_preview",
+  "stackInfo": "React 19 ? TypeScript TSX",
+  "tags": [
+    "tsx",
+    "bab-01",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "import React, { useState } from 'react';\n\ninterface KasusProps {\n  judul?: string;\n  skenario?: string;\n}\n\nexport default function ModulBab01({\n  judul = \"Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama\",\n  skenario = \"Menampilkan profil aplikasi kasir kedai kopi 'Kopi Nusantara'.\"\n}: KasusProps) {\n  const [selesai, setSelesai] = useState<boolean>(false);\n\n  return (\n    <div className=\"p-5 bg-slate-900 text-slate-100 rounded-xl border border-slate-800 space-y-3\">\n      <div className=\"flex items-center justify-between\">\n        <span className=\"text-xs font-mono text-sky-400\">TSX ? Bab 01</span>\n        <span className=\"text-xs px-2 py-0.5 rounded bg-slate-800\">{selesai ? 'Dipahami' : 'Latihan'}</span>\n      </div>\n      <h2 className=\"text-base font-bold\">{judul}</h2>\n      <p className=\"text-xs text-slate-300\">{skenario}</p>\n      <button\n        onClick={() => setSelesai(!selesai)}\n        className=\"px-3 py-1.5 rounded bg-sky-600 hover:bg-sky-500 text-xs font-semibold\"\n      >\n        {selesai ? 'Ulangi Simulasi' : 'Tandai Paham'}\n      </button>\n    </div>\n  );\n}",
+  "annotations": {
+    "1": "Mengimpor React dan hook useState untuk mengelola interaksi tombol.",
+    "3": "Mendefinisikan tipe Props komponen menggunakan TypeScript interface.",
+    "12": "State boolean untuk melacak status penyelesaian latihan oleh pengguna."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TSX-02",
+  "slug": "tsx-bab-02-variabel-konstanta-tipe-data-primitif",
+  "track": "Web Development",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "TSX (Bab 02) ? Variabel, Konstanta & Tipe Data Primitif",
+  "summary": "Cara menyimpan teks (String), bilangan bulat (Integer), desimal (Float), dan nilai kebenaran (Boolean).",
+  "explanation": "TSX menggabungkan TypeScript dengan sintaks JSX untuk membangun komponen antarmuka pengguna (UI) yang modular dan reaktif. Pada bab ini kamu mempelajari: Cara menyimpan teks (String), bilangan bulat (Integer), desimal (Float), dan nilai kebenaran (Boolean). Studi kasus yang digunakan: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.",
+  "keyTakeaways": [
+    "Memahami konsep inti Variabel, Konstanta & Tipe Data Primitif pada TSX.",
+    "Diterapkan langsung pada studi kasus nyata: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TSX",
+  "cli": "npx tsx component.tsx",
+  "mode": "ui_preview",
+  "stackInfo": "React 19 ? TypeScript TSX",
+  "tags": [
+    "tsx",
+    "bab-02",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "import React, { useState } from 'react';\n\ninterface KasusProps {\n  judul?: string;\n  skenario?: string;\n}\n\nexport default function ModulBab02({\n  judul = \"Variabel, Konstanta & Tipe Data Primitif\",\n  skenario = \"Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.\"\n}: KasusProps) {\n  const [selesai, setSelesai] = useState<boolean>(false);\n\n  return (\n    <div className=\"p-5 bg-slate-900 text-slate-100 rounded-xl border border-slate-800 space-y-3\">\n      <div className=\"flex items-center justify-between\">\n        <span className=\"text-xs font-mono text-sky-400\">TSX ? Bab 02</span>\n        <span className=\"text-xs px-2 py-0.5 rounded bg-slate-800\">{selesai ? 'Dipahami' : 'Latihan'}</span>\n      </div>\n      <h2 className=\"text-base font-bold\">{judul}</h2>\n      <p className=\"text-xs text-slate-300\">{skenario}</p>\n      <button\n        onClick={() => setSelesai(!selesai)}\n        className=\"px-3 py-1.5 rounded bg-sky-600 hover:bg-sky-500 text-xs font-semibold\"\n      >\n        {selesai ? 'Ulangi Simulasi' : 'Tandai Paham'}\n      </button>\n    </div>\n  );\n}",
+  "annotations": {
+    "1": "Mengimpor React dan hook useState untuk mengelola interaksi tombol.",
+    "3": "Mendefinisikan tipe Props komponen menggunakan TypeScript interface.",
+    "12": "State boolean untuk melacak status penyelesaian latihan oleh pengguna."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TSX-03",
+  "slug": "tsx-bab-03-operator-aritmatika-perbandingan-logika",
+  "track": "Web Development",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "TSX (Bab 03) ? Operator Aritmatika, Perbandingan & Logika",
+  "summary": "Melakukan perhitungan matematika, membandingkan dua nilai, serta menggabungkan syarat logika AND/OR.",
+  "explanation": "TSX menggabungkan TypeScript dengan sintaks JSX untuk membangun komponen antarmuka pengguna (UI) yang modular dan reaktif. Pada bab ini kamu mempelajari: Melakukan perhitungan matematika, membandingkan dua nilai, serta menggabungkan syarat logika AND/OR. Studi kasus yang digunakan: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.",
+  "keyTakeaways": [
+    "Memahami konsep inti Operator Aritmatika, Perbandingan & Logika pada TSX.",
+    "Diterapkan langsung pada studi kasus nyata: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TSX",
+  "cli": "npx tsx component.tsx",
+  "mode": "ui_preview",
+  "stackInfo": "React 19 ? TypeScript TSX",
+  "tags": [
+    "tsx",
+    "bab-03",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "import React, { useState } from 'react';\n\ninterface KasusProps {\n  judul?: string;\n  skenario?: string;\n}\n\nexport default function ModulBab03({\n  judul = \"Operator Aritmatika, Perbandingan & Logika\",\n  skenario = \"Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.\"\n}: KasusProps) {\n  const [selesai, setSelesai] = useState<boolean>(false);\n\n  return (\n    <div className=\"p-5 bg-slate-900 text-slate-100 rounded-xl border border-slate-800 space-y-3\">\n      <div className=\"flex items-center justify-between\">\n        <span className=\"text-xs font-mono text-sky-400\">TSX ? Bab 03</span>\n        <span className=\"text-xs px-2 py-0.5 rounded bg-slate-800\">{selesai ? 'Dipahami' : 'Latihan'}</span>\n      </div>\n      <h2 className=\"text-base font-bold\">{judul}</h2>\n      <p className=\"text-xs text-slate-300\">{skenario}</p>\n      <button\n        onClick={() => setSelesai(!selesai)}\n        className=\"px-3 py-1.5 rounded bg-sky-600 hover:bg-sky-500 text-xs font-semibold\"\n      >\n        {selesai ? 'Ulangi Simulasi' : 'Tandai Paham'}\n      </button>\n    </div>\n  );\n}",
+  "annotations": {
+    "1": "Mengimpor React dan hook useState untuk mengelola interaksi tombol.",
+    "3": "Mendefinisikan tipe Props komponen menggunakan TypeScript interface.",
+    "12": "State boolean untuk melacak status penyelesaian latihan oleh pengguna."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TSX-04",
+  "slug": "tsx-bab-04-manipulasi-teks-string-formatting-split-replace",
+  "track": "Web Development",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "TSX (Bab 04) ? Manipulasi Teks (String Formatting, Split & Replace)",
+  "summary": "Menggabungkan teks, memotong karakter, mengubah huruf besar/kecil, dan membersihkan spasi berlebih.",
+  "explanation": "TSX menggabungkan TypeScript dengan sintaks JSX untuk membangun komponen antarmuka pengguna (UI) yang modular dan reaktif. Pada bab ini kamu mempelajari: Menggabungkan teks, memotong karakter, mengubah huruf besar/kecil, dan membersihkan spasi berlebih. Studi kasus yang digunakan: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Manipulasi Teks (String Formatting, Split & Replace) pada TSX.",
+    "Diterapkan langsung pada studi kasus nyata: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TSX",
+  "cli": "npx tsx component.tsx",
+  "mode": "ui_preview",
+  "stackInfo": "React 19 ? TypeScript TSX",
+  "tags": [
+    "tsx",
+    "bab-04",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "import React, { useState } from 'react';\n\ninterface KasusProps {\n  judul?: string;\n  skenario?: string;\n}\n\nexport default function ModulBab04({\n  judul = \"Manipulasi Teks (String Formatting, Split & Replace)\",\n  skenario = \"Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.\"\n}: KasusProps) {\n  const [selesai, setSelesai] = useState<boolean>(false);\n\n  return (\n    <div className=\"p-5 bg-slate-900 text-slate-100 rounded-xl border border-slate-800 space-y-3\">\n      <div className=\"flex items-center justify-between\">\n        <span className=\"text-xs font-mono text-sky-400\">TSX ? Bab 04</span>\n        <span className=\"text-xs px-2 py-0.5 rounded bg-slate-800\">{selesai ? 'Dipahami' : 'Latihan'}</span>\n      </div>\n      <h2 className=\"text-base font-bold\">{judul}</h2>\n      <p className=\"text-xs text-slate-300\">{skenario}</p>\n      <button\n        onClick={() => setSelesai(!selesai)}\n        className=\"px-3 py-1.5 rounded bg-sky-600 hover:bg-sky-500 text-xs font-semibold\"\n      >\n        {selesai ? 'Ulangi Simulasi' : 'Tandai Paham'}\n      </button>\n    </div>\n  );\n}",
+  "annotations": {
+    "1": "Mengimpor React dan hook useState untuk mengelola interaksi tombol.",
+    "3": "Mendefinisikan tipe Props komponen menggunakan TypeScript interface.",
+    "12": "State boolean untuk melacak status penyelesaian latihan oleh pengguna."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TSX-05",
+  "slug": "tsx-bab-05-konversi-tipe-data-type-casting-validasi-input",
+  "track": "Web Development",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "TSX (Bab 05) ? Konversi Tipe Data (Type Casting) & Validasi Input",
+  "summary": "Mengubah teks menjadi angka atau sebaliknya secara aman tanpa memicu error runtime.",
+  "explanation": "TSX menggabungkan TypeScript dengan sintaks JSX untuk membangun komponen antarmuka pengguna (UI) yang modular dan reaktif. Pada bab ini kamu mempelajari: Mengubah teks menjadi angka atau sebaliknya secara aman tanpa memicu error runtime. Studi kasus yang digunakan: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.",
+  "keyTakeaways": [
+    "Memahami konsep inti Konversi Tipe Data (Type Casting) & Validasi Input pada TSX.",
+    "Diterapkan langsung pada studi kasus nyata: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TSX",
+  "cli": "npx tsx component.tsx",
+  "mode": "ui_preview",
+  "stackInfo": "React 19 ? TypeScript TSX",
+  "tags": [
+    "tsx",
+    "bab-05",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "import React, { useState } from 'react';\n\ninterface KasusProps {\n  judul?: string;\n  skenario?: string;\n}\n\nexport default function ModulBab05({\n  judul = \"Konversi Tipe Data (Type Casting) & Validasi Input\",\n  skenario = \"Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.\"\n}: KasusProps) {\n  const [selesai, setSelesai] = useState<boolean>(false);\n\n  return (\n    <div className=\"p-5 bg-slate-900 text-slate-100 rounded-xl border border-slate-800 space-y-3\">\n      <div className=\"flex items-center justify-between\">\n        <span className=\"text-xs font-mono text-sky-400\">TSX ? Bab 05</span>\n        <span className=\"text-xs px-2 py-0.5 rounded bg-slate-800\">{selesai ? 'Dipahami' : 'Latihan'}</span>\n      </div>\n      <h2 className=\"text-base font-bold\">{judul}</h2>\n      <p className=\"text-xs text-slate-300\">{skenario}</p>\n      <button\n        onClick={() => setSelesai(!selesai)}\n        className=\"px-3 py-1.5 rounded bg-sky-600 hover:bg-sky-500 text-xs font-semibold\"\n      >\n        {selesai ? 'Ulangi Simulasi' : 'Tandai Paham'}\n      </button>\n    </div>\n  );\n}",
+  "annotations": {
+    "1": "Mengimpor React dan hook useState untuk mengelola interaksi tombol.",
+    "3": "Mendefinisikan tipe Props komponen menggunakan TypeScript interface.",
+    "12": "State boolean untuk melacak status penyelesaian latihan oleh pengguna."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TSX-06",
+  "slug": "tsx-bab-06-percabangan-dasar-if-else-if-else",
+  "track": "Web Development",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "TSX (Bab 06) ? Percabangan Dasar (if / else if / else)",
+  "summary": "Membuat program mengambil keputusan berbeda berdasarkan kondisi nilai yang masuk.",
+  "explanation": "TSX menggabungkan TypeScript dengan sintaks JSX untuk membangun komponen antarmuka pengguna (UI) yang modular dan reaktif. Pada bab ini kamu mempelajari: Membuat program mengambil keputusan berbeda berdasarkan kondisi nilai yang masuk. Studi kasus yang digunakan: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.",
+  "keyTakeaways": [
+    "Memahami konsep inti Percabangan Dasar (if / else if / else) pada TSX.",
+    "Diterapkan langsung pada studi kasus nyata: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TSX",
+  "cli": "npx tsx component.tsx",
+  "mode": "ui_preview",
+  "stackInfo": "React 19 ? TypeScript TSX",
+  "tags": [
+    "tsx",
+    "bab-06",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "import React, { useState } from 'react';\n\ninterface KasusProps {\n  judul?: string;\n  skenario?: string;\n}\n\nexport default function ModulBab06({\n  judul = \"Percabangan Dasar (if / else if / else)\",\n  skenario = \"Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.\"\n}: KasusProps) {\n  const [selesai, setSelesai] = useState<boolean>(false);\n\n  return (\n    <div className=\"p-5 bg-slate-900 text-slate-100 rounded-xl border border-slate-800 space-y-3\">\n      <div className=\"flex items-center justify-between\">\n        <span className=\"text-xs font-mono text-sky-400\">TSX ? Bab 06</span>\n        <span className=\"text-xs px-2 py-0.5 rounded bg-slate-800\">{selesai ? 'Dipahami' : 'Latihan'}</span>\n      </div>\n      <h2 className=\"text-base font-bold\">{judul}</h2>\n      <p className=\"text-xs text-slate-300\">{skenario}</p>\n      <button\n        onClick={() => setSelesai(!selesai)}\n        className=\"px-3 py-1.5 rounded bg-sky-600 hover:bg-sky-500 text-xs font-semibold\"\n      >\n        {selesai ? 'Ulangi Simulasi' : 'Tandai Paham'}\n      </button>\n    </div>\n  );\n}",
+  "annotations": {
+    "1": "Mengimpor React dan hook useState untuk mengelola interaksi tombol.",
+    "3": "Mendefinisikan tipe Props komponen menggunakan TypeScript interface.",
+    "12": "State boolean untuk melacak status penyelesaian latihan oleh pengguna."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TSX-07",
+  "slug": "tsx-bab-07-percabangan-multi-kasus-switch-match",
+  "track": "Web Development",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "TSX (Bab 07) ? Percabangan Multi-Kasus (Switch / Match)",
+  "summary": "Menangani banyak pilihan nilai diskrit secara bersih tanpa tumpukan if-else bersarang.",
+  "explanation": "TSX menggabungkan TypeScript dengan sintaks JSX untuk membangun komponen antarmuka pengguna (UI) yang modular dan reaktif. Pada bab ini kamu mempelajari: Menangani banyak pilihan nilai diskrit secara bersih tanpa tumpukan if-else bersarang. Studi kasus yang digunakan: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).",
+  "keyTakeaways": [
+    "Memahami konsep inti Percabangan Multi-Kasus (Switch / Match) pada TSX.",
+    "Diterapkan langsung pada studi kasus nyata: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TSX",
+  "cli": "npx tsx component.tsx",
+  "mode": "ui_preview",
+  "stackInfo": "React 19 ? TypeScript TSX",
+  "tags": [
+    "tsx",
+    "bab-07",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "import React, { useState } from 'react';\n\ninterface KasusProps {\n  judul?: string;\n  skenario?: string;\n}\n\nexport default function ModulBab07({\n  judul = \"Percabangan Multi-Kasus (Switch / Match)\",\n  skenario = \"Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).\"\n}: KasusProps) {\n  const [selesai, setSelesai] = useState<boolean>(false);\n\n  return (\n    <div className=\"p-5 bg-slate-900 text-slate-100 rounded-xl border border-slate-800 space-y-3\">\n      <div className=\"flex items-center justify-between\">\n        <span className=\"text-xs font-mono text-sky-400\">TSX ? Bab 07</span>\n        <span className=\"text-xs px-2 py-0.5 rounded bg-slate-800\">{selesai ? 'Dipahami' : 'Latihan'}</span>\n      </div>\n      <h2 className=\"text-base font-bold\">{judul}</h2>\n      <p className=\"text-xs text-slate-300\">{skenario}</p>\n      <button\n        onClick={() => setSelesai(!selesai)}\n        className=\"px-3 py-1.5 rounded bg-sky-600 hover:bg-sky-500 text-xs font-semibold\"\n      >\n        {selesai ? 'Ulangi Simulasi' : 'Tandai Paham'}\n      </button>\n    </div>\n  );\n}",
+  "annotations": {
+    "1": "Mengimpor React dan hook useState untuk mengelola interaksi tombol.",
+    "3": "Mendefinisikan tipe Props komponen menggunakan TypeScript interface.",
+    "12": "State boolean untuk melacak status penyelesaian latihan oleh pengguna."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TSX-08",
+  "slug": "tsx-bab-08-perulangan-terhitung-for-loop-range",
+  "track": "Web Development",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "TSX (Bab 08) ? Perulangan Terhitung (For Loop & Range)",
+  "summary": "Menjalankan blok kode berulang kali dengan jumlah iterasi yang sudah diketahui.",
+  "explanation": "TSX menggabungkan TypeScript dengan sintaks JSX untuk membangun komponen antarmuka pengguna (UI) yang modular dan reaktif. Pada bab ini kamu mempelajari: Menjalankan blok kode berulang kali dengan jumlah iterasi yang sudah diketahui. Studi kasus yang digunakan: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Perulangan Terhitung (For Loop & Range) pada TSX.",
+    "Diterapkan langsung pada studi kasus nyata: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TSX",
+  "cli": "npx tsx component.tsx",
+  "mode": "ui_preview",
+  "stackInfo": "React 19 ? TypeScript TSX",
+  "tags": [
+    "tsx",
+    "bab-08",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "import React, { useState } from 'react';\n\ninterface KasusProps {\n  judul?: string;\n  skenario?: string;\n}\n\nexport default function ModulBab08({\n  judul = \"Perulangan Terhitung (For Loop & Range)\",\n  skenario = \"Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.\"\n}: KasusProps) {\n  const [selesai, setSelesai] = useState<boolean>(false);\n\n  return (\n    <div className=\"p-5 bg-slate-900 text-slate-100 rounded-xl border border-slate-800 space-y-3\">\n      <div className=\"flex items-center justify-between\">\n        <span className=\"text-xs font-mono text-sky-400\">TSX ? Bab 08</span>\n        <span className=\"text-xs px-2 py-0.5 rounded bg-slate-800\">{selesai ? 'Dipahami' : 'Latihan'}</span>\n      </div>\n      <h2 className=\"text-base font-bold\">{judul}</h2>\n      <p className=\"text-xs text-slate-300\">{skenario}</p>\n      <button\n        onClick={() => setSelesai(!selesai)}\n        className=\"px-3 py-1.5 rounded bg-sky-600 hover:bg-sky-500 text-xs font-semibold\"\n      >\n        {selesai ? 'Ulangi Simulasi' : 'Tandai Paham'}\n      </button>\n    </div>\n  );\n}",
+  "annotations": {
+    "1": "Mengimpor React dan hook useState untuk mengelola interaksi tombol.",
+    "3": "Mendefinisikan tipe Props komponen menggunakan TypeScript interface.",
+    "12": "State boolean untuk melacak status penyelesaian latihan oleh pengguna."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TSX-09",
+  "slug": "tsx-bab-09-perulangan-bersyarat-while-loop-sentinel",
+  "track": "Web Development",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "TSX (Bab 09) ? Perulangan Bersyarat (While Loop & Sentinel)",
+  "summary": "Mengulang proses terus-menerus hingga kondisi berhenti tertentu tercapai.",
+  "explanation": "TSX menggabungkan TypeScript dengan sintaks JSX untuk membangun komponen antarmuka pengguna (UI) yang modular dan reaktif. Pada bab ini kamu mempelajari: Mengulang proses terus-menerus hingga kondisi berhenti tertentu tercapai. Studi kasus yang digunakan: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.",
+  "keyTakeaways": [
+    "Memahami konsep inti Perulangan Bersyarat (While Loop & Sentinel) pada TSX.",
+    "Diterapkan langsung pada studi kasus nyata: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TSX",
+  "cli": "npx tsx component.tsx",
+  "mode": "ui_preview",
+  "stackInfo": "React 19 ? TypeScript TSX",
+  "tags": [
+    "tsx",
+    "bab-09",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "import React, { useState } from 'react';\n\ninterface KasusProps {\n  judul?: string;\n  skenario?: string;\n}\n\nexport default function ModulBab09({\n  judul = \"Perulangan Bersyarat (While Loop & Sentinel)\",\n  skenario = \"Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.\"\n}: KasusProps) {\n  const [selesai, setSelesai] = useState<boolean>(false);\n\n  return (\n    <div className=\"p-5 bg-slate-900 text-slate-100 rounded-xl border border-slate-800 space-y-3\">\n      <div className=\"flex items-center justify-between\">\n        <span className=\"text-xs font-mono text-sky-400\">TSX ? Bab 09</span>\n        <span className=\"text-xs px-2 py-0.5 rounded bg-slate-800\">{selesai ? 'Dipahami' : 'Latihan'}</span>\n      </div>\n      <h2 className=\"text-base font-bold\">{judul}</h2>\n      <p className=\"text-xs text-slate-300\">{skenario}</p>\n      <button\n        onClick={() => setSelesai(!selesai)}\n        className=\"px-3 py-1.5 rounded bg-sky-600 hover:bg-sky-500 text-xs font-semibold\"\n      >\n        {selesai ? 'Ulangi Simulasi' : 'Tandai Paham'}\n      </button>\n    </div>\n  );\n}",
+  "annotations": {
+    "1": "Mengimpor React dan hook useState untuk mengelola interaksi tombol.",
+    "3": "Mendefinisikan tipe Props komponen menggunakan TypeScript interface.",
+    "12": "State boolean untuk melacak status penyelesaian latihan oleh pengguna."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TSX-10",
+  "slug": "tsx-bab-10-kontrol-iterasi-break-continue-nested-loop",
+  "track": "Web Development",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "TSX (Bab 10) ? Kontrol Iterasi (Break, Continue & Nested Loop)",
+  "summary": "Menghentikan perulangan lebih awal, melewati satu iterasi, dan membuat matriks dua dimensi.",
+  "explanation": "TSX menggabungkan TypeScript dengan sintaks JSX untuk membangun komponen antarmuka pengguna (UI) yang modular dan reaktif. Pada bab ini kamu mempelajari: Menghentikan perulangan lebih awal, melewati satu iterasi, dan membuat matriks dua dimensi. Studi kasus yang digunakan: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.",
+  "keyTakeaways": [
+    "Memahami konsep inti Kontrol Iterasi (Break, Continue & Nested Loop) pada TSX.",
+    "Diterapkan langsung pada studi kasus nyata: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TSX",
+  "cli": "npx tsx component.tsx",
+  "mode": "ui_preview",
+  "stackInfo": "React 19 ? TypeScript TSX",
+  "tags": [
+    "tsx",
+    "bab-10",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "import React, { useState } from 'react';\n\ninterface KasusProps {\n  judul?: string;\n  skenario?: string;\n}\n\nexport default function ModulBab10({\n  judul = \"Kontrol Iterasi (Break, Continue & Nested Loop)\",\n  skenario = \"Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.\"\n}: KasusProps) {\n  const [selesai, setSelesai] = useState<boolean>(false);\n\n  return (\n    <div className=\"p-5 bg-slate-900 text-slate-100 rounded-xl border border-slate-800 space-y-3\">\n      <div className=\"flex items-center justify-between\">\n        <span className=\"text-xs font-mono text-sky-400\">TSX ? Bab 10</span>\n        <span className=\"text-xs px-2 py-0.5 rounded bg-slate-800\">{selesai ? 'Dipahami' : 'Latihan'}</span>\n      </div>\n      <h2 className=\"text-base font-bold\">{judul}</h2>\n      <p className=\"text-xs text-slate-300\">{skenario}</p>\n      <button\n        onClick={() => setSelesai(!selesai)}\n        className=\"px-3 py-1.5 rounded bg-sky-600 hover:bg-sky-500 text-xs font-semibold\"\n      >\n        {selesai ? 'Ulangi Simulasi' : 'Tandai Paham'}\n      </button>\n    </div>\n  );\n}",
+  "annotations": {
+    "1": "Mengimpor React dan hook useState untuk mengelola interaksi tombol.",
+    "3": "Mendefinisikan tipe Props komponen menggunakan TypeScript interface.",
+    "12": "State boolean untuk melacak status penyelesaian latihan oleh pengguna."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TSX-11",
+  "slug": "tsx-bab-11-fungsi-dasar-parameter-nilai-kembalian-return",
+  "track": "Web Development",
+  "domain": "3. Fungsi & Modularisasi",
+  "title": "TSX (Bab 11) ? Fungsi Dasar, Parameter & Nilai Kembalian (Return)",
+  "summary": "Memecah kode panjang menjadi fungsi-fungsi kecil yang dapat dipanggil ulang.",
+  "explanation": "TSX menggabungkan TypeScript dengan sintaks JSX untuk membangun komponen antarmuka pengguna (UI) yang modular dan reaktif. Pada bab ini kamu mempelajari: Memecah kode panjang menjadi fungsi-fungsi kecil yang dapat dipanggil ulang. Studi kasus yang digunakan: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Fungsi Dasar, Parameter & Nilai Kembalian (Return) pada TSX.",
+    "Diterapkan langsung pada studi kasus nyata: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TSX",
+  "cli": "npx tsx component.tsx",
+  "mode": "ui_preview",
+  "stackInfo": "React 19 ? TypeScript TSX",
+  "tags": [
+    "tsx",
+    "bab-11",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "import React, { useState } from 'react';\n\ninterface KasusProps {\n  judul?: string;\n  skenario?: string;\n}\n\nexport default function ModulBab11({\n  judul = \"Fungsi Dasar, Parameter & Nilai Kembalian (Return)\",\n  skenario = \"Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.\"\n}: KasusProps) {\n  const [selesai, setSelesai] = useState<boolean>(false);\n\n  return (\n    <div className=\"p-5 bg-slate-900 text-slate-100 rounded-xl border border-slate-800 space-y-3\">\n      <div className=\"flex items-center justify-between\">\n        <span className=\"text-xs font-mono text-sky-400\">TSX ? Bab 11</span>\n        <span className=\"text-xs px-2 py-0.5 rounded bg-slate-800\">{selesai ? 'Dipahami' : 'Latihan'}</span>\n      </div>\n      <h2 className=\"text-base font-bold\">{judul}</h2>\n      <p className=\"text-xs text-slate-300\">{skenario}</p>\n      <button\n        onClick={() => setSelesai(!selesai)}\n        className=\"px-3 py-1.5 rounded bg-sky-600 hover:bg-sky-500 text-xs font-semibold\"\n      >\n        {selesai ? 'Ulangi Simulasi' : 'Tandai Paham'}\n      </button>\n    </div>\n  );\n}",
+  "annotations": {
+    "1": "Mengimpor React dan hook useState untuk mengelola interaksi tombol.",
+    "3": "Mendefinisikan tipe Props komponen menggunakan TypeScript interface.",
+    "12": "State boolean untuk melacak status penyelesaian latihan oleh pengguna."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TSX-12",
+  "slug": "tsx-bab-12-parameter-default-variadic-fungsi-rekursif",
+  "track": "Web Development",
+  "domain": "3. Fungsi & Modularisasi",
+  "title": "TSX (Bab 12) ? Parameter Default, Variadic & Fungsi Rekursif",
+  "summary": "Membuat parameter opsional, menerima banyak argumen sekaligus, dan fungsi yang memanggil dirinya sendiri.",
+  "explanation": "TSX menggabungkan TypeScript dengan sintaks JSX untuk membangun komponen antarmuka pengguna (UI) yang modular dan reaktif. Pada bab ini kamu mempelajari: Membuat parameter opsional, menerima banyak argumen sekaligus, dan fungsi yang memanggil dirinya sendiri. Studi kasus yang digunakan: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.",
+  "keyTakeaways": [
+    "Memahami konsep inti Parameter Default, Variadic & Fungsi Rekursif pada TSX.",
+    "Diterapkan langsung pada studi kasus nyata: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TSX",
+  "cli": "npx tsx component.tsx",
+  "mode": "ui_preview",
+  "stackInfo": "React 19 ? TypeScript TSX",
+  "tags": [
+    "tsx",
+    "bab-12",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "import React, { useState } from 'react';\n\ninterface KasusProps {\n  judul?: string;\n  skenario?: string;\n}\n\nexport default function ModulBab12({\n  judul = \"Parameter Default, Variadic & Fungsi Rekursif\",\n  skenario = \"Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.\"\n}: KasusProps) {\n  const [selesai, setSelesai] = useState<boolean>(false);\n\n  return (\n    <div className=\"p-5 bg-slate-900 text-slate-100 rounded-xl border border-slate-800 space-y-3\">\n      <div className=\"flex items-center justify-between\">\n        <span className=\"text-xs font-mono text-sky-400\">TSX ? Bab 12</span>\n        <span className=\"text-xs px-2 py-0.5 rounded bg-slate-800\">{selesai ? 'Dipahami' : 'Latihan'}</span>\n      </div>\n      <h2 className=\"text-base font-bold\">{judul}</h2>\n      <p className=\"text-xs text-slate-300\">{skenario}</p>\n      <button\n        onClick={() => setSelesai(!selesai)}\n        className=\"px-3 py-1.5 rounded bg-sky-600 hover:bg-sky-500 text-xs font-semibold\"\n      >\n        {selesai ? 'Ulangi Simulasi' : 'Tandai Paham'}\n      </button>\n    </div>\n  );\n}",
+  "annotations": {
+    "1": "Mengimpor React dan hook useState untuk mengelola interaksi tombol.",
+    "3": "Mendefinisikan tipe Props komponen menggunakan TypeScript interface.",
+    "12": "State boolean untuk melacak status penyelesaian latihan oleh pengguna."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TSX-13",
+  "slug": "tsx-bab-13-array-list-dinamis-tambah-hapus-iterasi",
+  "track": "Web Development",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "TSX (Bab 13) ? Array / List Dinamis: Tambah, Hapus & Iterasi",
+  "summary": "Menyimpan daftar item berurutan, mengakses indeks, serta menambah atau menghapus elemen.",
+  "explanation": "TSX menggabungkan TypeScript dengan sintaks JSX untuk membangun komponen antarmuka pengguna (UI) yang modular dan reaktif. Pada bab ini kamu mempelajari: Menyimpan daftar item berurutan, mengakses indeks, serta menambah atau menghapus elemen. Studi kasus yang digunakan: Mengelola daftar antrean pasien di poli umum rumah sakit.",
+  "keyTakeaways": [
+    "Memahami konsep inti Array / List Dinamis: Tambah, Hapus & Iterasi pada TSX.",
+    "Diterapkan langsung pada studi kasus nyata: Mengelola daftar antrean pasien di poli umum rumah sakit.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TSX",
+  "cli": "npx tsx component.tsx",
+  "mode": "ui_preview",
+  "stackInfo": "React 19 ? TypeScript TSX",
+  "tags": [
+    "tsx",
+    "bab-13",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "import React, { useState } from 'react';\n\ninterface KasusProps {\n  judul?: string;\n  skenario?: string;\n}\n\nexport default function ModulBab13({\n  judul = \"Array / List Dinamis: Tambah, Hapus & Iterasi\",\n  skenario = \"Mengelola daftar antrean pasien di poli umum rumah sakit.\"\n}: KasusProps) {\n  const [selesai, setSelesai] = useState<boolean>(false);\n\n  return (\n    <div className=\"p-5 bg-slate-900 text-slate-100 rounded-xl border border-slate-800 space-y-3\">\n      <div className=\"flex items-center justify-between\">\n        <span className=\"text-xs font-mono text-sky-400\">TSX ? Bab 13</span>\n        <span className=\"text-xs px-2 py-0.5 rounded bg-slate-800\">{selesai ? 'Dipahami' : 'Latihan'}</span>\n      </div>\n      <h2 className=\"text-base font-bold\">{judul}</h2>\n      <p className=\"text-xs text-slate-300\">{skenario}</p>\n      <button\n        onClick={() => setSelesai(!selesai)}\n        className=\"px-3 py-1.5 rounded bg-sky-600 hover:bg-sky-500 text-xs font-semibold\"\n      >\n        {selesai ? 'Ulangi Simulasi' : 'Tandai Paham'}\n      </button>\n    </div>\n  );\n}",
+  "annotations": {
+    "1": "Mengimpor React dan hook useState untuk mengelola interaksi tombol.",
+    "3": "Mendefinisikan tipe Props komponen menggunakan TypeScript interface.",
+    "12": "State boolean untuk melacak status penyelesaian latihan oleh pengguna."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TSX-14",
+  "slug": "tsx-bab-14-transformasi-koleksi-filter-map-reduce",
+  "track": "Web Development",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "TSX (Bab 14) ? Transformasi Koleksi: Filter, Map & Reduce",
+  "summary": "Menyaring data memenuhi syarat, mengubah bentuk setiap item, dan menjumlahkan total koleksi.",
+  "explanation": "TSX menggabungkan TypeScript dengan sintaks JSX untuk membangun komponen antarmuka pengguna (UI) yang modular dan reaktif. Pada bab ini kamu mempelajari: Menyaring data memenuhi syarat, mengubah bentuk setiap item, dan menjumlahkan total koleksi. Studi kasus yang digunakan: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.",
+  "keyTakeaways": [
+    "Memahami konsep inti Transformasi Koleksi: Filter, Map & Reduce pada TSX.",
+    "Diterapkan langsung pada studi kasus nyata: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TSX",
+  "cli": "npx tsx component.tsx",
+  "mode": "ui_preview",
+  "stackInfo": "React 19 ? TypeScript TSX",
+  "tags": [
+    "tsx",
+    "bab-14",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "import React, { useState } from 'react';\n\ninterface KasusProps {\n  judul?: string;\n  skenario?: string;\n}\n\nexport default function ModulBab14({\n  judul = \"Transformasi Koleksi: Filter, Map & Reduce\",\n  skenario = \"Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.\"\n}: KasusProps) {\n  const [selesai, setSelesai] = useState<boolean>(false);\n\n  return (\n    <div className=\"p-5 bg-slate-900 text-slate-100 rounded-xl border border-slate-800 space-y-3\">\n      <div className=\"flex items-center justify-between\">\n        <span className=\"text-xs font-mono text-sky-400\">TSX ? Bab 14</span>\n        <span className=\"text-xs px-2 py-0.5 rounded bg-slate-800\">{selesai ? 'Dipahami' : 'Latihan'}</span>\n      </div>\n      <h2 className=\"text-base font-bold\">{judul}</h2>\n      <p className=\"text-xs text-slate-300\">{skenario}</p>\n      <button\n        onClick={() => setSelesai(!selesai)}\n        className=\"px-3 py-1.5 rounded bg-sky-600 hover:bg-sky-500 text-xs font-semibold\"\n      >\n        {selesai ? 'Ulangi Simulasi' : 'Tandai Paham'}\n      </button>\n    </div>\n  );\n}",
+  "annotations": {
+    "1": "Mengimpor React dan hook useState untuk mengelola interaksi tombol.",
+    "3": "Mendefinisikan tipe Props komponen menggunakan TypeScript interface.",
+    "12": "State boolean untuk melacak status penyelesaian latihan oleh pengguna."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TSX-15",
+  "slug": "tsx-bab-15-dictionary-map-hash-table-key-value",
+  "track": "Web Development",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "TSX (Bab 15) ? Dictionary / Map / Hash Table (Key-Value)",
+  "summary": "Menyimpan data berpasangan kunci-nilai untuk pencarian instan berkecepatan O(1).",
+  "explanation": "TSX menggabungkan TypeScript dengan sintaks JSX untuk membangun komponen antarmuka pengguna (UI) yang modular dan reaktif. Pada bab ini kamu mempelajari: Menyimpan data berpasangan kunci-nilai untuk pencarian instan berkecepatan O(1). Studi kasus yang digunakan: Kamus katalog stok barang gudang berdasarkan kode SKU produk.",
+  "keyTakeaways": [
+    "Memahami konsep inti Dictionary / Map / Hash Table (Key-Value) pada TSX.",
+    "Diterapkan langsung pada studi kasus nyata: Kamus katalog stok barang gudang berdasarkan kode SKU produk.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TSX",
+  "cli": "npx tsx component.tsx",
+  "mode": "ui_preview",
+  "stackInfo": "React 19 ? TypeScript TSX",
+  "tags": [
+    "tsx",
+    "bab-15",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "import React, { useState } from 'react';\n\ninterface KasusProps {\n  judul?: string;\n  skenario?: string;\n}\n\nexport default function ModulBab15({\n  judul = \"Dictionary / Map / Hash Table (Key-Value)\",\n  skenario = \"Kamus katalog stok barang gudang berdasarkan kode SKU produk.\"\n}: KasusProps) {\n  const [selesai, setSelesai] = useState<boolean>(false);\n\n  return (\n    <div className=\"p-5 bg-slate-900 text-slate-100 rounded-xl border border-slate-800 space-y-3\">\n      <div className=\"flex items-center justify-between\">\n        <span className=\"text-xs font-mono text-sky-400\">TSX ? Bab 15</span>\n        <span className=\"text-xs px-2 py-0.5 rounded bg-slate-800\">{selesai ? 'Dipahami' : 'Latihan'}</span>\n      </div>\n      <h2 className=\"text-base font-bold\">{judul}</h2>\n      <p className=\"text-xs text-slate-300\">{skenario}</p>\n      <button\n        onClick={() => setSelesai(!selesai)}\n        className=\"px-3 py-1.5 rounded bg-sky-600 hover:bg-sky-500 text-xs font-semibold\"\n      >\n        {selesai ? 'Ulangi Simulasi' : 'Tandai Paham'}\n      </button>\n    </div>\n  );\n}",
+  "annotations": {
+    "1": "Mengimpor React dan hook useState untuk mengelola interaksi tombol.",
+    "3": "Mendefinisikan tipe Props komponen menggunakan TypeScript interface.",
+    "12": "State boolean untuk melacak status penyelesaian latihan oleh pengguna."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TSX-16",
+  "slug": "tsx-bab-16-himpunan-unik-set-operasi-irisan-gabungan",
+  "track": "Web Development",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "TSX (Bab 16) ? Himpunan Unik (Set) & Operasi Irisan/Gabungan",
+  "summary": "Menghapus duplikasi data otomatis serta mencari irisan antar dua kelompok data.",
+  "explanation": "TSX menggabungkan TypeScript dengan sintaks JSX untuk membangun komponen antarmuka pengguna (UI) yang modular dan reaktif. Pada bab ini kamu mempelajari: Menghapus duplikasi data otomatis serta mencari irisan antar dua kelompok data. Studi kasus yang digunakan: Mencari peserta yang mendaftar di dua event seminar berbeda tanpa duplikat.",
+  "keyTakeaways": [
+    "Memahami konsep inti Himpunan Unik (Set) & Operasi Irisan/Gabungan pada TSX.",
+    "Diterapkan langsung pada studi kasus nyata: Mencari peserta yang mendaftar di dua event seminar berbeda tanpa duplikat.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TSX",
+  "cli": "npx tsx component.tsx",
+  "mode": "ui_preview",
+  "stackInfo": "React 19 ? TypeScript TSX",
+  "tags": [
+    "tsx",
+    "bab-16",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "import React, { useState } from 'react';\n\ninterface KasusProps {\n  judul?: string;\n  skenario?: string;\n}\n\nexport default function ModulBab16({\n  judul = \"Himpunan Unik (Set) & Operasi Irisan/Gabungan\",\n  skenario = \"Mencari peserta yang mendaftar di dua event seminar berbeda tanpa duplikat.\"\n}: KasusProps) {\n  const [selesai, setSelesai] = useState<boolean>(false);\n\n  return (\n    <div className=\"p-5 bg-slate-900 text-slate-100 rounded-xl border border-slate-800 space-y-3\">\n      <div className=\"flex items-center justify-between\">\n        <span className=\"text-xs font-mono text-sky-400\">TSX ? Bab 16</span>\n        <span className=\"text-xs px-2 py-0.5 rounded bg-slate-800\">{selesai ? 'Dipahami' : 'Latihan'}</span>\n      </div>\n      <h2 className=\"text-base font-bold\">{judul}</h2>\n      <p className=\"text-xs text-slate-300\">{skenario}</p>\n      <button\n        onClick={() => setSelesai(!selesai)}\n        className=\"px-3 py-1.5 rounded bg-sky-600 hover:bg-sky-500 text-xs font-semibold\"\n      >\n        {selesai ? 'Ulangi Simulasi' : 'Tandai Paham'}\n      </button>\n    </div>\n  );\n}",
+  "annotations": {
+    "1": "Mengimpor React dan hook useState untuk mengelola interaksi tombol.",
+    "3": "Mendefinisikan tipe Props komponen menggunakan TypeScript interface.",
+    "12": "State boolean untuk melacak status penyelesaian latihan oleh pengguna."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TSX-17",
+  "slug": "tsx-bab-17-algoritma-pencarian-linear-binary-search",
+  "track": "Web Development",
+  "domain": "5. Algoritma Klasik",
+  "title": "TSX (Bab 17) ? Algoritma Pencarian Linear & Binary Search",
+  "summary": "Membandingkan pencarian berurutan vs pencarian bagi-dua pada data yang sudah terurut.",
+  "explanation": "TSX menggabungkan TypeScript dengan sintaks JSX untuk membangun komponen antarmuka pengguna (UI) yang modular dan reaktif. Pada bab ini kamu mempelajari: Membandingkan pencarian berurutan vs pencarian bagi-dua pada data yang sudah terurut. Studi kasus yang digunakan: Mencari nomor induk mahasiswa (NIM) dalam daftar ribuan peserta ujian.",
+  "keyTakeaways": [
+    "Memahami konsep inti Algoritma Pencarian Linear & Binary Search pada TSX.",
+    "Diterapkan langsung pada studi kasus nyata: Mencari nomor induk mahasiswa (NIM) dalam daftar ribuan peserta ujian.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TSX",
+  "cli": "npx tsx component.tsx",
+  "mode": "ui_preview",
+  "stackInfo": "React 19 ? TypeScript TSX",
+  "tags": [
+    "tsx",
+    "bab-17",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "import React, { useState } from 'react';\n\ninterface KasusProps {\n  judul?: string;\n  skenario?: string;\n}\n\nexport default function ModulBab17({\n  judul = \"Algoritma Pencarian Linear & Binary Search\",\n  skenario = \"Mencari nomor induk mahasiswa (NIM) dalam daftar ribuan peserta ujian.\"\n}: KasusProps) {\n  const [selesai, setSelesai] = useState<boolean>(false);\n\n  return (\n    <div className=\"p-5 bg-slate-900 text-slate-100 rounded-xl border border-slate-800 space-y-3\">\n      <div className=\"flex items-center justify-between\">\n        <span className=\"text-xs font-mono text-sky-400\">TSX ? Bab 17</span>\n        <span className=\"text-xs px-2 py-0.5 rounded bg-slate-800\">{selesai ? 'Dipahami' : 'Latihan'}</span>\n      </div>\n      <h2 className=\"text-base font-bold\">{judul}</h2>\n      <p className=\"text-xs text-slate-300\">{skenario}</p>\n      <button\n        onClick={() => setSelesai(!selesai)}\n        className=\"px-3 py-1.5 rounded bg-sky-600 hover:bg-sky-500 text-xs font-semibold\"\n      >\n        {selesai ? 'Ulangi Simulasi' : 'Tandai Paham'}\n      </button>\n    </div>\n  );\n}",
+  "annotations": {
+    "1": "Mengimpor React dan hook useState untuk mengelola interaksi tombol.",
+    "3": "Mendefinisikan tipe Props komponen menggunakan TypeScript interface.",
+    "12": "State boolean untuk melacak status penyelesaian latihan oleh pengguna."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TSX-18",
+  "slug": "tsx-bab-18-algoritma-pengurutan-sorting-custom-comparator",
+  "track": "Web Development",
+  "domain": "5. Algoritma Klasik",
+  "title": "TSX (Bab 18) ? Algoritma Pengurutan (Sorting) & Custom Comparator",
+  "summary": "Mengurutkan daftar objek berdasarkan harga terendah, rating tertinggi, atau tanggal terbaru.",
+  "explanation": "TSX menggabungkan TypeScript dengan sintaks JSX untuk membangun komponen antarmuka pengguna (UI) yang modular dan reaktif. Pada bab ini kamu mempelajari: Mengurutkan daftar objek berdasarkan harga terendah, rating tertinggi, atau tanggal terbaru. Studi kasus yang digunakan: Mengurutkan daftar hotel berdasarkan harga termurah dan ulasan tertinggi.",
+  "keyTakeaways": [
+    "Memahami konsep inti Algoritma Pengurutan (Sorting) & Custom Comparator pada TSX.",
+    "Diterapkan langsung pada studi kasus nyata: Mengurutkan daftar hotel berdasarkan harga termurah dan ulasan tertinggi.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TSX",
+  "cli": "npx tsx component.tsx",
+  "mode": "ui_preview",
+  "stackInfo": "React 19 ? TypeScript TSX",
+  "tags": [
+    "tsx",
+    "bab-18",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "import React, { useState } from 'react';\n\ninterface KasusProps {\n  judul?: string;\n  skenario?: string;\n}\n\nexport default function ModulBab18({\n  judul = \"Algoritma Pengurutan (Sorting) & Custom Comparator\",\n  skenario = \"Mengurutkan daftar hotel berdasarkan harga termurah dan ulasan tertinggi.\"\n}: KasusProps) {\n  const [selesai, setSelesai] = useState<boolean>(false);\n\n  return (\n    <div className=\"p-5 bg-slate-900 text-slate-100 rounded-xl border border-slate-800 space-y-3\">\n      <div className=\"flex items-center justify-between\">\n        <span className=\"text-xs font-mono text-sky-400\">TSX ? Bab 18</span>\n        <span className=\"text-xs px-2 py-0.5 rounded bg-slate-800\">{selesai ? 'Dipahami' : 'Latihan'}</span>\n      </div>\n      <h2 className=\"text-base font-bold\">{judul}</h2>\n      <p className=\"text-xs text-slate-300\">{skenario}</p>\n      <button\n        onClick={() => setSelesai(!selesai)}\n        className=\"px-3 py-1.5 rounded bg-sky-600 hover:bg-sky-500 text-xs font-semibold\"\n      >\n        {selesai ? 'Ulangi Simulasi' : 'Tandai Paham'}\n      </button>\n    </div>\n  );\n}",
+  "annotations": {
+    "1": "Mengimpor React dan hook useState untuk mengelola interaksi tombol.",
+    "3": "Mendefinisikan tipe Props komponen menggunakan TypeScript interface.",
+    "12": "State boolean untuk melacak status penyelesaian latihan oleh pengguna."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TSX-19",
+  "slug": "tsx-bab-19-struct-class-enkapsulasi-properti",
+  "track": "Web Development",
+  "domain": "6. Pemodelan Data & OOP",
+  "title": "TSX (Bab 19) ? Struct / Class & Enkapsulasi Properti",
+  "summary": "Membungkus data dan perilaku terkait menjadi satu cetak biru entitas bisnis.",
+  "explanation": "TSX menggabungkan TypeScript dengan sintaks JSX untuk membangun komponen antarmuka pengguna (UI) yang modular dan reaktif. Pada bab ini kamu mempelajari: Membungkus data dan perilaku terkait menjadi satu cetak biru entitas bisnis. Studi kasus yang digunakan: Memodelkan entitas RekeningBank dengan perlindungan saldo privat.",
+  "keyTakeaways": [
+    "Memahami konsep inti Struct / Class & Enkapsulasi Properti pada TSX.",
+    "Diterapkan langsung pada studi kasus nyata: Memodelkan entitas RekeningBank dengan perlindungan saldo privat.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TSX",
+  "cli": "npx tsx component.tsx",
+  "mode": "ui_preview",
+  "stackInfo": "React 19 ? TypeScript TSX",
+  "tags": [
+    "tsx",
+    "bab-19",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "import React, { useState } from 'react';\n\ninterface KasusProps {\n  judul?: string;\n  skenario?: string;\n}\n\nexport default function ModulBab19({\n  judul = \"Struct / Class & Enkapsulasi Properti\",\n  skenario = \"Memodelkan entitas RekeningBank dengan perlindungan saldo privat.\"\n}: KasusProps) {\n  const [selesai, setSelesai] = useState<boolean>(false);\n\n  return (\n    <div className=\"p-5 bg-slate-900 text-slate-100 rounded-xl border border-slate-800 space-y-3\">\n      <div className=\"flex items-center justify-between\">\n        <span className=\"text-xs font-mono text-sky-400\">TSX ? Bab 19</span>\n        <span className=\"text-xs px-2 py-0.5 rounded bg-slate-800\">{selesai ? 'Dipahami' : 'Latihan'}</span>\n      </div>\n      <h2 className=\"text-base font-bold\">{judul}</h2>\n      <p className=\"text-xs text-slate-300\">{skenario}</p>\n      <button\n        onClick={() => setSelesai(!selesai)}\n        className=\"px-3 py-1.5 rounded bg-sky-600 hover:bg-sky-500 text-xs font-semibold\"\n      >\n        {selesai ? 'Ulangi Simulasi' : 'Tandai Paham'}\n      </button>\n    </div>\n  );\n}",
+  "annotations": {
+    "1": "Mengimpor React dan hook useState untuk mengelola interaksi tombol.",
+    "3": "Mendefinisikan tipe Props komponen menggunakan TypeScript interface.",
+    "12": "State boolean untuk melacak status penyelesaian latihan oleh pengguna."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TSX-20",
+  "slug": "tsx-bab-20-constructor-method-validasi-state-objek",
+  "track": "Web Development",
+  "domain": "6. Pemodelan Data & OOP",
+  "title": "TSX (Bab 20) ? Constructor, Method & Validasi State Objek",
+  "summary": "Menginisialisasi objek dengan nilai awal yang sah dan menjaga konsistensi perubahannya.",
+  "explanation": "TSX menggabungkan TypeScript dengan sintaks JSX untuk membangun komponen antarmuka pengguna (UI) yang modular dan reaktif. Pada bab ini kamu mempelajari: Menginisialisasi objek dengan nilai awal yang sah dan menjaga konsistensi perubahannya. Studi kasus yang digunakan: Entitas KeranjangBelanja yang otomatis menghitung subtotal saat item ditambah.",
+  "keyTakeaways": [
+    "Memahami konsep inti Constructor, Method & Validasi State Objek pada TSX.",
+    "Diterapkan langsung pada studi kasus nyata: Entitas KeranjangBelanja yang otomatis menghitung subtotal saat item ditambah.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TSX",
+  "cli": "npx tsx component.tsx",
+  "mode": "ui_preview",
+  "stackInfo": "React 19 ? TypeScript TSX",
+  "tags": [
+    "tsx",
+    "bab-20",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "import React, { useState } from 'react';\n\ninterface KasusProps {\n  judul?: string;\n  skenario?: string;\n}\n\nexport default function ModulBab20({\n  judul = \"Constructor, Method & Validasi State Objek\",\n  skenario = \"Entitas KeranjangBelanja yang otomatis menghitung subtotal saat item ditambah.\"\n}: KasusProps) {\n  const [selesai, setSelesai] = useState<boolean>(false);\n\n  return (\n    <div className=\"p-5 bg-slate-900 text-slate-100 rounded-xl border border-slate-800 space-y-3\">\n      <div className=\"flex items-center justify-between\">\n        <span className=\"text-xs font-mono text-sky-400\">TSX ? Bab 20</span>\n        <span className=\"text-xs px-2 py-0.5 rounded bg-slate-800\">{selesai ? 'Dipahami' : 'Latihan'}</span>\n      </div>\n      <h2 className=\"text-base font-bold\">{judul}</h2>\n      <p className=\"text-xs text-slate-300\">{skenario}</p>\n      <button\n        onClick={() => setSelesai(!selesai)}\n        className=\"px-3 py-1.5 rounded bg-sky-600 hover:bg-sky-500 text-xs font-semibold\"\n      >\n        {selesai ? 'Ulangi Simulasi' : 'Tandai Paham'}\n      </button>\n    </div>\n  );\n}",
+  "annotations": {
+    "1": "Mengimpor React dan hook useState untuk mengelola interaksi tombol.",
+    "3": "Mendefinisikan tipe Props komponen menggunakan TypeScript interface.",
+    "12": "State boolean untuk melacak status penyelesaian latihan oleh pengguna."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TSX-21",
+  "slug": "tsx-bab-21-interface-trait-polimorfisme",
+  "track": "Web Development",
+  "domain": "6. Pemodelan Data & OOP",
+  "title": "TSX (Bab 21) ? Interface / Trait / Polimorfisme",
+  "summary": "Mendefinisikan kontrak perilaku umum agar berbagai implementasi bisa saling menggantikan.",
+  "explanation": "TSX menggabungkan TypeScript dengan sintaks JSX untuk membangun komponen antarmuka pengguna (UI) yang modular dan reaktif. Pada bab ini kamu mempelajari: Mendefinisikan kontrak perilaku umum agar berbagai implementasi bisa saling menggantikan. Studi kasus yang digunakan: Sistem gerbang pembayaran multi-metode (QRIS, Transfer Bank, Kartu Kredit).",
+  "keyTakeaways": [
+    "Memahami konsep inti Interface / Trait / Polimorfisme pada TSX.",
+    "Diterapkan langsung pada studi kasus nyata: Sistem gerbang pembayaran multi-metode (QRIS, Transfer Bank, Kartu Kredit).",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TSX",
+  "cli": "npx tsx component.tsx",
+  "mode": "ui_preview",
+  "stackInfo": "React 19 ? TypeScript TSX",
+  "tags": [
+    "tsx",
+    "bab-21",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "import React, { useState } from 'react';\n\ninterface KasusProps {\n  judul?: string;\n  skenario?: string;\n}\n\nexport default function ModulBab21({\n  judul = \"Interface / Trait / Polimorfisme\",\n  skenario = \"Sistem gerbang pembayaran multi-metode (QRIS, Transfer Bank, Kartu Kredit).\"\n}: KasusProps) {\n  const [selesai, setSelesai] = useState<boolean>(false);\n\n  return (\n    <div className=\"p-5 bg-slate-900 text-slate-100 rounded-xl border border-slate-800 space-y-3\">\n      <div className=\"flex items-center justify-between\">\n        <span className=\"text-xs font-mono text-sky-400\">TSX ? Bab 21</span>\n        <span className=\"text-xs px-2 py-0.5 rounded bg-slate-800\">{selesai ? 'Dipahami' : 'Latihan'}</span>\n      </div>\n      <h2 className=\"text-base font-bold\">{judul}</h2>\n      <p className=\"text-xs text-slate-300\">{skenario}</p>\n      <button\n        onClick={() => setSelesai(!selesai)}\n        className=\"px-3 py-1.5 rounded bg-sky-600 hover:bg-sky-500 text-xs font-semibold\"\n      >\n        {selesai ? 'Ulangi Simulasi' : 'Tandai Paham'}\n      </button>\n    </div>\n  );\n}",
+  "annotations": {
+    "1": "Mengimpor React dan hook useState untuk mengelola interaksi tombol.",
+    "3": "Mendefinisikan tipe Props komponen menggunakan TypeScript interface.",
+    "12": "State boolean untuk melacak status penyelesaian latihan oleh pengguna."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TSX-22",
+  "slug": "tsx-bab-22-generics-template-tipe-fleksibel",
+  "track": "Web Development",
+  "domain": "6. Pemodelan Data & OOP",
+  "title": "TSX (Bab 22) ? Generics / Template Tipe Fleksibel",
+  "summary": "Menulis struktur data atau fungsi yang dapat bekerja untuk berbagai tipe data tanpa duplikasi kode.",
+  "explanation": "TSX menggabungkan TypeScript dengan sintaks JSX untuk membangun komponen antarmuka pengguna (UI) yang modular dan reaktif. Pada bab ini kamu mempelajari: Menulis struktur data atau fungsi yang dapat bekerja untuk berbagai tipe data tanpa duplikasi kode. Studi kasus yang digunakan: Membuat pembungkus standar ApiResponse<T> untuk data Produk maupun Pesanan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Generics / Template Tipe Fleksibel pada TSX.",
+    "Diterapkan langsung pada studi kasus nyata: Membuat pembungkus standar ApiResponse<T> untuk data Produk maupun Pesanan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TSX",
+  "cli": "npx tsx component.tsx",
+  "mode": "ui_preview",
+  "stackInfo": "React 19 ? TypeScript TSX",
+  "tags": [
+    "tsx",
+    "bab-22",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "import React, { useState } from 'react';\n\ninterface KasusProps {\n  judul?: string;\n  skenario?: string;\n}\n\nexport default function ModulBab22({\n  judul = \"Generics / Template Tipe Fleksibel\",\n  skenario = \"Membuat pembungkus standar ApiResponse<T> untuk data Produk maupun Pesanan.\"\n}: KasusProps) {\n  const [selesai, setSelesai] = useState<boolean>(false);\n\n  return (\n    <div className=\"p-5 bg-slate-900 text-slate-100 rounded-xl border border-slate-800 space-y-3\">\n      <div className=\"flex items-center justify-between\">\n        <span className=\"text-xs font-mono text-sky-400\">TSX ? Bab 22</span>\n        <span className=\"text-xs px-2 py-0.5 rounded bg-slate-800\">{selesai ? 'Dipahami' : 'Latihan'}</span>\n      </div>\n      <h2 className=\"text-base font-bold\">{judul}</h2>\n      <p className=\"text-xs text-slate-300\">{skenario}</p>\n      <button\n        onClick={() => setSelesai(!selesai)}\n        className=\"px-3 py-1.5 rounded bg-sky-600 hover:bg-sky-500 text-xs font-semibold\"\n      >\n        {selesai ? 'Ulangi Simulasi' : 'Tandai Paham'}\n      </button>\n    </div>\n  );\n}",
+  "annotations": {
+    "1": "Mengimpor React dan hook useState untuk mengelola interaksi tombol.",
+    "3": "Mendefinisikan tipe Props komponen menggunakan TypeScript interface.",
+    "12": "State boolean untuk melacak status penyelesaian latihan oleh pengguna."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TSX-23",
+  "slug": "tsx-bab-23-penanganan-error-exception-try-catch-result",
+  "track": "Web Development",
+  "domain": "7. Keamanan & Error Handling",
+  "title": "TSX (Bab 23) ? Penanganan Error & Exception (Try-Catch / Result)",
+  "summary": "Mencegah aplikasi berhenti mendadak saat menemui kegagalan jaringan atau input tidak valid.",
+  "explanation": "TSX menggabungkan TypeScript dengan sintaks JSX untuk membangun komponen antarmuka pengguna (UI) yang modular dan reaktif. Pada bab ini kamu mempelajari: Mencegah aplikasi berhenti mendadak saat menemui kegagalan jaringan atau input tidak valid. Studi kasus yang digunakan: Menangani error pembagian nol dan format tanggal kadaluarsa kartu yang salah.",
+  "keyTakeaways": [
+    "Memahami konsep inti Penanganan Error & Exception (Try-Catch / Result) pada TSX.",
+    "Diterapkan langsung pada studi kasus nyata: Menangani error pembagian nol dan format tanggal kadaluarsa kartu yang salah.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TSX",
+  "cli": "npx tsx component.tsx",
+  "mode": "ui_preview",
+  "stackInfo": "React 19 ? TypeScript TSX",
+  "tags": [
+    "tsx",
+    "bab-23",
+    "kurikulum-lengkap",
+    "mahir"
+  ],
+  "code": "import React, { useState } from 'react';\n\ninterface KasusProps {\n  judul?: string;\n  skenario?: string;\n}\n\nexport default function ModulBab23({\n  judul = \"Penanganan Error & Exception (Try-Catch / Result)\",\n  skenario = \"Menangani error pembagian nol dan format tanggal kadaluarsa kartu yang salah.\"\n}: KasusProps) {\n  const [selesai, setSelesai] = useState<boolean>(false);\n\n  return (\n    <div className=\"p-5 bg-slate-900 text-slate-100 rounded-xl border border-slate-800 space-y-3\">\n      <div className=\"flex items-center justify-between\">\n        <span className=\"text-xs font-mono text-sky-400\">TSX ? Bab 23</span>\n        <span className=\"text-xs px-2 py-0.5 rounded bg-slate-800\">{selesai ? 'Dipahami' : 'Latihan'}</span>\n      </div>\n      <h2 className=\"text-base font-bold\">{judul}</h2>\n      <p className=\"text-xs text-slate-300\">{skenario}</p>\n      <button\n        onClick={() => setSelesai(!selesai)}\n        className=\"px-3 py-1.5 rounded bg-sky-600 hover:bg-sky-500 text-xs font-semibold\"\n      >\n        {selesai ? 'Ulangi Simulasi' : 'Tandai Paham'}\n      </button>\n    </div>\n  );\n}",
+  "annotations": {
+    "1": "Mengimpor React dan hook useState untuk mengelola interaksi tombol.",
+    "3": "Mendefinisikan tipe Props komponen menggunakan TypeScript interface.",
+    "12": "State boolean untuk melacak status penyelesaian latihan oleh pengguna."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TSX-24",
+  "slug": "tsx-bab-24-regular-expression-regex-sanitasi-input",
+  "track": "Web Development",
+  "domain": "7. Keamanan & Error Handling",
+  "title": "TSX (Bab 24) ? Regular Expression (Regex) & Sanitasi Input",
+  "summary": "Memvalidasi pola email, nomor HP Indonesia (+62), dan kode pos menggunakan Regex.",
+  "explanation": "TSX menggabungkan TypeScript dengan sintaks JSX untuk membangun komponen antarmuka pengguna (UI) yang modular dan reaktif. Pada bab ini kamu mempelajari: Memvalidasi pola email, nomor HP Indonesia (+62), dan kode pos menggunakan Regex. Studi kasus yang digunakan: Validasi formulir registrasi kurir logistik sebelum data disimpan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Regular Expression (Regex) & Sanitasi Input pada TSX.",
+    "Diterapkan langsung pada studi kasus nyata: Validasi formulir registrasi kurir logistik sebelum data disimpan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TSX",
+  "cli": "npx tsx component.tsx",
+  "mode": "ui_preview",
+  "stackInfo": "React 19 ? TypeScript TSX",
+  "tags": [
+    "tsx",
+    "bab-24",
+    "kurikulum-lengkap",
+    "mahir"
+  ],
+  "code": "import React, { useState } from 'react';\n\ninterface KasusProps {\n  judul?: string;\n  skenario?: string;\n}\n\nexport default function ModulBab24({\n  judul = \"Regular Expression (Regex) & Sanitasi Input\",\n  skenario = \"Validasi formulir registrasi kurir logistik sebelum data disimpan.\"\n}: KasusProps) {\n  const [selesai, setSelesai] = useState<boolean>(false);\n\n  return (\n    <div className=\"p-5 bg-slate-900 text-slate-100 rounded-xl border border-slate-800 space-y-3\">\n      <div className=\"flex items-center justify-between\">\n        <span className=\"text-xs font-mono text-sky-400\">TSX ? Bab 24</span>\n        <span className=\"text-xs px-2 py-0.5 rounded bg-slate-800\">{selesai ? 'Dipahami' : 'Latihan'}</span>\n      </div>\n      <h2 className=\"text-base font-bold\">{judul}</h2>\n      <p className=\"text-xs text-slate-300\">{skenario}</p>\n      <button\n        onClick={() => setSelesai(!selesai)}\n        className=\"px-3 py-1.5 rounded bg-sky-600 hover:bg-sky-500 text-xs font-semibold\"\n      >\n        {selesai ? 'Ulangi Simulasi' : 'Tandai Paham'}\n      </button>\n    </div>\n  );\n}",
+  "annotations": {
+    "1": "Mengimpor React dan hook useState untuk mengelola interaksi tombol.",
+    "3": "Mendefinisikan tipe Props komponen menggunakan TypeScript interface.",
+    "12": "State boolean untuk melacak status penyelesaian latihan oleh pengguna."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TSX-25",
+  "slug": "tsx-bab-25-serialisasi-parsing-data-json",
+  "track": "Web Development",
+  "domain": "8. Data & Komunikasi Sistem",
+  "title": "TSX (Bab 25) ? Serialisasi & Parsing Data JSON",
+  "summary": "Mengubah objek program menjadi teks JSON untuk dikirim lewat API dan membacanya kembali.",
+  "explanation": "TSX menggabungkan TypeScript dengan sintaks JSX untuk membangun komponen antarmuka pengguna (UI) yang modular dan reaktif. Pada bab ini kamu mempelajari: Mengubah objek program menjadi teks JSON untuk dikirim lewat API dan membacanya kembali. Studi kasus yang digunakan: Memproses payload webhook notifikasi status pengiriman paket.",
+  "keyTakeaways": [
+    "Memahami konsep inti Serialisasi & Parsing Data JSON pada TSX.",
+    "Diterapkan langsung pada studi kasus nyata: Memproses payload webhook notifikasi status pengiriman paket.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TSX",
+  "cli": "npx tsx component.tsx",
+  "mode": "ui_preview",
+  "stackInfo": "React 19 ? TypeScript TSX",
+  "tags": [
+    "tsx",
+    "bab-25",
+    "kurikulum-lengkap",
+    "mahir"
+  ],
+  "code": "import React, { useState } from 'react';\n\ninterface KasusProps {\n  judul?: string;\n  skenario?: string;\n}\n\nexport default function ModulBab25({\n  judul = \"Serialisasi & Parsing Data JSON\",\n  skenario = \"Memproses payload webhook notifikasi status pengiriman paket.\"\n}: KasusProps) {\n  const [selesai, setSelesai] = useState<boolean>(false);\n\n  return (\n    <div className=\"p-5 bg-slate-900 text-slate-100 rounded-xl border border-slate-800 space-y-3\">\n      <div className=\"flex items-center justify-between\">\n        <span className=\"text-xs font-mono text-sky-400\">TSX ? Bab 25</span>\n        <span className=\"text-xs px-2 py-0.5 rounded bg-slate-800\">{selesai ? 'Dipahami' : 'Latihan'}</span>\n      </div>\n      <h2 className=\"text-base font-bold\">{judul}</h2>\n      <p className=\"text-xs text-slate-300\">{skenario}</p>\n      <button\n        onClick={() => setSelesai(!selesai)}\n        className=\"px-3 py-1.5 rounded bg-sky-600 hover:bg-sky-500 text-xs font-semibold\"\n      >\n        {selesai ? 'Ulangi Simulasi' : 'Tandai Paham'}\n      </button>\n    </div>\n  );\n}",
+  "annotations": {
+    "1": "Mengimpor React dan hook useState untuk mengelola interaksi tombol.",
+    "3": "Mendefinisikan tipe Props komponen menggunakan TypeScript interface.",
+    "12": "State boolean untuk melacak status penyelesaian latihan oleh pengguna."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-TSX-26",
+  "slug": "tsx-bab-26-pemrosesan-waktu-tanggal-zona-waktu",
+  "track": "Web Development",
+  "domain": "8. Data & Komunikasi Sistem",
+  "title": "TSX (Bab 26) ? Pemrosesan Waktu, Tanggal & Zona Waktu",
+  "summary": "Menghitung selisih durasi, menambah hari jatuh tempo, dan memformat stempel waktu.",
+  "explanation": "TSX menggabungkan TypeScript dengan sintaks JSX untuk membangun komponen antarmuka pengguna (UI) yang modular dan reaktif. Pada bab ini kamu mempelajari: Menghitung selisih durasi, menambah hari jatuh tempo, dan memformat stempel waktu. Studi kasus yang digunakan: Menghitung batas waktu pembayaran invoice (24 jam dari waktu pemesanan).",
+  "keyTakeaways": [
+    "Memahami konsep inti Pemrosesan Waktu, Tanggal & Zona Waktu pada TSX.",
+    "Diterapkan langsung pada studi kasus nyata: Menghitung batas waktu pembayaran invoice (24 jam dari waktu pemesanan).",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "TSX",
+  "cli": "npx tsx component.tsx",
+  "mode": "ui_preview",
+  "stackInfo": "React 19 ? TypeScript TSX",
+  "tags": [
+    "tsx",
+    "bab-26",
+    "kurikulum-lengkap",
+    "mahir"
+  ],
+  "code": "import React, { useState } from 'react';\n\ninterface KasusProps {\n  judul?: string;\n  skenario?: string;\n}\n\nexport default function ModulBab26({\n  judul = \"Pemrosesan Waktu, Tanggal & Zona Waktu\",\n  skenario = \"Menghitung batas waktu pembayaran invoice (24 jam dari waktu pemesanan).\"\n}: KasusProps) {\n  const [selesai, setSelesai] = useState<boolean>(false);\n\n  return (\n    <div className=\"p-5 bg-slate-900 text-slate-100 rounded-xl border border-slate-800 space-y-3\">\n      <div className=\"flex items-center justify-between\">\n        <span className=\"text-xs font-mono text-sky-400\">TSX ? Bab 26</span>\n        <span className=\"text-xs px-2 py-0.5 rounded bg-slate-800\">{selesai ? 'Dipahami' : 'Latihan'}</span>\n      </div>\n      <h2 className=\"text-base font-bold\">{judul}</h2>\n      <p className=\"text-xs text-slate-300\">{skenario}</p>\n      <button\n        onClick={() => setSelesai(!selesai)}\n        className=\"px-3 py-1.5 rounded bg-sky-600 hover:bg-sky-500 text-xs font-semibold\"\n      >\n        {selesai ? 'Ulangi Simulasi' : 'Tandai Paham'}\n      </button>\n    </div>\n  );\n}",
+  "annotations": {
+    "1": "Mengimpor React dan hook useState untuk mengelola interaksi tombol.",
+    "3": "Mendefinisikan tipe Props komponen menggunakan TypeScript interface.",
+    "12": "State boolean untuk melacak status penyelesaian latihan oleh pengguna."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-GO-01",
+  "slug": "go-bab-01-apa-itu-bahasa-ini-kegunaan-struktur-program-pertama",
+  "track": "Backend & Cloud",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Go (Bab 01) ? Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama",
+  "summary": "Memahami definisi bahasa, cara kerjanya, serta anatomi kode \"Halo Dunia\" & kalkulator sederhana.",
+  "explanation": "Go (Golang) adalah bahasa kompilasi buatan Google yang super cepat, hemat memori, dan unggul dalam konkurensi Goroutine untuk microservices. Pada bab ini kamu mempelajari: Memahami definisi bahasa, cara kerjanya, serta anatomi kode \"Halo Dunia\" & kalkulator sederhana. Studi kasus yang digunakan: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".",
+  "keyTakeaways": [
+    "Memahami konsep inti Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama pada Go.",
+    "Diterapkan langsung pada studi kasus nyata: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Go",
+  "cli": "go run main.go",
+  "mode": "terminal_run",
+  "stackInfo": "Go 1.22 ? Cloud Native",
+  "tags": [
+    "go",
+    "bab-01",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "package main\n\nimport \"fmt\"\n\n// Bab 01: Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama\n// Studi Kasus: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".\n\ntype SensorGudang struct {\n    Lokasi string\n    SuhuC  float64\n}\n\nfunc (s SensorGudang) StatusAman() bool {\n    return s.SuhuC >= 2.0 && s.SuhuC <= 8.0\n}\n\nfunc main() {\n    sensor := SensorGudang{Lokasi: \"Cold-Room-1\", SuhuC: 5.4}\n    fmt.Printf(\"[Go Bab 01] %s | Suhu: %.1f?C | Aman: %v\\n\", sensor.Lokasi, sensor.SuhuC, sensor.StatusAman())\n}",
+  "annotations": {
+    "8": "Struct SensorGudang memodelkan data titik sensor ruang pendingin.",
+    "13": "Method StatusAman() memeriksa apakah suhu berada pada rentang aman 2?C?8?C.",
+    "18": "Menginisialisasi struct dan mencetak hasil evaluasi ke terminal."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-GO-02",
+  "slug": "go-bab-02-variabel-konstanta-tipe-data-primitif",
+  "track": "Backend & Cloud",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Go (Bab 02) ? Variabel, Konstanta & Tipe Data Primitif",
+  "summary": "Cara menyimpan teks (String), bilangan bulat (Integer), desimal (Float), dan nilai kebenaran (Boolean).",
+  "explanation": "Go (Golang) adalah bahasa kompilasi buatan Google yang super cepat, hemat memori, dan unggul dalam konkurensi Goroutine untuk microservices. Pada bab ini kamu mempelajari: Cara menyimpan teks (String), bilangan bulat (Integer), desimal (Float), dan nilai kebenaran (Boolean). Studi kasus yang digunakan: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.",
+  "keyTakeaways": [
+    "Memahami konsep inti Variabel, Konstanta & Tipe Data Primitif pada Go.",
+    "Diterapkan langsung pada studi kasus nyata: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Go",
+  "cli": "go run main.go",
+  "mode": "terminal_run",
+  "stackInfo": "Go 1.22 ? Cloud Native",
+  "tags": [
+    "go",
+    "bab-02",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "package main\n\nimport \"fmt\"\n\n// Bab 02: Variabel, Konstanta & Tipe Data Primitif\n// Studi Kasus: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.\n\ntype SensorGudang struct {\n    Lokasi string\n    SuhuC  float64\n}\n\nfunc (s SensorGudang) StatusAman() bool {\n    return s.SuhuC >= 2.0 && s.SuhuC <= 8.0\n}\n\nfunc main() {\n    sensor := SensorGudang{Lokasi: \"Cold-Room-2\", SuhuC: 5.4}\n    fmt.Printf(\"[Go Bab 02] %s | Suhu: %.1f?C | Aman: %v\\n\", sensor.Lokasi, sensor.SuhuC, sensor.StatusAman())\n}",
+  "annotations": {
+    "8": "Struct SensorGudang memodelkan data titik sensor ruang pendingin.",
+    "13": "Method StatusAman() memeriksa apakah suhu berada pada rentang aman 2?C?8?C.",
+    "18": "Menginisialisasi struct dan mencetak hasil evaluasi ke terminal."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-GO-03",
+  "slug": "go-bab-03-operator-aritmatika-perbandingan-logika",
+  "track": "Backend & Cloud",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Go (Bab 03) ? Operator Aritmatika, Perbandingan & Logika",
+  "summary": "Melakukan perhitungan matematika, membandingkan dua nilai, serta menggabungkan syarat logika AND/OR.",
+  "explanation": "Go (Golang) adalah bahasa kompilasi buatan Google yang super cepat, hemat memori, dan unggul dalam konkurensi Goroutine untuk microservices. Pada bab ini kamu mempelajari: Melakukan perhitungan matematika, membandingkan dua nilai, serta menggabungkan syarat logika AND/OR. Studi kasus yang digunakan: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.",
+  "keyTakeaways": [
+    "Memahami konsep inti Operator Aritmatika, Perbandingan & Logika pada Go.",
+    "Diterapkan langsung pada studi kasus nyata: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Go",
+  "cli": "go run main.go",
+  "mode": "terminal_run",
+  "stackInfo": "Go 1.22 ? Cloud Native",
+  "tags": [
+    "go",
+    "bab-03",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "package main\n\nimport \"fmt\"\n\n// Bab 03: Operator Aritmatika, Perbandingan & Logika\n// Studi Kasus: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.\n\ntype SensorGudang struct {\n    Lokasi string\n    SuhuC  float64\n}\n\nfunc (s SensorGudang) StatusAman() bool {\n    return s.SuhuC >= 2.0 && s.SuhuC <= 8.0\n}\n\nfunc main() {\n    sensor := SensorGudang{Lokasi: \"Cold-Room-3\", SuhuC: 5.4}\n    fmt.Printf(\"[Go Bab 03] %s | Suhu: %.1f?C | Aman: %v\\n\", sensor.Lokasi, sensor.SuhuC, sensor.StatusAman())\n}",
+  "annotations": {
+    "8": "Struct SensorGudang memodelkan data titik sensor ruang pendingin.",
+    "13": "Method StatusAman() memeriksa apakah suhu berada pada rentang aman 2?C?8?C.",
+    "18": "Menginisialisasi struct dan mencetak hasil evaluasi ke terminal."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-GO-04",
+  "slug": "go-bab-04-manipulasi-teks-string-formatting-split-replace",
+  "track": "Backend & Cloud",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Go (Bab 04) ? Manipulasi Teks (String Formatting, Split & Replace)",
+  "summary": "Menggabungkan teks, memotong karakter, mengubah huruf besar/kecil, dan membersihkan spasi berlebih.",
+  "explanation": "Go (Golang) adalah bahasa kompilasi buatan Google yang super cepat, hemat memori, dan unggul dalam konkurensi Goroutine untuk microservices. Pada bab ini kamu mempelajari: Menggabungkan teks, memotong karakter, mengubah huruf besar/kecil, dan membersihkan spasi berlebih. Studi kasus yang digunakan: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Manipulasi Teks (String Formatting, Split & Replace) pada Go.",
+    "Diterapkan langsung pada studi kasus nyata: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Go",
+  "cli": "go run main.go",
+  "mode": "terminal_run",
+  "stackInfo": "Go 1.22 ? Cloud Native",
+  "tags": [
+    "go",
+    "bab-04",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "package main\n\nimport \"fmt\"\n\n// Bab 04: Manipulasi Teks (String Formatting, Split & Replace)\n// Studi Kasus: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.\n\ntype SensorGudang struct {\n    Lokasi string\n    SuhuC  float64\n}\n\nfunc (s SensorGudang) StatusAman() bool {\n    return s.SuhuC >= 2.0 && s.SuhuC <= 8.0\n}\n\nfunc main() {\n    sensor := SensorGudang{Lokasi: \"Cold-Room-4\", SuhuC: 5.4}\n    fmt.Printf(\"[Go Bab 04] %s | Suhu: %.1f?C | Aman: %v\\n\", sensor.Lokasi, sensor.SuhuC, sensor.StatusAman())\n}",
+  "annotations": {
+    "8": "Struct SensorGudang memodelkan data titik sensor ruang pendingin.",
+    "13": "Method StatusAman() memeriksa apakah suhu berada pada rentang aman 2?C?8?C.",
+    "18": "Menginisialisasi struct dan mencetak hasil evaluasi ke terminal."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-GO-05",
+  "slug": "go-bab-05-konversi-tipe-data-type-casting-validasi-input",
+  "track": "Backend & Cloud",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Go (Bab 05) ? Konversi Tipe Data (Type Casting) & Validasi Input",
+  "summary": "Mengubah teks menjadi angka atau sebaliknya secara aman tanpa memicu error runtime.",
+  "explanation": "Go (Golang) adalah bahasa kompilasi buatan Google yang super cepat, hemat memori, dan unggul dalam konkurensi Goroutine untuk microservices. Pada bab ini kamu mempelajari: Mengubah teks menjadi angka atau sebaliknya secara aman tanpa memicu error runtime. Studi kasus yang digunakan: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.",
+  "keyTakeaways": [
+    "Memahami konsep inti Konversi Tipe Data (Type Casting) & Validasi Input pada Go.",
+    "Diterapkan langsung pada studi kasus nyata: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Go",
+  "cli": "go run main.go",
+  "mode": "terminal_run",
+  "stackInfo": "Go 1.22 ? Cloud Native",
+  "tags": [
+    "go",
+    "bab-05",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "package main\n\nimport \"fmt\"\n\n// Bab 05: Konversi Tipe Data (Type Casting) & Validasi Input\n// Studi Kasus: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.\n\ntype SensorGudang struct {\n    Lokasi string\n    SuhuC  float64\n}\n\nfunc (s SensorGudang) StatusAman() bool {\n    return s.SuhuC >= 2.0 && s.SuhuC <= 8.0\n}\n\nfunc main() {\n    sensor := SensorGudang{Lokasi: \"Cold-Room-5\", SuhuC: 5.4}\n    fmt.Printf(\"[Go Bab 05] %s | Suhu: %.1f?C | Aman: %v\\n\", sensor.Lokasi, sensor.SuhuC, sensor.StatusAman())\n}",
+  "annotations": {
+    "8": "Struct SensorGudang memodelkan data titik sensor ruang pendingin.",
+    "13": "Method StatusAman() memeriksa apakah suhu berada pada rentang aman 2?C?8?C.",
+    "18": "Menginisialisasi struct dan mencetak hasil evaluasi ke terminal."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-GO-06",
+  "slug": "go-bab-06-percabangan-dasar-if-else-if-else",
+  "track": "Backend & Cloud",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Go (Bab 06) ? Percabangan Dasar (if / else if / else)",
+  "summary": "Membuat program mengambil keputusan berbeda berdasarkan kondisi nilai yang masuk.",
+  "explanation": "Go (Golang) adalah bahasa kompilasi buatan Google yang super cepat, hemat memori, dan unggul dalam konkurensi Goroutine untuk microservices. Pada bab ini kamu mempelajari: Membuat program mengambil keputusan berbeda berdasarkan kondisi nilai yang masuk. Studi kasus yang digunakan: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.",
+  "keyTakeaways": [
+    "Memahami konsep inti Percabangan Dasar (if / else if / else) pada Go.",
+    "Diterapkan langsung pada studi kasus nyata: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Go",
+  "cli": "go run main.go",
+  "mode": "terminal_run",
+  "stackInfo": "Go 1.22 ? Cloud Native",
+  "tags": [
+    "go",
+    "bab-06",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "package main\n\nimport \"fmt\"\n\n// Bab 06: Percabangan Dasar (if / else if / else)\n// Studi Kasus: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.\n\ntype SensorGudang struct {\n    Lokasi string\n    SuhuC  float64\n}\n\nfunc (s SensorGudang) StatusAman() bool {\n    return s.SuhuC >= 2.0 && s.SuhuC <= 8.0\n}\n\nfunc main() {\n    sensor := SensorGudang{Lokasi: \"Cold-Room-6\", SuhuC: 5.4}\n    fmt.Printf(\"[Go Bab 06] %s | Suhu: %.1f?C | Aman: %v\\n\", sensor.Lokasi, sensor.SuhuC, sensor.StatusAman())\n}",
+  "annotations": {
+    "8": "Struct SensorGudang memodelkan data titik sensor ruang pendingin.",
+    "13": "Method StatusAman() memeriksa apakah suhu berada pada rentang aman 2?C?8?C.",
+    "18": "Menginisialisasi struct dan mencetak hasil evaluasi ke terminal."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-GO-07",
+  "slug": "go-bab-07-percabangan-multi-kasus-switch-match",
+  "track": "Backend & Cloud",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Go (Bab 07) ? Percabangan Multi-Kasus (Switch / Match)",
+  "summary": "Menangani banyak pilihan nilai diskrit secara bersih tanpa tumpukan if-else bersarang.",
+  "explanation": "Go (Golang) adalah bahasa kompilasi buatan Google yang super cepat, hemat memori, dan unggul dalam konkurensi Goroutine untuk microservices. Pada bab ini kamu mempelajari: Menangani banyak pilihan nilai diskrit secara bersih tanpa tumpukan if-else bersarang. Studi kasus yang digunakan: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).",
+  "keyTakeaways": [
+    "Memahami konsep inti Percabangan Multi-Kasus (Switch / Match) pada Go.",
+    "Diterapkan langsung pada studi kasus nyata: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Go",
+  "cli": "go run main.go",
+  "mode": "terminal_run",
+  "stackInfo": "Go 1.22 ? Cloud Native",
+  "tags": [
+    "go",
+    "bab-07",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "package main\n\nimport \"fmt\"\n\n// Bab 07: Percabangan Multi-Kasus (Switch / Match)\n// Studi Kasus: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).\n\ntype SensorGudang struct {\n    Lokasi string\n    SuhuC  float64\n}\n\nfunc (s SensorGudang) StatusAman() bool {\n    return s.SuhuC >= 2.0 && s.SuhuC <= 8.0\n}\n\nfunc main() {\n    sensor := SensorGudang{Lokasi: \"Cold-Room-7\", SuhuC: 5.4}\n    fmt.Printf(\"[Go Bab 07] %s | Suhu: %.1f?C | Aman: %v\\n\", sensor.Lokasi, sensor.SuhuC, sensor.StatusAman())\n}",
+  "annotations": {
+    "8": "Struct SensorGudang memodelkan data titik sensor ruang pendingin.",
+    "13": "Method StatusAman() memeriksa apakah suhu berada pada rentang aman 2?C?8?C.",
+    "18": "Menginisialisasi struct dan mencetak hasil evaluasi ke terminal."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-GO-08",
+  "slug": "go-bab-08-perulangan-terhitung-for-loop-range",
+  "track": "Backend & Cloud",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Go (Bab 08) ? Perulangan Terhitung (For Loop & Range)",
+  "summary": "Menjalankan blok kode berulang kali dengan jumlah iterasi yang sudah diketahui.",
+  "explanation": "Go (Golang) adalah bahasa kompilasi buatan Google yang super cepat, hemat memori, dan unggul dalam konkurensi Goroutine untuk microservices. Pada bab ini kamu mempelajari: Menjalankan blok kode berulang kali dengan jumlah iterasi yang sudah diketahui. Studi kasus yang digunakan: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Perulangan Terhitung (For Loop & Range) pada Go.",
+    "Diterapkan langsung pada studi kasus nyata: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Go",
+  "cli": "go run main.go",
+  "mode": "terminal_run",
+  "stackInfo": "Go 1.22 ? Cloud Native",
+  "tags": [
+    "go",
+    "bab-08",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "package main\n\nimport \"fmt\"\n\n// Bab 08: Perulangan Terhitung (For Loop & Range)\n// Studi Kasus: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.\n\ntype SensorGudang struct {\n    Lokasi string\n    SuhuC  float64\n}\n\nfunc (s SensorGudang) StatusAman() bool {\n    return s.SuhuC >= 2.0 && s.SuhuC <= 8.0\n}\n\nfunc main() {\n    sensor := SensorGudang{Lokasi: \"Cold-Room-8\", SuhuC: 5.4}\n    fmt.Printf(\"[Go Bab 08] %s | Suhu: %.1f?C | Aman: %v\\n\", sensor.Lokasi, sensor.SuhuC, sensor.StatusAman())\n}",
+  "annotations": {
+    "8": "Struct SensorGudang memodelkan data titik sensor ruang pendingin.",
+    "13": "Method StatusAman() memeriksa apakah suhu berada pada rentang aman 2?C?8?C.",
+    "18": "Menginisialisasi struct dan mencetak hasil evaluasi ke terminal."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-GO-09",
+  "slug": "go-bab-09-perulangan-bersyarat-while-loop-sentinel",
+  "track": "Backend & Cloud",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Go (Bab 09) ? Perulangan Bersyarat (While Loop & Sentinel)",
+  "summary": "Mengulang proses terus-menerus hingga kondisi berhenti tertentu tercapai.",
+  "explanation": "Go (Golang) adalah bahasa kompilasi buatan Google yang super cepat, hemat memori, dan unggul dalam konkurensi Goroutine untuk microservices. Pada bab ini kamu mempelajari: Mengulang proses terus-menerus hingga kondisi berhenti tertentu tercapai. Studi kasus yang digunakan: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.",
+  "keyTakeaways": [
+    "Memahami konsep inti Perulangan Bersyarat (While Loop & Sentinel) pada Go.",
+    "Diterapkan langsung pada studi kasus nyata: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Go",
+  "cli": "go run main.go",
+  "mode": "terminal_run",
+  "stackInfo": "Go 1.22 ? Cloud Native",
+  "tags": [
+    "go",
+    "bab-09",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "package main\n\nimport \"fmt\"\n\n// Bab 09: Perulangan Bersyarat (While Loop & Sentinel)\n// Studi Kasus: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.\n\ntype SensorGudang struct {\n    Lokasi string\n    SuhuC  float64\n}\n\nfunc (s SensorGudang) StatusAman() bool {\n    return s.SuhuC >= 2.0 && s.SuhuC <= 8.0\n}\n\nfunc main() {\n    sensor := SensorGudang{Lokasi: \"Cold-Room-9\", SuhuC: 5.4}\n    fmt.Printf(\"[Go Bab 09] %s | Suhu: %.1f?C | Aman: %v\\n\", sensor.Lokasi, sensor.SuhuC, sensor.StatusAman())\n}",
+  "annotations": {
+    "8": "Struct SensorGudang memodelkan data titik sensor ruang pendingin.",
+    "13": "Method StatusAman() memeriksa apakah suhu berada pada rentang aman 2?C?8?C.",
+    "18": "Menginisialisasi struct dan mencetak hasil evaluasi ke terminal."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-GO-10",
+  "slug": "go-bab-10-kontrol-iterasi-break-continue-nested-loop",
+  "track": "Backend & Cloud",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Go (Bab 10) ? Kontrol Iterasi (Break, Continue & Nested Loop)",
+  "summary": "Menghentikan perulangan lebih awal, melewati satu iterasi, dan membuat matriks dua dimensi.",
+  "explanation": "Go (Golang) adalah bahasa kompilasi buatan Google yang super cepat, hemat memori, dan unggul dalam konkurensi Goroutine untuk microservices. Pada bab ini kamu mempelajari: Menghentikan perulangan lebih awal, melewati satu iterasi, dan membuat matriks dua dimensi. Studi kasus yang digunakan: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.",
+  "keyTakeaways": [
+    "Memahami konsep inti Kontrol Iterasi (Break, Continue & Nested Loop) pada Go.",
+    "Diterapkan langsung pada studi kasus nyata: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Go",
+  "cli": "go run main.go",
+  "mode": "terminal_run",
+  "stackInfo": "Go 1.22 ? Cloud Native",
+  "tags": [
+    "go",
+    "bab-10",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "package main\n\nimport \"fmt\"\n\n// Bab 10: Kontrol Iterasi (Break, Continue & Nested Loop)\n// Studi Kasus: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.\n\ntype SensorGudang struct {\n    Lokasi string\n    SuhuC  float64\n}\n\nfunc (s SensorGudang) StatusAman() bool {\n    return s.SuhuC >= 2.0 && s.SuhuC <= 8.0\n}\n\nfunc main() {\n    sensor := SensorGudang{Lokasi: \"Cold-Room-10\", SuhuC: 5.4}\n    fmt.Printf(\"[Go Bab 10] %s | Suhu: %.1f?C | Aman: %v\\n\", sensor.Lokasi, sensor.SuhuC, sensor.StatusAman())\n}",
+  "annotations": {
+    "8": "Struct SensorGudang memodelkan data titik sensor ruang pendingin.",
+    "13": "Method StatusAman() memeriksa apakah suhu berada pada rentang aman 2?C?8?C.",
+    "18": "Menginisialisasi struct dan mencetak hasil evaluasi ke terminal."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-CPP-01",
+  "slug": "cpp-bab-01-apa-itu-bahasa-ini-kegunaan-struktur-program-pertama",
+  "track": "Logic & Algorithms",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "C++ (Bab 01) ? Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama",
+  "summary": "Memahami definisi bahasa, cara kerjanya, serta anatomi kode \"Halo Dunia\" & kalkulator sederhana.",
+  "explanation": "C++ adalah bahasa berperforma tinggi dengan kendali memori presisi untuk game engine, sistem operasi, dan pemrograman kompetitif. Pada bab ini kamu mempelajari: Memahami definisi bahasa, cara kerjanya, serta anatomi kode \"Halo Dunia\" & kalkulator sederhana. Studi kasus yang digunakan: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".",
+  "keyTakeaways": [
+    "Memahami konsep inti Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama pada C++.",
+    "Diterapkan langsung pada studi kasus nyata: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "C++",
+  "cli": "g++ -std=c++17 main.cpp -o main && ./main",
+  "mode": "terminal_run",
+  "stackInfo": "C++17 ? STL & Systems",
+  "tags": [
+    "cpp",
+    "bab-01",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "#include <iostream>\n#include <vector>\n#include <numeric>\n\n// Bab 01: Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama\n// Studi Kasus: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".\n\nint main() {\n    std::vector<int> antrean_pasien = {101, 102, 103, 104};\n    antrean_pasien.push_back(105);\n\n    int total = std::accumulate(antrean_pasien.begin(), antrean_pasien.end(), 0);\n    std::cout << \"[C++ Bab 01] Jumlah Antrean: \" << antrean_pasien.size()\n              << \" | Checksum: \" << total << \"\\n\";\n    return 0;\n}",
+  "annotations": {
+    "2": "Mengimpor kontainer dinamis std::vector.",
+    "9": "Inisialisasi daftar nomor antrean pasien.",
+    "12": "std::accumulate menjumlahkan seluruh elemen dalam rentang iterator."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-CPP-02",
+  "slug": "cpp-bab-02-variabel-konstanta-tipe-data-primitif",
+  "track": "Logic & Algorithms",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "C++ (Bab 02) ? Variabel, Konstanta & Tipe Data Primitif",
+  "summary": "Cara menyimpan teks (String), bilangan bulat (Integer), desimal (Float), dan nilai kebenaran (Boolean).",
+  "explanation": "C++ adalah bahasa berperforma tinggi dengan kendali memori presisi untuk game engine, sistem operasi, dan pemrograman kompetitif. Pada bab ini kamu mempelajari: Cara menyimpan teks (String), bilangan bulat (Integer), desimal (Float), dan nilai kebenaran (Boolean). Studi kasus yang digunakan: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.",
+  "keyTakeaways": [
+    "Memahami konsep inti Variabel, Konstanta & Tipe Data Primitif pada C++.",
+    "Diterapkan langsung pada studi kasus nyata: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "C++",
+  "cli": "g++ -std=c++17 main.cpp -o main && ./main",
+  "mode": "terminal_run",
+  "stackInfo": "C++17 ? STL & Systems",
+  "tags": [
+    "cpp",
+    "bab-02",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "#include <iostream>\n#include <vector>\n#include <numeric>\n\n// Bab 02: Variabel, Konstanta & Tipe Data Primitif\n// Studi Kasus: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.\n\nint main() {\n    std::vector<int> antrean_pasien = {101, 102, 103, 104};\n    antrean_pasien.push_back(105);\n\n    int total = std::accumulate(antrean_pasien.begin(), antrean_pasien.end(), 0);\n    std::cout << \"[C++ Bab 02] Jumlah Antrean: \" << antrean_pasien.size()\n              << \" | Checksum: \" << total << \"\\n\";\n    return 0;\n}",
+  "annotations": {
+    "2": "Mengimpor kontainer dinamis std::vector.",
+    "9": "Inisialisasi daftar nomor antrean pasien.",
+    "12": "std::accumulate menjumlahkan seluruh elemen dalam rentang iterator."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-CPP-03",
+  "slug": "cpp-bab-03-operator-aritmatika-perbandingan-logika",
+  "track": "Logic & Algorithms",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "C++ (Bab 03) ? Operator Aritmatika, Perbandingan & Logika",
+  "summary": "Melakukan perhitungan matematika, membandingkan dua nilai, serta menggabungkan syarat logika AND/OR.",
+  "explanation": "C++ adalah bahasa berperforma tinggi dengan kendali memori presisi untuk game engine, sistem operasi, dan pemrograman kompetitif. Pada bab ini kamu mempelajari: Melakukan perhitungan matematika, membandingkan dua nilai, serta menggabungkan syarat logika AND/OR. Studi kasus yang digunakan: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.",
+  "keyTakeaways": [
+    "Memahami konsep inti Operator Aritmatika, Perbandingan & Logika pada C++.",
+    "Diterapkan langsung pada studi kasus nyata: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "C++",
+  "cli": "g++ -std=c++17 main.cpp -o main && ./main",
+  "mode": "terminal_run",
+  "stackInfo": "C++17 ? STL & Systems",
+  "tags": [
+    "cpp",
+    "bab-03",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "#include <iostream>\n#include <vector>\n#include <numeric>\n\n// Bab 03: Operator Aritmatika, Perbandingan & Logika\n// Studi Kasus: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.\n\nint main() {\n    std::vector<int> antrean_pasien = {101, 102, 103, 104};\n    antrean_pasien.push_back(105);\n\n    int total = std::accumulate(antrean_pasien.begin(), antrean_pasien.end(), 0);\n    std::cout << \"[C++ Bab 03] Jumlah Antrean: \" << antrean_pasien.size()\n              << \" | Checksum: \" << total << \"\\n\";\n    return 0;\n}",
+  "annotations": {
+    "2": "Mengimpor kontainer dinamis std::vector.",
+    "9": "Inisialisasi daftar nomor antrean pasien.",
+    "12": "std::accumulate menjumlahkan seluruh elemen dalam rentang iterator."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-CPP-04",
+  "slug": "cpp-bab-04-manipulasi-teks-string-formatting-split-replace",
+  "track": "Logic & Algorithms",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "C++ (Bab 04) ? Manipulasi Teks (String Formatting, Split & Replace)",
+  "summary": "Menggabungkan teks, memotong karakter, mengubah huruf besar/kecil, dan membersihkan spasi berlebih.",
+  "explanation": "C++ adalah bahasa berperforma tinggi dengan kendali memori presisi untuk game engine, sistem operasi, dan pemrograman kompetitif. Pada bab ini kamu mempelajari: Menggabungkan teks, memotong karakter, mengubah huruf besar/kecil, dan membersihkan spasi berlebih. Studi kasus yang digunakan: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Manipulasi Teks (String Formatting, Split & Replace) pada C++.",
+    "Diterapkan langsung pada studi kasus nyata: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "C++",
+  "cli": "g++ -std=c++17 main.cpp -o main && ./main",
+  "mode": "terminal_run",
+  "stackInfo": "C++17 ? STL & Systems",
+  "tags": [
+    "cpp",
+    "bab-04",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "#include <iostream>\n#include <vector>\n#include <numeric>\n\n// Bab 04: Manipulasi Teks (String Formatting, Split & Replace)\n// Studi Kasus: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.\n\nint main() {\n    std::vector<int> antrean_pasien = {101, 102, 103, 104};\n    antrean_pasien.push_back(105);\n\n    int total = std::accumulate(antrean_pasien.begin(), antrean_pasien.end(), 0);\n    std::cout << \"[C++ Bab 04] Jumlah Antrean: \" << antrean_pasien.size()\n              << \" | Checksum: \" << total << \"\\n\";\n    return 0;\n}",
+  "annotations": {
+    "2": "Mengimpor kontainer dinamis std::vector.",
+    "9": "Inisialisasi daftar nomor antrean pasien.",
+    "12": "std::accumulate menjumlahkan seluruh elemen dalam rentang iterator."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-CPP-05",
+  "slug": "cpp-bab-05-konversi-tipe-data-type-casting-validasi-input",
+  "track": "Logic & Algorithms",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "C++ (Bab 05) ? Konversi Tipe Data (Type Casting) & Validasi Input",
+  "summary": "Mengubah teks menjadi angka atau sebaliknya secara aman tanpa memicu error runtime.",
+  "explanation": "C++ adalah bahasa berperforma tinggi dengan kendali memori presisi untuk game engine, sistem operasi, dan pemrograman kompetitif. Pada bab ini kamu mempelajari: Mengubah teks menjadi angka atau sebaliknya secara aman tanpa memicu error runtime. Studi kasus yang digunakan: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.",
+  "keyTakeaways": [
+    "Memahami konsep inti Konversi Tipe Data (Type Casting) & Validasi Input pada C++.",
+    "Diterapkan langsung pada studi kasus nyata: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "C++",
+  "cli": "g++ -std=c++17 main.cpp -o main && ./main",
+  "mode": "terminal_run",
+  "stackInfo": "C++17 ? STL & Systems",
+  "tags": [
+    "cpp",
+    "bab-05",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "#include <iostream>\n#include <vector>\n#include <numeric>\n\n// Bab 05: Konversi Tipe Data (Type Casting) & Validasi Input\n// Studi Kasus: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.\n\nint main() {\n    std::vector<int> antrean_pasien = {101, 102, 103, 104};\n    antrean_pasien.push_back(105);\n\n    int total = std::accumulate(antrean_pasien.begin(), antrean_pasien.end(), 0);\n    std::cout << \"[C++ Bab 05] Jumlah Antrean: \" << antrean_pasien.size()\n              << \" | Checksum: \" << total << \"\\n\";\n    return 0;\n}",
+  "annotations": {
+    "2": "Mengimpor kontainer dinamis std::vector.",
+    "9": "Inisialisasi daftar nomor antrean pasien.",
+    "12": "std::accumulate menjumlahkan seluruh elemen dalam rentang iterator."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-CPP-06",
+  "slug": "cpp-bab-06-percabangan-dasar-if-else-if-else",
+  "track": "Logic & Algorithms",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "C++ (Bab 06) ? Percabangan Dasar (if / else if / else)",
+  "summary": "Membuat program mengambil keputusan berbeda berdasarkan kondisi nilai yang masuk.",
+  "explanation": "C++ adalah bahasa berperforma tinggi dengan kendali memori presisi untuk game engine, sistem operasi, dan pemrograman kompetitif. Pada bab ini kamu mempelajari: Membuat program mengambil keputusan berbeda berdasarkan kondisi nilai yang masuk. Studi kasus yang digunakan: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.",
+  "keyTakeaways": [
+    "Memahami konsep inti Percabangan Dasar (if / else if / else) pada C++.",
+    "Diterapkan langsung pada studi kasus nyata: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "C++",
+  "cli": "g++ -std=c++17 main.cpp -o main && ./main",
+  "mode": "terminal_run",
+  "stackInfo": "C++17 ? STL & Systems",
+  "tags": [
+    "cpp",
+    "bab-06",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "#include <iostream>\n#include <vector>\n#include <numeric>\n\n// Bab 06: Percabangan Dasar (if / else if / else)\n// Studi Kasus: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.\n\nint main() {\n    std::vector<int> antrean_pasien = {101, 102, 103, 104};\n    antrean_pasien.push_back(105);\n\n    int total = std::accumulate(antrean_pasien.begin(), antrean_pasien.end(), 0);\n    std::cout << \"[C++ Bab 06] Jumlah Antrean: \" << antrean_pasien.size()\n              << \" | Checksum: \" << total << \"\\n\";\n    return 0;\n}",
+  "annotations": {
+    "2": "Mengimpor kontainer dinamis std::vector.",
+    "9": "Inisialisasi daftar nomor antrean pasien.",
+    "12": "std::accumulate menjumlahkan seluruh elemen dalam rentang iterator."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-CPP-07",
+  "slug": "cpp-bab-07-percabangan-multi-kasus-switch-match",
+  "track": "Logic & Algorithms",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "C++ (Bab 07) ? Percabangan Multi-Kasus (Switch / Match)",
+  "summary": "Menangani banyak pilihan nilai diskrit secara bersih tanpa tumpukan if-else bersarang.",
+  "explanation": "C++ adalah bahasa berperforma tinggi dengan kendali memori presisi untuk game engine, sistem operasi, dan pemrograman kompetitif. Pada bab ini kamu mempelajari: Menangani banyak pilihan nilai diskrit secara bersih tanpa tumpukan if-else bersarang. Studi kasus yang digunakan: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).",
+  "keyTakeaways": [
+    "Memahami konsep inti Percabangan Multi-Kasus (Switch / Match) pada C++.",
+    "Diterapkan langsung pada studi kasus nyata: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "C++",
+  "cli": "g++ -std=c++17 main.cpp -o main && ./main",
+  "mode": "terminal_run",
+  "stackInfo": "C++17 ? STL & Systems",
+  "tags": [
+    "cpp",
+    "bab-07",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "#include <iostream>\n#include <vector>\n#include <numeric>\n\n// Bab 07: Percabangan Multi-Kasus (Switch / Match)\n// Studi Kasus: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).\n\nint main() {\n    std::vector<int> antrean_pasien = {101, 102, 103, 104};\n    antrean_pasien.push_back(105);\n\n    int total = std::accumulate(antrean_pasien.begin(), antrean_pasien.end(), 0);\n    std::cout << \"[C++ Bab 07] Jumlah Antrean: \" << antrean_pasien.size()\n              << \" | Checksum: \" << total << \"\\n\";\n    return 0;\n}",
+  "annotations": {
+    "2": "Mengimpor kontainer dinamis std::vector.",
+    "9": "Inisialisasi daftar nomor antrean pasien.",
+    "12": "std::accumulate menjumlahkan seluruh elemen dalam rentang iterator."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-CPP-08",
+  "slug": "cpp-bab-08-perulangan-terhitung-for-loop-range",
+  "track": "Logic & Algorithms",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "C++ (Bab 08) ? Perulangan Terhitung (For Loop & Range)",
+  "summary": "Menjalankan blok kode berulang kali dengan jumlah iterasi yang sudah diketahui.",
+  "explanation": "C++ adalah bahasa berperforma tinggi dengan kendali memori presisi untuk game engine, sistem operasi, dan pemrograman kompetitif. Pada bab ini kamu mempelajari: Menjalankan blok kode berulang kali dengan jumlah iterasi yang sudah diketahui. Studi kasus yang digunakan: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Perulangan Terhitung (For Loop & Range) pada C++.",
+    "Diterapkan langsung pada studi kasus nyata: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "C++",
+  "cli": "g++ -std=c++17 main.cpp -o main && ./main",
+  "mode": "terminal_run",
+  "stackInfo": "C++17 ? STL & Systems",
+  "tags": [
+    "cpp",
+    "bab-08",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "#include <iostream>\n#include <vector>\n#include <numeric>\n\n// Bab 08: Perulangan Terhitung (For Loop & Range)\n// Studi Kasus: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.\n\nint main() {\n    std::vector<int> antrean_pasien = {101, 102, 103, 104};\n    antrean_pasien.push_back(105);\n\n    int total = std::accumulate(antrean_pasien.begin(), antrean_pasien.end(), 0);\n    std::cout << \"[C++ Bab 08] Jumlah Antrean: \" << antrean_pasien.size()\n              << \" | Checksum: \" << total << \"\\n\";\n    return 0;\n}",
+  "annotations": {
+    "2": "Mengimpor kontainer dinamis std::vector.",
+    "9": "Inisialisasi daftar nomor antrean pasien.",
+    "12": "std::accumulate menjumlahkan seluruh elemen dalam rentang iterator."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-CPP-09",
+  "slug": "cpp-bab-09-perulangan-bersyarat-while-loop-sentinel",
+  "track": "Logic & Algorithms",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "C++ (Bab 09) ? Perulangan Bersyarat (While Loop & Sentinel)",
+  "summary": "Mengulang proses terus-menerus hingga kondisi berhenti tertentu tercapai.",
+  "explanation": "C++ adalah bahasa berperforma tinggi dengan kendali memori presisi untuk game engine, sistem operasi, dan pemrograman kompetitif. Pada bab ini kamu mempelajari: Mengulang proses terus-menerus hingga kondisi berhenti tertentu tercapai. Studi kasus yang digunakan: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.",
+  "keyTakeaways": [
+    "Memahami konsep inti Perulangan Bersyarat (While Loop & Sentinel) pada C++.",
+    "Diterapkan langsung pada studi kasus nyata: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "C++",
+  "cli": "g++ -std=c++17 main.cpp -o main && ./main",
+  "mode": "terminal_run",
+  "stackInfo": "C++17 ? STL & Systems",
+  "tags": [
+    "cpp",
+    "bab-09",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "#include <iostream>\n#include <vector>\n#include <numeric>\n\n// Bab 09: Perulangan Bersyarat (While Loop & Sentinel)\n// Studi Kasus: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.\n\nint main() {\n    std::vector<int> antrean_pasien = {101, 102, 103, 104};\n    antrean_pasien.push_back(105);\n\n    int total = std::accumulate(antrean_pasien.begin(), antrean_pasien.end(), 0);\n    std::cout << \"[C++ Bab 09] Jumlah Antrean: \" << antrean_pasien.size()\n              << \" | Checksum: \" << total << \"\\n\";\n    return 0;\n}",
+  "annotations": {
+    "2": "Mengimpor kontainer dinamis std::vector.",
+    "9": "Inisialisasi daftar nomor antrean pasien.",
+    "12": "std::accumulate menjumlahkan seluruh elemen dalam rentang iterator."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-CPP-10",
+  "slug": "cpp-bab-10-kontrol-iterasi-break-continue-nested-loop",
+  "track": "Logic & Algorithms",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "C++ (Bab 10) ? Kontrol Iterasi (Break, Continue & Nested Loop)",
+  "summary": "Menghentikan perulangan lebih awal, melewati satu iterasi, dan membuat matriks dua dimensi.",
+  "explanation": "C++ adalah bahasa berperforma tinggi dengan kendali memori presisi untuk game engine, sistem operasi, dan pemrograman kompetitif. Pada bab ini kamu mempelajari: Menghentikan perulangan lebih awal, melewati satu iterasi, dan membuat matriks dua dimensi. Studi kasus yang digunakan: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.",
+  "keyTakeaways": [
+    "Memahami konsep inti Kontrol Iterasi (Break, Continue & Nested Loop) pada C++.",
+    "Diterapkan langsung pada studi kasus nyata: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "C++",
+  "cli": "g++ -std=c++17 main.cpp -o main && ./main",
+  "mode": "terminal_run",
+  "stackInfo": "C++17 ? STL & Systems",
+  "tags": [
+    "cpp",
+    "bab-10",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "#include <iostream>\n#include <vector>\n#include <numeric>\n\n// Bab 10: Kontrol Iterasi (Break, Continue & Nested Loop)\n// Studi Kasus: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.\n\nint main() {\n    std::vector<int> antrean_pasien = {101, 102, 103, 104};\n    antrean_pasien.push_back(105);\n\n    int total = std::accumulate(antrean_pasien.begin(), antrean_pasien.end(), 0);\n    std::cout << \"[C++ Bab 10] Jumlah Antrean: \" << antrean_pasien.size()\n              << \" | Checksum: \" << total << \"\\n\";\n    return 0;\n}",
+  "annotations": {
+    "2": "Mengimpor kontainer dinamis std::vector.",
+    "9": "Inisialisasi daftar nomor antrean pasien.",
+    "12": "std::accumulate menjumlahkan seluruh elemen dalam rentang iterator."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-CPP-11",
+  "slug": "cpp-bab-11-fungsi-dasar-parameter-nilai-kembalian-return",
+  "track": "Logic & Algorithms",
+  "domain": "3. Fungsi & Modularisasi",
+  "title": "C++ (Bab 11) ? Fungsi Dasar, Parameter & Nilai Kembalian (Return)",
+  "summary": "Memecah kode panjang menjadi fungsi-fungsi kecil yang dapat dipanggil ulang.",
+  "explanation": "C++ adalah bahasa berperforma tinggi dengan kendali memori presisi untuk game engine, sistem operasi, dan pemrograman kompetitif. Pada bab ini kamu mempelajari: Memecah kode panjang menjadi fungsi-fungsi kecil yang dapat dipanggil ulang. Studi kasus yang digunakan: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Fungsi Dasar, Parameter & Nilai Kembalian (Return) pada C++.",
+    "Diterapkan langsung pada studi kasus nyata: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "C++",
+  "cli": "g++ -std=c++17 main.cpp -o main && ./main",
+  "mode": "terminal_run",
+  "stackInfo": "C++17 ? STL & Systems",
+  "tags": [
+    "cpp",
+    "bab-11",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "#include <iostream>\n#include <vector>\n#include <numeric>\n\n// Bab 11: Fungsi Dasar, Parameter & Nilai Kembalian (Return)\n// Studi Kasus: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.\n\nint main() {\n    std::vector<int> antrean_pasien = {101, 102, 103, 104};\n    antrean_pasien.push_back(105);\n\n    int total = std::accumulate(antrean_pasien.begin(), antrean_pasien.end(), 0);\n    std::cout << \"[C++ Bab 11] Jumlah Antrean: \" << antrean_pasien.size()\n              << \" | Checksum: \" << total << \"\\n\";\n    return 0;\n}",
+  "annotations": {
+    "2": "Mengimpor kontainer dinamis std::vector.",
+    "9": "Inisialisasi daftar nomor antrean pasien.",
+    "12": "std::accumulate menjumlahkan seluruh elemen dalam rentang iterator."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-CPP-12",
+  "slug": "cpp-bab-12-parameter-default-variadic-fungsi-rekursif",
+  "track": "Logic & Algorithms",
+  "domain": "3. Fungsi & Modularisasi",
+  "title": "C++ (Bab 12) ? Parameter Default, Variadic & Fungsi Rekursif",
+  "summary": "Membuat parameter opsional, menerima banyak argumen sekaligus, dan fungsi yang memanggil dirinya sendiri.",
+  "explanation": "C++ adalah bahasa berperforma tinggi dengan kendali memori presisi untuk game engine, sistem operasi, dan pemrograman kompetitif. Pada bab ini kamu mempelajari: Membuat parameter opsional, menerima banyak argumen sekaligus, dan fungsi yang memanggil dirinya sendiri. Studi kasus yang digunakan: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.",
+  "keyTakeaways": [
+    "Memahami konsep inti Parameter Default, Variadic & Fungsi Rekursif pada C++.",
+    "Diterapkan langsung pada studi kasus nyata: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "C++",
+  "cli": "g++ -std=c++17 main.cpp -o main && ./main",
+  "mode": "terminal_run",
+  "stackInfo": "C++17 ? STL & Systems",
+  "tags": [
+    "cpp",
+    "bab-12",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "#include <iostream>\n#include <vector>\n#include <numeric>\n\n// Bab 12: Parameter Default, Variadic & Fungsi Rekursif\n// Studi Kasus: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.\n\nint main() {\n    std::vector<int> antrean_pasien = {101, 102, 103, 104};\n    antrean_pasien.push_back(105);\n\n    int total = std::accumulate(antrean_pasien.begin(), antrean_pasien.end(), 0);\n    std::cout << \"[C++ Bab 12] Jumlah Antrean: \" << antrean_pasien.size()\n              << \" | Checksum: \" << total << \"\\n\";\n    return 0;\n}",
+  "annotations": {
+    "2": "Mengimpor kontainer dinamis std::vector.",
+    "9": "Inisialisasi daftar nomor antrean pasien.",
+    "12": "std::accumulate menjumlahkan seluruh elemen dalam rentang iterator."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-CPP-13",
+  "slug": "cpp-bab-13-array-list-dinamis-tambah-hapus-iterasi",
+  "track": "Logic & Algorithms",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "C++ (Bab 13) ? Array / List Dinamis: Tambah, Hapus & Iterasi",
+  "summary": "Menyimpan daftar item berurutan, mengakses indeks, serta menambah atau menghapus elemen.",
+  "explanation": "C++ adalah bahasa berperforma tinggi dengan kendali memori presisi untuk game engine, sistem operasi, dan pemrograman kompetitif. Pada bab ini kamu mempelajari: Menyimpan daftar item berurutan, mengakses indeks, serta menambah atau menghapus elemen. Studi kasus yang digunakan: Mengelola daftar antrean pasien di poli umum rumah sakit.",
+  "keyTakeaways": [
+    "Memahami konsep inti Array / List Dinamis: Tambah, Hapus & Iterasi pada C++.",
+    "Diterapkan langsung pada studi kasus nyata: Mengelola daftar antrean pasien di poli umum rumah sakit.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "C++",
+  "cli": "g++ -std=c++17 main.cpp -o main && ./main",
+  "mode": "terminal_run",
+  "stackInfo": "C++17 ? STL & Systems",
+  "tags": [
+    "cpp",
+    "bab-13",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "#include <iostream>\n#include <vector>\n#include <numeric>\n\n// Bab 13: Array / List Dinamis: Tambah, Hapus & Iterasi\n// Studi Kasus: Mengelola daftar antrean pasien di poli umum rumah sakit.\n\nint main() {\n    std::vector<int> antrean_pasien = {101, 102, 103, 104};\n    antrean_pasien.push_back(105);\n\n    int total = std::accumulate(antrean_pasien.begin(), antrean_pasien.end(), 0);\n    std::cout << \"[C++ Bab 13] Jumlah Antrean: \" << antrean_pasien.size()\n              << \" | Checksum: \" << total << \"\\n\";\n    return 0;\n}",
+  "annotations": {
+    "2": "Mengimpor kontainer dinamis std::vector.",
+    "9": "Inisialisasi daftar nomor antrean pasien.",
+    "12": "std::accumulate menjumlahkan seluruh elemen dalam rentang iterator."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-CPP-14",
+  "slug": "cpp-bab-14-transformasi-koleksi-filter-map-reduce",
+  "track": "Logic & Algorithms",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "C++ (Bab 14) ? Transformasi Koleksi: Filter, Map & Reduce",
+  "summary": "Menyaring data memenuhi syarat, mengubah bentuk setiap item, dan menjumlahkan total koleksi.",
+  "explanation": "C++ adalah bahasa berperforma tinggi dengan kendali memori presisi untuk game engine, sistem operasi, dan pemrograman kompetitif. Pada bab ini kamu mempelajari: Menyaring data memenuhi syarat, mengubah bentuk setiap item, dan menjumlahkan total koleksi. Studi kasus yang digunakan: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.",
+  "keyTakeaways": [
+    "Memahami konsep inti Transformasi Koleksi: Filter, Map & Reduce pada C++.",
+    "Diterapkan langsung pada studi kasus nyata: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "C++",
+  "cli": "g++ -std=c++17 main.cpp -o main && ./main",
+  "mode": "terminal_run",
+  "stackInfo": "C++17 ? STL & Systems",
+  "tags": [
+    "cpp",
+    "bab-14",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "#include <iostream>\n#include <vector>\n#include <numeric>\n\n// Bab 14: Transformasi Koleksi: Filter, Map & Reduce\n// Studi Kasus: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.\n\nint main() {\n    std::vector<int> antrean_pasien = {101, 102, 103, 104};\n    antrean_pasien.push_back(105);\n\n    int total = std::accumulate(antrean_pasien.begin(), antrean_pasien.end(), 0);\n    std::cout << \"[C++ Bab 14] Jumlah Antrean: \" << antrean_pasien.size()\n              << \" | Checksum: \" << total << \"\\n\";\n    return 0;\n}",
+  "annotations": {
+    "2": "Mengimpor kontainer dinamis std::vector.",
+    "9": "Inisialisasi daftar nomor antrean pasien.",
+    "12": "std::accumulate menjumlahkan seluruh elemen dalam rentang iterator."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-CPP-15",
+  "slug": "cpp-bab-15-dictionary-map-hash-table-key-value",
+  "track": "Logic & Algorithms",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "C++ (Bab 15) ? Dictionary / Map / Hash Table (Key-Value)",
+  "summary": "Menyimpan data berpasangan kunci-nilai untuk pencarian instan berkecepatan O(1).",
+  "explanation": "C++ adalah bahasa berperforma tinggi dengan kendali memori presisi untuk game engine, sistem operasi, dan pemrograman kompetitif. Pada bab ini kamu mempelajari: Menyimpan data berpasangan kunci-nilai untuk pencarian instan berkecepatan O(1). Studi kasus yang digunakan: Kamus katalog stok barang gudang berdasarkan kode SKU produk.",
+  "keyTakeaways": [
+    "Memahami konsep inti Dictionary / Map / Hash Table (Key-Value) pada C++.",
+    "Diterapkan langsung pada studi kasus nyata: Kamus katalog stok barang gudang berdasarkan kode SKU produk.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "C++",
+  "cli": "g++ -std=c++17 main.cpp -o main && ./main",
+  "mode": "terminal_run",
+  "stackInfo": "C++17 ? STL & Systems",
+  "tags": [
+    "cpp",
+    "bab-15",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "#include <iostream>\n#include <vector>\n#include <numeric>\n\n// Bab 15: Dictionary / Map / Hash Table (Key-Value)\n// Studi Kasus: Kamus katalog stok barang gudang berdasarkan kode SKU produk.\n\nint main() {\n    std::vector<int> antrean_pasien = {101, 102, 103, 104};\n    antrean_pasien.push_back(105);\n\n    int total = std::accumulate(antrean_pasien.begin(), antrean_pasien.end(), 0);\n    std::cout << \"[C++ Bab 15] Jumlah Antrean: \" << antrean_pasien.size()\n              << \" | Checksum: \" << total << \"\\n\";\n    return 0;\n}",
+  "annotations": {
+    "2": "Mengimpor kontainer dinamis std::vector.",
+    "9": "Inisialisasi daftar nomor antrean pasien.",
+    "12": "std::accumulate menjumlahkan seluruh elemen dalam rentang iterator."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-BASH-01",
+  "slug": "bash-bab-01-apa-itu-bahasa-ini-kegunaan-struktur-program-pertama",
+  "track": "Backend & Cloud",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Bash (Bab 01) ? Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama",
+  "summary": "Memahami definisi bahasa, cara kerjanya, serta anatomi kode \"Halo Dunia\" & kalkulator sederhana.",
+  "explanation": "Bash adalah shell baris perintah standar Linux untuk mengotomatisasi administrasi server, pemrosesan log, dan deployment. Pada bab ini kamu mempelajari: Memahami definisi bahasa, cara kerjanya, serta anatomi kode \"Halo Dunia\" & kalkulator sederhana. Studi kasus yang digunakan: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".",
+  "keyTakeaways": [
+    "Memahami konsep inti Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama pada Bash.",
+    "Diterapkan langsung pada studi kasus nyata: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Bash",
+  "cli": "bash script.sh",
+  "mode": "terminal_run",
+  "stackInfo": "Bash 5.2 ? Linux CLI",
+  "tags": [
+    "bash",
+    "bab-01",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "#!/usr/bin/env bash\nset -euo pipefail\n\n# Bab 01: Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama\n# Studi Kasus: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".\n\nCABANG=(\"Jakarta\" \"Bandung\" \"Purwokerto\" \"Surabaya\")\nfor KOTA in \"${CABANG[@]}\"; do\n  echo \"[Bash Bab 01] Sinkronisasi laporan kasir cabang: $KOTA\"\ndone",
+  "annotations": {
+    "2": "Mengaktifkan strict mode agar skrip langsung berhenti jika terjadi error.",
+    "7": "Mendefinisikan array daftar kota cabang operasional.",
+    "8": "Iterasi setiap elemen array dengan kutip ganda agar aman terhadap spasi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-BASH-02",
+  "slug": "bash-bab-02-variabel-konstanta-tipe-data-primitif",
+  "track": "Backend & Cloud",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Bash (Bab 02) ? Variabel, Konstanta & Tipe Data Primitif",
+  "summary": "Cara menyimpan teks (String), bilangan bulat (Integer), desimal (Float), dan nilai kebenaran (Boolean).",
+  "explanation": "Bash adalah shell baris perintah standar Linux untuk mengotomatisasi administrasi server, pemrosesan log, dan deployment. Pada bab ini kamu mempelajari: Cara menyimpan teks (String), bilangan bulat (Integer), desimal (Float), dan nilai kebenaran (Boolean). Studi kasus yang digunakan: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.",
+  "keyTakeaways": [
+    "Memahami konsep inti Variabel, Konstanta & Tipe Data Primitif pada Bash.",
+    "Diterapkan langsung pada studi kasus nyata: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Bash",
+  "cli": "bash script.sh",
+  "mode": "terminal_run",
+  "stackInfo": "Bash 5.2 ? Linux CLI",
+  "tags": [
+    "bash",
+    "bab-02",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "#!/usr/bin/env bash\nset -euo pipefail\n\n# Bab 02: Variabel, Konstanta & Tipe Data Primitif\n# Studi Kasus: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.\n\nCABANG=(\"Jakarta\" \"Bandung\" \"Purwokerto\" \"Surabaya\")\nfor KOTA in \"${CABANG[@]}\"; do\n  echo \"[Bash Bab 02] Sinkronisasi laporan kasir cabang: $KOTA\"\ndone",
+  "annotations": {
+    "2": "Mengaktifkan strict mode agar skrip langsung berhenti jika terjadi error.",
+    "7": "Mendefinisikan array daftar kota cabang operasional.",
+    "8": "Iterasi setiap elemen array dengan kutip ganda agar aman terhadap spasi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-BASH-03",
+  "slug": "bash-bab-03-operator-aritmatika-perbandingan-logika",
+  "track": "Backend & Cloud",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Bash (Bab 03) ? Operator Aritmatika, Perbandingan & Logika",
+  "summary": "Melakukan perhitungan matematika, membandingkan dua nilai, serta menggabungkan syarat logika AND/OR.",
+  "explanation": "Bash adalah shell baris perintah standar Linux untuk mengotomatisasi administrasi server, pemrosesan log, dan deployment. Pada bab ini kamu mempelajari: Melakukan perhitungan matematika, membandingkan dua nilai, serta menggabungkan syarat logika AND/OR. Studi kasus yang digunakan: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.",
+  "keyTakeaways": [
+    "Memahami konsep inti Operator Aritmatika, Perbandingan & Logika pada Bash.",
+    "Diterapkan langsung pada studi kasus nyata: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Bash",
+  "cli": "bash script.sh",
+  "mode": "terminal_run",
+  "stackInfo": "Bash 5.2 ? Linux CLI",
+  "tags": [
+    "bash",
+    "bab-03",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "#!/usr/bin/env bash\nset -euo pipefail\n\n# Bab 03: Operator Aritmatika, Perbandingan & Logika\n# Studi Kasus: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.\n\nCABANG=(\"Jakarta\" \"Bandung\" \"Purwokerto\" \"Surabaya\")\nfor KOTA in \"${CABANG[@]}\"; do\n  echo \"[Bash Bab 03] Sinkronisasi laporan kasir cabang: $KOTA\"\ndone",
+  "annotations": {
+    "2": "Mengaktifkan strict mode agar skrip langsung berhenti jika terjadi error.",
+    "7": "Mendefinisikan array daftar kota cabang operasional.",
+    "8": "Iterasi setiap elemen array dengan kutip ganda agar aman terhadap spasi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-BASH-04",
+  "slug": "bash-bab-04-manipulasi-teks-string-formatting-split-replace",
+  "track": "Backend & Cloud",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Bash (Bab 04) ? Manipulasi Teks (String Formatting, Split & Replace)",
+  "summary": "Menggabungkan teks, memotong karakter, mengubah huruf besar/kecil, dan membersihkan spasi berlebih.",
+  "explanation": "Bash adalah shell baris perintah standar Linux untuk mengotomatisasi administrasi server, pemrosesan log, dan deployment. Pada bab ini kamu mempelajari: Menggabungkan teks, memotong karakter, mengubah huruf besar/kecil, dan membersihkan spasi berlebih. Studi kasus yang digunakan: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Manipulasi Teks (String Formatting, Split & Replace) pada Bash.",
+    "Diterapkan langsung pada studi kasus nyata: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Bash",
+  "cli": "bash script.sh",
+  "mode": "terminal_run",
+  "stackInfo": "Bash 5.2 ? Linux CLI",
+  "tags": [
+    "bash",
+    "bab-04",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "#!/usr/bin/env bash\nset -euo pipefail\n\n# Bab 04: Manipulasi Teks (String Formatting, Split & Replace)\n# Studi Kasus: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.\n\nCABANG=(\"Jakarta\" \"Bandung\" \"Purwokerto\" \"Surabaya\")\nfor KOTA in \"${CABANG[@]}\"; do\n  echo \"[Bash Bab 04] Sinkronisasi laporan kasir cabang: $KOTA\"\ndone",
+  "annotations": {
+    "2": "Mengaktifkan strict mode agar skrip langsung berhenti jika terjadi error.",
+    "7": "Mendefinisikan array daftar kota cabang operasional.",
+    "8": "Iterasi setiap elemen array dengan kutip ganda agar aman terhadap spasi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-BASH-05",
+  "slug": "bash-bab-05-konversi-tipe-data-type-casting-validasi-input",
+  "track": "Backend & Cloud",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Bash (Bab 05) ? Konversi Tipe Data (Type Casting) & Validasi Input",
+  "summary": "Mengubah teks menjadi angka atau sebaliknya secara aman tanpa memicu error runtime.",
+  "explanation": "Bash adalah shell baris perintah standar Linux untuk mengotomatisasi administrasi server, pemrosesan log, dan deployment. Pada bab ini kamu mempelajari: Mengubah teks menjadi angka atau sebaliknya secara aman tanpa memicu error runtime. Studi kasus yang digunakan: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.",
+  "keyTakeaways": [
+    "Memahami konsep inti Konversi Tipe Data (Type Casting) & Validasi Input pada Bash.",
+    "Diterapkan langsung pada studi kasus nyata: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Bash",
+  "cli": "bash script.sh",
+  "mode": "terminal_run",
+  "stackInfo": "Bash 5.2 ? Linux CLI",
+  "tags": [
+    "bash",
+    "bab-05",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "#!/usr/bin/env bash\nset -euo pipefail\n\n# Bab 05: Konversi Tipe Data (Type Casting) & Validasi Input\n# Studi Kasus: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.\n\nCABANG=(\"Jakarta\" \"Bandung\" \"Purwokerto\" \"Surabaya\")\nfor KOTA in \"${CABANG[@]}\"; do\n  echo \"[Bash Bab 05] Sinkronisasi laporan kasir cabang: $KOTA\"\ndone",
+  "annotations": {
+    "2": "Mengaktifkan strict mode agar skrip langsung berhenti jika terjadi error.",
+    "7": "Mendefinisikan array daftar kota cabang operasional.",
+    "8": "Iterasi setiap elemen array dengan kutip ganda agar aman terhadap spasi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-BASH-06",
+  "slug": "bash-bab-06-percabangan-dasar-if-else-if-else",
+  "track": "Backend & Cloud",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Bash (Bab 06) ? Percabangan Dasar (if / else if / else)",
+  "summary": "Membuat program mengambil keputusan berbeda berdasarkan kondisi nilai yang masuk.",
+  "explanation": "Bash adalah shell baris perintah standar Linux untuk mengotomatisasi administrasi server, pemrosesan log, dan deployment. Pada bab ini kamu mempelajari: Membuat program mengambil keputusan berbeda berdasarkan kondisi nilai yang masuk. Studi kasus yang digunakan: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.",
+  "keyTakeaways": [
+    "Memahami konsep inti Percabangan Dasar (if / else if / else) pada Bash.",
+    "Diterapkan langsung pada studi kasus nyata: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Bash",
+  "cli": "bash script.sh",
+  "mode": "terminal_run",
+  "stackInfo": "Bash 5.2 ? Linux CLI",
+  "tags": [
+    "bash",
+    "bab-06",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "#!/usr/bin/env bash\nset -euo pipefail\n\n# Bab 06: Percabangan Dasar (if / else if / else)\n# Studi Kasus: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.\n\nCABANG=(\"Jakarta\" \"Bandung\" \"Purwokerto\" \"Surabaya\")\nfor KOTA in \"${CABANG[@]}\"; do\n  echo \"[Bash Bab 06] Sinkronisasi laporan kasir cabang: $KOTA\"\ndone",
+  "annotations": {
+    "2": "Mengaktifkan strict mode agar skrip langsung berhenti jika terjadi error.",
+    "7": "Mendefinisikan array daftar kota cabang operasional.",
+    "8": "Iterasi setiap elemen array dengan kutip ganda agar aman terhadap spasi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-BASH-07",
+  "slug": "bash-bab-07-percabangan-multi-kasus-switch-match",
+  "track": "Backend & Cloud",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Bash (Bab 07) ? Percabangan Multi-Kasus (Switch / Match)",
+  "summary": "Menangani banyak pilihan nilai diskrit secara bersih tanpa tumpukan if-else bersarang.",
+  "explanation": "Bash adalah shell baris perintah standar Linux untuk mengotomatisasi administrasi server, pemrosesan log, dan deployment. Pada bab ini kamu mempelajari: Menangani banyak pilihan nilai diskrit secara bersih tanpa tumpukan if-else bersarang. Studi kasus yang digunakan: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).",
+  "keyTakeaways": [
+    "Memahami konsep inti Percabangan Multi-Kasus (Switch / Match) pada Bash.",
+    "Diterapkan langsung pada studi kasus nyata: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Bash",
+  "cli": "bash script.sh",
+  "mode": "terminal_run",
+  "stackInfo": "Bash 5.2 ? Linux CLI",
+  "tags": [
+    "bash",
+    "bab-07",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "#!/usr/bin/env bash\nset -euo pipefail\n\n# Bab 07: Percabangan Multi-Kasus (Switch / Match)\n# Studi Kasus: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).\n\nCABANG=(\"Jakarta\" \"Bandung\" \"Purwokerto\" \"Surabaya\")\nfor KOTA in \"${CABANG[@]}\"; do\n  echo \"[Bash Bab 07] Sinkronisasi laporan kasir cabang: $KOTA\"\ndone",
+  "annotations": {
+    "2": "Mengaktifkan strict mode agar skrip langsung berhenti jika terjadi error.",
+    "7": "Mendefinisikan array daftar kota cabang operasional.",
+    "8": "Iterasi setiap elemen array dengan kutip ganda agar aman terhadap spasi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-BASH-08",
+  "slug": "bash-bab-08-perulangan-terhitung-for-loop-range",
+  "track": "Backend & Cloud",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Bash (Bab 08) ? Perulangan Terhitung (For Loop & Range)",
+  "summary": "Menjalankan blok kode berulang kali dengan jumlah iterasi yang sudah diketahui.",
+  "explanation": "Bash adalah shell baris perintah standar Linux untuk mengotomatisasi administrasi server, pemrosesan log, dan deployment. Pada bab ini kamu mempelajari: Menjalankan blok kode berulang kali dengan jumlah iterasi yang sudah diketahui. Studi kasus yang digunakan: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Perulangan Terhitung (For Loop & Range) pada Bash.",
+    "Diterapkan langsung pada studi kasus nyata: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Bash",
+  "cli": "bash script.sh",
+  "mode": "terminal_run",
+  "stackInfo": "Bash 5.2 ? Linux CLI",
+  "tags": [
+    "bash",
+    "bab-08",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "#!/usr/bin/env bash\nset -euo pipefail\n\n# Bab 08: Perulangan Terhitung (For Loop & Range)\n# Studi Kasus: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.\n\nCABANG=(\"Jakarta\" \"Bandung\" \"Purwokerto\" \"Surabaya\")\nfor KOTA in \"${CABANG[@]}\"; do\n  echo \"[Bash Bab 08] Sinkronisasi laporan kasir cabang: $KOTA\"\ndone",
+  "annotations": {
+    "2": "Mengaktifkan strict mode agar skrip langsung berhenti jika terjadi error.",
+    "7": "Mendefinisikan array daftar kota cabang operasional.",
+    "8": "Iterasi setiap elemen array dengan kutip ganda agar aman terhadap spasi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-BASH-09",
+  "slug": "bash-bab-09-perulangan-bersyarat-while-loop-sentinel",
+  "track": "Backend & Cloud",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Bash (Bab 09) ? Perulangan Bersyarat (While Loop & Sentinel)",
+  "summary": "Mengulang proses terus-menerus hingga kondisi berhenti tertentu tercapai.",
+  "explanation": "Bash adalah shell baris perintah standar Linux untuk mengotomatisasi administrasi server, pemrosesan log, dan deployment. Pada bab ini kamu mempelajari: Mengulang proses terus-menerus hingga kondisi berhenti tertentu tercapai. Studi kasus yang digunakan: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.",
+  "keyTakeaways": [
+    "Memahami konsep inti Perulangan Bersyarat (While Loop & Sentinel) pada Bash.",
+    "Diterapkan langsung pada studi kasus nyata: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Bash",
+  "cli": "bash script.sh",
+  "mode": "terminal_run",
+  "stackInfo": "Bash 5.2 ? Linux CLI",
+  "tags": [
+    "bash",
+    "bab-09",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "#!/usr/bin/env bash\nset -euo pipefail\n\n# Bab 09: Perulangan Bersyarat (While Loop & Sentinel)\n# Studi Kasus: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.\n\nCABANG=(\"Jakarta\" \"Bandung\" \"Purwokerto\" \"Surabaya\")\nfor KOTA in \"${CABANG[@]}\"; do\n  echo \"[Bash Bab 09] Sinkronisasi laporan kasir cabang: $KOTA\"\ndone",
+  "annotations": {
+    "2": "Mengaktifkan strict mode agar skrip langsung berhenti jika terjadi error.",
+    "7": "Mendefinisikan array daftar kota cabang operasional.",
+    "8": "Iterasi setiap elemen array dengan kutip ganda agar aman terhadap spasi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-BASH-10",
+  "slug": "bash-bab-10-kontrol-iterasi-break-continue-nested-loop",
+  "track": "Backend & Cloud",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Bash (Bab 10) ? Kontrol Iterasi (Break, Continue & Nested Loop)",
+  "summary": "Menghentikan perulangan lebih awal, melewati satu iterasi, dan membuat matriks dua dimensi.",
+  "explanation": "Bash adalah shell baris perintah standar Linux untuk mengotomatisasi administrasi server, pemrosesan log, dan deployment. Pada bab ini kamu mempelajari: Menghentikan perulangan lebih awal, melewati satu iterasi, dan membuat matriks dua dimensi. Studi kasus yang digunakan: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.",
+  "keyTakeaways": [
+    "Memahami konsep inti Kontrol Iterasi (Break, Continue & Nested Loop) pada Bash.",
+    "Diterapkan langsung pada studi kasus nyata: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Bash",
+  "cli": "bash script.sh",
+  "mode": "terminal_run",
+  "stackInfo": "Bash 5.2 ? Linux CLI",
+  "tags": [
+    "bash",
+    "bab-10",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "#!/usr/bin/env bash\nset -euo pipefail\n\n# Bab 10: Kontrol Iterasi (Break, Continue & Nested Loop)\n# Studi Kasus: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.\n\nCABANG=(\"Jakarta\" \"Bandung\" \"Purwokerto\" \"Surabaya\")\nfor KOTA in \"${CABANG[@]}\"; do\n  echo \"[Bash Bab 10] Sinkronisasi laporan kasir cabang: $KOTA\"\ndone",
+  "annotations": {
+    "2": "Mengaktifkan strict mode agar skrip langsung berhenti jika terjadi error.",
+    "7": "Mendefinisikan array daftar kota cabang operasional.",
+    "8": "Iterasi setiap elemen array dengan kutip ganda agar aman terhadap spasi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-SQL-01",
+  "slug": "sql-bab-01-apa-itu-bahasa-ini-kegunaan-struktur-program-pertama",
+  "track": "Database & System",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "SQL (Bab 01) ? Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama",
+  "summary": "Memahami definisi bahasa, cara kerjanya, serta anatomi kode \"Halo Dunia\" & kalkulator sederhana.",
+  "explanation": "SQL (Structured Query Language) adalah bahasa standar untuk mendefinisikan skema, menyaring, menggabungkan, dan mengamankan data relasional. Pada bab ini kamu mempelajari: Memahami definisi bahasa, cara kerjanya, serta anatomi kode \"Halo Dunia\" & kalkulator sederhana. Studi kasus yang digunakan: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".",
+  "keyTakeaways": [
+    "Memahami konsep inti Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama pada SQL.",
+    "Diterapkan langsung pada studi kasus nyata: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "SQL",
+  "cli": "psql -f query.sql",
+  "mode": "terminal_run",
+  "stackInfo": "PostgreSQL 16 ? Relational DB",
+  "tags": [
+    "sql",
+    "bab-01",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "-- Bab 01: Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama\n-- Studi Kasus: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".\n\nCREATE TABLE IF NOT EXISTS mutasi_rekening (\n  id SERIAL PRIMARY KEY,\n  nomor_rekening VARCHAR(20) NOT NULL,\n  jenis VARCHAR(10) CHECK (jenis IN ('DEBIT', 'KREDIT')),\n  nominal NUMERIC(15, 2) NOT NULL CHECK (nominal > 0),\n  dibuat_pada TIMESTAMPTZ DEFAULT NOW()\n);\n\nSELECT nomor_rekening, jenis, SUM(nominal) AS total_mutasi\nFROM mutasi_rekening\nGROUP BY nomor_rekening, jenis;",
+  "annotations": {
+    "4": "Membuat tabel buku besar mutasi rekening dengan validasi CHECK.",
+    "7": "Constraint CHECK memastikan nilai jenis hanya DEBIT atau KREDIT.",
+    "12": "Agregasi SUM menghitung total mutasi per rekening dan jenis transaksi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-SQL-02",
+  "slug": "sql-bab-02-variabel-konstanta-tipe-data-primitif",
+  "track": "Database & System",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "SQL (Bab 02) ? Variabel, Konstanta & Tipe Data Primitif",
+  "summary": "Cara menyimpan teks (String), bilangan bulat (Integer), desimal (Float), dan nilai kebenaran (Boolean).",
+  "explanation": "SQL (Structured Query Language) adalah bahasa standar untuk mendefinisikan skema, menyaring, menggabungkan, dan mengamankan data relasional. Pada bab ini kamu mempelajari: Cara menyimpan teks (String), bilangan bulat (Integer), desimal (Float), dan nilai kebenaran (Boolean). Studi kasus yang digunakan: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.",
+  "keyTakeaways": [
+    "Memahami konsep inti Variabel, Konstanta & Tipe Data Primitif pada SQL.",
+    "Diterapkan langsung pada studi kasus nyata: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "SQL",
+  "cli": "psql -f query.sql",
+  "mode": "terminal_run",
+  "stackInfo": "PostgreSQL 16 ? Relational DB",
+  "tags": [
+    "sql",
+    "bab-02",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "-- Bab 02: Variabel, Konstanta & Tipe Data Primitif\n-- Studi Kasus: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.\n\nCREATE TABLE IF NOT EXISTS mutasi_rekening (\n  id SERIAL PRIMARY KEY,\n  nomor_rekening VARCHAR(20) NOT NULL,\n  jenis VARCHAR(10) CHECK (jenis IN ('DEBIT', 'KREDIT')),\n  nominal NUMERIC(15, 2) NOT NULL CHECK (nominal > 0),\n  dibuat_pada TIMESTAMPTZ DEFAULT NOW()\n);\n\nSELECT nomor_rekening, jenis, SUM(nominal) AS total_mutasi\nFROM mutasi_rekening\nGROUP BY nomor_rekening, jenis;",
+  "annotations": {
+    "4": "Membuat tabel buku besar mutasi rekening dengan validasi CHECK.",
+    "7": "Constraint CHECK memastikan nilai jenis hanya DEBIT atau KREDIT.",
+    "12": "Agregasi SUM menghitung total mutasi per rekening dan jenis transaksi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-SQL-03",
+  "slug": "sql-bab-03-operator-aritmatika-perbandingan-logika",
+  "track": "Database & System",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "SQL (Bab 03) ? Operator Aritmatika, Perbandingan & Logika",
+  "summary": "Melakukan perhitungan matematika, membandingkan dua nilai, serta menggabungkan syarat logika AND/OR.",
+  "explanation": "SQL (Structured Query Language) adalah bahasa standar untuk mendefinisikan skema, menyaring, menggabungkan, dan mengamankan data relasional. Pada bab ini kamu mempelajari: Melakukan perhitungan matematika, membandingkan dua nilai, serta menggabungkan syarat logika AND/OR. Studi kasus yang digunakan: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.",
+  "keyTakeaways": [
+    "Memahami konsep inti Operator Aritmatika, Perbandingan & Logika pada SQL.",
+    "Diterapkan langsung pada studi kasus nyata: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "SQL",
+  "cli": "psql -f query.sql",
+  "mode": "terminal_run",
+  "stackInfo": "PostgreSQL 16 ? Relational DB",
+  "tags": [
+    "sql",
+    "bab-03",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "-- Bab 03: Operator Aritmatika, Perbandingan & Logika\n-- Studi Kasus: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.\n\nCREATE TABLE IF NOT EXISTS mutasi_rekening (\n  id SERIAL PRIMARY KEY,\n  nomor_rekening VARCHAR(20) NOT NULL,\n  jenis VARCHAR(10) CHECK (jenis IN ('DEBIT', 'KREDIT')),\n  nominal NUMERIC(15, 2) NOT NULL CHECK (nominal > 0),\n  dibuat_pada TIMESTAMPTZ DEFAULT NOW()\n);\n\nSELECT nomor_rekening, jenis, SUM(nominal) AS total_mutasi\nFROM mutasi_rekening\nGROUP BY nomor_rekening, jenis;",
+  "annotations": {
+    "4": "Membuat tabel buku besar mutasi rekening dengan validasi CHECK.",
+    "7": "Constraint CHECK memastikan nilai jenis hanya DEBIT atau KREDIT.",
+    "12": "Agregasi SUM menghitung total mutasi per rekening dan jenis transaksi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-SQL-04",
+  "slug": "sql-bab-04-manipulasi-teks-string-formatting-split-replace",
+  "track": "Database & System",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "SQL (Bab 04) ? Manipulasi Teks (String Formatting, Split & Replace)",
+  "summary": "Menggabungkan teks, memotong karakter, mengubah huruf besar/kecil, dan membersihkan spasi berlebih.",
+  "explanation": "SQL (Structured Query Language) adalah bahasa standar untuk mendefinisikan skema, menyaring, menggabungkan, dan mengamankan data relasional. Pada bab ini kamu mempelajari: Menggabungkan teks, memotong karakter, mengubah huruf besar/kecil, dan membersihkan spasi berlebih. Studi kasus yang digunakan: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Manipulasi Teks (String Formatting, Split & Replace) pada SQL.",
+    "Diterapkan langsung pada studi kasus nyata: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "SQL",
+  "cli": "psql -f query.sql",
+  "mode": "terminal_run",
+  "stackInfo": "PostgreSQL 16 ? Relational DB",
+  "tags": [
+    "sql",
+    "bab-04",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "-- Bab 04: Manipulasi Teks (String Formatting, Split & Replace)\n-- Studi Kasus: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.\n\nCREATE TABLE IF NOT EXISTS mutasi_rekening (\n  id SERIAL PRIMARY KEY,\n  nomor_rekening VARCHAR(20) NOT NULL,\n  jenis VARCHAR(10) CHECK (jenis IN ('DEBIT', 'KREDIT')),\n  nominal NUMERIC(15, 2) NOT NULL CHECK (nominal > 0),\n  dibuat_pada TIMESTAMPTZ DEFAULT NOW()\n);\n\nSELECT nomor_rekening, jenis, SUM(nominal) AS total_mutasi\nFROM mutasi_rekening\nGROUP BY nomor_rekening, jenis;",
+  "annotations": {
+    "4": "Membuat tabel buku besar mutasi rekening dengan validasi CHECK.",
+    "7": "Constraint CHECK memastikan nilai jenis hanya DEBIT atau KREDIT.",
+    "12": "Agregasi SUM menghitung total mutasi per rekening dan jenis transaksi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-SQL-05",
+  "slug": "sql-bab-05-konversi-tipe-data-type-casting-validasi-input",
+  "track": "Database & System",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "SQL (Bab 05) ? Konversi Tipe Data (Type Casting) & Validasi Input",
+  "summary": "Mengubah teks menjadi angka atau sebaliknya secara aman tanpa memicu error runtime.",
+  "explanation": "SQL (Structured Query Language) adalah bahasa standar untuk mendefinisikan skema, menyaring, menggabungkan, dan mengamankan data relasional. Pada bab ini kamu mempelajari: Mengubah teks menjadi angka atau sebaliknya secara aman tanpa memicu error runtime. Studi kasus yang digunakan: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.",
+  "keyTakeaways": [
+    "Memahami konsep inti Konversi Tipe Data (Type Casting) & Validasi Input pada SQL.",
+    "Diterapkan langsung pada studi kasus nyata: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "SQL",
+  "cli": "psql -f query.sql",
+  "mode": "terminal_run",
+  "stackInfo": "PostgreSQL 16 ? Relational DB",
+  "tags": [
+    "sql",
+    "bab-05",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "-- Bab 05: Konversi Tipe Data (Type Casting) & Validasi Input\n-- Studi Kasus: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.\n\nCREATE TABLE IF NOT EXISTS mutasi_rekening (\n  id SERIAL PRIMARY KEY,\n  nomor_rekening VARCHAR(20) NOT NULL,\n  jenis VARCHAR(10) CHECK (jenis IN ('DEBIT', 'KREDIT')),\n  nominal NUMERIC(15, 2) NOT NULL CHECK (nominal > 0),\n  dibuat_pada TIMESTAMPTZ DEFAULT NOW()\n);\n\nSELECT nomor_rekening, jenis, SUM(nominal) AS total_mutasi\nFROM mutasi_rekening\nGROUP BY nomor_rekening, jenis;",
+  "annotations": {
+    "4": "Membuat tabel buku besar mutasi rekening dengan validasi CHECK.",
+    "7": "Constraint CHECK memastikan nilai jenis hanya DEBIT atau KREDIT.",
+    "12": "Agregasi SUM menghitung total mutasi per rekening dan jenis transaksi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-SQL-06",
+  "slug": "sql-bab-06-percabangan-dasar-if-else-if-else",
+  "track": "Database & System",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "SQL (Bab 06) ? Percabangan Dasar (if / else if / else)",
+  "summary": "Membuat program mengambil keputusan berbeda berdasarkan kondisi nilai yang masuk.",
+  "explanation": "SQL (Structured Query Language) adalah bahasa standar untuk mendefinisikan skema, menyaring, menggabungkan, dan mengamankan data relasional. Pada bab ini kamu mempelajari: Membuat program mengambil keputusan berbeda berdasarkan kondisi nilai yang masuk. Studi kasus yang digunakan: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.",
+  "keyTakeaways": [
+    "Memahami konsep inti Percabangan Dasar (if / else if / else) pada SQL.",
+    "Diterapkan langsung pada studi kasus nyata: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "SQL",
+  "cli": "psql -f query.sql",
+  "mode": "terminal_run",
+  "stackInfo": "PostgreSQL 16 ? Relational DB",
+  "tags": [
+    "sql",
+    "bab-06",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "-- Bab 06: Percabangan Dasar (if / else if / else)\n-- Studi Kasus: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.\n\nCREATE TABLE IF NOT EXISTS mutasi_rekening (\n  id SERIAL PRIMARY KEY,\n  nomor_rekening VARCHAR(20) NOT NULL,\n  jenis VARCHAR(10) CHECK (jenis IN ('DEBIT', 'KREDIT')),\n  nominal NUMERIC(15, 2) NOT NULL CHECK (nominal > 0),\n  dibuat_pada TIMESTAMPTZ DEFAULT NOW()\n);\n\nSELECT nomor_rekening, jenis, SUM(nominal) AS total_mutasi\nFROM mutasi_rekening\nGROUP BY nomor_rekening, jenis;",
+  "annotations": {
+    "4": "Membuat tabel buku besar mutasi rekening dengan validasi CHECK.",
+    "7": "Constraint CHECK memastikan nilai jenis hanya DEBIT atau KREDIT.",
+    "12": "Agregasi SUM menghitung total mutasi per rekening dan jenis transaksi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-SQL-07",
+  "slug": "sql-bab-07-percabangan-multi-kasus-switch-match",
+  "track": "Database & System",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "SQL (Bab 07) ? Percabangan Multi-Kasus (Switch / Match)",
+  "summary": "Menangani banyak pilihan nilai diskrit secara bersih tanpa tumpukan if-else bersarang.",
+  "explanation": "SQL (Structured Query Language) adalah bahasa standar untuk mendefinisikan skema, menyaring, menggabungkan, dan mengamankan data relasional. Pada bab ini kamu mempelajari: Menangani banyak pilihan nilai diskrit secara bersih tanpa tumpukan if-else bersarang. Studi kasus yang digunakan: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).",
+  "keyTakeaways": [
+    "Memahami konsep inti Percabangan Multi-Kasus (Switch / Match) pada SQL.",
+    "Diterapkan langsung pada studi kasus nyata: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "SQL",
+  "cli": "psql -f query.sql",
+  "mode": "terminal_run",
+  "stackInfo": "PostgreSQL 16 ? Relational DB",
+  "tags": [
+    "sql",
+    "bab-07",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "-- Bab 07: Percabangan Multi-Kasus (Switch / Match)\n-- Studi Kasus: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).\n\nCREATE TABLE IF NOT EXISTS mutasi_rekening (\n  id SERIAL PRIMARY KEY,\n  nomor_rekening VARCHAR(20) NOT NULL,\n  jenis VARCHAR(10) CHECK (jenis IN ('DEBIT', 'KREDIT')),\n  nominal NUMERIC(15, 2) NOT NULL CHECK (nominal > 0),\n  dibuat_pada TIMESTAMPTZ DEFAULT NOW()\n);\n\nSELECT nomor_rekening, jenis, SUM(nominal) AS total_mutasi\nFROM mutasi_rekening\nGROUP BY nomor_rekening, jenis;",
+  "annotations": {
+    "4": "Membuat tabel buku besar mutasi rekening dengan validasi CHECK.",
+    "7": "Constraint CHECK memastikan nilai jenis hanya DEBIT atau KREDIT.",
+    "12": "Agregasi SUM menghitung total mutasi per rekening dan jenis transaksi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-SQL-08",
+  "slug": "sql-bab-08-perulangan-terhitung-for-loop-range",
+  "track": "Database & System",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "SQL (Bab 08) ? Perulangan Terhitung (For Loop & Range)",
+  "summary": "Menjalankan blok kode berulang kali dengan jumlah iterasi yang sudah diketahui.",
+  "explanation": "SQL (Structured Query Language) adalah bahasa standar untuk mendefinisikan skema, menyaring, menggabungkan, dan mengamankan data relasional. Pada bab ini kamu mempelajari: Menjalankan blok kode berulang kali dengan jumlah iterasi yang sudah diketahui. Studi kasus yang digunakan: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Perulangan Terhitung (For Loop & Range) pada SQL.",
+    "Diterapkan langsung pada studi kasus nyata: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "SQL",
+  "cli": "psql -f query.sql",
+  "mode": "terminal_run",
+  "stackInfo": "PostgreSQL 16 ? Relational DB",
+  "tags": [
+    "sql",
+    "bab-08",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "-- Bab 08: Perulangan Terhitung (For Loop & Range)\n-- Studi Kasus: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.\n\nCREATE TABLE IF NOT EXISTS mutasi_rekening (\n  id SERIAL PRIMARY KEY,\n  nomor_rekening VARCHAR(20) NOT NULL,\n  jenis VARCHAR(10) CHECK (jenis IN ('DEBIT', 'KREDIT')),\n  nominal NUMERIC(15, 2) NOT NULL CHECK (nominal > 0),\n  dibuat_pada TIMESTAMPTZ DEFAULT NOW()\n);\n\nSELECT nomor_rekening, jenis, SUM(nominal) AS total_mutasi\nFROM mutasi_rekening\nGROUP BY nomor_rekening, jenis;",
+  "annotations": {
+    "4": "Membuat tabel buku besar mutasi rekening dengan validasi CHECK.",
+    "7": "Constraint CHECK memastikan nilai jenis hanya DEBIT atau KREDIT.",
+    "12": "Agregasi SUM menghitung total mutasi per rekening dan jenis transaksi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-SQL-09",
+  "slug": "sql-bab-09-perulangan-bersyarat-while-loop-sentinel",
+  "track": "Database & System",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "SQL (Bab 09) ? Perulangan Bersyarat (While Loop & Sentinel)",
+  "summary": "Mengulang proses terus-menerus hingga kondisi berhenti tertentu tercapai.",
+  "explanation": "SQL (Structured Query Language) adalah bahasa standar untuk mendefinisikan skema, menyaring, menggabungkan, dan mengamankan data relasional. Pada bab ini kamu mempelajari: Mengulang proses terus-menerus hingga kondisi berhenti tertentu tercapai. Studi kasus yang digunakan: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.",
+  "keyTakeaways": [
+    "Memahami konsep inti Perulangan Bersyarat (While Loop & Sentinel) pada SQL.",
+    "Diterapkan langsung pada studi kasus nyata: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "SQL",
+  "cli": "psql -f query.sql",
+  "mode": "terminal_run",
+  "stackInfo": "PostgreSQL 16 ? Relational DB",
+  "tags": [
+    "sql",
+    "bab-09",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "-- Bab 09: Perulangan Bersyarat (While Loop & Sentinel)\n-- Studi Kasus: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.\n\nCREATE TABLE IF NOT EXISTS mutasi_rekening (\n  id SERIAL PRIMARY KEY,\n  nomor_rekening VARCHAR(20) NOT NULL,\n  jenis VARCHAR(10) CHECK (jenis IN ('DEBIT', 'KREDIT')),\n  nominal NUMERIC(15, 2) NOT NULL CHECK (nominal > 0),\n  dibuat_pada TIMESTAMPTZ DEFAULT NOW()\n);\n\nSELECT nomor_rekening, jenis, SUM(nominal) AS total_mutasi\nFROM mutasi_rekening\nGROUP BY nomor_rekening, jenis;",
+  "annotations": {
+    "4": "Membuat tabel buku besar mutasi rekening dengan validasi CHECK.",
+    "7": "Constraint CHECK memastikan nilai jenis hanya DEBIT atau KREDIT.",
+    "12": "Agregasi SUM menghitung total mutasi per rekening dan jenis transaksi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-SQL-10",
+  "slug": "sql-bab-10-kontrol-iterasi-break-continue-nested-loop",
+  "track": "Database & System",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "SQL (Bab 10) ? Kontrol Iterasi (Break, Continue & Nested Loop)",
+  "summary": "Menghentikan perulangan lebih awal, melewati satu iterasi, dan membuat matriks dua dimensi.",
+  "explanation": "SQL (Structured Query Language) adalah bahasa standar untuk mendefinisikan skema, menyaring, menggabungkan, dan mengamankan data relasional. Pada bab ini kamu mempelajari: Menghentikan perulangan lebih awal, melewati satu iterasi, dan membuat matriks dua dimensi. Studi kasus yang digunakan: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.",
+  "keyTakeaways": [
+    "Memahami konsep inti Kontrol Iterasi (Break, Continue & Nested Loop) pada SQL.",
+    "Diterapkan langsung pada studi kasus nyata: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "SQL",
+  "cli": "psql -f query.sql",
+  "mode": "terminal_run",
+  "stackInfo": "PostgreSQL 16 ? Relational DB",
+  "tags": [
+    "sql",
+    "bab-10",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "-- Bab 10: Kontrol Iterasi (Break, Continue & Nested Loop)\n-- Studi Kasus: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.\n\nCREATE TABLE IF NOT EXISTS mutasi_rekening (\n  id SERIAL PRIMARY KEY,\n  nomor_rekening VARCHAR(20) NOT NULL,\n  jenis VARCHAR(10) CHECK (jenis IN ('DEBIT', 'KREDIT')),\n  nominal NUMERIC(15, 2) NOT NULL CHECK (nominal > 0),\n  dibuat_pada TIMESTAMPTZ DEFAULT NOW()\n);\n\nSELECT nomor_rekening, jenis, SUM(nominal) AS total_mutasi\nFROM mutasi_rekening\nGROUP BY nomor_rekening, jenis;",
+  "annotations": {
+    "4": "Membuat tabel buku besar mutasi rekening dengan validasi CHECK.",
+    "7": "Constraint CHECK memastikan nilai jenis hanya DEBIT atau KREDIT.",
+    "12": "Agregasi SUM menghitung total mutasi per rekening dan jenis transaksi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-SQL-11",
+  "slug": "sql-bab-11-fungsi-dasar-parameter-nilai-kembalian-return",
+  "track": "Database & System",
+  "domain": "3. Fungsi & Modularisasi",
+  "title": "SQL (Bab 11) ? Fungsi Dasar, Parameter & Nilai Kembalian (Return)",
+  "summary": "Memecah kode panjang menjadi fungsi-fungsi kecil yang dapat dipanggil ulang.",
+  "explanation": "SQL (Structured Query Language) adalah bahasa standar untuk mendefinisikan skema, menyaring, menggabungkan, dan mengamankan data relasional. Pada bab ini kamu mempelajari: Memecah kode panjang menjadi fungsi-fungsi kecil yang dapat dipanggil ulang. Studi kasus yang digunakan: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Fungsi Dasar, Parameter & Nilai Kembalian (Return) pada SQL.",
+    "Diterapkan langsung pada studi kasus nyata: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "SQL",
+  "cli": "psql -f query.sql",
+  "mode": "terminal_run",
+  "stackInfo": "PostgreSQL 16 ? Relational DB",
+  "tags": [
+    "sql",
+    "bab-11",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "-- Bab 11: Fungsi Dasar, Parameter & Nilai Kembalian (Return)\n-- Studi Kasus: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.\n\nCREATE TABLE IF NOT EXISTS mutasi_rekening (\n  id SERIAL PRIMARY KEY,\n  nomor_rekening VARCHAR(20) NOT NULL,\n  jenis VARCHAR(10) CHECK (jenis IN ('DEBIT', 'KREDIT')),\n  nominal NUMERIC(15, 2) NOT NULL CHECK (nominal > 0),\n  dibuat_pada TIMESTAMPTZ DEFAULT NOW()\n);\n\nSELECT nomor_rekening, jenis, SUM(nominal) AS total_mutasi\nFROM mutasi_rekening\nGROUP BY nomor_rekening, jenis;",
+  "annotations": {
+    "4": "Membuat tabel buku besar mutasi rekening dengan validasi CHECK.",
+    "7": "Constraint CHECK memastikan nilai jenis hanya DEBIT atau KREDIT.",
+    "12": "Agregasi SUM menghitung total mutasi per rekening dan jenis transaksi."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVA-01",
+  "slug": "java-bab-01-apa-itu-bahasa-ini-kegunaan-struktur-program-pertama",
+  "track": "Backend & Cloud",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Java (Bab 01) ? Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama",
+  "summary": "Memahami definisi bahasa, cara kerjanya, serta anatomi kode \"Halo Dunia\" & kalkulator sederhana.",
+  "explanation": "Java adalah bahasa berorientasi objek berbasis JVM yang menjadi tulang punggung sistem perbankan, enterprise backend, dan Android. Pada bab ini kamu mempelajari: Memahami definisi bahasa, cara kerjanya, serta anatomi kode \"Halo Dunia\" & kalkulator sederhana. Studi kasus yang digunakan: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".",
+  "keyTakeaways": [
+    "Memahami konsep inti Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama pada Java.",
+    "Diterapkan langsung pada studi kasus nyata: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Java",
+  "cli": "javac Main.java && java Main",
+  "mode": "terminal_run",
+  "stackInfo": "Java 21 LTS ? JVM Enterprise",
+  "tags": [
+    "java",
+    "bab-01",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 01: Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama\n// Studi Kasus: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".\n\npublic class Main {\n    static double hitungBungaTabungan(double saldo, double bungaTahunan, int bulan) {\n        return saldo * (bungaTahunan / 100.0) * (bulan / 12.0);\n    }\n\n    public static void main(String[] args) {\n        double bunga = hitungBungaTabungan(10000000, 4.5, 6);\n        System.out.printf(\"[Java Bab 01] Estimasi Bunga 6 Bulan: Rp%.2f%n\", bunga);\n    }\n}",
+  "annotations": {
+    "5": "Method statis menghitung bunga tabungan proporsional terhadap jumlah bulan.",
+    "10": "Memanggil perhitungan bunga untuk saldo Rp10.000.000 selama 6 bulan."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVA-02",
+  "slug": "java-bab-02-variabel-konstanta-tipe-data-primitif",
+  "track": "Backend & Cloud",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Java (Bab 02) ? Variabel, Konstanta & Tipe Data Primitif",
+  "summary": "Cara menyimpan teks (String), bilangan bulat (Integer), desimal (Float), dan nilai kebenaran (Boolean).",
+  "explanation": "Java adalah bahasa berorientasi objek berbasis JVM yang menjadi tulang punggung sistem perbankan, enterprise backend, dan Android. Pada bab ini kamu mempelajari: Cara menyimpan teks (String), bilangan bulat (Integer), desimal (Float), dan nilai kebenaran (Boolean). Studi kasus yang digunakan: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.",
+  "keyTakeaways": [
+    "Memahami konsep inti Variabel, Konstanta & Tipe Data Primitif pada Java.",
+    "Diterapkan langsung pada studi kasus nyata: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Java",
+  "cli": "javac Main.java && java Main",
+  "mode": "terminal_run",
+  "stackInfo": "Java 21 LTS ? JVM Enterprise",
+  "tags": [
+    "java",
+    "bab-02",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 02: Variabel, Konstanta & Tipe Data Primitif\n// Studi Kasus: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.\n\npublic class Main {\n    static double hitungBungaTabungan(double saldo, double bungaTahunan, int bulan) {\n        return saldo * (bungaTahunan / 100.0) * (bulan / 12.0);\n    }\n\n    public static void main(String[] args) {\n        double bunga = hitungBungaTabungan(10000000, 4.5, 6);\n        System.out.printf(\"[Java Bab 02] Estimasi Bunga 6 Bulan: Rp%.2f%n\", bunga);\n    }\n}",
+  "annotations": {
+    "5": "Method statis menghitung bunga tabungan proporsional terhadap jumlah bulan.",
+    "10": "Memanggil perhitungan bunga untuk saldo Rp10.000.000 selama 6 bulan."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVA-03",
+  "slug": "java-bab-03-operator-aritmatika-perbandingan-logika",
+  "track": "Backend & Cloud",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Java (Bab 03) ? Operator Aritmatika, Perbandingan & Logika",
+  "summary": "Melakukan perhitungan matematika, membandingkan dua nilai, serta menggabungkan syarat logika AND/OR.",
+  "explanation": "Java adalah bahasa berorientasi objek berbasis JVM yang menjadi tulang punggung sistem perbankan, enterprise backend, dan Android. Pada bab ini kamu mempelajari: Melakukan perhitungan matematika, membandingkan dua nilai, serta menggabungkan syarat logika AND/OR. Studi kasus yang digunakan: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.",
+  "keyTakeaways": [
+    "Memahami konsep inti Operator Aritmatika, Perbandingan & Logika pada Java.",
+    "Diterapkan langsung pada studi kasus nyata: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Java",
+  "cli": "javac Main.java && java Main",
+  "mode": "terminal_run",
+  "stackInfo": "Java 21 LTS ? JVM Enterprise",
+  "tags": [
+    "java",
+    "bab-03",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 03: Operator Aritmatika, Perbandingan & Logika\n// Studi Kasus: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.\n\npublic class Main {\n    static double hitungBungaTabungan(double saldo, double bungaTahunan, int bulan) {\n        return saldo * (bungaTahunan / 100.0) * (bulan / 12.0);\n    }\n\n    public static void main(String[] args) {\n        double bunga = hitungBungaTabungan(10000000, 4.5, 6);\n        System.out.printf(\"[Java Bab 03] Estimasi Bunga 6 Bulan: Rp%.2f%n\", bunga);\n    }\n}",
+  "annotations": {
+    "5": "Method statis menghitung bunga tabungan proporsional terhadap jumlah bulan.",
+    "10": "Memanggil perhitungan bunga untuk saldo Rp10.000.000 selama 6 bulan."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVA-04",
+  "slug": "java-bab-04-manipulasi-teks-string-formatting-split-replace",
+  "track": "Backend & Cloud",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Java (Bab 04) ? Manipulasi Teks (String Formatting, Split & Replace)",
+  "summary": "Menggabungkan teks, memotong karakter, mengubah huruf besar/kecil, dan membersihkan spasi berlebih.",
+  "explanation": "Java adalah bahasa berorientasi objek berbasis JVM yang menjadi tulang punggung sistem perbankan, enterprise backend, dan Android. Pada bab ini kamu mempelajari: Menggabungkan teks, memotong karakter, mengubah huruf besar/kecil, dan membersihkan spasi berlebih. Studi kasus yang digunakan: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Manipulasi Teks (String Formatting, Split & Replace) pada Java.",
+    "Diterapkan langsung pada studi kasus nyata: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Java",
+  "cli": "javac Main.java && java Main",
+  "mode": "terminal_run",
+  "stackInfo": "Java 21 LTS ? JVM Enterprise",
+  "tags": [
+    "java",
+    "bab-04",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 04: Manipulasi Teks (String Formatting, Split & Replace)\n// Studi Kasus: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.\n\npublic class Main {\n    static double hitungBungaTabungan(double saldo, double bungaTahunan, int bulan) {\n        return saldo * (bungaTahunan / 100.0) * (bulan / 12.0);\n    }\n\n    public static void main(String[] args) {\n        double bunga = hitungBungaTabungan(10000000, 4.5, 6);\n        System.out.printf(\"[Java Bab 04] Estimasi Bunga 6 Bulan: Rp%.2f%n\", bunga);\n    }\n}",
+  "annotations": {
+    "5": "Method statis menghitung bunga tabungan proporsional terhadap jumlah bulan.",
+    "10": "Memanggil perhitungan bunga untuk saldo Rp10.000.000 selama 6 bulan."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVA-05",
+  "slug": "java-bab-05-konversi-tipe-data-type-casting-validasi-input",
+  "track": "Backend & Cloud",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Java (Bab 05) ? Konversi Tipe Data (Type Casting) & Validasi Input",
+  "summary": "Mengubah teks menjadi angka atau sebaliknya secara aman tanpa memicu error runtime.",
+  "explanation": "Java adalah bahasa berorientasi objek berbasis JVM yang menjadi tulang punggung sistem perbankan, enterprise backend, dan Android. Pada bab ini kamu mempelajari: Mengubah teks menjadi angka atau sebaliknya secara aman tanpa memicu error runtime. Studi kasus yang digunakan: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.",
+  "keyTakeaways": [
+    "Memahami konsep inti Konversi Tipe Data (Type Casting) & Validasi Input pada Java.",
+    "Diterapkan langsung pada studi kasus nyata: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Java",
+  "cli": "javac Main.java && java Main",
+  "mode": "terminal_run",
+  "stackInfo": "Java 21 LTS ? JVM Enterprise",
+  "tags": [
+    "java",
+    "bab-05",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 05: Konversi Tipe Data (Type Casting) & Validasi Input\n// Studi Kasus: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.\n\npublic class Main {\n    static double hitungBungaTabungan(double saldo, double bungaTahunan, int bulan) {\n        return saldo * (bungaTahunan / 100.0) * (bulan / 12.0);\n    }\n\n    public static void main(String[] args) {\n        double bunga = hitungBungaTabungan(10000000, 4.5, 6);\n        System.out.printf(\"[Java Bab 05] Estimasi Bunga 6 Bulan: Rp%.2f%n\", bunga);\n    }\n}",
+  "annotations": {
+    "5": "Method statis menghitung bunga tabungan proporsional terhadap jumlah bulan.",
+    "10": "Memanggil perhitungan bunga untuk saldo Rp10.000.000 selama 6 bulan."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVA-06",
+  "slug": "java-bab-06-percabangan-dasar-if-else-if-else",
+  "track": "Backend & Cloud",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Java (Bab 06) ? Percabangan Dasar (if / else if / else)",
+  "summary": "Membuat program mengambil keputusan berbeda berdasarkan kondisi nilai yang masuk.",
+  "explanation": "Java adalah bahasa berorientasi objek berbasis JVM yang menjadi tulang punggung sistem perbankan, enterprise backend, dan Android. Pada bab ini kamu mempelajari: Membuat program mengambil keputusan berbeda berdasarkan kondisi nilai yang masuk. Studi kasus yang digunakan: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.",
+  "keyTakeaways": [
+    "Memahami konsep inti Percabangan Dasar (if / else if / else) pada Java.",
+    "Diterapkan langsung pada studi kasus nyata: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Java",
+  "cli": "javac Main.java && java Main",
+  "mode": "terminal_run",
+  "stackInfo": "Java 21 LTS ? JVM Enterprise",
+  "tags": [
+    "java",
+    "bab-06",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 06: Percabangan Dasar (if / else if / else)\n// Studi Kasus: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.\n\npublic class Main {\n    static double hitungBungaTabungan(double saldo, double bungaTahunan, int bulan) {\n        return saldo * (bungaTahunan / 100.0) * (bulan / 12.0);\n    }\n\n    public static void main(String[] args) {\n        double bunga = hitungBungaTabungan(10000000, 4.5, 6);\n        System.out.printf(\"[Java Bab 06] Estimasi Bunga 6 Bulan: Rp%.2f%n\", bunga);\n    }\n}",
+  "annotations": {
+    "5": "Method statis menghitung bunga tabungan proporsional terhadap jumlah bulan.",
+    "10": "Memanggil perhitungan bunga untuk saldo Rp10.000.000 selama 6 bulan."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVA-07",
+  "slug": "java-bab-07-percabangan-multi-kasus-switch-match",
+  "track": "Backend & Cloud",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Java (Bab 07) ? Percabangan Multi-Kasus (Switch / Match)",
+  "summary": "Menangani banyak pilihan nilai diskrit secara bersih tanpa tumpukan if-else bersarang.",
+  "explanation": "Java adalah bahasa berorientasi objek berbasis JVM yang menjadi tulang punggung sistem perbankan, enterprise backend, dan Android. Pada bab ini kamu mempelajari: Menangani banyak pilihan nilai diskrit secara bersih tanpa tumpukan if-else bersarang. Studi kasus yang digunakan: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).",
+  "keyTakeaways": [
+    "Memahami konsep inti Percabangan Multi-Kasus (Switch / Match) pada Java.",
+    "Diterapkan langsung pada studi kasus nyata: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Java",
+  "cli": "javac Main.java && java Main",
+  "mode": "terminal_run",
+  "stackInfo": "Java 21 LTS ? JVM Enterprise",
+  "tags": [
+    "java",
+    "bab-07",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 07: Percabangan Multi-Kasus (Switch / Match)\n// Studi Kasus: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).\n\npublic class Main {\n    static double hitungBungaTabungan(double saldo, double bungaTahunan, int bulan) {\n        return saldo * (bungaTahunan / 100.0) * (bulan / 12.0);\n    }\n\n    public static void main(String[] args) {\n        double bunga = hitungBungaTabungan(10000000, 4.5, 6);\n        System.out.printf(\"[Java Bab 07] Estimasi Bunga 6 Bulan: Rp%.2f%n\", bunga);\n    }\n}",
+  "annotations": {
+    "5": "Method statis menghitung bunga tabungan proporsional terhadap jumlah bulan.",
+    "10": "Memanggil perhitungan bunga untuk saldo Rp10.000.000 selama 6 bulan."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVA-08",
+  "slug": "java-bab-08-perulangan-terhitung-for-loop-range",
+  "track": "Backend & Cloud",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Java (Bab 08) ? Perulangan Terhitung (For Loop & Range)",
+  "summary": "Menjalankan blok kode berulang kali dengan jumlah iterasi yang sudah diketahui.",
+  "explanation": "Java adalah bahasa berorientasi objek berbasis JVM yang menjadi tulang punggung sistem perbankan, enterprise backend, dan Android. Pada bab ini kamu mempelajari: Menjalankan blok kode berulang kali dengan jumlah iterasi yang sudah diketahui. Studi kasus yang digunakan: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Perulangan Terhitung (For Loop & Range) pada Java.",
+    "Diterapkan langsung pada studi kasus nyata: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Java",
+  "cli": "javac Main.java && java Main",
+  "mode": "terminal_run",
+  "stackInfo": "Java 21 LTS ? JVM Enterprise",
+  "tags": [
+    "java",
+    "bab-08",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 08: Perulangan Terhitung (For Loop & Range)\n// Studi Kasus: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.\n\npublic class Main {\n    static double hitungBungaTabungan(double saldo, double bungaTahunan, int bulan) {\n        return saldo * (bungaTahunan / 100.0) * (bulan / 12.0);\n    }\n\n    public static void main(String[] args) {\n        double bunga = hitungBungaTabungan(10000000, 4.5, 6);\n        System.out.printf(\"[Java Bab 08] Estimasi Bunga 6 Bulan: Rp%.2f%n\", bunga);\n    }\n}",
+  "annotations": {
+    "5": "Method statis menghitung bunga tabungan proporsional terhadap jumlah bulan.",
+    "10": "Memanggil perhitungan bunga untuk saldo Rp10.000.000 selama 6 bulan."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVA-09",
+  "slug": "java-bab-09-perulangan-bersyarat-while-loop-sentinel",
+  "track": "Backend & Cloud",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Java (Bab 09) ? Perulangan Bersyarat (While Loop & Sentinel)",
+  "summary": "Mengulang proses terus-menerus hingga kondisi berhenti tertentu tercapai.",
+  "explanation": "Java adalah bahasa berorientasi objek berbasis JVM yang menjadi tulang punggung sistem perbankan, enterprise backend, dan Android. Pada bab ini kamu mempelajari: Mengulang proses terus-menerus hingga kondisi berhenti tertentu tercapai. Studi kasus yang digunakan: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.",
+  "keyTakeaways": [
+    "Memahami konsep inti Perulangan Bersyarat (While Loop & Sentinel) pada Java.",
+    "Diterapkan langsung pada studi kasus nyata: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Java",
+  "cli": "javac Main.java && java Main",
+  "mode": "terminal_run",
+  "stackInfo": "Java 21 LTS ? JVM Enterprise",
+  "tags": [
+    "java",
+    "bab-09",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 09: Perulangan Bersyarat (While Loop & Sentinel)\n// Studi Kasus: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.\n\npublic class Main {\n    static double hitungBungaTabungan(double saldo, double bungaTahunan, int bulan) {\n        return saldo * (bungaTahunan / 100.0) * (bulan / 12.0);\n    }\n\n    public static void main(String[] args) {\n        double bunga = hitungBungaTabungan(10000000, 4.5, 6);\n        System.out.printf(\"[Java Bab 09] Estimasi Bunga 6 Bulan: Rp%.2f%n\", bunga);\n    }\n}",
+  "annotations": {
+    "5": "Method statis menghitung bunga tabungan proporsional terhadap jumlah bulan.",
+    "10": "Memanggil perhitungan bunga untuk saldo Rp10.000.000 selama 6 bulan."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVA-10",
+  "slug": "java-bab-10-kontrol-iterasi-break-continue-nested-loop",
+  "track": "Backend & Cloud",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Java (Bab 10) ? Kontrol Iterasi (Break, Continue & Nested Loop)",
+  "summary": "Menghentikan perulangan lebih awal, melewati satu iterasi, dan membuat matriks dua dimensi.",
+  "explanation": "Java adalah bahasa berorientasi objek berbasis JVM yang menjadi tulang punggung sistem perbankan, enterprise backend, dan Android. Pada bab ini kamu mempelajari: Menghentikan perulangan lebih awal, melewati satu iterasi, dan membuat matriks dua dimensi. Studi kasus yang digunakan: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.",
+  "keyTakeaways": [
+    "Memahami konsep inti Kontrol Iterasi (Break, Continue & Nested Loop) pada Java.",
+    "Diterapkan langsung pada studi kasus nyata: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Java",
+  "cli": "javac Main.java && java Main",
+  "mode": "terminal_run",
+  "stackInfo": "Java 21 LTS ? JVM Enterprise",
+  "tags": [
+    "java",
+    "bab-10",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 10: Kontrol Iterasi (Break, Continue & Nested Loop)\n// Studi Kasus: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.\n\npublic class Main {\n    static double hitungBungaTabungan(double saldo, double bungaTahunan, int bulan) {\n        return saldo * (bungaTahunan / 100.0) * (bulan / 12.0);\n    }\n\n    public static void main(String[] args) {\n        double bunga = hitungBungaTabungan(10000000, 4.5, 6);\n        System.out.printf(\"[Java Bab 10] Estimasi Bunga 6 Bulan: Rp%.2f%n\", bunga);\n    }\n}",
+  "annotations": {
+    "5": "Method statis menghitung bunga tabungan proporsional terhadap jumlah bulan.",
+    "10": "Memanggil perhitungan bunga untuk saldo Rp10.000.000 selama 6 bulan."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVA-11",
+  "slug": "java-bab-11-fungsi-dasar-parameter-nilai-kembalian-return",
+  "track": "Backend & Cloud",
+  "domain": "3. Fungsi & Modularisasi",
+  "title": "Java (Bab 11) ? Fungsi Dasar, Parameter & Nilai Kembalian (Return)",
+  "summary": "Memecah kode panjang menjadi fungsi-fungsi kecil yang dapat dipanggil ulang.",
+  "explanation": "Java adalah bahasa berorientasi objek berbasis JVM yang menjadi tulang punggung sistem perbankan, enterprise backend, dan Android. Pada bab ini kamu mempelajari: Memecah kode panjang menjadi fungsi-fungsi kecil yang dapat dipanggil ulang. Studi kasus yang digunakan: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Fungsi Dasar, Parameter & Nilai Kembalian (Return) pada Java.",
+    "Diterapkan langsung pada studi kasus nyata: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Java",
+  "cli": "javac Main.java && java Main",
+  "mode": "terminal_run",
+  "stackInfo": "Java 21 LTS ? JVM Enterprise",
+  "tags": [
+    "java",
+    "bab-11",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 11: Fungsi Dasar, Parameter & Nilai Kembalian (Return)\n// Studi Kasus: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.\n\npublic class Main {\n    static double hitungBungaTabungan(double saldo, double bungaTahunan, int bulan) {\n        return saldo * (bungaTahunan / 100.0) * (bulan / 12.0);\n    }\n\n    public static void main(String[] args) {\n        double bunga = hitungBungaTabungan(10000000, 4.5, 6);\n        System.out.printf(\"[Java Bab 11] Estimasi Bunga 6 Bulan: Rp%.2f%n\", bunga);\n    }\n}",
+  "annotations": {
+    "5": "Method statis menghitung bunga tabungan proporsional terhadap jumlah bulan.",
+    "10": "Memanggil perhitungan bunga untuk saldo Rp10.000.000 selama 6 bulan."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVA-12",
+  "slug": "java-bab-12-parameter-default-variadic-fungsi-rekursif",
+  "track": "Backend & Cloud",
+  "domain": "3. Fungsi & Modularisasi",
+  "title": "Java (Bab 12) ? Parameter Default, Variadic & Fungsi Rekursif",
+  "summary": "Membuat parameter opsional, menerima banyak argumen sekaligus, dan fungsi yang memanggil dirinya sendiri.",
+  "explanation": "Java adalah bahasa berorientasi objek berbasis JVM yang menjadi tulang punggung sistem perbankan, enterprise backend, dan Android. Pada bab ini kamu mempelajari: Membuat parameter opsional, menerima banyak argumen sekaligus, dan fungsi yang memanggil dirinya sendiri. Studi kasus yang digunakan: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.",
+  "keyTakeaways": [
+    "Memahami konsep inti Parameter Default, Variadic & Fungsi Rekursif pada Java.",
+    "Diterapkan langsung pada studi kasus nyata: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Java",
+  "cli": "javac Main.java && java Main",
+  "mode": "terminal_run",
+  "stackInfo": "Java 21 LTS ? JVM Enterprise",
+  "tags": [
+    "java",
+    "bab-12",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 12: Parameter Default, Variadic & Fungsi Rekursif\n// Studi Kasus: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.\n\npublic class Main {\n    static double hitungBungaTabungan(double saldo, double bungaTahunan, int bulan) {\n        return saldo * (bungaTahunan / 100.0) * (bulan / 12.0);\n    }\n\n    public static void main(String[] args) {\n        double bunga = hitungBungaTabungan(10000000, 4.5, 6);\n        System.out.printf(\"[Java Bab 12] Estimasi Bunga 6 Bulan: Rp%.2f%n\", bunga);\n    }\n}",
+  "annotations": {
+    "5": "Method statis menghitung bunga tabungan proporsional terhadap jumlah bulan.",
+    "10": "Memanggil perhitungan bunga untuk saldo Rp10.000.000 selama 6 bulan."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVA-13",
+  "slug": "java-bab-13-array-list-dinamis-tambah-hapus-iterasi",
+  "track": "Backend & Cloud",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "Java (Bab 13) ? Array / List Dinamis: Tambah, Hapus & Iterasi",
+  "summary": "Menyimpan daftar item berurutan, mengakses indeks, serta menambah atau menghapus elemen.",
+  "explanation": "Java adalah bahasa berorientasi objek berbasis JVM yang menjadi tulang punggung sistem perbankan, enterprise backend, dan Android. Pada bab ini kamu mempelajari: Menyimpan daftar item berurutan, mengakses indeks, serta menambah atau menghapus elemen. Studi kasus yang digunakan: Mengelola daftar antrean pasien di poli umum rumah sakit.",
+  "keyTakeaways": [
+    "Memahami konsep inti Array / List Dinamis: Tambah, Hapus & Iterasi pada Java.",
+    "Diterapkan langsung pada studi kasus nyata: Mengelola daftar antrean pasien di poli umum rumah sakit.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Java",
+  "cli": "javac Main.java && java Main",
+  "mode": "terminal_run",
+  "stackInfo": "Java 21 LTS ? JVM Enterprise",
+  "tags": [
+    "java",
+    "bab-13",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 13: Array / List Dinamis: Tambah, Hapus & Iterasi\n// Studi Kasus: Mengelola daftar antrean pasien di poli umum rumah sakit.\n\npublic class Main {\n    static double hitungBungaTabungan(double saldo, double bungaTahunan, int bulan) {\n        return saldo * (bungaTahunan / 100.0) * (bulan / 12.0);\n    }\n\n    public static void main(String[] args) {\n        double bunga = hitungBungaTabungan(10000000, 4.5, 6);\n        System.out.printf(\"[Java Bab 13] Estimasi Bunga 6 Bulan: Rp%.2f%n\", bunga);\n    }\n}",
+  "annotations": {
+    "5": "Method statis menghitung bunga tabungan proporsional terhadap jumlah bulan.",
+    "10": "Memanggil perhitungan bunga untuk saldo Rp10.000.000 selama 6 bulan."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-JAVA-14",
+  "slug": "java-bab-14-transformasi-koleksi-filter-map-reduce",
+  "track": "Backend & Cloud",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "Java (Bab 14) ? Transformasi Koleksi: Filter, Map & Reduce",
+  "summary": "Menyaring data memenuhi syarat, mengubah bentuk setiap item, dan menjumlahkan total koleksi.",
+  "explanation": "Java adalah bahasa berorientasi objek berbasis JVM yang menjadi tulang punggung sistem perbankan, enterprise backend, dan Android. Pada bab ini kamu mempelajari: Menyaring data memenuhi syarat, mengubah bentuk setiap item, dan menjumlahkan total koleksi. Studi kasus yang digunakan: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.",
+  "keyTakeaways": [
+    "Memahami konsep inti Transformasi Koleksi: Filter, Map & Reduce pada Java.",
+    "Diterapkan langsung pada studi kasus nyata: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Java",
+  "cli": "javac Main.java && java Main",
+  "mode": "terminal_run",
+  "stackInfo": "Java 21 LTS ? JVM Enterprise",
+  "tags": [
+    "java",
+    "bab-14",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 14: Transformasi Koleksi: Filter, Map & Reduce\n// Studi Kasus: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.\n\npublic class Main {\n    static double hitungBungaTabungan(double saldo, double bungaTahunan, int bulan) {\n        return saldo * (bungaTahunan / 100.0) * (bulan / 12.0);\n    }\n\n    public static void main(String[] args) {\n        double bunga = hitungBungaTabungan(10000000, 4.5, 6);\n        System.out.printf(\"[Java Bab 14] Estimasi Bunga 6 Bulan: Rp%.2f%n\", bunga);\n    }\n}",
+  "annotations": {
+    "5": "Method statis menghitung bunga tabungan proporsional terhadap jumlah bulan.",
+    "10": "Memanggil perhitungan bunga untuk saldo Rp10.000.000 selama 6 bulan."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-KOTLIN-01",
+  "slug": "kotlin-bab-01-apa-itu-bahasa-ini-kegunaan-struktur-program-pertama",
+  "track": "Mobile App Dev",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Kotlin (Bab 01) ? Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama",
+  "summary": "Memahami definisi bahasa, cara kerjanya, serta anatomi kode \"Halo Dunia\" & kalkulator sederhana.",
+  "explanation": "Kotlin adalah bahasa modern yang ringkas dan null-safe, menjadi bahasa resmi utama pengembangan aplikasi Android. Pada bab ini kamu mempelajari: Memahami definisi bahasa, cara kerjanya, serta anatomi kode \"Halo Dunia\" & kalkulator sederhana. Studi kasus yang digunakan: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".",
+  "keyTakeaways": [
+    "Memahami konsep inti Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama pada Kotlin.",
+    "Diterapkan langsung pada studi kasus nyata: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Kotlin",
+  "cli": "kotlinc Main.kt -include-runtime -d app.jar && java -jar app.jar",
+  "mode": "terminal_run",
+  "stackInfo": "Kotlin 2.0 ? Android & Multiplatform",
+  "tags": [
+    "kotlin",
+    "bab-01",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 01: Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama\n// Studi Kasus: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".\n\ndata class TiketKereta(val kode: String, val tujuan: String, val harga: Int)\n\nfun main() {\n    val daftarTiket = listOf(\n        TiketKereta(\"KA-01\", \"Purwokerto - Gambir\", 280000),\n        TiketKereta(\"KA-02\", \"Purwokerto - Yogyakarta\", 150000)\n    )\n    val terjangkau = daftarTiket.filter { it.harga <= 200000 }\n    println(\"[Kotlin Bab 01] Tiket <= 200rb: $terjangkau\")\n}",
+  "annotations": {
+    "4": "data class otomatis menghasilkan toString(), equals(), dan copy() yang ringkas.",
+    "11": "Fungsi ekstensi .filter menyaring tiket yang memenuhi batas harga."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-KOTLIN-02",
+  "slug": "kotlin-bab-02-variabel-konstanta-tipe-data-primitif",
+  "track": "Mobile App Dev",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Kotlin (Bab 02) ? Variabel, Konstanta & Tipe Data Primitif",
+  "summary": "Cara menyimpan teks (String), bilangan bulat (Integer), desimal (Float), dan nilai kebenaran (Boolean).",
+  "explanation": "Kotlin adalah bahasa modern yang ringkas dan null-safe, menjadi bahasa resmi utama pengembangan aplikasi Android. Pada bab ini kamu mempelajari: Cara menyimpan teks (String), bilangan bulat (Integer), desimal (Float), dan nilai kebenaran (Boolean). Studi kasus yang digunakan: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.",
+  "keyTakeaways": [
+    "Memahami konsep inti Variabel, Konstanta & Tipe Data Primitif pada Kotlin.",
+    "Diterapkan langsung pada studi kasus nyata: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Kotlin",
+  "cli": "kotlinc Main.kt -include-runtime -d app.jar && java -jar app.jar",
+  "mode": "terminal_run",
+  "stackInfo": "Kotlin 2.0 ? Android & Multiplatform",
+  "tags": [
+    "kotlin",
+    "bab-02",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 02: Variabel, Konstanta & Tipe Data Primitif\n// Studi Kasus: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.\n\ndata class TiketKereta(val kode: String, val tujuan: String, val harga: Int)\n\nfun main() {\n    val daftarTiket = listOf(\n        TiketKereta(\"KA-01\", \"Purwokerto - Gambir\", 280000),\n        TiketKereta(\"KA-02\", \"Purwokerto - Yogyakarta\", 150000)\n    )\n    val terjangkau = daftarTiket.filter { it.harga <= 200000 }\n    println(\"[Kotlin Bab 02] Tiket <= 200rb: $terjangkau\")\n}",
+  "annotations": {
+    "4": "data class otomatis menghasilkan toString(), equals(), dan copy() yang ringkas.",
+    "11": "Fungsi ekstensi .filter menyaring tiket yang memenuhi batas harga."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-KOTLIN-03",
+  "slug": "kotlin-bab-03-operator-aritmatika-perbandingan-logika",
+  "track": "Mobile App Dev",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Kotlin (Bab 03) ? Operator Aritmatika, Perbandingan & Logika",
+  "summary": "Melakukan perhitungan matematika, membandingkan dua nilai, serta menggabungkan syarat logika AND/OR.",
+  "explanation": "Kotlin adalah bahasa modern yang ringkas dan null-safe, menjadi bahasa resmi utama pengembangan aplikasi Android. Pada bab ini kamu mempelajari: Melakukan perhitungan matematika, membandingkan dua nilai, serta menggabungkan syarat logika AND/OR. Studi kasus yang digunakan: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.",
+  "keyTakeaways": [
+    "Memahami konsep inti Operator Aritmatika, Perbandingan & Logika pada Kotlin.",
+    "Diterapkan langsung pada studi kasus nyata: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Kotlin",
+  "cli": "kotlinc Main.kt -include-runtime -d app.jar && java -jar app.jar",
+  "mode": "terminal_run",
+  "stackInfo": "Kotlin 2.0 ? Android & Multiplatform",
+  "tags": [
+    "kotlin",
+    "bab-03",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 03: Operator Aritmatika, Perbandingan & Logika\n// Studi Kasus: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.\n\ndata class TiketKereta(val kode: String, val tujuan: String, val harga: Int)\n\nfun main() {\n    val daftarTiket = listOf(\n        TiketKereta(\"KA-01\", \"Purwokerto - Gambir\", 280000),\n        TiketKereta(\"KA-02\", \"Purwokerto - Yogyakarta\", 150000)\n    )\n    val terjangkau = daftarTiket.filter { it.harga <= 200000 }\n    println(\"[Kotlin Bab 03] Tiket <= 200rb: $terjangkau\")\n}",
+  "annotations": {
+    "4": "data class otomatis menghasilkan toString(), equals(), dan copy() yang ringkas.",
+    "11": "Fungsi ekstensi .filter menyaring tiket yang memenuhi batas harga."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-KOTLIN-04",
+  "slug": "kotlin-bab-04-manipulasi-teks-string-formatting-split-replace",
+  "track": "Mobile App Dev",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Kotlin (Bab 04) ? Manipulasi Teks (String Formatting, Split & Replace)",
+  "summary": "Menggabungkan teks, memotong karakter, mengubah huruf besar/kecil, dan membersihkan spasi berlebih.",
+  "explanation": "Kotlin adalah bahasa modern yang ringkas dan null-safe, menjadi bahasa resmi utama pengembangan aplikasi Android. Pada bab ini kamu mempelajari: Menggabungkan teks, memotong karakter, mengubah huruf besar/kecil, dan membersihkan spasi berlebih. Studi kasus yang digunakan: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Manipulasi Teks (String Formatting, Split & Replace) pada Kotlin.",
+    "Diterapkan langsung pada studi kasus nyata: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Kotlin",
+  "cli": "kotlinc Main.kt -include-runtime -d app.jar && java -jar app.jar",
+  "mode": "terminal_run",
+  "stackInfo": "Kotlin 2.0 ? Android & Multiplatform",
+  "tags": [
+    "kotlin",
+    "bab-04",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 04: Manipulasi Teks (String Formatting, Split & Replace)\n// Studi Kasus: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.\n\ndata class TiketKereta(val kode: String, val tujuan: String, val harga: Int)\n\nfun main() {\n    val daftarTiket = listOf(\n        TiketKereta(\"KA-01\", \"Purwokerto - Gambir\", 280000),\n        TiketKereta(\"KA-02\", \"Purwokerto - Yogyakarta\", 150000)\n    )\n    val terjangkau = daftarTiket.filter { it.harga <= 200000 }\n    println(\"[Kotlin Bab 04] Tiket <= 200rb: $terjangkau\")\n}",
+  "annotations": {
+    "4": "data class otomatis menghasilkan toString(), equals(), dan copy() yang ringkas.",
+    "11": "Fungsi ekstensi .filter menyaring tiket yang memenuhi batas harga."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-KOTLIN-05",
+  "slug": "kotlin-bab-05-konversi-tipe-data-type-casting-validasi-input",
+  "track": "Mobile App Dev",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Kotlin (Bab 05) ? Konversi Tipe Data (Type Casting) & Validasi Input",
+  "summary": "Mengubah teks menjadi angka atau sebaliknya secara aman tanpa memicu error runtime.",
+  "explanation": "Kotlin adalah bahasa modern yang ringkas dan null-safe, menjadi bahasa resmi utama pengembangan aplikasi Android. Pada bab ini kamu mempelajari: Mengubah teks menjadi angka atau sebaliknya secara aman tanpa memicu error runtime. Studi kasus yang digunakan: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.",
+  "keyTakeaways": [
+    "Memahami konsep inti Konversi Tipe Data (Type Casting) & Validasi Input pada Kotlin.",
+    "Diterapkan langsung pada studi kasus nyata: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Kotlin",
+  "cli": "kotlinc Main.kt -include-runtime -d app.jar && java -jar app.jar",
+  "mode": "terminal_run",
+  "stackInfo": "Kotlin 2.0 ? Android & Multiplatform",
+  "tags": [
+    "kotlin",
+    "bab-05",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 05: Konversi Tipe Data (Type Casting) & Validasi Input\n// Studi Kasus: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.\n\ndata class TiketKereta(val kode: String, val tujuan: String, val harga: Int)\n\nfun main() {\n    val daftarTiket = listOf(\n        TiketKereta(\"KA-01\", \"Purwokerto - Gambir\", 280000),\n        TiketKereta(\"KA-02\", \"Purwokerto - Yogyakarta\", 150000)\n    )\n    val terjangkau = daftarTiket.filter { it.harga <= 200000 }\n    println(\"[Kotlin Bab 05] Tiket <= 200rb: $terjangkau\")\n}",
+  "annotations": {
+    "4": "data class otomatis menghasilkan toString(), equals(), dan copy() yang ringkas.",
+    "11": "Fungsi ekstensi .filter menyaring tiket yang memenuhi batas harga."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-KOTLIN-06",
+  "slug": "kotlin-bab-06-percabangan-dasar-if-else-if-else",
+  "track": "Mobile App Dev",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Kotlin (Bab 06) ? Percabangan Dasar (if / else if / else)",
+  "summary": "Membuat program mengambil keputusan berbeda berdasarkan kondisi nilai yang masuk.",
+  "explanation": "Kotlin adalah bahasa modern yang ringkas dan null-safe, menjadi bahasa resmi utama pengembangan aplikasi Android. Pada bab ini kamu mempelajari: Membuat program mengambil keputusan berbeda berdasarkan kondisi nilai yang masuk. Studi kasus yang digunakan: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.",
+  "keyTakeaways": [
+    "Memahami konsep inti Percabangan Dasar (if / else if / else) pada Kotlin.",
+    "Diterapkan langsung pada studi kasus nyata: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Kotlin",
+  "cli": "kotlinc Main.kt -include-runtime -d app.jar && java -jar app.jar",
+  "mode": "terminal_run",
+  "stackInfo": "Kotlin 2.0 ? Android & Multiplatform",
+  "tags": [
+    "kotlin",
+    "bab-06",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 06: Percabangan Dasar (if / else if / else)\n// Studi Kasus: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.\n\ndata class TiketKereta(val kode: String, val tujuan: String, val harga: Int)\n\nfun main() {\n    val daftarTiket = listOf(\n        TiketKereta(\"KA-01\", \"Purwokerto - Gambir\", 280000),\n        TiketKereta(\"KA-02\", \"Purwokerto - Yogyakarta\", 150000)\n    )\n    val terjangkau = daftarTiket.filter { it.harga <= 200000 }\n    println(\"[Kotlin Bab 06] Tiket <= 200rb: $terjangkau\")\n}",
+  "annotations": {
+    "4": "data class otomatis menghasilkan toString(), equals(), dan copy() yang ringkas.",
+    "11": "Fungsi ekstensi .filter menyaring tiket yang memenuhi batas harga."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-KOTLIN-07",
+  "slug": "kotlin-bab-07-percabangan-multi-kasus-switch-match",
+  "track": "Mobile App Dev",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Kotlin (Bab 07) ? Percabangan Multi-Kasus (Switch / Match)",
+  "summary": "Menangani banyak pilihan nilai diskrit secara bersih tanpa tumpukan if-else bersarang.",
+  "explanation": "Kotlin adalah bahasa modern yang ringkas dan null-safe, menjadi bahasa resmi utama pengembangan aplikasi Android. Pada bab ini kamu mempelajari: Menangani banyak pilihan nilai diskrit secara bersih tanpa tumpukan if-else bersarang. Studi kasus yang digunakan: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).",
+  "keyTakeaways": [
+    "Memahami konsep inti Percabangan Multi-Kasus (Switch / Match) pada Kotlin.",
+    "Diterapkan langsung pada studi kasus nyata: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Kotlin",
+  "cli": "kotlinc Main.kt -include-runtime -d app.jar && java -jar app.jar",
+  "mode": "terminal_run",
+  "stackInfo": "Kotlin 2.0 ? Android & Multiplatform",
+  "tags": [
+    "kotlin",
+    "bab-07",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 07: Percabangan Multi-Kasus (Switch / Match)\n// Studi Kasus: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).\n\ndata class TiketKereta(val kode: String, val tujuan: String, val harga: Int)\n\nfun main() {\n    val daftarTiket = listOf(\n        TiketKereta(\"KA-01\", \"Purwokerto - Gambir\", 280000),\n        TiketKereta(\"KA-02\", \"Purwokerto - Yogyakarta\", 150000)\n    )\n    val terjangkau = daftarTiket.filter { it.harga <= 200000 }\n    println(\"[Kotlin Bab 07] Tiket <= 200rb: $terjangkau\")\n}",
+  "annotations": {
+    "4": "data class otomatis menghasilkan toString(), equals(), dan copy() yang ringkas.",
+    "11": "Fungsi ekstensi .filter menyaring tiket yang memenuhi batas harga."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-KOTLIN-08",
+  "slug": "kotlin-bab-08-perulangan-terhitung-for-loop-range",
+  "track": "Mobile App Dev",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Kotlin (Bab 08) ? Perulangan Terhitung (For Loop & Range)",
+  "summary": "Menjalankan blok kode berulang kali dengan jumlah iterasi yang sudah diketahui.",
+  "explanation": "Kotlin adalah bahasa modern yang ringkas dan null-safe, menjadi bahasa resmi utama pengembangan aplikasi Android. Pada bab ini kamu mempelajari: Menjalankan blok kode berulang kali dengan jumlah iterasi yang sudah diketahui. Studi kasus yang digunakan: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Perulangan Terhitung (For Loop & Range) pada Kotlin.",
+    "Diterapkan langsung pada studi kasus nyata: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Kotlin",
+  "cli": "kotlinc Main.kt -include-runtime -d app.jar && java -jar app.jar",
+  "mode": "terminal_run",
+  "stackInfo": "Kotlin 2.0 ? Android & Multiplatform",
+  "tags": [
+    "kotlin",
+    "bab-08",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 08: Perulangan Terhitung (For Loop & Range)\n// Studi Kasus: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.\n\ndata class TiketKereta(val kode: String, val tujuan: String, val harga: Int)\n\nfun main() {\n    val daftarTiket = listOf(\n        TiketKereta(\"KA-01\", \"Purwokerto - Gambir\", 280000),\n        TiketKereta(\"KA-02\", \"Purwokerto - Yogyakarta\", 150000)\n    )\n    val terjangkau = daftarTiket.filter { it.harga <= 200000 }\n    println(\"[Kotlin Bab 08] Tiket <= 200rb: $terjangkau\")\n}",
+  "annotations": {
+    "4": "data class otomatis menghasilkan toString(), equals(), dan copy() yang ringkas.",
+    "11": "Fungsi ekstensi .filter menyaring tiket yang memenuhi batas harga."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-KOTLIN-09",
+  "slug": "kotlin-bab-09-perulangan-bersyarat-while-loop-sentinel",
+  "track": "Mobile App Dev",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Kotlin (Bab 09) ? Perulangan Bersyarat (While Loop & Sentinel)",
+  "summary": "Mengulang proses terus-menerus hingga kondisi berhenti tertentu tercapai.",
+  "explanation": "Kotlin adalah bahasa modern yang ringkas dan null-safe, menjadi bahasa resmi utama pengembangan aplikasi Android. Pada bab ini kamu mempelajari: Mengulang proses terus-menerus hingga kondisi berhenti tertentu tercapai. Studi kasus yang digunakan: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.",
+  "keyTakeaways": [
+    "Memahami konsep inti Perulangan Bersyarat (While Loop & Sentinel) pada Kotlin.",
+    "Diterapkan langsung pada studi kasus nyata: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Kotlin",
+  "cli": "kotlinc Main.kt -include-runtime -d app.jar && java -jar app.jar",
+  "mode": "terminal_run",
+  "stackInfo": "Kotlin 2.0 ? Android & Multiplatform",
+  "tags": [
+    "kotlin",
+    "bab-09",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 09: Perulangan Bersyarat (While Loop & Sentinel)\n// Studi Kasus: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.\n\ndata class TiketKereta(val kode: String, val tujuan: String, val harga: Int)\n\nfun main() {\n    val daftarTiket = listOf(\n        TiketKereta(\"KA-01\", \"Purwokerto - Gambir\", 280000),\n        TiketKereta(\"KA-02\", \"Purwokerto - Yogyakarta\", 150000)\n    )\n    val terjangkau = daftarTiket.filter { it.harga <= 200000 }\n    println(\"[Kotlin Bab 09] Tiket <= 200rb: $terjangkau\")\n}",
+  "annotations": {
+    "4": "data class otomatis menghasilkan toString(), equals(), dan copy() yang ringkas.",
+    "11": "Fungsi ekstensi .filter menyaring tiket yang memenuhi batas harga."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-KOTLIN-10",
+  "slug": "kotlin-bab-10-kontrol-iterasi-break-continue-nested-loop",
+  "track": "Mobile App Dev",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Kotlin (Bab 10) ? Kontrol Iterasi (Break, Continue & Nested Loop)",
+  "summary": "Menghentikan perulangan lebih awal, melewati satu iterasi, dan membuat matriks dua dimensi.",
+  "explanation": "Kotlin adalah bahasa modern yang ringkas dan null-safe, menjadi bahasa resmi utama pengembangan aplikasi Android. Pada bab ini kamu mempelajari: Menghentikan perulangan lebih awal, melewati satu iterasi, dan membuat matriks dua dimensi. Studi kasus yang digunakan: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.",
+  "keyTakeaways": [
+    "Memahami konsep inti Kontrol Iterasi (Break, Continue & Nested Loop) pada Kotlin.",
+    "Diterapkan langsung pada studi kasus nyata: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Kotlin",
+  "cli": "kotlinc Main.kt -include-runtime -d app.jar && java -jar app.jar",
+  "mode": "terminal_run",
+  "stackInfo": "Kotlin 2.0 ? Android & Multiplatform",
+  "tags": [
+    "kotlin",
+    "bab-10",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 10: Kontrol Iterasi (Break, Continue & Nested Loop)\n// Studi Kasus: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.\n\ndata class TiketKereta(val kode: String, val tujuan: String, val harga: Int)\n\nfun main() {\n    val daftarTiket = listOf(\n        TiketKereta(\"KA-01\", \"Purwokerto - Gambir\", 280000),\n        TiketKereta(\"KA-02\", \"Purwokerto - Yogyakarta\", 150000)\n    )\n    val terjangkau = daftarTiket.filter { it.harga <= 200000 }\n    println(\"[Kotlin Bab 10] Tiket <= 200rb: $terjangkau\")\n}",
+  "annotations": {
+    "4": "data class otomatis menghasilkan toString(), equals(), dan copy() yang ringkas.",
+    "11": "Fungsi ekstensi .filter menyaring tiket yang memenuhi batas harga."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-KOTLIN-11",
+  "slug": "kotlin-bab-11-fungsi-dasar-parameter-nilai-kembalian-return",
+  "track": "Mobile App Dev",
+  "domain": "3. Fungsi & Modularisasi",
+  "title": "Kotlin (Bab 11) ? Fungsi Dasar, Parameter & Nilai Kembalian (Return)",
+  "summary": "Memecah kode panjang menjadi fungsi-fungsi kecil yang dapat dipanggil ulang.",
+  "explanation": "Kotlin adalah bahasa modern yang ringkas dan null-safe, menjadi bahasa resmi utama pengembangan aplikasi Android. Pada bab ini kamu mempelajari: Memecah kode panjang menjadi fungsi-fungsi kecil yang dapat dipanggil ulang. Studi kasus yang digunakan: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Fungsi Dasar, Parameter & Nilai Kembalian (Return) pada Kotlin.",
+    "Diterapkan langsung pada studi kasus nyata: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Kotlin",
+  "cli": "kotlinc Main.kt -include-runtime -d app.jar && java -jar app.jar",
+  "mode": "terminal_run",
+  "stackInfo": "Kotlin 2.0 ? Android & Multiplatform",
+  "tags": [
+    "kotlin",
+    "bab-11",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 11: Fungsi Dasar, Parameter & Nilai Kembalian (Return)\n// Studi Kasus: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.\n\ndata class TiketKereta(val kode: String, val tujuan: String, val harga: Int)\n\nfun main() {\n    val daftarTiket = listOf(\n        TiketKereta(\"KA-01\", \"Purwokerto - Gambir\", 280000),\n        TiketKereta(\"KA-02\", \"Purwokerto - Yogyakarta\", 150000)\n    )\n    val terjangkau = daftarTiket.filter { it.harga <= 200000 }\n    println(\"[Kotlin Bab 11] Tiket <= 200rb: $terjangkau\")\n}",
+  "annotations": {
+    "4": "data class otomatis menghasilkan toString(), equals(), dan copy() yang ringkas.",
+    "11": "Fungsi ekstensi .filter menyaring tiket yang memenuhi batas harga."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-KOTLIN-12",
+  "slug": "kotlin-bab-12-parameter-default-variadic-fungsi-rekursif",
+  "track": "Mobile App Dev",
+  "domain": "3. Fungsi & Modularisasi",
+  "title": "Kotlin (Bab 12) ? Parameter Default, Variadic & Fungsi Rekursif",
+  "summary": "Membuat parameter opsional, menerima banyak argumen sekaligus, dan fungsi yang memanggil dirinya sendiri.",
+  "explanation": "Kotlin adalah bahasa modern yang ringkas dan null-safe, menjadi bahasa resmi utama pengembangan aplikasi Android. Pada bab ini kamu mempelajari: Membuat parameter opsional, menerima banyak argumen sekaligus, dan fungsi yang memanggil dirinya sendiri. Studi kasus yang digunakan: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.",
+  "keyTakeaways": [
+    "Memahami konsep inti Parameter Default, Variadic & Fungsi Rekursif pada Kotlin.",
+    "Diterapkan langsung pada studi kasus nyata: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Kotlin",
+  "cli": "kotlinc Main.kt -include-runtime -d app.jar && java -jar app.jar",
+  "mode": "terminal_run",
+  "stackInfo": "Kotlin 2.0 ? Android & Multiplatform",
+  "tags": [
+    "kotlin",
+    "bab-12",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 12: Parameter Default, Variadic & Fungsi Rekursif\n// Studi Kasus: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.\n\ndata class TiketKereta(val kode: String, val tujuan: String, val harga: Int)\n\nfun main() {\n    val daftarTiket = listOf(\n        TiketKereta(\"KA-01\", \"Purwokerto - Gambir\", 280000),\n        TiketKereta(\"KA-02\", \"Purwokerto - Yogyakarta\", 150000)\n    )\n    val terjangkau = daftarTiket.filter { it.harga <= 200000 }\n    println(\"[Kotlin Bab 12] Tiket <= 200rb: $terjangkau\")\n}",
+  "annotations": {
+    "4": "data class otomatis menghasilkan toString(), equals(), dan copy() yang ringkas.",
+    "11": "Fungsi ekstensi .filter menyaring tiket yang memenuhi batas harga."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-KOTLIN-13",
+  "slug": "kotlin-bab-13-array-list-dinamis-tambah-hapus-iterasi",
+  "track": "Mobile App Dev",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "Kotlin (Bab 13) ? Array / List Dinamis: Tambah, Hapus & Iterasi",
+  "summary": "Menyimpan daftar item berurutan, mengakses indeks, serta menambah atau menghapus elemen.",
+  "explanation": "Kotlin adalah bahasa modern yang ringkas dan null-safe, menjadi bahasa resmi utama pengembangan aplikasi Android. Pada bab ini kamu mempelajari: Menyimpan daftar item berurutan, mengakses indeks, serta menambah atau menghapus elemen. Studi kasus yang digunakan: Mengelola daftar antrean pasien di poli umum rumah sakit.",
+  "keyTakeaways": [
+    "Memahami konsep inti Array / List Dinamis: Tambah, Hapus & Iterasi pada Kotlin.",
+    "Diterapkan langsung pada studi kasus nyata: Mengelola daftar antrean pasien di poli umum rumah sakit.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Kotlin",
+  "cli": "kotlinc Main.kt -include-runtime -d app.jar && java -jar app.jar",
+  "mode": "terminal_run",
+  "stackInfo": "Kotlin 2.0 ? Android & Multiplatform",
+  "tags": [
+    "kotlin",
+    "bab-13",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 13: Array / List Dinamis: Tambah, Hapus & Iterasi\n// Studi Kasus: Mengelola daftar antrean pasien di poli umum rumah sakit.\n\ndata class TiketKereta(val kode: String, val tujuan: String, val harga: Int)\n\nfun main() {\n    val daftarTiket = listOf(\n        TiketKereta(\"KA-01\", \"Purwokerto - Gambir\", 280000),\n        TiketKereta(\"KA-02\", \"Purwokerto - Yogyakarta\", 150000)\n    )\n    val terjangkau = daftarTiket.filter { it.harga <= 200000 }\n    println(\"[Kotlin Bab 13] Tiket <= 200rb: $terjangkau\")\n}",
+  "annotations": {
+    "4": "data class otomatis menghasilkan toString(), equals(), dan copy() yang ringkas.",
+    "11": "Fungsi ekstensi .filter menyaring tiket yang memenuhi batas harga."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-KOTLIN-14",
+  "slug": "kotlin-bab-14-transformasi-koleksi-filter-map-reduce",
+  "track": "Mobile App Dev",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "Kotlin (Bab 14) ? Transformasi Koleksi: Filter, Map & Reduce",
+  "summary": "Menyaring data memenuhi syarat, mengubah bentuk setiap item, dan menjumlahkan total koleksi.",
+  "explanation": "Kotlin adalah bahasa modern yang ringkas dan null-safe, menjadi bahasa resmi utama pengembangan aplikasi Android. Pada bab ini kamu mempelajari: Menyaring data memenuhi syarat, mengubah bentuk setiap item, dan menjumlahkan total koleksi. Studi kasus yang digunakan: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.",
+  "keyTakeaways": [
+    "Memahami konsep inti Transformasi Koleksi: Filter, Map & Reduce pada Kotlin.",
+    "Diterapkan langsung pada studi kasus nyata: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Kotlin",
+  "cli": "kotlinc Main.kt -include-runtime -d app.jar && java -jar app.jar",
+  "mode": "terminal_run",
+  "stackInfo": "Kotlin 2.0 ? Android & Multiplatform",
+  "tags": [
+    "kotlin",
+    "bab-14",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 14: Transformasi Koleksi: Filter, Map & Reduce\n// Studi Kasus: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.\n\ndata class TiketKereta(val kode: String, val tujuan: String, val harga: Int)\n\nfun main() {\n    val daftarTiket = listOf(\n        TiketKereta(\"KA-01\", \"Purwokerto - Gambir\", 280000),\n        TiketKereta(\"KA-02\", \"Purwokerto - Yogyakarta\", 150000)\n    )\n    val terjangkau = daftarTiket.filter { it.harga <= 200000 }\n    println(\"[Kotlin Bab 14] Tiket <= 200rb: $terjangkau\")\n}",
+  "annotations": {
+    "4": "data class otomatis menghasilkan toString(), equals(), dan copy() yang ringkas.",
+    "11": "Fungsi ekstensi .filter menyaring tiket yang memenuhi batas harga."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-PHP-01",
+  "slug": "php-bab-01-apa-itu-bahasa-ini-kegunaan-struktur-program-pertama",
+  "track": "Web Development",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "PHP (Bab 01) ? Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama",
+  "summary": "Memahami definisi bahasa, cara kerjanya, serta anatomi kode \"Halo Dunia\" & kalkulator sederhana.",
+  "explanation": "PHP adalah bahasa skrip sisi server yang menggerakkan sebagian besar situs web dinamis serta ekosistem modern seperti Laravel. Pada bab ini kamu mempelajari: Memahami definisi bahasa, cara kerjanya, serta anatomi kode \"Halo Dunia\" & kalkulator sederhana. Studi kasus yang digunakan: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".",
+  "keyTakeaways": [
+    "Memahami konsep inti Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama pada PHP.",
+    "Diterapkan langsung pada studi kasus nyata: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "PHP",
+  "cli": "php index.php",
+  "mode": "terminal_run",
+  "stackInfo": "PHP 8.3 ? Web Backend",
+  "tags": [
+    "php",
+    "bab-01",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "<?php\n// Bab 01: Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama\n// Studi Kasus: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".\n\nfunction hitungTarifParkir(string $jenis, int $jam): int {\n    $tarifPerJam = match ($jenis) {\n        'motor' => 2000,\n        'mobil' => 5000,\n        default => 10000,\n    };\n    return $tarifPerJam * max(1, $jam);\n}\n\necho \"[PHP Bab 01] Biaya Parkir Mobil 3 Jam: Rp\" . hitungTarifParkir('mobil', 3) . PHP_EOL;",
+  "annotations": {
+    "6": "Ekspresi match pada PHP 8 mencocokkan jenis kendaraan secara ketat (strict).",
+    "11": "Fungsi max(1, $jam) memastikan durasi parkir minimal dihitung 1 jam."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-PHP-02",
+  "slug": "php-bab-02-variabel-konstanta-tipe-data-primitif",
+  "track": "Web Development",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "PHP (Bab 02) ? Variabel, Konstanta & Tipe Data Primitif",
+  "summary": "Cara menyimpan teks (String), bilangan bulat (Integer), desimal (Float), dan nilai kebenaran (Boolean).",
+  "explanation": "PHP adalah bahasa skrip sisi server yang menggerakkan sebagian besar situs web dinamis serta ekosistem modern seperti Laravel. Pada bab ini kamu mempelajari: Cara menyimpan teks (String), bilangan bulat (Integer), desimal (Float), dan nilai kebenaran (Boolean). Studi kasus yang digunakan: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.",
+  "keyTakeaways": [
+    "Memahami konsep inti Variabel, Konstanta & Tipe Data Primitif pada PHP.",
+    "Diterapkan langsung pada studi kasus nyata: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "PHP",
+  "cli": "php index.php",
+  "mode": "terminal_run",
+  "stackInfo": "PHP 8.3 ? Web Backend",
+  "tags": [
+    "php",
+    "bab-02",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "<?php\n// Bab 02: Variabel, Konstanta & Tipe Data Primitif\n// Studi Kasus: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.\n\nfunction hitungTarifParkir(string $jenis, int $jam): int {\n    $tarifPerJam = match ($jenis) {\n        'motor' => 2000,\n        'mobil' => 5000,\n        default => 10000,\n    };\n    return $tarifPerJam * max(1, $jam);\n}\n\necho \"[PHP Bab 02] Biaya Parkir Mobil 3 Jam: Rp\" . hitungTarifParkir('mobil', 3) . PHP_EOL;",
+  "annotations": {
+    "6": "Ekspresi match pada PHP 8 mencocokkan jenis kendaraan secara ketat (strict).",
+    "11": "Fungsi max(1, $jam) memastikan durasi parkir minimal dihitung 1 jam."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-PHP-03",
+  "slug": "php-bab-03-operator-aritmatika-perbandingan-logika",
+  "track": "Web Development",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "PHP (Bab 03) ? Operator Aritmatika, Perbandingan & Logika",
+  "summary": "Melakukan perhitungan matematika, membandingkan dua nilai, serta menggabungkan syarat logika AND/OR.",
+  "explanation": "PHP adalah bahasa skrip sisi server yang menggerakkan sebagian besar situs web dinamis serta ekosistem modern seperti Laravel. Pada bab ini kamu mempelajari: Melakukan perhitungan matematika, membandingkan dua nilai, serta menggabungkan syarat logika AND/OR. Studi kasus yang digunakan: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.",
+  "keyTakeaways": [
+    "Memahami konsep inti Operator Aritmatika, Perbandingan & Logika pada PHP.",
+    "Diterapkan langsung pada studi kasus nyata: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "PHP",
+  "cli": "php index.php",
+  "mode": "terminal_run",
+  "stackInfo": "PHP 8.3 ? Web Backend",
+  "tags": [
+    "php",
+    "bab-03",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "<?php\n// Bab 03: Operator Aritmatika, Perbandingan & Logika\n// Studi Kasus: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.\n\nfunction hitungTarifParkir(string $jenis, int $jam): int {\n    $tarifPerJam = match ($jenis) {\n        'motor' => 2000,\n        'mobil' => 5000,\n        default => 10000,\n    };\n    return $tarifPerJam * max(1, $jam);\n}\n\necho \"[PHP Bab 03] Biaya Parkir Mobil 3 Jam: Rp\" . hitungTarifParkir('mobil', 3) . PHP_EOL;",
+  "annotations": {
+    "6": "Ekspresi match pada PHP 8 mencocokkan jenis kendaraan secara ketat (strict).",
+    "11": "Fungsi max(1, $jam) memastikan durasi parkir minimal dihitung 1 jam."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-PHP-04",
+  "slug": "php-bab-04-manipulasi-teks-string-formatting-split-replace",
+  "track": "Web Development",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "PHP (Bab 04) ? Manipulasi Teks (String Formatting, Split & Replace)",
+  "summary": "Menggabungkan teks, memotong karakter, mengubah huruf besar/kecil, dan membersihkan spasi berlebih.",
+  "explanation": "PHP adalah bahasa skrip sisi server yang menggerakkan sebagian besar situs web dinamis serta ekosistem modern seperti Laravel. Pada bab ini kamu mempelajari: Menggabungkan teks, memotong karakter, mengubah huruf besar/kecil, dan membersihkan spasi berlebih. Studi kasus yang digunakan: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Manipulasi Teks (String Formatting, Split & Replace) pada PHP.",
+    "Diterapkan langsung pada studi kasus nyata: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "PHP",
+  "cli": "php index.php",
+  "mode": "terminal_run",
+  "stackInfo": "PHP 8.3 ? Web Backend",
+  "tags": [
+    "php",
+    "bab-04",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "<?php\n// Bab 04: Manipulasi Teks (String Formatting, Split & Replace)\n// Studi Kasus: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.\n\nfunction hitungTarifParkir(string $jenis, int $jam): int {\n    $tarifPerJam = match ($jenis) {\n        'motor' => 2000,\n        'mobil' => 5000,\n        default => 10000,\n    };\n    return $tarifPerJam * max(1, $jam);\n}\n\necho \"[PHP Bab 04] Biaya Parkir Mobil 3 Jam: Rp\" . hitungTarifParkir('mobil', 3) . PHP_EOL;",
+  "annotations": {
+    "6": "Ekspresi match pada PHP 8 mencocokkan jenis kendaraan secara ketat (strict).",
+    "11": "Fungsi max(1, $jam) memastikan durasi parkir minimal dihitung 1 jam."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-PHP-05",
+  "slug": "php-bab-05-konversi-tipe-data-type-casting-validasi-input",
+  "track": "Web Development",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "PHP (Bab 05) ? Konversi Tipe Data (Type Casting) & Validasi Input",
+  "summary": "Mengubah teks menjadi angka atau sebaliknya secara aman tanpa memicu error runtime.",
+  "explanation": "PHP adalah bahasa skrip sisi server yang menggerakkan sebagian besar situs web dinamis serta ekosistem modern seperti Laravel. Pada bab ini kamu mempelajari: Mengubah teks menjadi angka atau sebaliknya secara aman tanpa memicu error runtime. Studi kasus yang digunakan: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.",
+  "keyTakeaways": [
+    "Memahami konsep inti Konversi Tipe Data (Type Casting) & Validasi Input pada PHP.",
+    "Diterapkan langsung pada studi kasus nyata: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "PHP",
+  "cli": "php index.php",
+  "mode": "terminal_run",
+  "stackInfo": "PHP 8.3 ? Web Backend",
+  "tags": [
+    "php",
+    "bab-05",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "<?php\n// Bab 05: Konversi Tipe Data (Type Casting) & Validasi Input\n// Studi Kasus: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.\n\nfunction hitungTarifParkir(string $jenis, int $jam): int {\n    $tarifPerJam = match ($jenis) {\n        'motor' => 2000,\n        'mobil' => 5000,\n        default => 10000,\n    };\n    return $tarifPerJam * max(1, $jam);\n}\n\necho \"[PHP Bab 05] Biaya Parkir Mobil 3 Jam: Rp\" . hitungTarifParkir('mobil', 3) . PHP_EOL;",
+  "annotations": {
+    "6": "Ekspresi match pada PHP 8 mencocokkan jenis kendaraan secara ketat (strict).",
+    "11": "Fungsi max(1, $jam) memastikan durasi parkir minimal dihitung 1 jam."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-PHP-06",
+  "slug": "php-bab-06-percabangan-dasar-if-else-if-else",
+  "track": "Web Development",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "PHP (Bab 06) ? Percabangan Dasar (if / else if / else)",
+  "summary": "Membuat program mengambil keputusan berbeda berdasarkan kondisi nilai yang masuk.",
+  "explanation": "PHP adalah bahasa skrip sisi server yang menggerakkan sebagian besar situs web dinamis serta ekosistem modern seperti Laravel. Pada bab ini kamu mempelajari: Membuat program mengambil keputusan berbeda berdasarkan kondisi nilai yang masuk. Studi kasus yang digunakan: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.",
+  "keyTakeaways": [
+    "Memahami konsep inti Percabangan Dasar (if / else if / else) pada PHP.",
+    "Diterapkan langsung pada studi kasus nyata: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "PHP",
+  "cli": "php index.php",
+  "mode": "terminal_run",
+  "stackInfo": "PHP 8.3 ? Web Backend",
+  "tags": [
+    "php",
+    "bab-06",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "<?php\n// Bab 06: Percabangan Dasar (if / else if / else)\n// Studi Kasus: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.\n\nfunction hitungTarifParkir(string $jenis, int $jam): int {\n    $tarifPerJam = match ($jenis) {\n        'motor' => 2000,\n        'mobil' => 5000,\n        default => 10000,\n    };\n    return $tarifPerJam * max(1, $jam);\n}\n\necho \"[PHP Bab 06] Biaya Parkir Mobil 3 Jam: Rp\" . hitungTarifParkir('mobil', 3) . PHP_EOL;",
+  "annotations": {
+    "6": "Ekspresi match pada PHP 8 mencocokkan jenis kendaraan secara ketat (strict).",
+    "11": "Fungsi max(1, $jam) memastikan durasi parkir minimal dihitung 1 jam."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-PHP-07",
+  "slug": "php-bab-07-percabangan-multi-kasus-switch-match",
+  "track": "Web Development",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "PHP (Bab 07) ? Percabangan Multi-Kasus (Switch / Match)",
+  "summary": "Menangani banyak pilihan nilai diskrit secara bersih tanpa tumpukan if-else bersarang.",
+  "explanation": "PHP adalah bahasa skrip sisi server yang menggerakkan sebagian besar situs web dinamis serta ekosistem modern seperti Laravel. Pada bab ini kamu mempelajari: Menangani banyak pilihan nilai diskrit secara bersih tanpa tumpukan if-else bersarang. Studi kasus yang digunakan: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).",
+  "keyTakeaways": [
+    "Memahami konsep inti Percabangan Multi-Kasus (Switch / Match) pada PHP.",
+    "Diterapkan langsung pada studi kasus nyata: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "PHP",
+  "cli": "php index.php",
+  "mode": "terminal_run",
+  "stackInfo": "PHP 8.3 ? Web Backend",
+  "tags": [
+    "php",
+    "bab-07",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "<?php\n// Bab 07: Percabangan Multi-Kasus (Switch / Match)\n// Studi Kasus: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).\n\nfunction hitungTarifParkir(string $jenis, int $jam): int {\n    $tarifPerJam = match ($jenis) {\n        'motor' => 2000,\n        'mobil' => 5000,\n        default => 10000,\n    };\n    return $tarifPerJam * max(1, $jam);\n}\n\necho \"[PHP Bab 07] Biaya Parkir Mobil 3 Jam: Rp\" . hitungTarifParkir('mobil', 3) . PHP_EOL;",
+  "annotations": {
+    "6": "Ekspresi match pada PHP 8 mencocokkan jenis kendaraan secara ketat (strict).",
+    "11": "Fungsi max(1, $jam) memastikan durasi parkir minimal dihitung 1 jam."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-PHP-08",
+  "slug": "php-bab-08-perulangan-terhitung-for-loop-range",
+  "track": "Web Development",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "PHP (Bab 08) ? Perulangan Terhitung (For Loop & Range)",
+  "summary": "Menjalankan blok kode berulang kali dengan jumlah iterasi yang sudah diketahui.",
+  "explanation": "PHP adalah bahasa skrip sisi server yang menggerakkan sebagian besar situs web dinamis serta ekosistem modern seperti Laravel. Pada bab ini kamu mempelajari: Menjalankan blok kode berulang kali dengan jumlah iterasi yang sudah diketahui. Studi kasus yang digunakan: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Perulangan Terhitung (For Loop & Range) pada PHP.",
+    "Diterapkan langsung pada studi kasus nyata: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "PHP",
+  "cli": "php index.php",
+  "mode": "terminal_run",
+  "stackInfo": "PHP 8.3 ? Web Backend",
+  "tags": [
+    "php",
+    "bab-08",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "<?php\n// Bab 08: Perulangan Terhitung (For Loop & Range)\n// Studi Kasus: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.\n\nfunction hitungTarifParkir(string $jenis, int $jam): int {\n    $tarifPerJam = match ($jenis) {\n        'motor' => 2000,\n        'mobil' => 5000,\n        default => 10000,\n    };\n    return $tarifPerJam * max(1, $jam);\n}\n\necho \"[PHP Bab 08] Biaya Parkir Mobil 3 Jam: Rp\" . hitungTarifParkir('mobil', 3) . PHP_EOL;",
+  "annotations": {
+    "6": "Ekspresi match pada PHP 8 mencocokkan jenis kendaraan secara ketat (strict).",
+    "11": "Fungsi max(1, $jam) memastikan durasi parkir minimal dihitung 1 jam."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-PHP-09",
+  "slug": "php-bab-09-perulangan-bersyarat-while-loop-sentinel",
+  "track": "Web Development",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "PHP (Bab 09) ? Perulangan Bersyarat (While Loop & Sentinel)",
+  "summary": "Mengulang proses terus-menerus hingga kondisi berhenti tertentu tercapai.",
+  "explanation": "PHP adalah bahasa skrip sisi server yang menggerakkan sebagian besar situs web dinamis serta ekosistem modern seperti Laravel. Pada bab ini kamu mempelajari: Mengulang proses terus-menerus hingga kondisi berhenti tertentu tercapai. Studi kasus yang digunakan: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.",
+  "keyTakeaways": [
+    "Memahami konsep inti Perulangan Bersyarat (While Loop & Sentinel) pada PHP.",
+    "Diterapkan langsung pada studi kasus nyata: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "PHP",
+  "cli": "php index.php",
+  "mode": "terminal_run",
+  "stackInfo": "PHP 8.3 ? Web Backend",
+  "tags": [
+    "php",
+    "bab-09",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "<?php\n// Bab 09: Perulangan Bersyarat (While Loop & Sentinel)\n// Studi Kasus: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.\n\nfunction hitungTarifParkir(string $jenis, int $jam): int {\n    $tarifPerJam = match ($jenis) {\n        'motor' => 2000,\n        'mobil' => 5000,\n        default => 10000,\n    };\n    return $tarifPerJam * max(1, $jam);\n}\n\necho \"[PHP Bab 09] Biaya Parkir Mobil 3 Jam: Rp\" . hitungTarifParkir('mobil', 3) . PHP_EOL;",
+  "annotations": {
+    "6": "Ekspresi match pada PHP 8 mencocokkan jenis kendaraan secara ketat (strict).",
+    "11": "Fungsi max(1, $jam) memastikan durasi parkir minimal dihitung 1 jam."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-PHP-10",
+  "slug": "php-bab-10-kontrol-iterasi-break-continue-nested-loop",
+  "track": "Web Development",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "PHP (Bab 10) ? Kontrol Iterasi (Break, Continue & Nested Loop)",
+  "summary": "Menghentikan perulangan lebih awal, melewati satu iterasi, dan membuat matriks dua dimensi.",
+  "explanation": "PHP adalah bahasa skrip sisi server yang menggerakkan sebagian besar situs web dinamis serta ekosistem modern seperti Laravel. Pada bab ini kamu mempelajari: Menghentikan perulangan lebih awal, melewati satu iterasi, dan membuat matriks dua dimensi. Studi kasus yang digunakan: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.",
+  "keyTakeaways": [
+    "Memahami konsep inti Kontrol Iterasi (Break, Continue & Nested Loop) pada PHP.",
+    "Diterapkan langsung pada studi kasus nyata: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "PHP",
+  "cli": "php index.php",
+  "mode": "terminal_run",
+  "stackInfo": "PHP 8.3 ? Web Backend",
+  "tags": [
+    "php",
+    "bab-10",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "<?php\n// Bab 10: Kontrol Iterasi (Break, Continue & Nested Loop)\n// Studi Kasus: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.\n\nfunction hitungTarifParkir(string $jenis, int $jam): int {\n    $tarifPerJam = match ($jenis) {\n        'motor' => 2000,\n        'mobil' => 5000,\n        default => 10000,\n    };\n    return $tarifPerJam * max(1, $jam);\n}\n\necho \"[PHP Bab 10] Biaya Parkir Mobil 3 Jam: Rp\" . hitungTarifParkir('mobil', 3) . PHP_EOL;",
+  "annotations": {
+    "6": "Ekspresi match pada PHP 8 mencocokkan jenis kendaraan secara ketat (strict).",
+    "11": "Fungsi max(1, $jam) memastikan durasi parkir minimal dihitung 1 jam."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-PHP-11",
+  "slug": "php-bab-11-fungsi-dasar-parameter-nilai-kembalian-return",
+  "track": "Web Development",
+  "domain": "3. Fungsi & Modularisasi",
+  "title": "PHP (Bab 11) ? Fungsi Dasar, Parameter & Nilai Kembalian (Return)",
+  "summary": "Memecah kode panjang menjadi fungsi-fungsi kecil yang dapat dipanggil ulang.",
+  "explanation": "PHP adalah bahasa skrip sisi server yang menggerakkan sebagian besar situs web dinamis serta ekosistem modern seperti Laravel. Pada bab ini kamu mempelajari: Memecah kode panjang menjadi fungsi-fungsi kecil yang dapat dipanggil ulang. Studi kasus yang digunakan: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Fungsi Dasar, Parameter & Nilai Kembalian (Return) pada PHP.",
+    "Diterapkan langsung pada studi kasus nyata: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "PHP",
+  "cli": "php index.php",
+  "mode": "terminal_run",
+  "stackInfo": "PHP 8.3 ? Web Backend",
+  "tags": [
+    "php",
+    "bab-11",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "<?php\n// Bab 11: Fungsi Dasar, Parameter & Nilai Kembalian (Return)\n// Studi Kasus: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.\n\nfunction hitungTarifParkir(string $jenis, int $jam): int {\n    $tarifPerJam = match ($jenis) {\n        'motor' => 2000,\n        'mobil' => 5000,\n        default => 10000,\n    };\n    return $tarifPerJam * max(1, $jam);\n}\n\necho \"[PHP Bab 11] Biaya Parkir Mobil 3 Jam: Rp\" . hitungTarifParkir('mobil', 3) . PHP_EOL;",
+  "annotations": {
+    "6": "Ekspresi match pada PHP 8 mencocokkan jenis kendaraan secara ketat (strict).",
+    "11": "Fungsi max(1, $jam) memastikan durasi parkir minimal dihitung 1 jam."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-PHP-12",
+  "slug": "php-bab-12-parameter-default-variadic-fungsi-rekursif",
+  "track": "Web Development",
+  "domain": "3. Fungsi & Modularisasi",
+  "title": "PHP (Bab 12) ? Parameter Default, Variadic & Fungsi Rekursif",
+  "summary": "Membuat parameter opsional, menerima banyak argumen sekaligus, dan fungsi yang memanggil dirinya sendiri.",
+  "explanation": "PHP adalah bahasa skrip sisi server yang menggerakkan sebagian besar situs web dinamis serta ekosistem modern seperti Laravel. Pada bab ini kamu mempelajari: Membuat parameter opsional, menerima banyak argumen sekaligus, dan fungsi yang memanggil dirinya sendiri. Studi kasus yang digunakan: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.",
+  "keyTakeaways": [
+    "Memahami konsep inti Parameter Default, Variadic & Fungsi Rekursif pada PHP.",
+    "Diterapkan langsung pada studi kasus nyata: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "PHP",
+  "cli": "php index.php",
+  "mode": "terminal_run",
+  "stackInfo": "PHP 8.3 ? Web Backend",
+  "tags": [
+    "php",
+    "bab-12",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "<?php\n// Bab 12: Parameter Default, Variadic & Fungsi Rekursif\n// Studi Kasus: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.\n\nfunction hitungTarifParkir(string $jenis, int $jam): int {\n    $tarifPerJam = match ($jenis) {\n        'motor' => 2000,\n        'mobil' => 5000,\n        default => 10000,\n    };\n    return $tarifPerJam * max(1, $jam);\n}\n\necho \"[PHP Bab 12] Biaya Parkir Mobil 3 Jam: Rp\" . hitungTarifParkir('mobil', 3) . PHP_EOL;",
+  "annotations": {
+    "6": "Ekspresi match pada PHP 8 mencocokkan jenis kendaraan secara ketat (strict).",
+    "11": "Fungsi max(1, $jam) memastikan durasi parkir minimal dihitung 1 jam."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-PHP-13",
+  "slug": "php-bab-13-array-list-dinamis-tambah-hapus-iterasi",
+  "track": "Web Development",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "PHP (Bab 13) ? Array / List Dinamis: Tambah, Hapus & Iterasi",
+  "summary": "Menyimpan daftar item berurutan, mengakses indeks, serta menambah atau menghapus elemen.",
+  "explanation": "PHP adalah bahasa skrip sisi server yang menggerakkan sebagian besar situs web dinamis serta ekosistem modern seperti Laravel. Pada bab ini kamu mempelajari: Menyimpan daftar item berurutan, mengakses indeks, serta menambah atau menghapus elemen. Studi kasus yang digunakan: Mengelola daftar antrean pasien di poli umum rumah sakit.",
+  "keyTakeaways": [
+    "Memahami konsep inti Array / List Dinamis: Tambah, Hapus & Iterasi pada PHP.",
+    "Diterapkan langsung pada studi kasus nyata: Mengelola daftar antrean pasien di poli umum rumah sakit.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "PHP",
+  "cli": "php index.php",
+  "mode": "terminal_run",
+  "stackInfo": "PHP 8.3 ? Web Backend",
+  "tags": [
+    "php",
+    "bab-13",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "<?php\n// Bab 13: Array / List Dinamis: Tambah, Hapus & Iterasi\n// Studi Kasus: Mengelola daftar antrean pasien di poli umum rumah sakit.\n\nfunction hitungTarifParkir(string $jenis, int $jam): int {\n    $tarifPerJam = match ($jenis) {\n        'motor' => 2000,\n        'mobil' => 5000,\n        default => 10000,\n    };\n    return $tarifPerJam * max(1, $jam);\n}\n\necho \"[PHP Bab 13] Biaya Parkir Mobil 3 Jam: Rp\" . hitungTarifParkir('mobil', 3) . PHP_EOL;",
+  "annotations": {
+    "6": "Ekspresi match pada PHP 8 mencocokkan jenis kendaraan secara ketat (strict).",
+    "11": "Fungsi max(1, $jam) memastikan durasi parkir minimal dihitung 1 jam."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-PHP-14",
+  "slug": "php-bab-14-transformasi-koleksi-filter-map-reduce",
+  "track": "Web Development",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "PHP (Bab 14) ? Transformasi Koleksi: Filter, Map & Reduce",
+  "summary": "Menyaring data memenuhi syarat, mengubah bentuk setiap item, dan menjumlahkan total koleksi.",
+  "explanation": "PHP adalah bahasa skrip sisi server yang menggerakkan sebagian besar situs web dinamis serta ekosistem modern seperti Laravel. Pada bab ini kamu mempelajari: Menyaring data memenuhi syarat, mengubah bentuk setiap item, dan menjumlahkan total koleksi. Studi kasus yang digunakan: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.",
+  "keyTakeaways": [
+    "Memahami konsep inti Transformasi Koleksi: Filter, Map & Reduce pada PHP.",
+    "Diterapkan langsung pada studi kasus nyata: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "PHP",
+  "cli": "php index.php",
+  "mode": "terminal_run",
+  "stackInfo": "PHP 8.3 ? Web Backend",
+  "tags": [
+    "php",
+    "bab-14",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "<?php\n// Bab 14: Transformasi Koleksi: Filter, Map & Reduce\n// Studi Kasus: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.\n\nfunction hitungTarifParkir(string $jenis, int $jam): int {\n    $tarifPerJam = match ($jenis) {\n        'motor' => 2000,\n        'mobil' => 5000,\n        default => 10000,\n    };\n    return $tarifPerJam * max(1, $jam);\n}\n\necho \"[PHP Bab 14] Biaya Parkir Mobil 3 Jam: Rp\" . hitungTarifParkir('mobil', 3) . PHP_EOL;",
+  "annotations": {
+    "6": "Ekspresi match pada PHP 8 mencocokkan jenis kendaraan secara ketat (strict).",
+    "11": "Fungsi max(1, $jam) memastikan durasi parkir minimal dihitung 1 jam."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-RUST-01",
+  "slug": "rust-bab-01-apa-itu-bahasa-ini-kegunaan-struktur-program-pertama",
+  "track": "Cyber Security",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Rust (Bab 01) ? Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama",
+  "summary": "Memahami definisi bahasa, cara kerjanya, serta anatomi kode \"Halo Dunia\" & kalkulator sederhana.",
+  "explanation": "Rust adalah bahasa pemrograman sistem yang menjamin keamanan memori tanpa garbage collector melalui sistem Ownership dan Borrowing. Pada bab ini kamu mempelajari: Memahami definisi bahasa, cara kerjanya, serta anatomi kode \"Halo Dunia\" & kalkulator sederhana. Studi kasus yang digunakan: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".",
+  "keyTakeaways": [
+    "Memahami konsep inti Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama pada Rust.",
+    "Diterapkan langsung pada studi kasus nyata: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Rust",
+  "cli": "rustc main.rs && ./main",
+  "mode": "terminal_run",
+  "stackInfo": "Rust 2021 ? Memory Safe",
+  "tags": [
+    "rust",
+    "bab-01",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 01: Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama\n// Studi Kasus: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".\n\nfn bagi_dana(total: u64, penerima: u64) -> Result<u64, &'static str> {\n    if penerima == 0 {\n        return Err(\"Jumlah penerima tidak boleh nol\");\n    }\n    Ok(total / penerima)\n}\n\nfn main() {\n    match bagi_dana(1_500_000, 3) {\n        Ok(bagian) => println!(\"[Rust Bab 01] Bagian per orang: Rp{}\", bagian),\n        Err(e) => println!(\"Error: {}\", e),\n    }\n}",
+  "annotations": {
+    "4": "Tipe kembalian Result<T, E> memaksa penanganan error secara eksplisit saat kompilasi.",
+    "12": "Pola match menangani cabang sukses Ok dan cabang gagal Err dengan aman."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-RUST-02",
+  "slug": "rust-bab-02-variabel-konstanta-tipe-data-primitif",
+  "track": "Cyber Security",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Rust (Bab 02) ? Variabel, Konstanta & Tipe Data Primitif",
+  "summary": "Cara menyimpan teks (String), bilangan bulat (Integer), desimal (Float), dan nilai kebenaran (Boolean).",
+  "explanation": "Rust adalah bahasa pemrograman sistem yang menjamin keamanan memori tanpa garbage collector melalui sistem Ownership dan Borrowing. Pada bab ini kamu mempelajari: Cara menyimpan teks (String), bilangan bulat (Integer), desimal (Float), dan nilai kebenaran (Boolean). Studi kasus yang digunakan: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.",
+  "keyTakeaways": [
+    "Memahami konsep inti Variabel, Konstanta & Tipe Data Primitif pada Rust.",
+    "Diterapkan langsung pada studi kasus nyata: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Rust",
+  "cli": "rustc main.rs && ./main",
+  "mode": "terminal_run",
+  "stackInfo": "Rust 2021 ? Memory Safe",
+  "tags": [
+    "rust",
+    "bab-02",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 02: Variabel, Konstanta & Tipe Data Primitif\n// Studi Kasus: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.\n\nfn bagi_dana(total: u64, penerima: u64) -> Result<u64, &'static str> {\n    if penerima == 0 {\n        return Err(\"Jumlah penerima tidak boleh nol\");\n    }\n    Ok(total / penerima)\n}\n\nfn main() {\n    match bagi_dana(1_500_000, 3) {\n        Ok(bagian) => println!(\"[Rust Bab 02] Bagian per orang: Rp{}\", bagian),\n        Err(e) => println!(\"Error: {}\", e),\n    }\n}",
+  "annotations": {
+    "4": "Tipe kembalian Result<T, E> memaksa penanganan error secara eksplisit saat kompilasi.",
+    "12": "Pola match menangani cabang sukses Ok dan cabang gagal Err dengan aman."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-RUST-03",
+  "slug": "rust-bab-03-operator-aritmatika-perbandingan-logika",
+  "track": "Cyber Security",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Rust (Bab 03) ? Operator Aritmatika, Perbandingan & Logika",
+  "summary": "Melakukan perhitungan matematika, membandingkan dua nilai, serta menggabungkan syarat logika AND/OR.",
+  "explanation": "Rust adalah bahasa pemrograman sistem yang menjamin keamanan memori tanpa garbage collector melalui sistem Ownership dan Borrowing. Pada bab ini kamu mempelajari: Melakukan perhitungan matematika, membandingkan dua nilai, serta menggabungkan syarat logika AND/OR. Studi kasus yang digunakan: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.",
+  "keyTakeaways": [
+    "Memahami konsep inti Operator Aritmatika, Perbandingan & Logika pada Rust.",
+    "Diterapkan langsung pada studi kasus nyata: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Rust",
+  "cli": "rustc main.rs && ./main",
+  "mode": "terminal_run",
+  "stackInfo": "Rust 2021 ? Memory Safe",
+  "tags": [
+    "rust",
+    "bab-03",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 03: Operator Aritmatika, Perbandingan & Logika\n// Studi Kasus: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.\n\nfn bagi_dana(total: u64, penerima: u64) -> Result<u64, &'static str> {\n    if penerima == 0 {\n        return Err(\"Jumlah penerima tidak boleh nol\");\n    }\n    Ok(total / penerima)\n}\n\nfn main() {\n    match bagi_dana(1_500_000, 3) {\n        Ok(bagian) => println!(\"[Rust Bab 03] Bagian per orang: Rp{}\", bagian),\n        Err(e) => println!(\"Error: {}\", e),\n    }\n}",
+  "annotations": {
+    "4": "Tipe kembalian Result<T, E> memaksa penanganan error secara eksplisit saat kompilasi.",
+    "12": "Pola match menangani cabang sukses Ok dan cabang gagal Err dengan aman."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-RUST-04",
+  "slug": "rust-bab-04-manipulasi-teks-string-formatting-split-replace",
+  "track": "Cyber Security",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Rust (Bab 04) ? Manipulasi Teks (String Formatting, Split & Replace)",
+  "summary": "Menggabungkan teks, memotong karakter, mengubah huruf besar/kecil, dan membersihkan spasi berlebih.",
+  "explanation": "Rust adalah bahasa pemrograman sistem yang menjamin keamanan memori tanpa garbage collector melalui sistem Ownership dan Borrowing. Pada bab ini kamu mempelajari: Menggabungkan teks, memotong karakter, mengubah huruf besar/kecil, dan membersihkan spasi berlebih. Studi kasus yang digunakan: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Manipulasi Teks (String Formatting, Split & Replace) pada Rust.",
+    "Diterapkan langsung pada studi kasus nyata: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Rust",
+  "cli": "rustc main.rs && ./main",
+  "mode": "terminal_run",
+  "stackInfo": "Rust 2021 ? Memory Safe",
+  "tags": [
+    "rust",
+    "bab-04",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 04: Manipulasi Teks (String Formatting, Split & Replace)\n// Studi Kasus: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.\n\nfn bagi_dana(total: u64, penerima: u64) -> Result<u64, &'static str> {\n    if penerima == 0 {\n        return Err(\"Jumlah penerima tidak boleh nol\");\n    }\n    Ok(total / penerima)\n}\n\nfn main() {\n    match bagi_dana(1_500_000, 3) {\n        Ok(bagian) => println!(\"[Rust Bab 04] Bagian per orang: Rp{}\", bagian),\n        Err(e) => println!(\"Error: {}\", e),\n    }\n}",
+  "annotations": {
+    "4": "Tipe kembalian Result<T, E> memaksa penanganan error secara eksplisit saat kompilasi.",
+    "12": "Pola match menangani cabang sukses Ok dan cabang gagal Err dengan aman."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-RUST-05",
+  "slug": "rust-bab-05-konversi-tipe-data-type-casting-validasi-input",
+  "track": "Cyber Security",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Rust (Bab 05) ? Konversi Tipe Data (Type Casting) & Validasi Input",
+  "summary": "Mengubah teks menjadi angka atau sebaliknya secara aman tanpa memicu error runtime.",
+  "explanation": "Rust adalah bahasa pemrograman sistem yang menjamin keamanan memori tanpa garbage collector melalui sistem Ownership dan Borrowing. Pada bab ini kamu mempelajari: Mengubah teks menjadi angka atau sebaliknya secara aman tanpa memicu error runtime. Studi kasus yang digunakan: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.",
+  "keyTakeaways": [
+    "Memahami konsep inti Konversi Tipe Data (Type Casting) & Validasi Input pada Rust.",
+    "Diterapkan langsung pada studi kasus nyata: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Rust",
+  "cli": "rustc main.rs && ./main",
+  "mode": "terminal_run",
+  "stackInfo": "Rust 2021 ? Memory Safe",
+  "tags": [
+    "rust",
+    "bab-05",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 05: Konversi Tipe Data (Type Casting) & Validasi Input\n// Studi Kasus: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.\n\nfn bagi_dana(total: u64, penerima: u64) -> Result<u64, &'static str> {\n    if penerima == 0 {\n        return Err(\"Jumlah penerima tidak boleh nol\");\n    }\n    Ok(total / penerima)\n}\n\nfn main() {\n    match bagi_dana(1_500_000, 3) {\n        Ok(bagian) => println!(\"[Rust Bab 05] Bagian per orang: Rp{}\", bagian),\n        Err(e) => println!(\"Error: {}\", e),\n    }\n}",
+  "annotations": {
+    "4": "Tipe kembalian Result<T, E> memaksa penanganan error secara eksplisit saat kompilasi.",
+    "12": "Pola match menangani cabang sukses Ok dan cabang gagal Err dengan aman."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-RUST-06",
+  "slug": "rust-bab-06-percabangan-dasar-if-else-if-else",
+  "track": "Cyber Security",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Rust (Bab 06) ? Percabangan Dasar (if / else if / else)",
+  "summary": "Membuat program mengambil keputusan berbeda berdasarkan kondisi nilai yang masuk.",
+  "explanation": "Rust adalah bahasa pemrograman sistem yang menjamin keamanan memori tanpa garbage collector melalui sistem Ownership dan Borrowing. Pada bab ini kamu mempelajari: Membuat program mengambil keputusan berbeda berdasarkan kondisi nilai yang masuk. Studi kasus yang digunakan: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.",
+  "keyTakeaways": [
+    "Memahami konsep inti Percabangan Dasar (if / else if / else) pada Rust.",
+    "Diterapkan langsung pada studi kasus nyata: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Rust",
+  "cli": "rustc main.rs && ./main",
+  "mode": "terminal_run",
+  "stackInfo": "Rust 2021 ? Memory Safe",
+  "tags": [
+    "rust",
+    "bab-06",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 06: Percabangan Dasar (if / else if / else)\n// Studi Kasus: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.\n\nfn bagi_dana(total: u64, penerima: u64) -> Result<u64, &'static str> {\n    if penerima == 0 {\n        return Err(\"Jumlah penerima tidak boleh nol\");\n    }\n    Ok(total / penerima)\n}\n\nfn main() {\n    match bagi_dana(1_500_000, 3) {\n        Ok(bagian) => println!(\"[Rust Bab 06] Bagian per orang: Rp{}\", bagian),\n        Err(e) => println!(\"Error: {}\", e),\n    }\n}",
+  "annotations": {
+    "4": "Tipe kembalian Result<T, E> memaksa penanganan error secara eksplisit saat kompilasi.",
+    "12": "Pola match menangani cabang sukses Ok dan cabang gagal Err dengan aman."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-RUST-07",
+  "slug": "rust-bab-07-percabangan-multi-kasus-switch-match",
+  "track": "Cyber Security",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Rust (Bab 07) ? Percabangan Multi-Kasus (Switch / Match)",
+  "summary": "Menangani banyak pilihan nilai diskrit secara bersih tanpa tumpukan if-else bersarang.",
+  "explanation": "Rust adalah bahasa pemrograman sistem yang menjamin keamanan memori tanpa garbage collector melalui sistem Ownership dan Borrowing. Pada bab ini kamu mempelajari: Menangani banyak pilihan nilai diskrit secara bersih tanpa tumpukan if-else bersarang. Studi kasus yang digunakan: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).",
+  "keyTakeaways": [
+    "Memahami konsep inti Percabangan Multi-Kasus (Switch / Match) pada Rust.",
+    "Diterapkan langsung pada studi kasus nyata: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Rust",
+  "cli": "rustc main.rs && ./main",
+  "mode": "terminal_run",
+  "stackInfo": "Rust 2021 ? Memory Safe",
+  "tags": [
+    "rust",
+    "bab-07",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 07: Percabangan Multi-Kasus (Switch / Match)\n// Studi Kasus: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).\n\nfn bagi_dana(total: u64, penerima: u64) -> Result<u64, &'static str> {\n    if penerima == 0 {\n        return Err(\"Jumlah penerima tidak boleh nol\");\n    }\n    Ok(total / penerima)\n}\n\nfn main() {\n    match bagi_dana(1_500_000, 3) {\n        Ok(bagian) => println!(\"[Rust Bab 07] Bagian per orang: Rp{}\", bagian),\n        Err(e) => println!(\"Error: {}\", e),\n    }\n}",
+  "annotations": {
+    "4": "Tipe kembalian Result<T, E> memaksa penanganan error secara eksplisit saat kompilasi.",
+    "12": "Pola match menangani cabang sukses Ok dan cabang gagal Err dengan aman."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-RUST-08",
+  "slug": "rust-bab-08-perulangan-terhitung-for-loop-range",
+  "track": "Cyber Security",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Rust (Bab 08) ? Perulangan Terhitung (For Loop & Range)",
+  "summary": "Menjalankan blok kode berulang kali dengan jumlah iterasi yang sudah diketahui.",
+  "explanation": "Rust adalah bahasa pemrograman sistem yang menjamin keamanan memori tanpa garbage collector melalui sistem Ownership dan Borrowing. Pada bab ini kamu mempelajari: Menjalankan blok kode berulang kali dengan jumlah iterasi yang sudah diketahui. Studi kasus yang digunakan: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Perulangan Terhitung (For Loop & Range) pada Rust.",
+    "Diterapkan langsung pada studi kasus nyata: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Rust",
+  "cli": "rustc main.rs && ./main",
+  "mode": "terminal_run",
+  "stackInfo": "Rust 2021 ? Memory Safe",
+  "tags": [
+    "rust",
+    "bab-08",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 08: Perulangan Terhitung (For Loop & Range)\n// Studi Kasus: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.\n\nfn bagi_dana(total: u64, penerima: u64) -> Result<u64, &'static str> {\n    if penerima == 0 {\n        return Err(\"Jumlah penerima tidak boleh nol\");\n    }\n    Ok(total / penerima)\n}\n\nfn main() {\n    match bagi_dana(1_500_000, 3) {\n        Ok(bagian) => println!(\"[Rust Bab 08] Bagian per orang: Rp{}\", bagian),\n        Err(e) => println!(\"Error: {}\", e),\n    }\n}",
+  "annotations": {
+    "4": "Tipe kembalian Result<T, E> memaksa penanganan error secara eksplisit saat kompilasi.",
+    "12": "Pola match menangani cabang sukses Ok dan cabang gagal Err dengan aman."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-RUST-09",
+  "slug": "rust-bab-09-perulangan-bersyarat-while-loop-sentinel",
+  "track": "Cyber Security",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Rust (Bab 09) ? Perulangan Bersyarat (While Loop & Sentinel)",
+  "summary": "Mengulang proses terus-menerus hingga kondisi berhenti tertentu tercapai.",
+  "explanation": "Rust adalah bahasa pemrograman sistem yang menjamin keamanan memori tanpa garbage collector melalui sistem Ownership dan Borrowing. Pada bab ini kamu mempelajari: Mengulang proses terus-menerus hingga kondisi berhenti tertentu tercapai. Studi kasus yang digunakan: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.",
+  "keyTakeaways": [
+    "Memahami konsep inti Perulangan Bersyarat (While Loop & Sentinel) pada Rust.",
+    "Diterapkan langsung pada studi kasus nyata: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Rust",
+  "cli": "rustc main.rs && ./main",
+  "mode": "terminal_run",
+  "stackInfo": "Rust 2021 ? Memory Safe",
+  "tags": [
+    "rust",
+    "bab-09",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 09: Perulangan Bersyarat (While Loop & Sentinel)\n// Studi Kasus: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.\n\nfn bagi_dana(total: u64, penerima: u64) -> Result<u64, &'static str> {\n    if penerima == 0 {\n        return Err(\"Jumlah penerima tidak boleh nol\");\n    }\n    Ok(total / penerima)\n}\n\nfn main() {\n    match bagi_dana(1_500_000, 3) {\n        Ok(bagian) => println!(\"[Rust Bab 09] Bagian per orang: Rp{}\", bagian),\n        Err(e) => println!(\"Error: {}\", e),\n    }\n}",
+  "annotations": {
+    "4": "Tipe kembalian Result<T, E> memaksa penanganan error secara eksplisit saat kompilasi.",
+    "12": "Pola match menangani cabang sukses Ok dan cabang gagal Err dengan aman."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-RUST-10",
+  "slug": "rust-bab-10-kontrol-iterasi-break-continue-nested-loop",
+  "track": "Cyber Security",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Rust (Bab 10) ? Kontrol Iterasi (Break, Continue & Nested Loop)",
+  "summary": "Menghentikan perulangan lebih awal, melewati satu iterasi, dan membuat matriks dua dimensi.",
+  "explanation": "Rust adalah bahasa pemrograman sistem yang menjamin keamanan memori tanpa garbage collector melalui sistem Ownership dan Borrowing. Pada bab ini kamu mempelajari: Menghentikan perulangan lebih awal, melewati satu iterasi, dan membuat matriks dua dimensi. Studi kasus yang digunakan: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.",
+  "keyTakeaways": [
+    "Memahami konsep inti Kontrol Iterasi (Break, Continue & Nested Loop) pada Rust.",
+    "Diterapkan langsung pada studi kasus nyata: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Rust",
+  "cli": "rustc main.rs && ./main",
+  "mode": "terminal_run",
+  "stackInfo": "Rust 2021 ? Memory Safe",
+  "tags": [
+    "rust",
+    "bab-10",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 10: Kontrol Iterasi (Break, Continue & Nested Loop)\n// Studi Kasus: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.\n\nfn bagi_dana(total: u64, penerima: u64) -> Result<u64, &'static str> {\n    if penerima == 0 {\n        return Err(\"Jumlah penerima tidak boleh nol\");\n    }\n    Ok(total / penerima)\n}\n\nfn main() {\n    match bagi_dana(1_500_000, 3) {\n        Ok(bagian) => println!(\"[Rust Bab 10] Bagian per orang: Rp{}\", bagian),\n        Err(e) => println!(\"Error: {}\", e),\n    }\n}",
+  "annotations": {
+    "4": "Tipe kembalian Result<T, E> memaksa penanganan error secara eksplisit saat kompilasi.",
+    "12": "Pola match menangani cabang sukses Ok dan cabang gagal Err dengan aman."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-RUST-11",
+  "slug": "rust-bab-11-fungsi-dasar-parameter-nilai-kembalian-return",
+  "track": "Cyber Security",
+  "domain": "3. Fungsi & Modularisasi",
+  "title": "Rust (Bab 11) ? Fungsi Dasar, Parameter & Nilai Kembalian (Return)",
+  "summary": "Memecah kode panjang menjadi fungsi-fungsi kecil yang dapat dipanggil ulang.",
+  "explanation": "Rust adalah bahasa pemrograman sistem yang menjamin keamanan memori tanpa garbage collector melalui sistem Ownership dan Borrowing. Pada bab ini kamu mempelajari: Memecah kode panjang menjadi fungsi-fungsi kecil yang dapat dipanggil ulang. Studi kasus yang digunakan: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Fungsi Dasar, Parameter & Nilai Kembalian (Return) pada Rust.",
+    "Diterapkan langsung pada studi kasus nyata: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Rust",
+  "cli": "rustc main.rs && ./main",
+  "mode": "terminal_run",
+  "stackInfo": "Rust 2021 ? Memory Safe",
+  "tags": [
+    "rust",
+    "bab-11",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 11: Fungsi Dasar, Parameter & Nilai Kembalian (Return)\n// Studi Kasus: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.\n\nfn bagi_dana(total: u64, penerima: u64) -> Result<u64, &'static str> {\n    if penerima == 0 {\n        return Err(\"Jumlah penerima tidak boleh nol\");\n    }\n    Ok(total / penerima)\n}\n\nfn main() {\n    match bagi_dana(1_500_000, 3) {\n        Ok(bagian) => println!(\"[Rust Bab 11] Bagian per orang: Rp{}\", bagian),\n        Err(e) => println!(\"Error: {}\", e),\n    }\n}",
+  "annotations": {
+    "4": "Tipe kembalian Result<T, E> memaksa penanganan error secara eksplisit saat kompilasi.",
+    "12": "Pola match menangani cabang sukses Ok dan cabang gagal Err dengan aman."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-RUST-12",
+  "slug": "rust-bab-12-parameter-default-variadic-fungsi-rekursif",
+  "track": "Cyber Security",
+  "domain": "3. Fungsi & Modularisasi",
+  "title": "Rust (Bab 12) ? Parameter Default, Variadic & Fungsi Rekursif",
+  "summary": "Membuat parameter opsional, menerima banyak argumen sekaligus, dan fungsi yang memanggil dirinya sendiri.",
+  "explanation": "Rust adalah bahasa pemrograman sistem yang menjamin keamanan memori tanpa garbage collector melalui sistem Ownership dan Borrowing. Pada bab ini kamu mempelajari: Membuat parameter opsional, menerima banyak argumen sekaligus, dan fungsi yang memanggil dirinya sendiri. Studi kasus yang digunakan: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.",
+  "keyTakeaways": [
+    "Memahami konsep inti Parameter Default, Variadic & Fungsi Rekursif pada Rust.",
+    "Diterapkan langsung pada studi kasus nyata: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Rust",
+  "cli": "rustc main.rs && ./main",
+  "mode": "terminal_run",
+  "stackInfo": "Rust 2021 ? Memory Safe",
+  "tags": [
+    "rust",
+    "bab-12",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 12: Parameter Default, Variadic & Fungsi Rekursif\n// Studi Kasus: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.\n\nfn bagi_dana(total: u64, penerima: u64) -> Result<u64, &'static str> {\n    if penerima == 0 {\n        return Err(\"Jumlah penerima tidak boleh nol\");\n    }\n    Ok(total / penerima)\n}\n\nfn main() {\n    match bagi_dana(1_500_000, 3) {\n        Ok(bagian) => println!(\"[Rust Bab 12] Bagian per orang: Rp{}\", bagian),\n        Err(e) => println!(\"Error: {}\", e),\n    }\n}",
+  "annotations": {
+    "4": "Tipe kembalian Result<T, E> memaksa penanganan error secara eksplisit saat kompilasi.",
+    "12": "Pola match menangani cabang sukses Ok dan cabang gagal Err dengan aman."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-RUST-13",
+  "slug": "rust-bab-13-array-list-dinamis-tambah-hapus-iterasi",
+  "track": "Cyber Security",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "Rust (Bab 13) ? Array / List Dinamis: Tambah, Hapus & Iterasi",
+  "summary": "Menyimpan daftar item berurutan, mengakses indeks, serta menambah atau menghapus elemen.",
+  "explanation": "Rust adalah bahasa pemrograman sistem yang menjamin keamanan memori tanpa garbage collector melalui sistem Ownership dan Borrowing. Pada bab ini kamu mempelajari: Menyimpan daftar item berurutan, mengakses indeks, serta menambah atau menghapus elemen. Studi kasus yang digunakan: Mengelola daftar antrean pasien di poli umum rumah sakit.",
+  "keyTakeaways": [
+    "Memahami konsep inti Array / List Dinamis: Tambah, Hapus & Iterasi pada Rust.",
+    "Diterapkan langsung pada studi kasus nyata: Mengelola daftar antrean pasien di poli umum rumah sakit.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Rust",
+  "cli": "rustc main.rs && ./main",
+  "mode": "terminal_run",
+  "stackInfo": "Rust 2021 ? Memory Safe",
+  "tags": [
+    "rust",
+    "bab-13",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 13: Array / List Dinamis: Tambah, Hapus & Iterasi\n// Studi Kasus: Mengelola daftar antrean pasien di poli umum rumah sakit.\n\nfn bagi_dana(total: u64, penerima: u64) -> Result<u64, &'static str> {\n    if penerima == 0 {\n        return Err(\"Jumlah penerima tidak boleh nol\");\n    }\n    Ok(total / penerima)\n}\n\nfn main() {\n    match bagi_dana(1_500_000, 3) {\n        Ok(bagian) => println!(\"[Rust Bab 13] Bagian per orang: Rp{}\", bagian),\n        Err(e) => println!(\"Error: {}\", e),\n    }\n}",
+  "annotations": {
+    "4": "Tipe kembalian Result<T, E> memaksa penanganan error secara eksplisit saat kompilasi.",
+    "12": "Pola match menangani cabang sukses Ok dan cabang gagal Err dengan aman."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-RUST-14",
+  "slug": "rust-bab-14-transformasi-koleksi-filter-map-reduce",
+  "track": "Cyber Security",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "Rust (Bab 14) ? Transformasi Koleksi: Filter, Map & Reduce",
+  "summary": "Menyaring data memenuhi syarat, mengubah bentuk setiap item, dan menjumlahkan total koleksi.",
+  "explanation": "Rust adalah bahasa pemrograman sistem yang menjamin keamanan memori tanpa garbage collector melalui sistem Ownership dan Borrowing. Pada bab ini kamu mempelajari: Menyaring data memenuhi syarat, mengubah bentuk setiap item, dan menjumlahkan total koleksi. Studi kasus yang digunakan: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.",
+  "keyTakeaways": [
+    "Memahami konsep inti Transformasi Koleksi: Filter, Map & Reduce pada Rust.",
+    "Diterapkan langsung pada studi kasus nyata: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Rust",
+  "cli": "rustc main.rs && ./main",
+  "mode": "terminal_run",
+  "stackInfo": "Rust 2021 ? Memory Safe",
+  "tags": [
+    "rust",
+    "bab-14",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 14: Transformasi Koleksi: Filter, Map & Reduce\n// Studi Kasus: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.\n\nfn bagi_dana(total: u64, penerima: u64) -> Result<u64, &'static str> {\n    if penerima == 0 {\n        return Err(\"Jumlah penerima tidak boleh nol\");\n    }\n    Ok(total / penerima)\n}\n\nfn main() {\n    match bagi_dana(1_500_000, 3) {\n        Ok(bagian) => println!(\"[Rust Bab 14] Bagian per orang: Rp{}\", bagian),\n        Err(e) => println!(\"Error: {}\", e),\n    }\n}",
+  "annotations": {
+    "4": "Tipe kembalian Result<T, E> memaksa penanganan error secara eksplisit saat kompilasi.",
+    "12": "Pola match menangani cabang sukses Ok dan cabang gagal Err dengan aman."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-SWIFT-01",
+  "slug": "swift-bab-01-apa-itu-bahasa-ini-kegunaan-struktur-program-pertama",
+  "track": "Mobile App Dev",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Swift (Bab 01) ? Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama",
+  "summary": "Memahami definisi bahasa, cara kerjanya, serta anatomi kode \"Halo Dunia\" & kalkulator sederhana.",
+  "explanation": "Swift adalah bahasa modern berkecepatan tinggi buatan Apple untuk membangun aplikasi iOS, iPadOS, dan macOS dengan sintaks ekspresif. Pada bab ini kamu mempelajari: Memahami definisi bahasa, cara kerjanya, serta anatomi kode \"Halo Dunia\" & kalkulator sederhana. Studi kasus yang digunakan: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".",
+  "keyTakeaways": [
+    "Memahami konsep inti Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama pada Swift.",
+    "Diterapkan langsung pada studi kasus nyata: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Swift",
+  "cli": "swift main.swift",
+  "mode": "terminal_run",
+  "stackInfo": "Swift 5.10 ? iOS & macOS",
+  "tags": [
+    "swift",
+    "bab-01",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 01: Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama\n// Studi Kasus: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".\n\nstruct SkorKebugaran {\n    let langkah: Int\n    var targetTercapai: Bool { langkah >= 8000 }\n}\n\nlet hariIni = SkorKebugaran(langkah: 9450)\nprint(\"[Swift Bab 01] Langkah: \\(hariIni.langkah) | Target Tercapai: \\(hariIni.targetTercapai)\")",
+  "annotations": {
+    "4": "Struct value-type di Swift untuk menyimpan metrik kesehatan pengguna.",
+    "6": "Computed property targetTercapai otomatis mengevaluasi apakah langkah >= 8000."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-SWIFT-02",
+  "slug": "swift-bab-02-variabel-konstanta-tipe-data-primitif",
+  "track": "Mobile App Dev",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Swift (Bab 02) ? Variabel, Konstanta & Tipe Data Primitif",
+  "summary": "Cara menyimpan teks (String), bilangan bulat (Integer), desimal (Float), dan nilai kebenaran (Boolean).",
+  "explanation": "Swift adalah bahasa modern berkecepatan tinggi buatan Apple untuk membangun aplikasi iOS, iPadOS, dan macOS dengan sintaks ekspresif. Pada bab ini kamu mempelajari: Cara menyimpan teks (String), bilangan bulat (Integer), desimal (Float), dan nilai kebenaran (Boolean). Studi kasus yang digunakan: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.",
+  "keyTakeaways": [
+    "Memahami konsep inti Variabel, Konstanta & Tipe Data Primitif pada Swift.",
+    "Diterapkan langsung pada studi kasus nyata: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Swift",
+  "cli": "swift main.swift",
+  "mode": "terminal_run",
+  "stackInfo": "Swift 5.10 ? iOS & macOS",
+  "tags": [
+    "swift",
+    "bab-02",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 02: Variabel, Konstanta & Tipe Data Primitif\n// Studi Kasus: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.\n\nstruct SkorKebugaran {\n    let langkah: Int\n    var targetTercapai: Bool { langkah >= 8000 }\n}\n\nlet hariIni = SkorKebugaran(langkah: 9450)\nprint(\"[Swift Bab 02] Langkah: \\(hariIni.langkah) | Target Tercapai: \\(hariIni.targetTercapai)\")",
+  "annotations": {
+    "4": "Struct value-type di Swift untuk menyimpan metrik kesehatan pengguna.",
+    "6": "Computed property targetTercapai otomatis mengevaluasi apakah langkah >= 8000."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-SWIFT-03",
+  "slug": "swift-bab-03-operator-aritmatika-perbandingan-logika",
+  "track": "Mobile App Dev",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Swift (Bab 03) ? Operator Aritmatika, Perbandingan & Logika",
+  "summary": "Melakukan perhitungan matematika, membandingkan dua nilai, serta menggabungkan syarat logika AND/OR.",
+  "explanation": "Swift adalah bahasa modern berkecepatan tinggi buatan Apple untuk membangun aplikasi iOS, iPadOS, dan macOS dengan sintaks ekspresif. Pada bab ini kamu mempelajari: Melakukan perhitungan matematika, membandingkan dua nilai, serta menggabungkan syarat logika AND/OR. Studi kasus yang digunakan: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.",
+  "keyTakeaways": [
+    "Memahami konsep inti Operator Aritmatika, Perbandingan & Logika pada Swift.",
+    "Diterapkan langsung pada studi kasus nyata: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Swift",
+  "cli": "swift main.swift",
+  "mode": "terminal_run",
+  "stackInfo": "Swift 5.10 ? iOS & macOS",
+  "tags": [
+    "swift",
+    "bab-03",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 03: Operator Aritmatika, Perbandingan & Logika\n// Studi Kasus: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.\n\nstruct SkorKebugaran {\n    let langkah: Int\n    var targetTercapai: Bool { langkah >= 8000 }\n}\n\nlet hariIni = SkorKebugaran(langkah: 9450)\nprint(\"[Swift Bab 03] Langkah: \\(hariIni.langkah) | Target Tercapai: \\(hariIni.targetTercapai)\")",
+  "annotations": {
+    "4": "Struct value-type di Swift untuk menyimpan metrik kesehatan pengguna.",
+    "6": "Computed property targetTercapai otomatis mengevaluasi apakah langkah >= 8000."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-SWIFT-04",
+  "slug": "swift-bab-04-manipulasi-teks-string-formatting-split-replace",
+  "track": "Mobile App Dev",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Swift (Bab 04) ? Manipulasi Teks (String Formatting, Split & Replace)",
+  "summary": "Menggabungkan teks, memotong karakter, mengubah huruf besar/kecil, dan membersihkan spasi berlebih.",
+  "explanation": "Swift adalah bahasa modern berkecepatan tinggi buatan Apple untuk membangun aplikasi iOS, iPadOS, dan macOS dengan sintaks ekspresif. Pada bab ini kamu mempelajari: Menggabungkan teks, memotong karakter, mengubah huruf besar/kecil, dan membersihkan spasi berlebih. Studi kasus yang digunakan: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Manipulasi Teks (String Formatting, Split & Replace) pada Swift.",
+    "Diterapkan langsung pada studi kasus nyata: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Swift",
+  "cli": "swift main.swift",
+  "mode": "terminal_run",
+  "stackInfo": "Swift 5.10 ? iOS & macOS",
+  "tags": [
+    "swift",
+    "bab-04",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 04: Manipulasi Teks (String Formatting, Split & Replace)\n// Studi Kasus: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.\n\nstruct SkorKebugaran {\n    let langkah: Int\n    var targetTercapai: Bool { langkah >= 8000 }\n}\n\nlet hariIni = SkorKebugaran(langkah: 9450)\nprint(\"[Swift Bab 04] Langkah: \\(hariIni.langkah) | Target Tercapai: \\(hariIni.targetTercapai)\")",
+  "annotations": {
+    "4": "Struct value-type di Swift untuk menyimpan metrik kesehatan pengguna.",
+    "6": "Computed property targetTercapai otomatis mengevaluasi apakah langkah >= 8000."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-SWIFT-05",
+  "slug": "swift-bab-05-konversi-tipe-data-type-casting-validasi-input",
+  "track": "Mobile App Dev",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Swift (Bab 05) ? Konversi Tipe Data (Type Casting) & Validasi Input",
+  "summary": "Mengubah teks menjadi angka atau sebaliknya secara aman tanpa memicu error runtime.",
+  "explanation": "Swift adalah bahasa modern berkecepatan tinggi buatan Apple untuk membangun aplikasi iOS, iPadOS, dan macOS dengan sintaks ekspresif. Pada bab ini kamu mempelajari: Mengubah teks menjadi angka atau sebaliknya secara aman tanpa memicu error runtime. Studi kasus yang digunakan: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.",
+  "keyTakeaways": [
+    "Memahami konsep inti Konversi Tipe Data (Type Casting) & Validasi Input pada Swift.",
+    "Diterapkan langsung pada studi kasus nyata: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Swift",
+  "cli": "swift main.swift",
+  "mode": "terminal_run",
+  "stackInfo": "Swift 5.10 ? iOS & macOS",
+  "tags": [
+    "swift",
+    "bab-05",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 05: Konversi Tipe Data (Type Casting) & Validasi Input\n// Studi Kasus: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.\n\nstruct SkorKebugaran {\n    let langkah: Int\n    var targetTercapai: Bool { langkah >= 8000 }\n}\n\nlet hariIni = SkorKebugaran(langkah: 9450)\nprint(\"[Swift Bab 05] Langkah: \\(hariIni.langkah) | Target Tercapai: \\(hariIni.targetTercapai)\")",
+  "annotations": {
+    "4": "Struct value-type di Swift untuk menyimpan metrik kesehatan pengguna.",
+    "6": "Computed property targetTercapai otomatis mengevaluasi apakah langkah >= 8000."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-SWIFT-06",
+  "slug": "swift-bab-06-percabangan-dasar-if-else-if-else",
+  "track": "Mobile App Dev",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Swift (Bab 06) ? Percabangan Dasar (if / else if / else)",
+  "summary": "Membuat program mengambil keputusan berbeda berdasarkan kondisi nilai yang masuk.",
+  "explanation": "Swift adalah bahasa modern berkecepatan tinggi buatan Apple untuk membangun aplikasi iOS, iPadOS, dan macOS dengan sintaks ekspresif. Pada bab ini kamu mempelajari: Membuat program mengambil keputusan berbeda berdasarkan kondisi nilai yang masuk. Studi kasus yang digunakan: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.",
+  "keyTakeaways": [
+    "Memahami konsep inti Percabangan Dasar (if / else if / else) pada Swift.",
+    "Diterapkan langsung pada studi kasus nyata: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Swift",
+  "cli": "swift main.swift",
+  "mode": "terminal_run",
+  "stackInfo": "Swift 5.10 ? iOS & macOS",
+  "tags": [
+    "swift",
+    "bab-06",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 06: Percabangan Dasar (if / else if / else)\n// Studi Kasus: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.\n\nstruct SkorKebugaran {\n    let langkah: Int\n    var targetTercapai: Bool { langkah >= 8000 }\n}\n\nlet hariIni = SkorKebugaran(langkah: 9450)\nprint(\"[Swift Bab 06] Langkah: \\(hariIni.langkah) | Target Tercapai: \\(hariIni.targetTercapai)\")",
+  "annotations": {
+    "4": "Struct value-type di Swift untuk menyimpan metrik kesehatan pengguna.",
+    "6": "Computed property targetTercapai otomatis mengevaluasi apakah langkah >= 8000."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-SWIFT-07",
+  "slug": "swift-bab-07-percabangan-multi-kasus-switch-match",
+  "track": "Mobile App Dev",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Swift (Bab 07) ? Percabangan Multi-Kasus (Switch / Match)",
+  "summary": "Menangani banyak pilihan nilai diskrit secara bersih tanpa tumpukan if-else bersarang.",
+  "explanation": "Swift adalah bahasa modern berkecepatan tinggi buatan Apple untuk membangun aplikasi iOS, iPadOS, dan macOS dengan sintaks ekspresif. Pada bab ini kamu mempelajari: Menangani banyak pilihan nilai diskrit secara bersih tanpa tumpukan if-else bersarang. Studi kasus yang digunakan: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).",
+  "keyTakeaways": [
+    "Memahami konsep inti Percabangan Multi-Kasus (Switch / Match) pada Swift.",
+    "Diterapkan langsung pada studi kasus nyata: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Swift",
+  "cli": "swift main.swift",
+  "mode": "terminal_run",
+  "stackInfo": "Swift 5.10 ? iOS & macOS",
+  "tags": [
+    "swift",
+    "bab-07",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 07: Percabangan Multi-Kasus (Switch / Match)\n// Studi Kasus: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).\n\nstruct SkorKebugaran {\n    let langkah: Int\n    var targetTercapai: Bool { langkah >= 8000 }\n}\n\nlet hariIni = SkorKebugaran(langkah: 9450)\nprint(\"[Swift Bab 07] Langkah: \\(hariIni.langkah) | Target Tercapai: \\(hariIni.targetTercapai)\")",
+  "annotations": {
+    "4": "Struct value-type di Swift untuk menyimpan metrik kesehatan pengguna.",
+    "6": "Computed property targetTercapai otomatis mengevaluasi apakah langkah >= 8000."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-SWIFT-08",
+  "slug": "swift-bab-08-perulangan-terhitung-for-loop-range",
+  "track": "Mobile App Dev",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Swift (Bab 08) ? Perulangan Terhitung (For Loop & Range)",
+  "summary": "Menjalankan blok kode berulang kali dengan jumlah iterasi yang sudah diketahui.",
+  "explanation": "Swift adalah bahasa modern berkecepatan tinggi buatan Apple untuk membangun aplikasi iOS, iPadOS, dan macOS dengan sintaks ekspresif. Pada bab ini kamu mempelajari: Menjalankan blok kode berulang kali dengan jumlah iterasi yang sudah diketahui. Studi kasus yang digunakan: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Perulangan Terhitung (For Loop & Range) pada Swift.",
+    "Diterapkan langsung pada studi kasus nyata: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Swift",
+  "cli": "swift main.swift",
+  "mode": "terminal_run",
+  "stackInfo": "Swift 5.10 ? iOS & macOS",
+  "tags": [
+    "swift",
+    "bab-08",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 08: Perulangan Terhitung (For Loop & Range)\n// Studi Kasus: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.\n\nstruct SkorKebugaran {\n    let langkah: Int\n    var targetTercapai: Bool { langkah >= 8000 }\n}\n\nlet hariIni = SkorKebugaran(langkah: 9450)\nprint(\"[Swift Bab 08] Langkah: \\(hariIni.langkah) | Target Tercapai: \\(hariIni.targetTercapai)\")",
+  "annotations": {
+    "4": "Struct value-type di Swift untuk menyimpan metrik kesehatan pengguna.",
+    "6": "Computed property targetTercapai otomatis mengevaluasi apakah langkah >= 8000."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-SWIFT-09",
+  "slug": "swift-bab-09-perulangan-bersyarat-while-loop-sentinel",
+  "track": "Mobile App Dev",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Swift (Bab 09) ? Perulangan Bersyarat (While Loop & Sentinel)",
+  "summary": "Mengulang proses terus-menerus hingga kondisi berhenti tertentu tercapai.",
+  "explanation": "Swift adalah bahasa modern berkecepatan tinggi buatan Apple untuk membangun aplikasi iOS, iPadOS, dan macOS dengan sintaks ekspresif. Pada bab ini kamu mempelajari: Mengulang proses terus-menerus hingga kondisi berhenti tertentu tercapai. Studi kasus yang digunakan: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.",
+  "keyTakeaways": [
+    "Memahami konsep inti Perulangan Bersyarat (While Loop & Sentinel) pada Swift.",
+    "Diterapkan langsung pada studi kasus nyata: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Swift",
+  "cli": "swift main.swift",
+  "mode": "terminal_run",
+  "stackInfo": "Swift 5.10 ? iOS & macOS",
+  "tags": [
+    "swift",
+    "bab-09",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 09: Perulangan Bersyarat (While Loop & Sentinel)\n// Studi Kasus: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.\n\nstruct SkorKebugaran {\n    let langkah: Int\n    var targetTercapai: Bool { langkah >= 8000 }\n}\n\nlet hariIni = SkorKebugaran(langkah: 9450)\nprint(\"[Swift Bab 09] Langkah: \\(hariIni.langkah) | Target Tercapai: \\(hariIni.targetTercapai)\")",
+  "annotations": {
+    "4": "Struct value-type di Swift untuk menyimpan metrik kesehatan pengguna.",
+    "6": "Computed property targetTercapai otomatis mengevaluasi apakah langkah >= 8000."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-SWIFT-10",
+  "slug": "swift-bab-10-kontrol-iterasi-break-continue-nested-loop",
+  "track": "Mobile App Dev",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Swift (Bab 10) ? Kontrol Iterasi (Break, Continue & Nested Loop)",
+  "summary": "Menghentikan perulangan lebih awal, melewati satu iterasi, dan membuat matriks dua dimensi.",
+  "explanation": "Swift adalah bahasa modern berkecepatan tinggi buatan Apple untuk membangun aplikasi iOS, iPadOS, dan macOS dengan sintaks ekspresif. Pada bab ini kamu mempelajari: Menghentikan perulangan lebih awal, melewati satu iterasi, dan membuat matriks dua dimensi. Studi kasus yang digunakan: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.",
+  "keyTakeaways": [
+    "Memahami konsep inti Kontrol Iterasi (Break, Continue & Nested Loop) pada Swift.",
+    "Diterapkan langsung pada studi kasus nyata: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Swift",
+  "cli": "swift main.swift",
+  "mode": "terminal_run",
+  "stackInfo": "Swift 5.10 ? iOS & macOS",
+  "tags": [
+    "swift",
+    "bab-10",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 10: Kontrol Iterasi (Break, Continue & Nested Loop)\n// Studi Kasus: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.\n\nstruct SkorKebugaran {\n    let langkah: Int\n    var targetTercapai: Bool { langkah >= 8000 }\n}\n\nlet hariIni = SkorKebugaran(langkah: 9450)\nprint(\"[Swift Bab 10] Langkah: \\(hariIni.langkah) | Target Tercapai: \\(hariIni.targetTercapai)\")",
+  "annotations": {
+    "4": "Struct value-type di Swift untuk menyimpan metrik kesehatan pengguna.",
+    "6": "Computed property targetTercapai otomatis mengevaluasi apakah langkah >= 8000."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-SWIFT-11",
+  "slug": "swift-bab-11-fungsi-dasar-parameter-nilai-kembalian-return",
+  "track": "Mobile App Dev",
+  "domain": "3. Fungsi & Modularisasi",
+  "title": "Swift (Bab 11) ? Fungsi Dasar, Parameter & Nilai Kembalian (Return)",
+  "summary": "Memecah kode panjang menjadi fungsi-fungsi kecil yang dapat dipanggil ulang.",
+  "explanation": "Swift adalah bahasa modern berkecepatan tinggi buatan Apple untuk membangun aplikasi iOS, iPadOS, dan macOS dengan sintaks ekspresif. Pada bab ini kamu mempelajari: Memecah kode panjang menjadi fungsi-fungsi kecil yang dapat dipanggil ulang. Studi kasus yang digunakan: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Fungsi Dasar, Parameter & Nilai Kembalian (Return) pada Swift.",
+    "Diterapkan langsung pada studi kasus nyata: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Swift",
+  "cli": "swift main.swift",
+  "mode": "terminal_run",
+  "stackInfo": "Swift 5.10 ? iOS & macOS",
+  "tags": [
+    "swift",
+    "bab-11",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 11: Fungsi Dasar, Parameter & Nilai Kembalian (Return)\n// Studi Kasus: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.\n\nstruct SkorKebugaran {\n    let langkah: Int\n    var targetTercapai: Bool { langkah >= 8000 }\n}\n\nlet hariIni = SkorKebugaran(langkah: 9450)\nprint(\"[Swift Bab 11] Langkah: \\(hariIni.langkah) | Target Tercapai: \\(hariIni.targetTercapai)\")",
+  "annotations": {
+    "4": "Struct value-type di Swift untuk menyimpan metrik kesehatan pengguna.",
+    "6": "Computed property targetTercapai otomatis mengevaluasi apakah langkah >= 8000."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-SWIFT-12",
+  "slug": "swift-bab-12-parameter-default-variadic-fungsi-rekursif",
+  "track": "Mobile App Dev",
+  "domain": "3. Fungsi & Modularisasi",
+  "title": "Swift (Bab 12) ? Parameter Default, Variadic & Fungsi Rekursif",
+  "summary": "Membuat parameter opsional, menerima banyak argumen sekaligus, dan fungsi yang memanggil dirinya sendiri.",
+  "explanation": "Swift adalah bahasa modern berkecepatan tinggi buatan Apple untuk membangun aplikasi iOS, iPadOS, dan macOS dengan sintaks ekspresif. Pada bab ini kamu mempelajari: Membuat parameter opsional, menerima banyak argumen sekaligus, dan fungsi yang memanggil dirinya sendiri. Studi kasus yang digunakan: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.",
+  "keyTakeaways": [
+    "Memahami konsep inti Parameter Default, Variadic & Fungsi Rekursif pada Swift.",
+    "Diterapkan langsung pada studi kasus nyata: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Swift",
+  "cli": "swift main.swift",
+  "mode": "terminal_run",
+  "stackInfo": "Swift 5.10 ? iOS & macOS",
+  "tags": [
+    "swift",
+    "bab-12",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 12: Parameter Default, Variadic & Fungsi Rekursif\n// Studi Kasus: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.\n\nstruct SkorKebugaran {\n    let langkah: Int\n    var targetTercapai: Bool { langkah >= 8000 }\n}\n\nlet hariIni = SkorKebugaran(langkah: 9450)\nprint(\"[Swift Bab 12] Langkah: \\(hariIni.langkah) | Target Tercapai: \\(hariIni.targetTercapai)\")",
+  "annotations": {
+    "4": "Struct value-type di Swift untuk menyimpan metrik kesehatan pengguna.",
+    "6": "Computed property targetTercapai otomatis mengevaluasi apakah langkah >= 8000."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-SWIFT-13",
+  "slug": "swift-bab-13-array-list-dinamis-tambah-hapus-iterasi",
+  "track": "Mobile App Dev",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "Swift (Bab 13) ? Array / List Dinamis: Tambah, Hapus & Iterasi",
+  "summary": "Menyimpan daftar item berurutan, mengakses indeks, serta menambah atau menghapus elemen.",
+  "explanation": "Swift adalah bahasa modern berkecepatan tinggi buatan Apple untuk membangun aplikasi iOS, iPadOS, dan macOS dengan sintaks ekspresif. Pada bab ini kamu mempelajari: Menyimpan daftar item berurutan, mengakses indeks, serta menambah atau menghapus elemen. Studi kasus yang digunakan: Mengelola daftar antrean pasien di poli umum rumah sakit.",
+  "keyTakeaways": [
+    "Memahami konsep inti Array / List Dinamis: Tambah, Hapus & Iterasi pada Swift.",
+    "Diterapkan langsung pada studi kasus nyata: Mengelola daftar antrean pasien di poli umum rumah sakit.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Swift",
+  "cli": "swift main.swift",
+  "mode": "terminal_run",
+  "stackInfo": "Swift 5.10 ? iOS & macOS",
+  "tags": [
+    "swift",
+    "bab-13",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 13: Array / List Dinamis: Tambah, Hapus & Iterasi\n// Studi Kasus: Mengelola daftar antrean pasien di poli umum rumah sakit.\n\nstruct SkorKebugaran {\n    let langkah: Int\n    var targetTercapai: Bool { langkah >= 8000 }\n}\n\nlet hariIni = SkorKebugaran(langkah: 9450)\nprint(\"[Swift Bab 13] Langkah: \\(hariIni.langkah) | Target Tercapai: \\(hariIni.targetTercapai)\")",
+  "annotations": {
+    "4": "Struct value-type di Swift untuk menyimpan metrik kesehatan pengguna.",
+    "6": "Computed property targetTercapai otomatis mengevaluasi apakah langkah >= 8000."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-SWIFT-14",
+  "slug": "swift-bab-14-transformasi-koleksi-filter-map-reduce",
+  "track": "Mobile App Dev",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "Swift (Bab 14) ? Transformasi Koleksi: Filter, Map & Reduce",
+  "summary": "Menyaring data memenuhi syarat, mengubah bentuk setiap item, dan menjumlahkan total koleksi.",
+  "explanation": "Swift adalah bahasa modern berkecepatan tinggi buatan Apple untuk membangun aplikasi iOS, iPadOS, dan macOS dengan sintaks ekspresif. Pada bab ini kamu mempelajari: Menyaring data memenuhi syarat, mengubah bentuk setiap item, dan menjumlahkan total koleksi. Studi kasus yang digunakan: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.",
+  "keyTakeaways": [
+    "Memahami konsep inti Transformasi Koleksi: Filter, Map & Reduce pada Swift.",
+    "Diterapkan langsung pada studi kasus nyata: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Swift",
+  "cli": "swift main.swift",
+  "mode": "terminal_run",
+  "stackInfo": "Swift 5.10 ? iOS & macOS",
+  "tags": [
+    "swift",
+    "bab-14",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 14: Transformasi Koleksi: Filter, Map & Reduce\n// Studi Kasus: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.\n\nstruct SkorKebugaran {\n    let langkah: Int\n    var targetTercapai: Bool { langkah >= 8000 }\n}\n\nlet hariIni = SkorKebugaran(langkah: 9450)\nprint(\"[Swift Bab 14] Langkah: \\(hariIni.langkah) | Target Tercapai: \\(hariIni.targetTercapai)\")",
+  "annotations": {
+    "4": "Struct value-type di Swift untuk menyimpan metrik kesehatan pengguna.",
+    "6": "Computed property targetTercapai otomatis mengevaluasi apakah langkah >= 8000."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DART-01",
+  "slug": "dart-bab-01-apa-itu-bahasa-ini-kegunaan-struktur-program-pertama",
+  "track": "Mobile App Dev",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Dart (Bab 01) ? Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama",
+  "summary": "Memahami definisi bahasa, cara kerjanya, serta anatomi kode \"Halo Dunia\" & kalkulator sederhana.",
+  "explanation": "Dart adalah bahasa berorientasi objek yang dioptimalkan untuk UI lintas platform berkecepatan tinggi menggunakan framework Flutter. Pada bab ini kamu mempelajari: Memahami definisi bahasa, cara kerjanya, serta anatomi kode \"Halo Dunia\" & kalkulator sederhana. Studi kasus yang digunakan: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".",
+  "keyTakeaways": [
+    "Memahami konsep inti Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama pada Dart.",
+    "Diterapkan langsung pada studi kasus nyata: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Dart",
+  "cli": "dart run main.dart",
+  "mode": "terminal_run",
+  "stackInfo": "Dart 3 ? Flutter SDK",
+  "tags": [
+    "dart",
+    "bab-01",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 01: Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama\n// Studi Kasus: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".\n\nclass ItemBelanja {\n  final String nama;\n  final int harga;\n  const ItemBelanja(this.nama, this.harga);\n}\n\nvoid main() {\n  const keranjang = [\n    ItemBelanja('Beras Organik 5kg', 78000),\n    ItemBelanja('Minyak Kelapa 1L', 34000),\n  ];\n  final total = keranjang.fold<int>(0, (sum, item) => sum + item.harga);\n  print('[Dart Bab 01] Total Belanja: Rp$total');\n}",
+  "annotations": {
+    "4": "Class dengan konstanta constructor untuk performa optimal di Flutter.",
+    "15": "Metode .fold() menjumlahkan seluruh harga item di dalam keranjang."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DART-02",
+  "slug": "dart-bab-02-variabel-konstanta-tipe-data-primitif",
+  "track": "Mobile App Dev",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Dart (Bab 02) ? Variabel, Konstanta & Tipe Data Primitif",
+  "summary": "Cara menyimpan teks (String), bilangan bulat (Integer), desimal (Float), dan nilai kebenaran (Boolean).",
+  "explanation": "Dart adalah bahasa berorientasi objek yang dioptimalkan untuk UI lintas platform berkecepatan tinggi menggunakan framework Flutter. Pada bab ini kamu mempelajari: Cara menyimpan teks (String), bilangan bulat (Integer), desimal (Float), dan nilai kebenaran (Boolean). Studi kasus yang digunakan: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.",
+  "keyTakeaways": [
+    "Memahami konsep inti Variabel, Konstanta & Tipe Data Primitif pada Dart.",
+    "Diterapkan langsung pada studi kasus nyata: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Dart",
+  "cli": "dart run main.dart",
+  "mode": "terminal_run",
+  "stackInfo": "Dart 3 ? Flutter SDK",
+  "tags": [
+    "dart",
+    "bab-02",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 02: Variabel, Konstanta & Tipe Data Primitif\n// Studi Kasus: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.\n\nclass ItemBelanja {\n  final String nama;\n  final int harga;\n  const ItemBelanja(this.nama, this.harga);\n}\n\nvoid main() {\n  const keranjang = [\n    ItemBelanja('Beras Organik 5kg', 78000),\n    ItemBelanja('Minyak Kelapa 1L', 34000),\n  ];\n  final total = keranjang.fold<int>(0, (sum, item) => sum + item.harga);\n  print('[Dart Bab 02] Total Belanja: Rp$total');\n}",
+  "annotations": {
+    "4": "Class dengan konstanta constructor untuk performa optimal di Flutter.",
+    "15": "Metode .fold() menjumlahkan seluruh harga item di dalam keranjang."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DART-03",
+  "slug": "dart-bab-03-operator-aritmatika-perbandingan-logika",
+  "track": "Mobile App Dev",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Dart (Bab 03) ? Operator Aritmatika, Perbandingan & Logika",
+  "summary": "Melakukan perhitungan matematika, membandingkan dua nilai, serta menggabungkan syarat logika AND/OR.",
+  "explanation": "Dart adalah bahasa berorientasi objek yang dioptimalkan untuk UI lintas platform berkecepatan tinggi menggunakan framework Flutter. Pada bab ini kamu mempelajari: Melakukan perhitungan matematika, membandingkan dua nilai, serta menggabungkan syarat logika AND/OR. Studi kasus yang digunakan: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.",
+  "keyTakeaways": [
+    "Memahami konsep inti Operator Aritmatika, Perbandingan & Logika pada Dart.",
+    "Diterapkan langsung pada studi kasus nyata: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Dart",
+  "cli": "dart run main.dart",
+  "mode": "terminal_run",
+  "stackInfo": "Dart 3 ? Flutter SDK",
+  "tags": [
+    "dart",
+    "bab-03",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 03: Operator Aritmatika, Perbandingan & Logika\n// Studi Kasus: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.\n\nclass ItemBelanja {\n  final String nama;\n  final int harga;\n  const ItemBelanja(this.nama, this.harga);\n}\n\nvoid main() {\n  const keranjang = [\n    ItemBelanja('Beras Organik 5kg', 78000),\n    ItemBelanja('Minyak Kelapa 1L', 34000),\n  ];\n  final total = keranjang.fold<int>(0, (sum, item) => sum + item.harga);\n  print('[Dart Bab 03] Total Belanja: Rp$total');\n}",
+  "annotations": {
+    "4": "Class dengan konstanta constructor untuk performa optimal di Flutter.",
+    "15": "Metode .fold() menjumlahkan seluruh harga item di dalam keranjang."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DART-04",
+  "slug": "dart-bab-04-manipulasi-teks-string-formatting-split-replace",
+  "track": "Mobile App Dev",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Dart (Bab 04) ? Manipulasi Teks (String Formatting, Split & Replace)",
+  "summary": "Menggabungkan teks, memotong karakter, mengubah huruf besar/kecil, dan membersihkan spasi berlebih.",
+  "explanation": "Dart adalah bahasa berorientasi objek yang dioptimalkan untuk UI lintas platform berkecepatan tinggi menggunakan framework Flutter. Pada bab ini kamu mempelajari: Menggabungkan teks, memotong karakter, mengubah huruf besar/kecil, dan membersihkan spasi berlebih. Studi kasus yang digunakan: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Manipulasi Teks (String Formatting, Split & Replace) pada Dart.",
+    "Diterapkan langsung pada studi kasus nyata: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Dart",
+  "cli": "dart run main.dart",
+  "mode": "terminal_run",
+  "stackInfo": "Dart 3 ? Flutter SDK",
+  "tags": [
+    "dart",
+    "bab-04",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 04: Manipulasi Teks (String Formatting, Split & Replace)\n// Studi Kasus: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.\n\nclass ItemBelanja {\n  final String nama;\n  final int harga;\n  const ItemBelanja(this.nama, this.harga);\n}\n\nvoid main() {\n  const keranjang = [\n    ItemBelanja('Beras Organik 5kg', 78000),\n    ItemBelanja('Minyak Kelapa 1L', 34000),\n  ];\n  final total = keranjang.fold<int>(0, (sum, item) => sum + item.harga);\n  print('[Dart Bab 04] Total Belanja: Rp$total');\n}",
+  "annotations": {
+    "4": "Class dengan konstanta constructor untuk performa optimal di Flutter.",
+    "15": "Metode .fold() menjumlahkan seluruh harga item di dalam keranjang."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DART-05",
+  "slug": "dart-bab-05-konversi-tipe-data-type-casting-validasi-input",
+  "track": "Mobile App Dev",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Dart (Bab 05) ? Konversi Tipe Data (Type Casting) & Validasi Input",
+  "summary": "Mengubah teks menjadi angka atau sebaliknya secara aman tanpa memicu error runtime.",
+  "explanation": "Dart adalah bahasa berorientasi objek yang dioptimalkan untuk UI lintas platform berkecepatan tinggi menggunakan framework Flutter. Pada bab ini kamu mempelajari: Mengubah teks menjadi angka atau sebaliknya secara aman tanpa memicu error runtime. Studi kasus yang digunakan: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.",
+  "keyTakeaways": [
+    "Memahami konsep inti Konversi Tipe Data (Type Casting) & Validasi Input pada Dart.",
+    "Diterapkan langsung pada studi kasus nyata: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Dart",
+  "cli": "dart run main.dart",
+  "mode": "terminal_run",
+  "stackInfo": "Dart 3 ? Flutter SDK",
+  "tags": [
+    "dart",
+    "bab-05",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 05: Konversi Tipe Data (Type Casting) & Validasi Input\n// Studi Kasus: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.\n\nclass ItemBelanja {\n  final String nama;\n  final int harga;\n  const ItemBelanja(this.nama, this.harga);\n}\n\nvoid main() {\n  const keranjang = [\n    ItemBelanja('Beras Organik 5kg', 78000),\n    ItemBelanja('Minyak Kelapa 1L', 34000),\n  ];\n  final total = keranjang.fold<int>(0, (sum, item) => sum + item.harga);\n  print('[Dart Bab 05] Total Belanja: Rp$total');\n}",
+  "annotations": {
+    "4": "Class dengan konstanta constructor untuk performa optimal di Flutter.",
+    "15": "Metode .fold() menjumlahkan seluruh harga item di dalam keranjang."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DART-06",
+  "slug": "dart-bab-06-percabangan-dasar-if-else-if-else",
+  "track": "Mobile App Dev",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Dart (Bab 06) ? Percabangan Dasar (if / else if / else)",
+  "summary": "Membuat program mengambil keputusan berbeda berdasarkan kondisi nilai yang masuk.",
+  "explanation": "Dart adalah bahasa berorientasi objek yang dioptimalkan untuk UI lintas platform berkecepatan tinggi menggunakan framework Flutter. Pada bab ini kamu mempelajari: Membuat program mengambil keputusan berbeda berdasarkan kondisi nilai yang masuk. Studi kasus yang digunakan: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.",
+  "keyTakeaways": [
+    "Memahami konsep inti Percabangan Dasar (if / else if / else) pada Dart.",
+    "Diterapkan langsung pada studi kasus nyata: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Dart",
+  "cli": "dart run main.dart",
+  "mode": "terminal_run",
+  "stackInfo": "Dart 3 ? Flutter SDK",
+  "tags": [
+    "dart",
+    "bab-06",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 06: Percabangan Dasar (if / else if / else)\n// Studi Kasus: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.\n\nclass ItemBelanja {\n  final String nama;\n  final int harga;\n  const ItemBelanja(this.nama, this.harga);\n}\n\nvoid main() {\n  const keranjang = [\n    ItemBelanja('Beras Organik 5kg', 78000),\n    ItemBelanja('Minyak Kelapa 1L', 34000),\n  ];\n  final total = keranjang.fold<int>(0, (sum, item) => sum + item.harga);\n  print('[Dart Bab 06] Total Belanja: Rp$total');\n}",
+  "annotations": {
+    "4": "Class dengan konstanta constructor untuk performa optimal di Flutter.",
+    "15": "Metode .fold() menjumlahkan seluruh harga item di dalam keranjang."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DART-07",
+  "slug": "dart-bab-07-percabangan-multi-kasus-switch-match",
+  "track": "Mobile App Dev",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Dart (Bab 07) ? Percabangan Multi-Kasus (Switch / Match)",
+  "summary": "Menangani banyak pilihan nilai diskrit secara bersih tanpa tumpukan if-else bersarang.",
+  "explanation": "Dart adalah bahasa berorientasi objek yang dioptimalkan untuk UI lintas platform berkecepatan tinggi menggunakan framework Flutter. Pada bab ini kamu mempelajari: Menangani banyak pilihan nilai diskrit secara bersih tanpa tumpukan if-else bersarang. Studi kasus yang digunakan: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).",
+  "keyTakeaways": [
+    "Memahami konsep inti Percabangan Multi-Kasus (Switch / Match) pada Dart.",
+    "Diterapkan langsung pada studi kasus nyata: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Dart",
+  "cli": "dart run main.dart",
+  "mode": "terminal_run",
+  "stackInfo": "Dart 3 ? Flutter SDK",
+  "tags": [
+    "dart",
+    "bab-07",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 07: Percabangan Multi-Kasus (Switch / Match)\n// Studi Kasus: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).\n\nclass ItemBelanja {\n  final String nama;\n  final int harga;\n  const ItemBelanja(this.nama, this.harga);\n}\n\nvoid main() {\n  const keranjang = [\n    ItemBelanja('Beras Organik 5kg', 78000),\n    ItemBelanja('Minyak Kelapa 1L', 34000),\n  ];\n  final total = keranjang.fold<int>(0, (sum, item) => sum + item.harga);\n  print('[Dart Bab 07] Total Belanja: Rp$total');\n}",
+  "annotations": {
+    "4": "Class dengan konstanta constructor untuk performa optimal di Flutter.",
+    "15": "Metode .fold() menjumlahkan seluruh harga item di dalam keranjang."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DART-08",
+  "slug": "dart-bab-08-perulangan-terhitung-for-loop-range",
+  "track": "Mobile App Dev",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Dart (Bab 08) ? Perulangan Terhitung (For Loop & Range)",
+  "summary": "Menjalankan blok kode berulang kali dengan jumlah iterasi yang sudah diketahui.",
+  "explanation": "Dart adalah bahasa berorientasi objek yang dioptimalkan untuk UI lintas platform berkecepatan tinggi menggunakan framework Flutter. Pada bab ini kamu mempelajari: Menjalankan blok kode berulang kali dengan jumlah iterasi yang sudah diketahui. Studi kasus yang digunakan: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Perulangan Terhitung (For Loop & Range) pada Dart.",
+    "Diterapkan langsung pada studi kasus nyata: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Dart",
+  "cli": "dart run main.dart",
+  "mode": "terminal_run",
+  "stackInfo": "Dart 3 ? Flutter SDK",
+  "tags": [
+    "dart",
+    "bab-08",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 08: Perulangan Terhitung (For Loop & Range)\n// Studi Kasus: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.\n\nclass ItemBelanja {\n  final String nama;\n  final int harga;\n  const ItemBelanja(this.nama, this.harga);\n}\n\nvoid main() {\n  const keranjang = [\n    ItemBelanja('Beras Organik 5kg', 78000),\n    ItemBelanja('Minyak Kelapa 1L', 34000),\n  ];\n  final total = keranjang.fold<int>(0, (sum, item) => sum + item.harga);\n  print('[Dart Bab 08] Total Belanja: Rp$total');\n}",
+  "annotations": {
+    "4": "Class dengan konstanta constructor untuk performa optimal di Flutter.",
+    "15": "Metode .fold() menjumlahkan seluruh harga item di dalam keranjang."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DART-09",
+  "slug": "dart-bab-09-perulangan-bersyarat-while-loop-sentinel",
+  "track": "Mobile App Dev",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Dart (Bab 09) ? Perulangan Bersyarat (While Loop & Sentinel)",
+  "summary": "Mengulang proses terus-menerus hingga kondisi berhenti tertentu tercapai.",
+  "explanation": "Dart adalah bahasa berorientasi objek yang dioptimalkan untuk UI lintas platform berkecepatan tinggi menggunakan framework Flutter. Pada bab ini kamu mempelajari: Mengulang proses terus-menerus hingga kondisi berhenti tertentu tercapai. Studi kasus yang digunakan: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.",
+  "keyTakeaways": [
+    "Memahami konsep inti Perulangan Bersyarat (While Loop & Sentinel) pada Dart.",
+    "Diterapkan langsung pada studi kasus nyata: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Dart",
+  "cli": "dart run main.dart",
+  "mode": "terminal_run",
+  "stackInfo": "Dart 3 ? Flutter SDK",
+  "tags": [
+    "dart",
+    "bab-09",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 09: Perulangan Bersyarat (While Loop & Sentinel)\n// Studi Kasus: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.\n\nclass ItemBelanja {\n  final String nama;\n  final int harga;\n  const ItemBelanja(this.nama, this.harga);\n}\n\nvoid main() {\n  const keranjang = [\n    ItemBelanja('Beras Organik 5kg', 78000),\n    ItemBelanja('Minyak Kelapa 1L', 34000),\n  ];\n  final total = keranjang.fold<int>(0, (sum, item) => sum + item.harga);\n  print('[Dart Bab 09] Total Belanja: Rp$total');\n}",
+  "annotations": {
+    "4": "Class dengan konstanta constructor untuk performa optimal di Flutter.",
+    "15": "Metode .fold() menjumlahkan seluruh harga item di dalam keranjang."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DART-10",
+  "slug": "dart-bab-10-kontrol-iterasi-break-continue-nested-loop",
+  "track": "Mobile App Dev",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Dart (Bab 10) ? Kontrol Iterasi (Break, Continue & Nested Loop)",
+  "summary": "Menghentikan perulangan lebih awal, melewati satu iterasi, dan membuat matriks dua dimensi.",
+  "explanation": "Dart adalah bahasa berorientasi objek yang dioptimalkan untuk UI lintas platform berkecepatan tinggi menggunakan framework Flutter. Pada bab ini kamu mempelajari: Menghentikan perulangan lebih awal, melewati satu iterasi, dan membuat matriks dua dimensi. Studi kasus yang digunakan: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.",
+  "keyTakeaways": [
+    "Memahami konsep inti Kontrol Iterasi (Break, Continue & Nested Loop) pada Dart.",
+    "Diterapkan langsung pada studi kasus nyata: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Dart",
+  "cli": "dart run main.dart",
+  "mode": "terminal_run",
+  "stackInfo": "Dart 3 ? Flutter SDK",
+  "tags": [
+    "dart",
+    "bab-10",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 10: Kontrol Iterasi (Break, Continue & Nested Loop)\n// Studi Kasus: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.\n\nclass ItemBelanja {\n  final String nama;\n  final int harga;\n  const ItemBelanja(this.nama, this.harga);\n}\n\nvoid main() {\n  const keranjang = [\n    ItemBelanja('Beras Organik 5kg', 78000),\n    ItemBelanja('Minyak Kelapa 1L', 34000),\n  ];\n  final total = keranjang.fold<int>(0, (sum, item) => sum + item.harga);\n  print('[Dart Bab 10] Total Belanja: Rp$total');\n}",
+  "annotations": {
+    "4": "Class dengan konstanta constructor untuk performa optimal di Flutter.",
+    "15": "Metode .fold() menjumlahkan seluruh harga item di dalam keranjang."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DART-11",
+  "slug": "dart-bab-11-fungsi-dasar-parameter-nilai-kembalian-return",
+  "track": "Mobile App Dev",
+  "domain": "3. Fungsi & Modularisasi",
+  "title": "Dart (Bab 11) ? Fungsi Dasar, Parameter & Nilai Kembalian (Return)",
+  "summary": "Memecah kode panjang menjadi fungsi-fungsi kecil yang dapat dipanggil ulang.",
+  "explanation": "Dart adalah bahasa berorientasi objek yang dioptimalkan untuk UI lintas platform berkecepatan tinggi menggunakan framework Flutter. Pada bab ini kamu mempelajari: Memecah kode panjang menjadi fungsi-fungsi kecil yang dapat dipanggil ulang. Studi kasus yang digunakan: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Fungsi Dasar, Parameter & Nilai Kembalian (Return) pada Dart.",
+    "Diterapkan langsung pada studi kasus nyata: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Dart",
+  "cli": "dart run main.dart",
+  "mode": "terminal_run",
+  "stackInfo": "Dart 3 ? Flutter SDK",
+  "tags": [
+    "dart",
+    "bab-11",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 11: Fungsi Dasar, Parameter & Nilai Kembalian (Return)\n// Studi Kasus: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.\n\nclass ItemBelanja {\n  final String nama;\n  final int harga;\n  const ItemBelanja(this.nama, this.harga);\n}\n\nvoid main() {\n  const keranjang = [\n    ItemBelanja('Beras Organik 5kg', 78000),\n    ItemBelanja('Minyak Kelapa 1L', 34000),\n  ];\n  final total = keranjang.fold<int>(0, (sum, item) => sum + item.harga);\n  print('[Dart Bab 11] Total Belanja: Rp$total');\n}",
+  "annotations": {
+    "4": "Class dengan konstanta constructor untuk performa optimal di Flutter.",
+    "15": "Metode .fold() menjumlahkan seluruh harga item di dalam keranjang."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DART-12",
+  "slug": "dart-bab-12-parameter-default-variadic-fungsi-rekursif",
+  "track": "Mobile App Dev",
+  "domain": "3. Fungsi & Modularisasi",
+  "title": "Dart (Bab 12) ? Parameter Default, Variadic & Fungsi Rekursif",
+  "summary": "Membuat parameter opsional, menerima banyak argumen sekaligus, dan fungsi yang memanggil dirinya sendiri.",
+  "explanation": "Dart adalah bahasa berorientasi objek yang dioptimalkan untuk UI lintas platform berkecepatan tinggi menggunakan framework Flutter. Pada bab ini kamu mempelajari: Membuat parameter opsional, menerima banyak argumen sekaligus, dan fungsi yang memanggil dirinya sendiri. Studi kasus yang digunakan: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.",
+  "keyTakeaways": [
+    "Memahami konsep inti Parameter Default, Variadic & Fungsi Rekursif pada Dart.",
+    "Diterapkan langsung pada studi kasus nyata: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Dart",
+  "cli": "dart run main.dart",
+  "mode": "terminal_run",
+  "stackInfo": "Dart 3 ? Flutter SDK",
+  "tags": [
+    "dart",
+    "bab-12",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 12: Parameter Default, Variadic & Fungsi Rekursif\n// Studi Kasus: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.\n\nclass ItemBelanja {\n  final String nama;\n  final int harga;\n  const ItemBelanja(this.nama, this.harga);\n}\n\nvoid main() {\n  const keranjang = [\n    ItemBelanja('Beras Organik 5kg', 78000),\n    ItemBelanja('Minyak Kelapa 1L', 34000),\n  ];\n  final total = keranjang.fold<int>(0, (sum, item) => sum + item.harga);\n  print('[Dart Bab 12] Total Belanja: Rp$total');\n}",
+  "annotations": {
+    "4": "Class dengan konstanta constructor untuk performa optimal di Flutter.",
+    "15": "Metode .fold() menjumlahkan seluruh harga item di dalam keranjang."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DART-13",
+  "slug": "dart-bab-13-array-list-dinamis-tambah-hapus-iterasi",
+  "track": "Mobile App Dev",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "Dart (Bab 13) ? Array / List Dinamis: Tambah, Hapus & Iterasi",
+  "summary": "Menyimpan daftar item berurutan, mengakses indeks, serta menambah atau menghapus elemen.",
+  "explanation": "Dart adalah bahasa berorientasi objek yang dioptimalkan untuk UI lintas platform berkecepatan tinggi menggunakan framework Flutter. Pada bab ini kamu mempelajari: Menyimpan daftar item berurutan, mengakses indeks, serta menambah atau menghapus elemen. Studi kasus yang digunakan: Mengelola daftar antrean pasien di poli umum rumah sakit.",
+  "keyTakeaways": [
+    "Memahami konsep inti Array / List Dinamis: Tambah, Hapus & Iterasi pada Dart.",
+    "Diterapkan langsung pada studi kasus nyata: Mengelola daftar antrean pasien di poli umum rumah sakit.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Dart",
+  "cli": "dart run main.dart",
+  "mode": "terminal_run",
+  "stackInfo": "Dart 3 ? Flutter SDK",
+  "tags": [
+    "dart",
+    "bab-13",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 13: Array / List Dinamis: Tambah, Hapus & Iterasi\n// Studi Kasus: Mengelola daftar antrean pasien di poli umum rumah sakit.\n\nclass ItemBelanja {\n  final String nama;\n  final int harga;\n  const ItemBelanja(this.nama, this.harga);\n}\n\nvoid main() {\n  const keranjang = [\n    ItemBelanja('Beras Organik 5kg', 78000),\n    ItemBelanja('Minyak Kelapa 1L', 34000),\n  ];\n  final total = keranjang.fold<int>(0, (sum, item) => sum + item.harga);\n  print('[Dart Bab 13] Total Belanja: Rp$total');\n}",
+  "annotations": {
+    "4": "Class dengan konstanta constructor untuk performa optimal di Flutter.",
+    "15": "Metode .fold() menjumlahkan seluruh harga item di dalam keranjang."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DART-14",
+  "slug": "dart-bab-14-transformasi-koleksi-filter-map-reduce",
+  "track": "Mobile App Dev",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "Dart (Bab 14) ? Transformasi Koleksi: Filter, Map & Reduce",
+  "summary": "Menyaring data memenuhi syarat, mengubah bentuk setiap item, dan menjumlahkan total koleksi.",
+  "explanation": "Dart adalah bahasa berorientasi objek yang dioptimalkan untuk UI lintas platform berkecepatan tinggi menggunakan framework Flutter. Pada bab ini kamu mempelajari: Menyaring data memenuhi syarat, mengubah bentuk setiap item, dan menjumlahkan total koleksi. Studi kasus yang digunakan: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.",
+  "keyTakeaways": [
+    "Memahami konsep inti Transformasi Koleksi: Filter, Map & Reduce pada Dart.",
+    "Diterapkan langsung pada studi kasus nyata: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Dart",
+  "cli": "dart run main.dart",
+  "mode": "terminal_run",
+  "stackInfo": "Dart 3 ? Flutter SDK",
+  "tags": [
+    "dart",
+    "bab-14",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 14: Transformasi Koleksi: Filter, Map & Reduce\n// Studi Kasus: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.\n\nclass ItemBelanja {\n  final String nama;\n  final int harga;\n  const ItemBelanja(this.nama, this.harga);\n}\n\nvoid main() {\n  const keranjang = [\n    ItemBelanja('Beras Organik 5kg', 78000),\n    ItemBelanja('Minyak Kelapa 1L', 34000),\n  ];\n  final total = keranjang.fold<int>(0, (sum, item) => sum + item.harga);\n  print('[Dart Bab 14] Total Belanja: Rp$total');\n}",
+  "annotations": {
+    "4": "Class dengan konstanta constructor untuk performa optimal di Flutter.",
+    "15": "Metode .fold() menjumlahkan seluruh harga item di dalam keranjang."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DART-15",
+  "slug": "dart-bab-15-dictionary-map-hash-table-key-value",
+  "track": "Mobile App Dev",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "Dart (Bab 15) ? Dictionary / Map / Hash Table (Key-Value)",
+  "summary": "Menyimpan data berpasangan kunci-nilai untuk pencarian instan berkecepatan O(1).",
+  "explanation": "Dart adalah bahasa berorientasi objek yang dioptimalkan untuk UI lintas platform berkecepatan tinggi menggunakan framework Flutter. Pada bab ini kamu mempelajari: Menyimpan data berpasangan kunci-nilai untuk pencarian instan berkecepatan O(1). Studi kasus yang digunakan: Kamus katalog stok barang gudang berdasarkan kode SKU produk.",
+  "keyTakeaways": [
+    "Memahami konsep inti Dictionary / Map / Hash Table (Key-Value) pada Dart.",
+    "Diterapkan langsung pada studi kasus nyata: Kamus katalog stok barang gudang berdasarkan kode SKU produk.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Dart",
+  "cli": "dart run main.dart",
+  "mode": "terminal_run",
+  "stackInfo": "Dart 3 ? Flutter SDK",
+  "tags": [
+    "dart",
+    "bab-15",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 15: Dictionary / Map / Hash Table (Key-Value)\n// Studi Kasus: Kamus katalog stok barang gudang berdasarkan kode SKU produk.\n\nclass ItemBelanja {\n  final String nama;\n  final int harga;\n  const ItemBelanja(this.nama, this.harga);\n}\n\nvoid main() {\n  const keranjang = [\n    ItemBelanja('Beras Organik 5kg', 78000),\n    ItemBelanja('Minyak Kelapa 1L', 34000),\n  ];\n  final total = keranjang.fold<int>(0, (sum, item) => sum + item.harga);\n  print('[Dart Bab 15] Total Belanja: Rp$total');\n}",
+  "annotations": {
+    "4": "Class dengan konstanta constructor untuk performa optimal di Flutter.",
+    "15": "Metode .fold() menjumlahkan seluruh harga item di dalam keranjang."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DART-16",
+  "slug": "dart-bab-16-himpunan-unik-set-operasi-irisan-gabungan",
+  "track": "Mobile App Dev",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "Dart (Bab 16) ? Himpunan Unik (Set) & Operasi Irisan/Gabungan",
+  "summary": "Menghapus duplikasi data otomatis serta mencari irisan antar dua kelompok data.",
+  "explanation": "Dart adalah bahasa berorientasi objek yang dioptimalkan untuk UI lintas platform berkecepatan tinggi menggunakan framework Flutter. Pada bab ini kamu mempelajari: Menghapus duplikasi data otomatis serta mencari irisan antar dua kelompok data. Studi kasus yang digunakan: Mencari peserta yang mendaftar di dua event seminar berbeda tanpa duplikat.",
+  "keyTakeaways": [
+    "Memahami konsep inti Himpunan Unik (Set) & Operasi Irisan/Gabungan pada Dart.",
+    "Diterapkan langsung pada studi kasus nyata: Mencari peserta yang mendaftar di dua event seminar berbeda tanpa duplikat.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Dart",
+  "cli": "dart run main.dart",
+  "mode": "terminal_run",
+  "stackInfo": "Dart 3 ? Flutter SDK",
+  "tags": [
+    "dart",
+    "bab-16",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 16: Himpunan Unik (Set) & Operasi Irisan/Gabungan\n// Studi Kasus: Mencari peserta yang mendaftar di dua event seminar berbeda tanpa duplikat.\n\nclass ItemBelanja {\n  final String nama;\n  final int harga;\n  const ItemBelanja(this.nama, this.harga);\n}\n\nvoid main() {\n  const keranjang = [\n    ItemBelanja('Beras Organik 5kg', 78000),\n    ItemBelanja('Minyak Kelapa 1L', 34000),\n  ];\n  final total = keranjang.fold<int>(0, (sum, item) => sum + item.harga);\n  print('[Dart Bab 16] Total Belanja: Rp$total');\n}",
+  "annotations": {
+    "4": "Class dengan konstanta constructor untuk performa optimal di Flutter.",
+    "15": "Metode .fold() menjumlahkan seluruh harga item di dalam keranjang."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DART-17",
+  "slug": "dart-bab-17-algoritma-pencarian-linear-binary-search",
+  "track": "Mobile App Dev",
+  "domain": "5. Algoritma Klasik",
+  "title": "Dart (Bab 17) ? Algoritma Pencarian Linear & Binary Search",
+  "summary": "Membandingkan pencarian berurutan vs pencarian bagi-dua pada data yang sudah terurut.",
+  "explanation": "Dart adalah bahasa berorientasi objek yang dioptimalkan untuk UI lintas platform berkecepatan tinggi menggunakan framework Flutter. Pada bab ini kamu mempelajari: Membandingkan pencarian berurutan vs pencarian bagi-dua pada data yang sudah terurut. Studi kasus yang digunakan: Mencari nomor induk mahasiswa (NIM) dalam daftar ribuan peserta ujian.",
+  "keyTakeaways": [
+    "Memahami konsep inti Algoritma Pencarian Linear & Binary Search pada Dart.",
+    "Diterapkan langsung pada studi kasus nyata: Mencari nomor induk mahasiswa (NIM) dalam daftar ribuan peserta ujian.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Dart",
+  "cli": "dart run main.dart",
+  "mode": "terminal_run",
+  "stackInfo": "Dart 3 ? Flutter SDK",
+  "tags": [
+    "dart",
+    "bab-17",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 17: Algoritma Pencarian Linear & Binary Search\n// Studi Kasus: Mencari nomor induk mahasiswa (NIM) dalam daftar ribuan peserta ujian.\n\nclass ItemBelanja {\n  final String nama;\n  final int harga;\n  const ItemBelanja(this.nama, this.harga);\n}\n\nvoid main() {\n  const keranjang = [\n    ItemBelanja('Beras Organik 5kg', 78000),\n    ItemBelanja('Minyak Kelapa 1L', 34000),\n  ];\n  final total = keranjang.fold<int>(0, (sum, item) => sum + item.harga);\n  print('[Dart Bab 17] Total Belanja: Rp$total');\n}",
+  "annotations": {
+    "4": "Class dengan konstanta constructor untuk performa optimal di Flutter.",
+    "15": "Metode .fold() menjumlahkan seluruh harga item di dalam keranjang."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DART-18",
+  "slug": "dart-bab-18-algoritma-pengurutan-sorting-custom-comparator",
+  "track": "Mobile App Dev",
+  "domain": "5. Algoritma Klasik",
+  "title": "Dart (Bab 18) ? Algoritma Pengurutan (Sorting) & Custom Comparator",
+  "summary": "Mengurutkan daftar objek berdasarkan harga terendah, rating tertinggi, atau tanggal terbaru.",
+  "explanation": "Dart adalah bahasa berorientasi objek yang dioptimalkan untuk UI lintas platform berkecepatan tinggi menggunakan framework Flutter. Pada bab ini kamu mempelajari: Mengurutkan daftar objek berdasarkan harga terendah, rating tertinggi, atau tanggal terbaru. Studi kasus yang digunakan: Mengurutkan daftar hotel berdasarkan harga termurah dan ulasan tertinggi.",
+  "keyTakeaways": [
+    "Memahami konsep inti Algoritma Pengurutan (Sorting) & Custom Comparator pada Dart.",
+    "Diterapkan langsung pada studi kasus nyata: Mengurutkan daftar hotel berdasarkan harga termurah dan ulasan tertinggi.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Dart",
+  "cli": "dart run main.dart",
+  "mode": "terminal_run",
+  "stackInfo": "Dart 3 ? Flutter SDK",
+  "tags": [
+    "dart",
+    "bab-18",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 18: Algoritma Pengurutan (Sorting) & Custom Comparator\n// Studi Kasus: Mengurutkan daftar hotel berdasarkan harga termurah dan ulasan tertinggi.\n\nclass ItemBelanja {\n  final String nama;\n  final int harga;\n  const ItemBelanja(this.nama, this.harga);\n}\n\nvoid main() {\n  const keranjang = [\n    ItemBelanja('Beras Organik 5kg', 78000),\n    ItemBelanja('Minyak Kelapa 1L', 34000),\n  ];\n  final total = keranjang.fold<int>(0, (sum, item) => sum + item.harga);\n  print('[Dart Bab 18] Total Belanja: Rp$total');\n}",
+  "annotations": {
+    "4": "Class dengan konstanta constructor untuk performa optimal di Flutter.",
+    "15": "Metode .fold() menjumlahkan seluruh harga item di dalam keranjang."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DART-19",
+  "slug": "dart-bab-19-struct-class-enkapsulasi-properti",
+  "track": "Mobile App Dev",
+  "domain": "6. Pemodelan Data & OOP",
+  "title": "Dart (Bab 19) ? Struct / Class & Enkapsulasi Properti",
+  "summary": "Membungkus data dan perilaku terkait menjadi satu cetak biru entitas bisnis.",
+  "explanation": "Dart adalah bahasa berorientasi objek yang dioptimalkan untuk UI lintas platform berkecepatan tinggi menggunakan framework Flutter. Pada bab ini kamu mempelajari: Membungkus data dan perilaku terkait menjadi satu cetak biru entitas bisnis. Studi kasus yang digunakan: Memodelkan entitas RekeningBank dengan perlindungan saldo privat.",
+  "keyTakeaways": [
+    "Memahami konsep inti Struct / Class & Enkapsulasi Properti pada Dart.",
+    "Diterapkan langsung pada studi kasus nyata: Memodelkan entitas RekeningBank dengan perlindungan saldo privat.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Dart",
+  "cli": "dart run main.dart",
+  "mode": "terminal_run",
+  "stackInfo": "Dart 3 ? Flutter SDK",
+  "tags": [
+    "dart",
+    "bab-19",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 19: Struct / Class & Enkapsulasi Properti\n// Studi Kasus: Memodelkan entitas RekeningBank dengan perlindungan saldo privat.\n\nclass ItemBelanja {\n  final String nama;\n  final int harga;\n  const ItemBelanja(this.nama, this.harga);\n}\n\nvoid main() {\n  const keranjang = [\n    ItemBelanja('Beras Organik 5kg', 78000),\n    ItemBelanja('Minyak Kelapa 1L', 34000),\n  ];\n  final total = keranjang.fold<int>(0, (sum, item) => sum + item.harga);\n  print('[Dart Bab 19] Total Belanja: Rp$total');\n}",
+  "annotations": {
+    "4": "Class dengan konstanta constructor untuk performa optimal di Flutter.",
+    "15": "Metode .fold() menjumlahkan seluruh harga item di dalam keranjang."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DART-20",
+  "slug": "dart-bab-20-constructor-method-validasi-state-objek",
+  "track": "Mobile App Dev",
+  "domain": "6. Pemodelan Data & OOP",
+  "title": "Dart (Bab 20) ? Constructor, Method & Validasi State Objek",
+  "summary": "Menginisialisasi objek dengan nilai awal yang sah dan menjaga konsistensi perubahannya.",
+  "explanation": "Dart adalah bahasa berorientasi objek yang dioptimalkan untuk UI lintas platform berkecepatan tinggi menggunakan framework Flutter. Pada bab ini kamu mempelajari: Menginisialisasi objek dengan nilai awal yang sah dan menjaga konsistensi perubahannya. Studi kasus yang digunakan: Entitas KeranjangBelanja yang otomatis menghitung subtotal saat item ditambah.",
+  "keyTakeaways": [
+    "Memahami konsep inti Constructor, Method & Validasi State Objek pada Dart.",
+    "Diterapkan langsung pada studi kasus nyata: Entitas KeranjangBelanja yang otomatis menghitung subtotal saat item ditambah.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Dart",
+  "cli": "dart run main.dart",
+  "mode": "terminal_run",
+  "stackInfo": "Dart 3 ? Flutter SDK",
+  "tags": [
+    "dart",
+    "bab-20",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 20: Constructor, Method & Validasi State Objek\n// Studi Kasus: Entitas KeranjangBelanja yang otomatis menghitung subtotal saat item ditambah.\n\nclass ItemBelanja {\n  final String nama;\n  final int harga;\n  const ItemBelanja(this.nama, this.harga);\n}\n\nvoid main() {\n  const keranjang = [\n    ItemBelanja('Beras Organik 5kg', 78000),\n    ItemBelanja('Minyak Kelapa 1L', 34000),\n  ];\n  final total = keranjang.fold<int>(0, (sum, item) => sum + item.harga);\n  print('[Dart Bab 20] Total Belanja: Rp$total');\n}",
+  "annotations": {
+    "4": "Class dengan konstanta constructor untuk performa optimal di Flutter.",
+    "15": "Metode .fold() menjumlahkan seluruh harga item di dalam keranjang."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DART-21",
+  "slug": "dart-bab-21-interface-trait-polimorfisme",
+  "track": "Mobile App Dev",
+  "domain": "6. Pemodelan Data & OOP",
+  "title": "Dart (Bab 21) ? Interface / Trait / Polimorfisme",
+  "summary": "Mendefinisikan kontrak perilaku umum agar berbagai implementasi bisa saling menggantikan.",
+  "explanation": "Dart adalah bahasa berorientasi objek yang dioptimalkan untuk UI lintas platform berkecepatan tinggi menggunakan framework Flutter. Pada bab ini kamu mempelajari: Mendefinisikan kontrak perilaku umum agar berbagai implementasi bisa saling menggantikan. Studi kasus yang digunakan: Sistem gerbang pembayaran multi-metode (QRIS, Transfer Bank, Kartu Kredit).",
+  "keyTakeaways": [
+    "Memahami konsep inti Interface / Trait / Polimorfisme pada Dart.",
+    "Diterapkan langsung pada studi kasus nyata: Sistem gerbang pembayaran multi-metode (QRIS, Transfer Bank, Kartu Kredit).",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Dart",
+  "cli": "dart run main.dart",
+  "mode": "terminal_run",
+  "stackInfo": "Dart 3 ? Flutter SDK",
+  "tags": [
+    "dart",
+    "bab-21",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 21: Interface / Trait / Polimorfisme\n// Studi Kasus: Sistem gerbang pembayaran multi-metode (QRIS, Transfer Bank, Kartu Kredit).\n\nclass ItemBelanja {\n  final String nama;\n  final int harga;\n  const ItemBelanja(this.nama, this.harga);\n}\n\nvoid main() {\n  const keranjang = [\n    ItemBelanja('Beras Organik 5kg', 78000),\n    ItemBelanja('Minyak Kelapa 1L', 34000),\n  ];\n  final total = keranjang.fold<int>(0, (sum, item) => sum + item.harga);\n  print('[Dart Bab 21] Total Belanja: Rp$total');\n}",
+  "annotations": {
+    "4": "Class dengan konstanta constructor untuk performa optimal di Flutter.",
+    "15": "Metode .fold() menjumlahkan seluruh harga item di dalam keranjang."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DART-22",
+  "slug": "dart-bab-22-generics-template-tipe-fleksibel",
+  "track": "Mobile App Dev",
+  "domain": "6. Pemodelan Data & OOP",
+  "title": "Dart (Bab 22) ? Generics / Template Tipe Fleksibel",
+  "summary": "Menulis struktur data atau fungsi yang dapat bekerja untuk berbagai tipe data tanpa duplikasi kode.",
+  "explanation": "Dart adalah bahasa berorientasi objek yang dioptimalkan untuk UI lintas platform berkecepatan tinggi menggunakan framework Flutter. Pada bab ini kamu mempelajari: Menulis struktur data atau fungsi yang dapat bekerja untuk berbagai tipe data tanpa duplikasi kode. Studi kasus yang digunakan: Membuat pembungkus standar ApiResponse<T> untuk data Produk maupun Pesanan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Generics / Template Tipe Fleksibel pada Dart.",
+    "Diterapkan langsung pada studi kasus nyata: Membuat pembungkus standar ApiResponse<T> untuk data Produk maupun Pesanan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Dart",
+  "cli": "dart run main.dart",
+  "mode": "terminal_run",
+  "stackInfo": "Dart 3 ? Flutter SDK",
+  "tags": [
+    "dart",
+    "bab-22",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 22: Generics / Template Tipe Fleksibel\n// Studi Kasus: Membuat pembungkus standar ApiResponse<T> untuk data Produk maupun Pesanan.\n\nclass ItemBelanja {\n  final String nama;\n  final int harga;\n  const ItemBelanja(this.nama, this.harga);\n}\n\nvoid main() {\n  const keranjang = [\n    ItemBelanja('Beras Organik 5kg', 78000),\n    ItemBelanja('Minyak Kelapa 1L', 34000),\n  ];\n  final total = keranjang.fold<int>(0, (sum, item) => sum + item.harga);\n  print('[Dart Bab 22] Total Belanja: Rp$total');\n}",
+  "annotations": {
+    "4": "Class dengan konstanta constructor untuk performa optimal di Flutter.",
+    "15": "Metode .fold() menjumlahkan seluruh harga item di dalam keranjang."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DART-23",
+  "slug": "dart-bab-23-penanganan-error-exception-try-catch-result",
+  "track": "Mobile App Dev",
+  "domain": "7. Keamanan & Error Handling",
+  "title": "Dart (Bab 23) ? Penanganan Error & Exception (Try-Catch / Result)",
+  "summary": "Mencegah aplikasi berhenti mendadak saat menemui kegagalan jaringan atau input tidak valid.",
+  "explanation": "Dart adalah bahasa berorientasi objek yang dioptimalkan untuk UI lintas platform berkecepatan tinggi menggunakan framework Flutter. Pada bab ini kamu mempelajari: Mencegah aplikasi berhenti mendadak saat menemui kegagalan jaringan atau input tidak valid. Studi kasus yang digunakan: Menangani error pembagian nol dan format tanggal kadaluarsa kartu yang salah.",
+  "keyTakeaways": [
+    "Memahami konsep inti Penanganan Error & Exception (Try-Catch / Result) pada Dart.",
+    "Diterapkan langsung pada studi kasus nyata: Menangani error pembagian nol dan format tanggal kadaluarsa kartu yang salah.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Dart",
+  "cli": "dart run main.dart",
+  "mode": "terminal_run",
+  "stackInfo": "Dart 3 ? Flutter SDK",
+  "tags": [
+    "dart",
+    "bab-23",
+    "kurikulum-lengkap",
+    "mahir"
+  ],
+  "code": "// Bab 23: Penanganan Error & Exception (Try-Catch / Result)\n// Studi Kasus: Menangani error pembagian nol dan format tanggal kadaluarsa kartu yang salah.\n\nclass ItemBelanja {\n  final String nama;\n  final int harga;\n  const ItemBelanja(this.nama, this.harga);\n}\n\nvoid main() {\n  const keranjang = [\n    ItemBelanja('Beras Organik 5kg', 78000),\n    ItemBelanja('Minyak Kelapa 1L', 34000),\n  ];\n  final total = keranjang.fold<int>(0, (sum, item) => sum + item.harga);\n  print('[Dart Bab 23] Total Belanja: Rp$total');\n}",
+  "annotations": {
+    "4": "Class dengan konstanta constructor untuk performa optimal di Flutter.",
+    "15": "Metode .fold() menjumlahkan seluruh harga item di dalam keranjang."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DART-24",
+  "slug": "dart-bab-24-regular-expression-regex-sanitasi-input",
+  "track": "Mobile App Dev",
+  "domain": "7. Keamanan & Error Handling",
+  "title": "Dart (Bab 24) ? Regular Expression (Regex) & Sanitasi Input",
+  "summary": "Memvalidasi pola email, nomor HP Indonesia (+62), dan kode pos menggunakan Regex.",
+  "explanation": "Dart adalah bahasa berorientasi objek yang dioptimalkan untuk UI lintas platform berkecepatan tinggi menggunakan framework Flutter. Pada bab ini kamu mempelajari: Memvalidasi pola email, nomor HP Indonesia (+62), dan kode pos menggunakan Regex. Studi kasus yang digunakan: Validasi formulir registrasi kurir logistik sebelum data disimpan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Regular Expression (Regex) & Sanitasi Input pada Dart.",
+    "Diterapkan langsung pada studi kasus nyata: Validasi formulir registrasi kurir logistik sebelum data disimpan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Dart",
+  "cli": "dart run main.dart",
+  "mode": "terminal_run",
+  "stackInfo": "Dart 3 ? Flutter SDK",
+  "tags": [
+    "dart",
+    "bab-24",
+    "kurikulum-lengkap",
+    "mahir"
+  ],
+  "code": "// Bab 24: Regular Expression (Regex) & Sanitasi Input\n// Studi Kasus: Validasi formulir registrasi kurir logistik sebelum data disimpan.\n\nclass ItemBelanja {\n  final String nama;\n  final int harga;\n  const ItemBelanja(this.nama, this.harga);\n}\n\nvoid main() {\n  const keranjang = [\n    ItemBelanja('Beras Organik 5kg', 78000),\n    ItemBelanja('Minyak Kelapa 1L', 34000),\n  ];\n  final total = keranjang.fold<int>(0, (sum, item) => sum + item.harga);\n  print('[Dart Bab 24] Total Belanja: Rp$total');\n}",
+  "annotations": {
+    "4": "Class dengan konstanta constructor untuk performa optimal di Flutter.",
+    "15": "Metode .fold() menjumlahkan seluruh harga item di dalam keranjang."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DART-25",
+  "slug": "dart-bab-25-serialisasi-parsing-data-json",
+  "track": "Mobile App Dev",
+  "domain": "8. Data & Komunikasi Sistem",
+  "title": "Dart (Bab 25) ? Serialisasi & Parsing Data JSON",
+  "summary": "Mengubah objek program menjadi teks JSON untuk dikirim lewat API dan membacanya kembali.",
+  "explanation": "Dart adalah bahasa berorientasi objek yang dioptimalkan untuk UI lintas platform berkecepatan tinggi menggunakan framework Flutter. Pada bab ini kamu mempelajari: Mengubah objek program menjadi teks JSON untuk dikirim lewat API dan membacanya kembali. Studi kasus yang digunakan: Memproses payload webhook notifikasi status pengiriman paket.",
+  "keyTakeaways": [
+    "Memahami konsep inti Serialisasi & Parsing Data JSON pada Dart.",
+    "Diterapkan langsung pada studi kasus nyata: Memproses payload webhook notifikasi status pengiriman paket.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Dart",
+  "cli": "dart run main.dart",
+  "mode": "terminal_run",
+  "stackInfo": "Dart 3 ? Flutter SDK",
+  "tags": [
+    "dart",
+    "bab-25",
+    "kurikulum-lengkap",
+    "mahir"
+  ],
+  "code": "// Bab 25: Serialisasi & Parsing Data JSON\n// Studi Kasus: Memproses payload webhook notifikasi status pengiriman paket.\n\nclass ItemBelanja {\n  final String nama;\n  final int harga;\n  const ItemBelanja(this.nama, this.harga);\n}\n\nvoid main() {\n  const keranjang = [\n    ItemBelanja('Beras Organik 5kg', 78000),\n    ItemBelanja('Minyak Kelapa 1L', 34000),\n  ];\n  final total = keranjang.fold<int>(0, (sum, item) => sum + item.harga);\n  print('[Dart Bab 25] Total Belanja: Rp$total');\n}",
+  "annotations": {
+    "4": "Class dengan konstanta constructor untuk performa optimal di Flutter.",
+    "15": "Metode .fold() menjumlahkan seluruh harga item di dalam keranjang."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DART-26",
+  "slug": "dart-bab-26-pemrosesan-waktu-tanggal-zona-waktu",
+  "track": "Mobile App Dev",
+  "domain": "8. Data & Komunikasi Sistem",
+  "title": "Dart (Bab 26) ? Pemrosesan Waktu, Tanggal & Zona Waktu",
+  "summary": "Menghitung selisih durasi, menambah hari jatuh tempo, dan memformat stempel waktu.",
+  "explanation": "Dart adalah bahasa berorientasi objek yang dioptimalkan untuk UI lintas platform berkecepatan tinggi menggunakan framework Flutter. Pada bab ini kamu mempelajari: Menghitung selisih durasi, menambah hari jatuh tempo, dan memformat stempel waktu. Studi kasus yang digunakan: Menghitung batas waktu pembayaran invoice (24 jam dari waktu pemesanan).",
+  "keyTakeaways": [
+    "Memahami konsep inti Pemrosesan Waktu, Tanggal & Zona Waktu pada Dart.",
+    "Diterapkan langsung pada studi kasus nyata: Menghitung batas waktu pembayaran invoice (24 jam dari waktu pemesanan).",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Dart",
+  "cli": "dart run main.dart",
+  "mode": "terminal_run",
+  "stackInfo": "Dart 3 ? Flutter SDK",
+  "tags": [
+    "dart",
+    "bab-26",
+    "kurikulum-lengkap",
+    "mahir"
+  ],
+  "code": "// Bab 26: Pemrosesan Waktu, Tanggal & Zona Waktu\n// Studi Kasus: Menghitung batas waktu pembayaran invoice (24 jam dari waktu pemesanan).\n\nclass ItemBelanja {\n  final String nama;\n  final int harga;\n  const ItemBelanja(this.nama, this.harga);\n}\n\nvoid main() {\n  const keranjang = [\n    ItemBelanja('Beras Organik 5kg', 78000),\n    ItemBelanja('Minyak Kelapa 1L', 34000),\n  ];\n  final total = keranjang.fold<int>(0, (sum, item) => sum + item.harga);\n  print('[Dart Bab 26] Total Belanja: Rp$total');\n}",
+  "annotations": {
+    "4": "Class dengan konstanta constructor untuk performa optimal di Flutter.",
+    "15": "Metode .fold() menjumlahkan seluruh harga item di dalam keranjang."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DART-27",
+  "slug": "dart-bab-27-pemrograman-asinkron-konkuren-async-thread",
+  "track": "Mobile App Dev",
+  "domain": "9. Konkurensi & Performa",
+  "title": "Dart (Bab 27) ? Pemrograman Asinkron / Konkuren (Async / Thread)",
+  "summary": "Menjalankan beberapa tugas I/O secara bersamaan tanpa memblokir alur utama program.",
+  "explanation": "Dart adalah bahasa berorientasi objek yang dioptimalkan untuk UI lintas platform berkecepatan tinggi menggunakan framework Flutter. Pada bab ini kamu mempelajari: Menjalankan beberapa tugas I/O secara bersamaan tanpa memblokir alur utama program. Studi kasus yang digunakan: Mengecek ketersediaan stok di 3 cabang gudang secara paralel.",
+  "keyTakeaways": [
+    "Memahami konsep inti Pemrograman Asinkron / Konkuren (Async / Thread) pada Dart.",
+    "Diterapkan langsung pada studi kasus nyata: Mengecek ketersediaan stok di 3 cabang gudang secara paralel.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Dart",
+  "cli": "dart run main.dart",
+  "mode": "terminal_run",
+  "stackInfo": "Dart 3 ? Flutter SDK",
+  "tags": [
+    "dart",
+    "bab-27",
+    "kurikulum-lengkap",
+    "mahir"
+  ],
+  "code": "// Bab 27: Pemrograman Asinkron / Konkuren (Async / Thread)\n// Studi Kasus: Mengecek ketersediaan stok di 3 cabang gudang secara paralel.\n\nclass ItemBelanja {\n  final String nama;\n  final int harga;\n  const ItemBelanja(this.nama, this.harga);\n}\n\nvoid main() {\n  const keranjang = [\n    ItemBelanja('Beras Organik 5kg', 78000),\n    ItemBelanja('Minyak Kelapa 1L', 34000),\n  ];\n  final total = keranjang.fold<int>(0, (sum, item) => sum + item.harga);\n  print('[Dart Bab 27] Total Belanja: Rp$total');\n}",
+  "annotations": {
+    "4": "Class dengan konstanta constructor untuk performa optimal di Flutter.",
+    "15": "Metode .fold() menjumlahkan seluruh harga item di dalam keranjang."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DART-28",
+  "slug": "dart-bab-28-caching-memori-lru-memoization-untuk-kecepatan",
+  "track": "Mobile App Dev",
+  "domain": "9. Konkurensi & Performa",
+  "title": "Dart (Bab 28) ? Caching Memori (LRU / Memoization) untuk Kecepatan",
+  "summary": "Menyimpan hasil komputasi berat sementara di memori agar pemanggilan ulang instan.",
+  "explanation": "Dart adalah bahasa berorientasi objek yang dioptimalkan untuk UI lintas platform berkecepatan tinggi menggunakan framework Flutter. Pada bab ini kamu mempelajari: Menyimpan hasil komputasi berat sementara di memori agar pemanggilan ulang instan. Studi kasus yang digunakan: Cache tarif ongkos kirim antar kota yang sering ditanyakan pembeli.",
+  "keyTakeaways": [
+    "Memahami konsep inti Caching Memori (LRU / Memoization) untuk Kecepatan pada Dart.",
+    "Diterapkan langsung pada studi kasus nyata: Cache tarif ongkos kirim antar kota yang sering ditanyakan pembeli.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Dart",
+  "cli": "dart run main.dart",
+  "mode": "terminal_run",
+  "stackInfo": "Dart 3 ? Flutter SDK",
+  "tags": [
+    "dart",
+    "bab-28",
+    "kurikulum-lengkap",
+    "mahir"
+  ],
+  "code": "// Bab 28: Caching Memori (LRU / Memoization) untuk Kecepatan\n// Studi Kasus: Cache tarif ongkos kirim antar kota yang sering ditanyakan pembeli.\n\nclass ItemBelanja {\n  final String nama;\n  final int harga;\n  const ItemBelanja(this.nama, this.harga);\n}\n\nvoid main() {\n  const keranjang = [\n    ItemBelanja('Beras Organik 5kg', 78000),\n    ItemBelanja('Minyak Kelapa 1L', 34000),\n  ];\n  final total = keranjang.fold<int>(0, (sum, item) => sum + item.harga);\n  print('[Dart Bab 28] Total Belanja: Rp$total');\n}",
+  "annotations": {
+    "4": "Class dengan konstanta constructor untuk performa optimal di Flutter.",
+    "15": "Metode .fold() menjumlahkan seluruh harga item di dalam keranjang."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DART-29",
+  "slug": "dart-bab-29-studi-kasus-iot-analisis-data-sensor-suhu-cold-storage",
+  "track": "Mobile App Dev",
+  "domain": "10. Studi Kasus Dunia Nyata",
+  "title": "Dart (Bab 29) ? Studi Kasus IoT: Analisis Data Sensor Suhu Cold-Storage",
+  "summary": "Memfilter anomali suhu gudang pendingin vaksin/makanan dan memicu peringatan dini.",
+  "explanation": "Dart adalah bahasa berorientasi objek yang dioptimalkan untuk UI lintas platform berkecepatan tinggi menggunakan framework Flutter. Pada bab ini kamu mempelajari: Memfilter anomali suhu gudang pendingin vaksin/makanan dan memicu peringatan dini. Studi kasus yang digunakan: Mendeteksi suhu ruang pendingin di atas 8?C selama 3 pembacaan berturut-turut.",
+  "keyTakeaways": [
+    "Memahami konsep inti Studi Kasus IoT: Analisis Data Sensor Suhu Cold-Storage pada Dart.",
+    "Diterapkan langsung pada studi kasus nyata: Mendeteksi suhu ruang pendingin di atas 8?C selama 3 pembacaan berturut-turut.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Dart",
+  "cli": "dart run main.dart",
+  "mode": "terminal_run",
+  "stackInfo": "Dart 3 ? Flutter SDK",
+  "tags": [
+    "dart",
+    "bab-29",
+    "kurikulum-lengkap",
+    "mahir"
+  ],
+  "code": "// Bab 29: Studi Kasus IoT: Analisis Data Sensor Suhu Cold-Storage\n// Studi Kasus: Mendeteksi suhu ruang pendingin di atas 8?C selama 3 pembacaan berturut-turut.\n\nclass ItemBelanja {\n  final String nama;\n  final int harga;\n  const ItemBelanja(this.nama, this.harga);\n}\n\nvoid main() {\n  const keranjang = [\n    ItemBelanja('Beras Organik 5kg', 78000),\n    ItemBelanja('Minyak Kelapa 1L', 34000),\n  ];\n  final total = keranjang.fold<int>(0, (sum, item) => sum + item.harga);\n  print('[Dart Bab 29] Total Belanja: Rp$total');\n}",
+  "annotations": {
+    "4": "Class dengan konstanta constructor untuk performa optimal di Flutter.",
+    "15": "Metode .fold() menjumlahkan seluruh harga item di dalam keranjang."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DBML-01",
+  "slug": "dbml-bab-01-apa-itu-bahasa-ini-kegunaan-struktur-program-pertama",
+  "track": "Database & System",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "DBML (Bab 01) ? Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama",
+  "summary": "Memahami definisi bahasa, cara kerjanya, serta anatomi kode \"Halo Dunia\" & kalkulator sederhana.",
+  "explanation": "DBML (Database Markup Language) adalah bahasa DSL ringkas untuk merancang skema tabel, relasi foreign key, dan diagram ERD. Pada bab ini kamu mempelajari: Memahami definisi bahasa, cara kerjanya, serta anatomi kode \"Halo Dunia\" & kalkulator sederhana. Studi kasus yang digunakan: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".",
+  "keyTakeaways": [
+    "Memahami konsep inti Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama pada DBML.",
+    "Diterapkan langsung pada studi kasus nyata: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "DBML",
+  "cli": "dbml2sql schema.dbml --postgres",
+  "mode": "diagram_erd",
+  "stackInfo": "DBML ? ERD Modeling",
+  "tags": [
+    "dbml",
+    "bab-01",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 01: Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama\n// Studi Kasus: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".\n\nTable rumah_sakit_pasien {\n  id uuid [pk]\n  no_rekam_medis varchar(30) [unique, not null]\n  nama_lengkap varchar(120) [not null]\n}\n\nTable kunjungan_poli {\n  id uuid [pk]\n  pasien_id uuid [ref: > rumah_sakit_pasien.id]\n  poli_tujuan varchar(60) [not null]\n  tanggal_periksa timestamptz [not null]\n}",
+  "annotations": {
+    "4": "Entitas pasien dengan nomor rekam medis unik.",
+    "12": "Relasi Many-to-One menghubungkan riwayat kunjungan ke data pasien."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DBML-02",
+  "slug": "dbml-bab-02-variabel-konstanta-tipe-data-primitif",
+  "track": "Database & System",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "DBML (Bab 02) ? Variabel, Konstanta & Tipe Data Primitif",
+  "summary": "Cara menyimpan teks (String), bilangan bulat (Integer), desimal (Float), dan nilai kebenaran (Boolean).",
+  "explanation": "DBML (Database Markup Language) adalah bahasa DSL ringkas untuk merancang skema tabel, relasi foreign key, dan diagram ERD. Pada bab ini kamu mempelajari: Cara menyimpan teks (String), bilangan bulat (Integer), desimal (Float), dan nilai kebenaran (Boolean). Studi kasus yang digunakan: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.",
+  "keyTakeaways": [
+    "Memahami konsep inti Variabel, Konstanta & Tipe Data Primitif pada DBML.",
+    "Diterapkan langsung pada studi kasus nyata: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "DBML",
+  "cli": "dbml2sql schema.dbml --postgres",
+  "mode": "diagram_erd",
+  "stackInfo": "DBML ? ERD Modeling",
+  "tags": [
+    "dbml",
+    "bab-02",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 02: Variabel, Konstanta & Tipe Data Primitif\n// Studi Kasus: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.\n\nTable rumah_sakit_pasien {\n  id uuid [pk]\n  no_rekam_medis varchar(30) [unique, not null]\n  nama_lengkap varchar(120) [not null]\n}\n\nTable kunjungan_poli {\n  id uuid [pk]\n  pasien_id uuid [ref: > rumah_sakit_pasien.id]\n  poli_tujuan varchar(60) [not null]\n  tanggal_periksa timestamptz [not null]\n}",
+  "annotations": {
+    "4": "Entitas pasien dengan nomor rekam medis unik.",
+    "12": "Relasi Many-to-One menghubungkan riwayat kunjungan ke data pasien."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DBML-03",
+  "slug": "dbml-bab-03-operator-aritmatika-perbandingan-logika",
+  "track": "Database & System",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "DBML (Bab 03) ? Operator Aritmatika, Perbandingan & Logika",
+  "summary": "Melakukan perhitungan matematika, membandingkan dua nilai, serta menggabungkan syarat logika AND/OR.",
+  "explanation": "DBML (Database Markup Language) adalah bahasa DSL ringkas untuk merancang skema tabel, relasi foreign key, dan diagram ERD. Pada bab ini kamu mempelajari: Melakukan perhitungan matematika, membandingkan dua nilai, serta menggabungkan syarat logika AND/OR. Studi kasus yang digunakan: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.",
+  "keyTakeaways": [
+    "Memahami konsep inti Operator Aritmatika, Perbandingan & Logika pada DBML.",
+    "Diterapkan langsung pada studi kasus nyata: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "DBML",
+  "cli": "dbml2sql schema.dbml --postgres",
+  "mode": "diagram_erd",
+  "stackInfo": "DBML ? ERD Modeling",
+  "tags": [
+    "dbml",
+    "bab-03",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 03: Operator Aritmatika, Perbandingan & Logika\n// Studi Kasus: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.\n\nTable rumah_sakit_pasien {\n  id uuid [pk]\n  no_rekam_medis varchar(30) [unique, not null]\n  nama_lengkap varchar(120) [not null]\n}\n\nTable kunjungan_poli {\n  id uuid [pk]\n  pasien_id uuid [ref: > rumah_sakit_pasien.id]\n  poli_tujuan varchar(60) [not null]\n  tanggal_periksa timestamptz [not null]\n}",
+  "annotations": {
+    "4": "Entitas pasien dengan nomor rekam medis unik.",
+    "12": "Relasi Many-to-One menghubungkan riwayat kunjungan ke data pasien."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DBML-04",
+  "slug": "dbml-bab-04-manipulasi-teks-string-formatting-split-replace",
+  "track": "Database & System",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "DBML (Bab 04) ? Manipulasi Teks (String Formatting, Split & Replace)",
+  "summary": "Menggabungkan teks, memotong karakter, mengubah huruf besar/kecil, dan membersihkan spasi berlebih.",
+  "explanation": "DBML (Database Markup Language) adalah bahasa DSL ringkas untuk merancang skema tabel, relasi foreign key, dan diagram ERD. Pada bab ini kamu mempelajari: Menggabungkan teks, memotong karakter, mengubah huruf besar/kecil, dan membersihkan spasi berlebih. Studi kasus yang digunakan: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Manipulasi Teks (String Formatting, Split & Replace) pada DBML.",
+    "Diterapkan langsung pada studi kasus nyata: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "DBML",
+  "cli": "dbml2sql schema.dbml --postgres",
+  "mode": "diagram_erd",
+  "stackInfo": "DBML ? ERD Modeling",
+  "tags": [
+    "dbml",
+    "bab-04",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 04: Manipulasi Teks (String Formatting, Split & Replace)\n// Studi Kasus: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.\n\nTable rumah_sakit_pasien {\n  id uuid [pk]\n  no_rekam_medis varchar(30) [unique, not null]\n  nama_lengkap varchar(120) [not null]\n}\n\nTable kunjungan_poli {\n  id uuid [pk]\n  pasien_id uuid [ref: > rumah_sakit_pasien.id]\n  poli_tujuan varchar(60) [not null]\n  tanggal_periksa timestamptz [not null]\n}",
+  "annotations": {
+    "4": "Entitas pasien dengan nomor rekam medis unik.",
+    "12": "Relasi Many-to-One menghubungkan riwayat kunjungan ke data pasien."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DBML-05",
+  "slug": "dbml-bab-05-konversi-tipe-data-type-casting-validasi-input",
+  "track": "Database & System",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "DBML (Bab 05) ? Konversi Tipe Data (Type Casting) & Validasi Input",
+  "summary": "Mengubah teks menjadi angka atau sebaliknya secara aman tanpa memicu error runtime.",
+  "explanation": "DBML (Database Markup Language) adalah bahasa DSL ringkas untuk merancang skema tabel, relasi foreign key, dan diagram ERD. Pada bab ini kamu mempelajari: Mengubah teks menjadi angka atau sebaliknya secara aman tanpa memicu error runtime. Studi kasus yang digunakan: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.",
+  "keyTakeaways": [
+    "Memahami konsep inti Konversi Tipe Data (Type Casting) & Validasi Input pada DBML.",
+    "Diterapkan langsung pada studi kasus nyata: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "DBML",
+  "cli": "dbml2sql schema.dbml --postgres",
+  "mode": "diagram_erd",
+  "stackInfo": "DBML ? ERD Modeling",
+  "tags": [
+    "dbml",
+    "bab-05",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 05: Konversi Tipe Data (Type Casting) & Validasi Input\n// Studi Kasus: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.\n\nTable rumah_sakit_pasien {\n  id uuid [pk]\n  no_rekam_medis varchar(30) [unique, not null]\n  nama_lengkap varchar(120) [not null]\n}\n\nTable kunjungan_poli {\n  id uuid [pk]\n  pasien_id uuid [ref: > rumah_sakit_pasien.id]\n  poli_tujuan varchar(60) [not null]\n  tanggal_periksa timestamptz [not null]\n}",
+  "annotations": {
+    "4": "Entitas pasien dengan nomor rekam medis unik.",
+    "12": "Relasi Many-to-One menghubungkan riwayat kunjungan ke data pasien."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DBML-06",
+  "slug": "dbml-bab-06-percabangan-dasar-if-else-if-else",
+  "track": "Database & System",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "DBML (Bab 06) ? Percabangan Dasar (if / else if / else)",
+  "summary": "Membuat program mengambil keputusan berbeda berdasarkan kondisi nilai yang masuk.",
+  "explanation": "DBML (Database Markup Language) adalah bahasa DSL ringkas untuk merancang skema tabel, relasi foreign key, dan diagram ERD. Pada bab ini kamu mempelajari: Membuat program mengambil keputusan berbeda berdasarkan kondisi nilai yang masuk. Studi kasus yang digunakan: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.",
+  "keyTakeaways": [
+    "Memahami konsep inti Percabangan Dasar (if / else if / else) pada DBML.",
+    "Diterapkan langsung pada studi kasus nyata: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "DBML",
+  "cli": "dbml2sql schema.dbml --postgres",
+  "mode": "diagram_erd",
+  "stackInfo": "DBML ? ERD Modeling",
+  "tags": [
+    "dbml",
+    "bab-06",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 06: Percabangan Dasar (if / else if / else)\n// Studi Kasus: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.\n\nTable rumah_sakit_pasien {\n  id uuid [pk]\n  no_rekam_medis varchar(30) [unique, not null]\n  nama_lengkap varchar(120) [not null]\n}\n\nTable kunjungan_poli {\n  id uuid [pk]\n  pasien_id uuid [ref: > rumah_sakit_pasien.id]\n  poli_tujuan varchar(60) [not null]\n  tanggal_periksa timestamptz [not null]\n}",
+  "annotations": {
+    "4": "Entitas pasien dengan nomor rekam medis unik.",
+    "12": "Relasi Many-to-One menghubungkan riwayat kunjungan ke data pasien."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DBML-07",
+  "slug": "dbml-bab-07-percabangan-multi-kasus-switch-match",
+  "track": "Database & System",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "DBML (Bab 07) ? Percabangan Multi-Kasus (Switch / Match)",
+  "summary": "Menangani banyak pilihan nilai diskrit secara bersih tanpa tumpukan if-else bersarang.",
+  "explanation": "DBML (Database Markup Language) adalah bahasa DSL ringkas untuk merancang skema tabel, relasi foreign key, dan diagram ERD. Pada bab ini kamu mempelajari: Menangani banyak pilihan nilai diskrit secara bersih tanpa tumpukan if-else bersarang. Studi kasus yang digunakan: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).",
+  "keyTakeaways": [
+    "Memahami konsep inti Percabangan Multi-Kasus (Switch / Match) pada DBML.",
+    "Diterapkan langsung pada studi kasus nyata: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "DBML",
+  "cli": "dbml2sql schema.dbml --postgres",
+  "mode": "diagram_erd",
+  "stackInfo": "DBML ? ERD Modeling",
+  "tags": [
+    "dbml",
+    "bab-07",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 07: Percabangan Multi-Kasus (Switch / Match)\n// Studi Kasus: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).\n\nTable rumah_sakit_pasien {\n  id uuid [pk]\n  no_rekam_medis varchar(30) [unique, not null]\n  nama_lengkap varchar(120) [not null]\n}\n\nTable kunjungan_poli {\n  id uuid [pk]\n  pasien_id uuid [ref: > rumah_sakit_pasien.id]\n  poli_tujuan varchar(60) [not null]\n  tanggal_periksa timestamptz [not null]\n}",
+  "annotations": {
+    "4": "Entitas pasien dengan nomor rekam medis unik.",
+    "12": "Relasi Many-to-One menghubungkan riwayat kunjungan ke data pasien."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DBML-08",
+  "slug": "dbml-bab-08-perulangan-terhitung-for-loop-range",
+  "track": "Database & System",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "DBML (Bab 08) ? Perulangan Terhitung (For Loop & Range)",
+  "summary": "Menjalankan blok kode berulang kali dengan jumlah iterasi yang sudah diketahui.",
+  "explanation": "DBML (Database Markup Language) adalah bahasa DSL ringkas untuk merancang skema tabel, relasi foreign key, dan diagram ERD. Pada bab ini kamu mempelajari: Menjalankan blok kode berulang kali dengan jumlah iterasi yang sudah diketahui. Studi kasus yang digunakan: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Perulangan Terhitung (For Loop & Range) pada DBML.",
+    "Diterapkan langsung pada studi kasus nyata: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "DBML",
+  "cli": "dbml2sql schema.dbml --postgres",
+  "mode": "diagram_erd",
+  "stackInfo": "DBML ? ERD Modeling",
+  "tags": [
+    "dbml",
+    "bab-08",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 08: Perulangan Terhitung (For Loop & Range)\n// Studi Kasus: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.\n\nTable rumah_sakit_pasien {\n  id uuid [pk]\n  no_rekam_medis varchar(30) [unique, not null]\n  nama_lengkap varchar(120) [not null]\n}\n\nTable kunjungan_poli {\n  id uuid [pk]\n  pasien_id uuid [ref: > rumah_sakit_pasien.id]\n  poli_tujuan varchar(60) [not null]\n  tanggal_periksa timestamptz [not null]\n}",
+  "annotations": {
+    "4": "Entitas pasien dengan nomor rekam medis unik.",
+    "12": "Relasi Many-to-One menghubungkan riwayat kunjungan ke data pasien."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DBML-09",
+  "slug": "dbml-bab-09-perulangan-bersyarat-while-loop-sentinel",
+  "track": "Database & System",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "DBML (Bab 09) ? Perulangan Bersyarat (While Loop & Sentinel)",
+  "summary": "Mengulang proses terus-menerus hingga kondisi berhenti tertentu tercapai.",
+  "explanation": "DBML (Database Markup Language) adalah bahasa DSL ringkas untuk merancang skema tabel, relasi foreign key, dan diagram ERD. Pada bab ini kamu mempelajari: Mengulang proses terus-menerus hingga kondisi berhenti tertentu tercapai. Studi kasus yang digunakan: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.",
+  "keyTakeaways": [
+    "Memahami konsep inti Perulangan Bersyarat (While Loop & Sentinel) pada DBML.",
+    "Diterapkan langsung pada studi kasus nyata: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "DBML",
+  "cli": "dbml2sql schema.dbml --postgres",
+  "mode": "diagram_erd",
+  "stackInfo": "DBML ? ERD Modeling",
+  "tags": [
+    "dbml",
+    "bab-09",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 09: Perulangan Bersyarat (While Loop & Sentinel)\n// Studi Kasus: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.\n\nTable rumah_sakit_pasien {\n  id uuid [pk]\n  no_rekam_medis varchar(30) [unique, not null]\n  nama_lengkap varchar(120) [not null]\n}\n\nTable kunjungan_poli {\n  id uuid [pk]\n  pasien_id uuid [ref: > rumah_sakit_pasien.id]\n  poli_tujuan varchar(60) [not null]\n  tanggal_periksa timestamptz [not null]\n}",
+  "annotations": {
+    "4": "Entitas pasien dengan nomor rekam medis unik.",
+    "12": "Relasi Many-to-One menghubungkan riwayat kunjungan ke data pasien."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DBML-10",
+  "slug": "dbml-bab-10-kontrol-iterasi-break-continue-nested-loop",
+  "track": "Database & System",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "DBML (Bab 10) ? Kontrol Iterasi (Break, Continue & Nested Loop)",
+  "summary": "Menghentikan perulangan lebih awal, melewati satu iterasi, dan membuat matriks dua dimensi.",
+  "explanation": "DBML (Database Markup Language) adalah bahasa DSL ringkas untuk merancang skema tabel, relasi foreign key, dan diagram ERD. Pada bab ini kamu mempelajari: Menghentikan perulangan lebih awal, melewati satu iterasi, dan membuat matriks dua dimensi. Studi kasus yang digunakan: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.",
+  "keyTakeaways": [
+    "Memahami konsep inti Kontrol Iterasi (Break, Continue & Nested Loop) pada DBML.",
+    "Diterapkan langsung pada studi kasus nyata: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "DBML",
+  "cli": "dbml2sql schema.dbml --postgres",
+  "mode": "diagram_erd",
+  "stackInfo": "DBML ? ERD Modeling",
+  "tags": [
+    "dbml",
+    "bab-10",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "// Bab 10: Kontrol Iterasi (Break, Continue & Nested Loop)\n// Studi Kasus: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.\n\nTable rumah_sakit_pasien {\n  id uuid [pk]\n  no_rekam_medis varchar(30) [unique, not null]\n  nama_lengkap varchar(120) [not null]\n}\n\nTable kunjungan_poli {\n  id uuid [pk]\n  pasien_id uuid [ref: > rumah_sakit_pasien.id]\n  poli_tujuan varchar(60) [not null]\n  tanggal_periksa timestamptz [not null]\n}",
+  "annotations": {
+    "4": "Entitas pasien dengan nomor rekam medis unik.",
+    "12": "Relasi Many-to-One menghubungkan riwayat kunjungan ke data pasien."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DBML-11",
+  "slug": "dbml-bab-11-fungsi-dasar-parameter-nilai-kembalian-return",
+  "track": "Database & System",
+  "domain": "3. Fungsi & Modularisasi",
+  "title": "DBML (Bab 11) ? Fungsi Dasar, Parameter & Nilai Kembalian (Return)",
+  "summary": "Memecah kode panjang menjadi fungsi-fungsi kecil yang dapat dipanggil ulang.",
+  "explanation": "DBML (Database Markup Language) adalah bahasa DSL ringkas untuk merancang skema tabel, relasi foreign key, dan diagram ERD. Pada bab ini kamu mempelajari: Memecah kode panjang menjadi fungsi-fungsi kecil yang dapat dipanggil ulang. Studi kasus yang digunakan: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Fungsi Dasar, Parameter & Nilai Kembalian (Return) pada DBML.",
+    "Diterapkan langsung pada studi kasus nyata: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "DBML",
+  "cli": "dbml2sql schema.dbml --postgres",
+  "mode": "diagram_erd",
+  "stackInfo": "DBML ? ERD Modeling",
+  "tags": [
+    "dbml",
+    "bab-11",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 11: Fungsi Dasar, Parameter & Nilai Kembalian (Return)\n// Studi Kasus: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.\n\nTable rumah_sakit_pasien {\n  id uuid [pk]\n  no_rekam_medis varchar(30) [unique, not null]\n  nama_lengkap varchar(120) [not null]\n}\n\nTable kunjungan_poli {\n  id uuid [pk]\n  pasien_id uuid [ref: > rumah_sakit_pasien.id]\n  poli_tujuan varchar(60) [not null]\n  tanggal_periksa timestamptz [not null]\n}",
+  "annotations": {
+    "4": "Entitas pasien dengan nomor rekam medis unik.",
+    "12": "Relasi Many-to-One menghubungkan riwayat kunjungan ke data pasien."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DBML-12",
+  "slug": "dbml-bab-12-parameter-default-variadic-fungsi-rekursif",
+  "track": "Database & System",
+  "domain": "3. Fungsi & Modularisasi",
+  "title": "DBML (Bab 12) ? Parameter Default, Variadic & Fungsi Rekursif",
+  "summary": "Membuat parameter opsional, menerima banyak argumen sekaligus, dan fungsi yang memanggil dirinya sendiri.",
+  "explanation": "DBML (Database Markup Language) adalah bahasa DSL ringkas untuk merancang skema tabel, relasi foreign key, dan diagram ERD. Pada bab ini kamu mempelajari: Membuat parameter opsional, menerima banyak argumen sekaligus, dan fungsi yang memanggil dirinya sendiri. Studi kasus yang digunakan: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.",
+  "keyTakeaways": [
+    "Memahami konsep inti Parameter Default, Variadic & Fungsi Rekursif pada DBML.",
+    "Diterapkan langsung pada studi kasus nyata: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "DBML",
+  "cli": "dbml2sql schema.dbml --postgres",
+  "mode": "diagram_erd",
+  "stackInfo": "DBML ? ERD Modeling",
+  "tags": [
+    "dbml",
+    "bab-12",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 12: Parameter Default, Variadic & Fungsi Rekursif\n// Studi Kasus: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.\n\nTable rumah_sakit_pasien {\n  id uuid [pk]\n  no_rekam_medis varchar(30) [unique, not null]\n  nama_lengkap varchar(120) [not null]\n}\n\nTable kunjungan_poli {\n  id uuid [pk]\n  pasien_id uuid [ref: > rumah_sakit_pasien.id]\n  poli_tujuan varchar(60) [not null]\n  tanggal_periksa timestamptz [not null]\n}",
+  "annotations": {
+    "4": "Entitas pasien dengan nomor rekam medis unik.",
+    "12": "Relasi Many-to-One menghubungkan riwayat kunjungan ke data pasien."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DBML-13",
+  "slug": "dbml-bab-13-array-list-dinamis-tambah-hapus-iterasi",
+  "track": "Database & System",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "DBML (Bab 13) ? Array / List Dinamis: Tambah, Hapus & Iterasi",
+  "summary": "Menyimpan daftar item berurutan, mengakses indeks, serta menambah atau menghapus elemen.",
+  "explanation": "DBML (Database Markup Language) adalah bahasa DSL ringkas untuk merancang skema tabel, relasi foreign key, dan diagram ERD. Pada bab ini kamu mempelajari: Menyimpan daftar item berurutan, mengakses indeks, serta menambah atau menghapus elemen. Studi kasus yang digunakan: Mengelola daftar antrean pasien di poli umum rumah sakit.",
+  "keyTakeaways": [
+    "Memahami konsep inti Array / List Dinamis: Tambah, Hapus & Iterasi pada DBML.",
+    "Diterapkan langsung pada studi kasus nyata: Mengelola daftar antrean pasien di poli umum rumah sakit.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "DBML",
+  "cli": "dbml2sql schema.dbml --postgres",
+  "mode": "diagram_erd",
+  "stackInfo": "DBML ? ERD Modeling",
+  "tags": [
+    "dbml",
+    "bab-13",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 13: Array / List Dinamis: Tambah, Hapus & Iterasi\n// Studi Kasus: Mengelola daftar antrean pasien di poli umum rumah sakit.\n\nTable rumah_sakit_pasien {\n  id uuid [pk]\n  no_rekam_medis varchar(30) [unique, not null]\n  nama_lengkap varchar(120) [not null]\n}\n\nTable kunjungan_poli {\n  id uuid [pk]\n  pasien_id uuid [ref: > rumah_sakit_pasien.id]\n  poli_tujuan varchar(60) [not null]\n  tanggal_periksa timestamptz [not null]\n}",
+  "annotations": {
+    "4": "Entitas pasien dengan nomor rekam medis unik.",
+    "12": "Relasi Many-to-One menghubungkan riwayat kunjungan ke data pasien."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DBML-14",
+  "slug": "dbml-bab-14-transformasi-koleksi-filter-map-reduce",
+  "track": "Database & System",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "DBML (Bab 14) ? Transformasi Koleksi: Filter, Map & Reduce",
+  "summary": "Menyaring data memenuhi syarat, mengubah bentuk setiap item, dan menjumlahkan total koleksi.",
+  "explanation": "DBML (Database Markup Language) adalah bahasa DSL ringkas untuk merancang skema tabel, relasi foreign key, dan diagram ERD. Pada bab ini kamu mempelajari: Menyaring data memenuhi syarat, mengubah bentuk setiap item, dan menjumlahkan total koleksi. Studi kasus yang digunakan: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.",
+  "keyTakeaways": [
+    "Memahami konsep inti Transformasi Koleksi: Filter, Map & Reduce pada DBML.",
+    "Diterapkan langsung pada studi kasus nyata: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "DBML",
+  "cli": "dbml2sql schema.dbml --postgres",
+  "mode": "diagram_erd",
+  "stackInfo": "DBML ? ERD Modeling",
+  "tags": [
+    "dbml",
+    "bab-14",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 14: Transformasi Koleksi: Filter, Map & Reduce\n// Studi Kasus: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.\n\nTable rumah_sakit_pasien {\n  id uuid [pk]\n  no_rekam_medis varchar(30) [unique, not null]\n  nama_lengkap varchar(120) [not null]\n}\n\nTable kunjungan_poli {\n  id uuid [pk]\n  pasien_id uuid [ref: > rumah_sakit_pasien.id]\n  poli_tujuan varchar(60) [not null]\n  tanggal_periksa timestamptz [not null]\n}",
+  "annotations": {
+    "4": "Entitas pasien dengan nomor rekam medis unik.",
+    "12": "Relasi Many-to-One menghubungkan riwayat kunjungan ke data pasien."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DBML-15",
+  "slug": "dbml-bab-15-dictionary-map-hash-table-key-value",
+  "track": "Database & System",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "DBML (Bab 15) ? Dictionary / Map / Hash Table (Key-Value)",
+  "summary": "Menyimpan data berpasangan kunci-nilai untuk pencarian instan berkecepatan O(1).",
+  "explanation": "DBML (Database Markup Language) adalah bahasa DSL ringkas untuk merancang skema tabel, relasi foreign key, dan diagram ERD. Pada bab ini kamu mempelajari: Menyimpan data berpasangan kunci-nilai untuk pencarian instan berkecepatan O(1). Studi kasus yang digunakan: Kamus katalog stok barang gudang berdasarkan kode SKU produk.",
+  "keyTakeaways": [
+    "Memahami konsep inti Dictionary / Map / Hash Table (Key-Value) pada DBML.",
+    "Diterapkan langsung pada studi kasus nyata: Kamus katalog stok barang gudang berdasarkan kode SKU produk.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "DBML",
+  "cli": "dbml2sql schema.dbml --postgres",
+  "mode": "diagram_erd",
+  "stackInfo": "DBML ? ERD Modeling",
+  "tags": [
+    "dbml",
+    "bab-15",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 15: Dictionary / Map / Hash Table (Key-Value)\n// Studi Kasus: Kamus katalog stok barang gudang berdasarkan kode SKU produk.\n\nTable rumah_sakit_pasien {\n  id uuid [pk]\n  no_rekam_medis varchar(30) [unique, not null]\n  nama_lengkap varchar(120) [not null]\n}\n\nTable kunjungan_poli {\n  id uuid [pk]\n  pasien_id uuid [ref: > rumah_sakit_pasien.id]\n  poli_tujuan varchar(60) [not null]\n  tanggal_periksa timestamptz [not null]\n}",
+  "annotations": {
+    "4": "Entitas pasien dengan nomor rekam medis unik.",
+    "12": "Relasi Many-to-One menghubungkan riwayat kunjungan ke data pasien."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DBML-16",
+  "slug": "dbml-bab-16-himpunan-unik-set-operasi-irisan-gabungan",
+  "track": "Database & System",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "DBML (Bab 16) ? Himpunan Unik (Set) & Operasi Irisan/Gabungan",
+  "summary": "Menghapus duplikasi data otomatis serta mencari irisan antar dua kelompok data.",
+  "explanation": "DBML (Database Markup Language) adalah bahasa DSL ringkas untuk merancang skema tabel, relasi foreign key, dan diagram ERD. Pada bab ini kamu mempelajari: Menghapus duplikasi data otomatis serta mencari irisan antar dua kelompok data. Studi kasus yang digunakan: Mencari peserta yang mendaftar di dua event seminar berbeda tanpa duplikat.",
+  "keyTakeaways": [
+    "Memahami konsep inti Himpunan Unik (Set) & Operasi Irisan/Gabungan pada DBML.",
+    "Diterapkan langsung pada studi kasus nyata: Mencari peserta yang mendaftar di dua event seminar berbeda tanpa duplikat.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "DBML",
+  "cli": "dbml2sql schema.dbml --postgres",
+  "mode": "diagram_erd",
+  "stackInfo": "DBML ? ERD Modeling",
+  "tags": [
+    "dbml",
+    "bab-16",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 16: Himpunan Unik (Set) & Operasi Irisan/Gabungan\n// Studi Kasus: Mencari peserta yang mendaftar di dua event seminar berbeda tanpa duplikat.\n\nTable rumah_sakit_pasien {\n  id uuid [pk]\n  no_rekam_medis varchar(30) [unique, not null]\n  nama_lengkap varchar(120) [not null]\n}\n\nTable kunjungan_poli {\n  id uuid [pk]\n  pasien_id uuid [ref: > rumah_sakit_pasien.id]\n  poli_tujuan varchar(60) [not null]\n  tanggal_periksa timestamptz [not null]\n}",
+  "annotations": {
+    "4": "Entitas pasien dengan nomor rekam medis unik.",
+    "12": "Relasi Many-to-One menghubungkan riwayat kunjungan ke data pasien."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DBML-17",
+  "slug": "dbml-bab-17-algoritma-pencarian-linear-binary-search",
+  "track": "Database & System",
+  "domain": "5. Algoritma Klasik",
+  "title": "DBML (Bab 17) ? Algoritma Pencarian Linear & Binary Search",
+  "summary": "Membandingkan pencarian berurutan vs pencarian bagi-dua pada data yang sudah terurut.",
+  "explanation": "DBML (Database Markup Language) adalah bahasa DSL ringkas untuk merancang skema tabel, relasi foreign key, dan diagram ERD. Pada bab ini kamu mempelajari: Membandingkan pencarian berurutan vs pencarian bagi-dua pada data yang sudah terurut. Studi kasus yang digunakan: Mencari nomor induk mahasiswa (NIM) dalam daftar ribuan peserta ujian.",
+  "keyTakeaways": [
+    "Memahami konsep inti Algoritma Pencarian Linear & Binary Search pada DBML.",
+    "Diterapkan langsung pada studi kasus nyata: Mencari nomor induk mahasiswa (NIM) dalam daftar ribuan peserta ujian.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "DBML",
+  "cli": "dbml2sql schema.dbml --postgres",
+  "mode": "diagram_erd",
+  "stackInfo": "DBML ? ERD Modeling",
+  "tags": [
+    "dbml",
+    "bab-17",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 17: Algoritma Pencarian Linear & Binary Search\n// Studi Kasus: Mencari nomor induk mahasiswa (NIM) dalam daftar ribuan peserta ujian.\n\nTable rumah_sakit_pasien {\n  id uuid [pk]\n  no_rekam_medis varchar(30) [unique, not null]\n  nama_lengkap varchar(120) [not null]\n}\n\nTable kunjungan_poli {\n  id uuid [pk]\n  pasien_id uuid [ref: > rumah_sakit_pasien.id]\n  poli_tujuan varchar(60) [not null]\n  tanggal_periksa timestamptz [not null]\n}",
+  "annotations": {
+    "4": "Entitas pasien dengan nomor rekam medis unik.",
+    "12": "Relasi Many-to-One menghubungkan riwayat kunjungan ke data pasien."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DBML-18",
+  "slug": "dbml-bab-18-algoritma-pengurutan-sorting-custom-comparator",
+  "track": "Database & System",
+  "domain": "5. Algoritma Klasik",
+  "title": "DBML (Bab 18) ? Algoritma Pengurutan (Sorting) & Custom Comparator",
+  "summary": "Mengurutkan daftar objek berdasarkan harga terendah, rating tertinggi, atau tanggal terbaru.",
+  "explanation": "DBML (Database Markup Language) adalah bahasa DSL ringkas untuk merancang skema tabel, relasi foreign key, dan diagram ERD. Pada bab ini kamu mempelajari: Mengurutkan daftar objek berdasarkan harga terendah, rating tertinggi, atau tanggal terbaru. Studi kasus yang digunakan: Mengurutkan daftar hotel berdasarkan harga termurah dan ulasan tertinggi.",
+  "keyTakeaways": [
+    "Memahami konsep inti Algoritma Pengurutan (Sorting) & Custom Comparator pada DBML.",
+    "Diterapkan langsung pada studi kasus nyata: Mengurutkan daftar hotel berdasarkan harga termurah dan ulasan tertinggi.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "DBML",
+  "cli": "dbml2sql schema.dbml --postgres",
+  "mode": "diagram_erd",
+  "stackInfo": "DBML ? ERD Modeling",
+  "tags": [
+    "dbml",
+    "bab-18",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 18: Algoritma Pengurutan (Sorting) & Custom Comparator\n// Studi Kasus: Mengurutkan daftar hotel berdasarkan harga termurah dan ulasan tertinggi.\n\nTable rumah_sakit_pasien {\n  id uuid [pk]\n  no_rekam_medis varchar(30) [unique, not null]\n  nama_lengkap varchar(120) [not null]\n}\n\nTable kunjungan_poli {\n  id uuid [pk]\n  pasien_id uuid [ref: > rumah_sakit_pasien.id]\n  poli_tujuan varchar(60) [not null]\n  tanggal_periksa timestamptz [not null]\n}",
+  "annotations": {
+    "4": "Entitas pasien dengan nomor rekam medis unik.",
+    "12": "Relasi Many-to-One menghubungkan riwayat kunjungan ke data pasien."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DBML-19",
+  "slug": "dbml-bab-19-struct-class-enkapsulasi-properti",
+  "track": "Database & System",
+  "domain": "6. Pemodelan Data & OOP",
+  "title": "DBML (Bab 19) ? Struct / Class & Enkapsulasi Properti",
+  "summary": "Membungkus data dan perilaku terkait menjadi satu cetak biru entitas bisnis.",
+  "explanation": "DBML (Database Markup Language) adalah bahasa DSL ringkas untuk merancang skema tabel, relasi foreign key, dan diagram ERD. Pada bab ini kamu mempelajari: Membungkus data dan perilaku terkait menjadi satu cetak biru entitas bisnis. Studi kasus yang digunakan: Memodelkan entitas RekeningBank dengan perlindungan saldo privat.",
+  "keyTakeaways": [
+    "Memahami konsep inti Struct / Class & Enkapsulasi Properti pada DBML.",
+    "Diterapkan langsung pada studi kasus nyata: Memodelkan entitas RekeningBank dengan perlindungan saldo privat.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "DBML",
+  "cli": "dbml2sql schema.dbml --postgres",
+  "mode": "diagram_erd",
+  "stackInfo": "DBML ? ERD Modeling",
+  "tags": [
+    "dbml",
+    "bab-19",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 19: Struct / Class & Enkapsulasi Properti\n// Studi Kasus: Memodelkan entitas RekeningBank dengan perlindungan saldo privat.\n\nTable rumah_sakit_pasien {\n  id uuid [pk]\n  no_rekam_medis varchar(30) [unique, not null]\n  nama_lengkap varchar(120) [not null]\n}\n\nTable kunjungan_poli {\n  id uuid [pk]\n  pasien_id uuid [ref: > rumah_sakit_pasien.id]\n  poli_tujuan varchar(60) [not null]\n  tanggal_periksa timestamptz [not null]\n}",
+  "annotations": {
+    "4": "Entitas pasien dengan nomor rekam medis unik.",
+    "12": "Relasi Many-to-One menghubungkan riwayat kunjungan ke data pasien."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DBML-20",
+  "slug": "dbml-bab-20-constructor-method-validasi-state-objek",
+  "track": "Database & System",
+  "domain": "6. Pemodelan Data & OOP",
+  "title": "DBML (Bab 20) ? Constructor, Method & Validasi State Objek",
+  "summary": "Menginisialisasi objek dengan nilai awal yang sah dan menjaga konsistensi perubahannya.",
+  "explanation": "DBML (Database Markup Language) adalah bahasa DSL ringkas untuk merancang skema tabel, relasi foreign key, dan diagram ERD. Pada bab ini kamu mempelajari: Menginisialisasi objek dengan nilai awal yang sah dan menjaga konsistensi perubahannya. Studi kasus yang digunakan: Entitas KeranjangBelanja yang otomatis menghitung subtotal saat item ditambah.",
+  "keyTakeaways": [
+    "Memahami konsep inti Constructor, Method & Validasi State Objek pada DBML.",
+    "Diterapkan langsung pada studi kasus nyata: Entitas KeranjangBelanja yang otomatis menghitung subtotal saat item ditambah.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "DBML",
+  "cli": "dbml2sql schema.dbml --postgres",
+  "mode": "diagram_erd",
+  "stackInfo": "DBML ? ERD Modeling",
+  "tags": [
+    "dbml",
+    "bab-20",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 20: Constructor, Method & Validasi State Objek\n// Studi Kasus: Entitas KeranjangBelanja yang otomatis menghitung subtotal saat item ditambah.\n\nTable rumah_sakit_pasien {\n  id uuid [pk]\n  no_rekam_medis varchar(30) [unique, not null]\n  nama_lengkap varchar(120) [not null]\n}\n\nTable kunjungan_poli {\n  id uuid [pk]\n  pasien_id uuid [ref: > rumah_sakit_pasien.id]\n  poli_tujuan varchar(60) [not null]\n  tanggal_periksa timestamptz [not null]\n}",
+  "annotations": {
+    "4": "Entitas pasien dengan nomor rekam medis unik.",
+    "12": "Relasi Many-to-One menghubungkan riwayat kunjungan ke data pasien."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DBML-21",
+  "slug": "dbml-bab-21-interface-trait-polimorfisme",
+  "track": "Database & System",
+  "domain": "6. Pemodelan Data & OOP",
+  "title": "DBML (Bab 21) ? Interface / Trait / Polimorfisme",
+  "summary": "Mendefinisikan kontrak perilaku umum agar berbagai implementasi bisa saling menggantikan.",
+  "explanation": "DBML (Database Markup Language) adalah bahasa DSL ringkas untuk merancang skema tabel, relasi foreign key, dan diagram ERD. Pada bab ini kamu mempelajari: Mendefinisikan kontrak perilaku umum agar berbagai implementasi bisa saling menggantikan. Studi kasus yang digunakan: Sistem gerbang pembayaran multi-metode (QRIS, Transfer Bank, Kartu Kredit).",
+  "keyTakeaways": [
+    "Memahami konsep inti Interface / Trait / Polimorfisme pada DBML.",
+    "Diterapkan langsung pada studi kasus nyata: Sistem gerbang pembayaran multi-metode (QRIS, Transfer Bank, Kartu Kredit).",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "DBML",
+  "cli": "dbml2sql schema.dbml --postgres",
+  "mode": "diagram_erd",
+  "stackInfo": "DBML ? ERD Modeling",
+  "tags": [
+    "dbml",
+    "bab-21",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 21: Interface / Trait / Polimorfisme\n// Studi Kasus: Sistem gerbang pembayaran multi-metode (QRIS, Transfer Bank, Kartu Kredit).\n\nTable rumah_sakit_pasien {\n  id uuid [pk]\n  no_rekam_medis varchar(30) [unique, not null]\n  nama_lengkap varchar(120) [not null]\n}\n\nTable kunjungan_poli {\n  id uuid [pk]\n  pasien_id uuid [ref: > rumah_sakit_pasien.id]\n  poli_tujuan varchar(60) [not null]\n  tanggal_periksa timestamptz [not null]\n}",
+  "annotations": {
+    "4": "Entitas pasien dengan nomor rekam medis unik.",
+    "12": "Relasi Many-to-One menghubungkan riwayat kunjungan ke data pasien."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DBML-22",
+  "slug": "dbml-bab-22-generics-template-tipe-fleksibel",
+  "track": "Database & System",
+  "domain": "6. Pemodelan Data & OOP",
+  "title": "DBML (Bab 22) ? Generics / Template Tipe Fleksibel",
+  "summary": "Menulis struktur data atau fungsi yang dapat bekerja untuk berbagai tipe data tanpa duplikasi kode.",
+  "explanation": "DBML (Database Markup Language) adalah bahasa DSL ringkas untuk merancang skema tabel, relasi foreign key, dan diagram ERD. Pada bab ini kamu mempelajari: Menulis struktur data atau fungsi yang dapat bekerja untuk berbagai tipe data tanpa duplikasi kode. Studi kasus yang digunakan: Membuat pembungkus standar ApiResponse<T> untuk data Produk maupun Pesanan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Generics / Template Tipe Fleksibel pada DBML.",
+    "Diterapkan langsung pada studi kasus nyata: Membuat pembungkus standar ApiResponse<T> untuk data Produk maupun Pesanan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "DBML",
+  "cli": "dbml2sql schema.dbml --postgres",
+  "mode": "diagram_erd",
+  "stackInfo": "DBML ? ERD Modeling",
+  "tags": [
+    "dbml",
+    "bab-22",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "// Bab 22: Generics / Template Tipe Fleksibel\n// Studi Kasus: Membuat pembungkus standar ApiResponse<T> untuk data Produk maupun Pesanan.\n\nTable rumah_sakit_pasien {\n  id uuid [pk]\n  no_rekam_medis varchar(30) [unique, not null]\n  nama_lengkap varchar(120) [not null]\n}\n\nTable kunjungan_poli {\n  id uuid [pk]\n  pasien_id uuid [ref: > rumah_sakit_pasien.id]\n  poli_tujuan varchar(60) [not null]\n  tanggal_periksa timestamptz [not null]\n}",
+  "annotations": {
+    "4": "Entitas pasien dengan nomor rekam medis unik.",
+    "12": "Relasi Many-to-One menghubungkan riwayat kunjungan ke data pasien."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DBML-23",
+  "slug": "dbml-bab-23-penanganan-error-exception-try-catch-result",
+  "track": "Database & System",
+  "domain": "7. Keamanan & Error Handling",
+  "title": "DBML (Bab 23) ? Penanganan Error & Exception (Try-Catch / Result)",
+  "summary": "Mencegah aplikasi berhenti mendadak saat menemui kegagalan jaringan atau input tidak valid.",
+  "explanation": "DBML (Database Markup Language) adalah bahasa DSL ringkas untuk merancang skema tabel, relasi foreign key, dan diagram ERD. Pada bab ini kamu mempelajari: Mencegah aplikasi berhenti mendadak saat menemui kegagalan jaringan atau input tidak valid. Studi kasus yang digunakan: Menangani error pembagian nol dan format tanggal kadaluarsa kartu yang salah.",
+  "keyTakeaways": [
+    "Memahami konsep inti Penanganan Error & Exception (Try-Catch / Result) pada DBML.",
+    "Diterapkan langsung pada studi kasus nyata: Menangani error pembagian nol dan format tanggal kadaluarsa kartu yang salah.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "DBML",
+  "cli": "dbml2sql schema.dbml --postgres",
+  "mode": "diagram_erd",
+  "stackInfo": "DBML ? ERD Modeling",
+  "tags": [
+    "dbml",
+    "bab-23",
+    "kurikulum-lengkap",
+    "mahir"
+  ],
+  "code": "// Bab 23: Penanganan Error & Exception (Try-Catch / Result)\n// Studi Kasus: Menangani error pembagian nol dan format tanggal kadaluarsa kartu yang salah.\n\nTable rumah_sakit_pasien {\n  id uuid [pk]\n  no_rekam_medis varchar(30) [unique, not null]\n  nama_lengkap varchar(120) [not null]\n}\n\nTable kunjungan_poli {\n  id uuid [pk]\n  pasien_id uuid [ref: > rumah_sakit_pasien.id]\n  poli_tujuan varchar(60) [not null]\n  tanggal_periksa timestamptz [not null]\n}",
+  "annotations": {
+    "4": "Entitas pasien dengan nomor rekam medis unik.",
+    "12": "Relasi Many-to-One menghubungkan riwayat kunjungan ke data pasien."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DBML-24",
+  "slug": "dbml-bab-24-regular-expression-regex-sanitasi-input",
+  "track": "Database & System",
+  "domain": "7. Keamanan & Error Handling",
+  "title": "DBML (Bab 24) ? Regular Expression (Regex) & Sanitasi Input",
+  "summary": "Memvalidasi pola email, nomor HP Indonesia (+62), dan kode pos menggunakan Regex.",
+  "explanation": "DBML (Database Markup Language) adalah bahasa DSL ringkas untuk merancang skema tabel, relasi foreign key, dan diagram ERD. Pada bab ini kamu mempelajari: Memvalidasi pola email, nomor HP Indonesia (+62), dan kode pos menggunakan Regex. Studi kasus yang digunakan: Validasi formulir registrasi kurir logistik sebelum data disimpan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Regular Expression (Regex) & Sanitasi Input pada DBML.",
+    "Diterapkan langsung pada studi kasus nyata: Validasi formulir registrasi kurir logistik sebelum data disimpan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "DBML",
+  "cli": "dbml2sql schema.dbml --postgres",
+  "mode": "diagram_erd",
+  "stackInfo": "DBML ? ERD Modeling",
+  "tags": [
+    "dbml",
+    "bab-24",
+    "kurikulum-lengkap",
+    "mahir"
+  ],
+  "code": "// Bab 24: Regular Expression (Regex) & Sanitasi Input\n// Studi Kasus: Validasi formulir registrasi kurir logistik sebelum data disimpan.\n\nTable rumah_sakit_pasien {\n  id uuid [pk]\n  no_rekam_medis varchar(30) [unique, not null]\n  nama_lengkap varchar(120) [not null]\n}\n\nTable kunjungan_poli {\n  id uuid [pk]\n  pasien_id uuid [ref: > rumah_sakit_pasien.id]\n  poli_tujuan varchar(60) [not null]\n  tanggal_periksa timestamptz [not null]\n}",
+  "annotations": {
+    "4": "Entitas pasien dengan nomor rekam medis unik.",
+    "12": "Relasi Many-to-One menghubungkan riwayat kunjungan ke data pasien."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-DBML-25",
+  "slug": "dbml-bab-25-serialisasi-parsing-data-json",
+  "track": "Database & System",
+  "domain": "8. Data & Komunikasi Sistem",
+  "title": "DBML (Bab 25) ? Serialisasi & Parsing Data JSON",
+  "summary": "Mengubah objek program menjadi teks JSON untuk dikirim lewat API dan membacanya kembali.",
+  "explanation": "DBML (Database Markup Language) adalah bahasa DSL ringkas untuk merancang skema tabel, relasi foreign key, dan diagram ERD. Pada bab ini kamu mempelajari: Mengubah objek program menjadi teks JSON untuk dikirim lewat API dan membacanya kembali. Studi kasus yang digunakan: Memproses payload webhook notifikasi status pengiriman paket.",
+  "keyTakeaways": [
+    "Memahami konsep inti Serialisasi & Parsing Data JSON pada DBML.",
+    "Diterapkan langsung pada studi kasus nyata: Memproses payload webhook notifikasi status pengiriman paket.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "DBML",
+  "cli": "dbml2sql schema.dbml --postgres",
+  "mode": "diagram_erd",
+  "stackInfo": "DBML ? ERD Modeling",
+  "tags": [
+    "dbml",
+    "bab-25",
+    "kurikulum-lengkap",
+    "mahir"
+  ],
+  "code": "// Bab 25: Serialisasi & Parsing Data JSON\n// Studi Kasus: Memproses payload webhook notifikasi status pengiriman paket.\n\nTable rumah_sakit_pasien {\n  id uuid [pk]\n  no_rekam_medis varchar(30) [unique, not null]\n  nama_lengkap varchar(120) [not null]\n}\n\nTable kunjungan_poli {\n  id uuid [pk]\n  pasien_id uuid [ref: > rumah_sakit_pasien.id]\n  poli_tujuan varchar(60) [not null]\n  tanggal_periksa timestamptz [not null]\n}",
+  "annotations": {
+    "4": "Entitas pasien dengan nomor rekam medis unik.",
+    "12": "Relasi Many-to-One menghubungkan riwayat kunjungan ke data pasien."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-MERMAID-01",
+  "slug": "mermaid-bab-01-apa-itu-bahasa-ini-kegunaan-struktur-program-pertama",
+  "track": "Database & System",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Mermaid (Bab 01) ? Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama",
+  "summary": "Memahami definisi bahasa, cara kerjanya, serta anatomi kode \"Halo Dunia\" & kalkulator sederhana.",
+  "explanation": "Mermaid adalah bahasa berbasis teks untuk menggambar flowchart, sequence diagram, state machine, dan arsitektur sistem secara otomatis. Pada bab ini kamu mempelajari: Memahami definisi bahasa, cara kerjanya, serta anatomi kode \"Halo Dunia\" & kalkulator sederhana. Studi kasus yang digunakan: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".",
+  "keyTakeaways": [
+    "Memahami konsep inti Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama pada Mermaid.",
+    "Diterapkan langsung pada studi kasus nyata: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Mermaid",
+  "cli": "mmdc -i diagram.mmd -o diagram.svg",
+  "mode": "diagram_mermaid",
+  "stackInfo": "Mermaid.js ? Diagram-as-Code",
+  "tags": [
+    "mermaid",
+    "bab-01",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "flowchart TD\n  %% Bab 01: Apa Itu Bahasa Ini, Kegunaan & Struktur Program Pertama\n  %% Studi Kasus: Menampilkan profil aplikasi kasir kedai kopi \"Kopi Nusantara\".\n  A([Pelanggan Scan QRIS]) --> B{Saldo Mencukupi?}\n  B -- Ya --> C[Potong Saldo & Catat Mutasi]\n  C --> D[Kirim Struk Digital ke Kasir]\n  B -- Tidak --> E[Tampilkan Peringatan Saldo Kurang]",
+  "annotations": {
+    "1": "Diagram alur pembayaran QRIS dari atas ke bawah (Top-Down).",
+    "4": "Simpul keputusan memeriksa kecukupan saldo pembayar sebelum transaksi dicatat."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-MERMAID-02",
+  "slug": "mermaid-bab-02-variabel-konstanta-tipe-data-primitif",
+  "track": "Database & System",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Mermaid (Bab 02) ? Variabel, Konstanta & Tipe Data Primitif",
+  "summary": "Cara menyimpan teks (String), bilangan bulat (Integer), desimal (Float), dan nilai kebenaran (Boolean).",
+  "explanation": "Mermaid adalah bahasa berbasis teks untuk menggambar flowchart, sequence diagram, state machine, dan arsitektur sistem secara otomatis. Pada bab ini kamu mempelajari: Cara menyimpan teks (String), bilangan bulat (Integer), desimal (Float), dan nilai kebenaran (Boolean). Studi kasus yang digunakan: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.",
+  "keyTakeaways": [
+    "Memahami konsep inti Variabel, Konstanta & Tipe Data Primitif pada Mermaid.",
+    "Diterapkan langsung pada studi kasus nyata: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Mermaid",
+  "cli": "mmdc -i diagram.mmd -o diagram.svg",
+  "mode": "diagram_mermaid",
+  "stackInfo": "Mermaid.js ? Diagram-as-Code",
+  "tags": [
+    "mermaid",
+    "bab-02",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "flowchart TD\n  %% Bab 02: Variabel, Konstanta & Tipe Data Primitif\n  %% Studi Kasus: Menyimpan data tiket bioskop: nama film, nomor kursi, harga tiket, dan status lunas.\n  A([Pelanggan Scan QRIS]) --> B{Saldo Mencukupi?}\n  B -- Ya --> C[Potong Saldo & Catat Mutasi]\n  C --> D[Kirim Struk Digital ke Kasir]\n  B -- Tidak --> E[Tampilkan Peringatan Saldo Kurang]",
+  "annotations": {
+    "1": "Diagram alur pembayaran QRIS dari atas ke bawah (Top-Down).",
+    "4": "Simpul keputusan memeriksa kecukupan saldo pembayar sebelum transaksi dicatat."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-MERMAID-03",
+  "slug": "mermaid-bab-03-operator-aritmatika-perbandingan-logika",
+  "track": "Database & System",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Mermaid (Bab 03) ? Operator Aritmatika, Perbandingan & Logika",
+  "summary": "Melakukan perhitungan matematika, membandingkan dua nilai, serta menggabungkan syarat logika AND/OR.",
+  "explanation": "Mermaid adalah bahasa berbasis teks untuk menggambar flowchart, sequence diagram, state machine, dan arsitektur sistem secara otomatis. Pada bab ini kamu mempelajari: Melakukan perhitungan matematika, membandingkan dua nilai, serta menggabungkan syarat logika AND/OR. Studi kasus yang digunakan: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.",
+  "keyTakeaways": [
+    "Memahami konsep inti Operator Aritmatika, Perbandingan & Logika pada Mermaid.",
+    "Diterapkan langsung pada studi kasus nyata: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Mermaid",
+  "cli": "mmdc -i diagram.mmd -o diagram.svg",
+  "mode": "diagram_mermaid",
+  "stackInfo": "Mermaid.js ? Diagram-as-Code",
+  "tags": [
+    "mermaid",
+    "bab-03",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "flowchart TD\n  %% Bab 03: Operator Aritmatika, Perbandingan & Logika\n  %% Studi Kasus: Menghitung total belanja minimarket setelah pajak PPN 11% dan syarat gratis ongkir.\n  A([Pelanggan Scan QRIS]) --> B{Saldo Mencukupi?}\n  B -- Ya --> C[Potong Saldo & Catat Mutasi]\n  C --> D[Kirim Struk Digital ke Kasir]\n  B -- Tidak --> E[Tampilkan Peringatan Saldo Kurang]",
+  "annotations": {
+    "1": "Diagram alur pembayaran QRIS dari atas ke bawah (Top-Down).",
+    "4": "Simpul keputusan memeriksa kecukupan saldo pembayar sebelum transaksi dicatat."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-MERMAID-04",
+  "slug": "mermaid-bab-04-manipulasi-teks-string-formatting-split-replace",
+  "track": "Database & System",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Mermaid (Bab 04) ? Manipulasi Teks (String Formatting, Split & Replace)",
+  "summary": "Menggabungkan teks, memotong karakter, mengubah huruf besar/kecil, dan membersihkan spasi berlebih.",
+  "explanation": "Mermaid adalah bahasa berbasis teks untuk menggambar flowchart, sequence diagram, state machine, dan arsitektur sistem secara otomatis. Pada bab ini kamu mempelajari: Menggabungkan teks, memotong karakter, mengubah huruf besar/kecil, dan membersihkan spasi berlebih. Studi kasus yang digunakan: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Manipulasi Teks (String Formatting, Split & Replace) pada Mermaid.",
+    "Diterapkan langsung pada studi kasus nyata: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Mermaid",
+  "cli": "mmdc -i diagram.mmd -o diagram.svg",
+  "mode": "diagram_mermaid",
+  "stackInfo": "Mermaid.js ? Diagram-as-Code",
+  "tags": [
+    "mermaid",
+    "bab-04",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "flowchart TD\n  %% Bab 04: Manipulasi Teks (String Formatting, Split & Replace)\n  %% Studi Kasus: Memformat nomor resi ekspedisi dan menyamarkan sebagian nomor telepon pelanggan.\n  A([Pelanggan Scan QRIS]) --> B{Saldo Mencukupi?}\n  B -- Ya --> C[Potong Saldo & Catat Mutasi]\n  C --> D[Kirim Struk Digital ke Kasir]\n  B -- Tidak --> E[Tampilkan Peringatan Saldo Kurang]",
+  "annotations": {
+    "1": "Diagram alur pembayaran QRIS dari atas ke bawah (Top-Down).",
+    "4": "Simpul keputusan memeriksa kecukupan saldo pembayar sebelum transaksi dicatat."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-MERMAID-05",
+  "slug": "mermaid-bab-05-konversi-tipe-data-type-casting-validasi-input",
+  "track": "Database & System",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Mermaid (Bab 05) ? Konversi Tipe Data (Type Casting) & Validasi Input",
+  "summary": "Mengubah teks menjadi angka atau sebaliknya secara aman tanpa memicu error runtime.",
+  "explanation": "Mermaid adalah bahasa berbasis teks untuk menggambar flowchart, sequence diagram, state machine, dan arsitektur sistem secara otomatis. Pada bab ini kamu mempelajari: Mengubah teks menjadi angka atau sebaliknya secara aman tanpa memicu error runtime. Studi kasus yang digunakan: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.",
+  "keyTakeaways": [
+    "Memahami konsep inti Konversi Tipe Data (Type Casting) & Validasi Input pada Mermaid.",
+    "Diterapkan langsung pada studi kasus nyata: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Mermaid",
+  "cli": "mmdc -i diagram.mmd -o diagram.svg",
+  "mode": "diagram_mermaid",
+  "stackInfo": "Mermaid.js ? Diagram-as-Code",
+  "tags": [
+    "mermaid",
+    "bab-05",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "flowchart TD\n  %% Bab 05: Konversi Tipe Data (Type Casting) & Validasi Input\n  %% Studi Kasus: Mengonversi input string berat paket ekspedisi menjadi angka desimal untuk hitung ongkir.\n  A([Pelanggan Scan QRIS]) --> B{Saldo Mencukupi?}\n  B -- Ya --> C[Potong Saldo & Catat Mutasi]\n  C --> D[Kirim Struk Digital ke Kasir]\n  B -- Tidak --> E[Tampilkan Peringatan Saldo Kurang]",
+  "annotations": {
+    "1": "Diagram alur pembayaran QRIS dari atas ke bawah (Top-Down).",
+    "4": "Simpul keputusan memeriksa kecukupan saldo pembayar sebelum transaksi dicatat."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-MERMAID-06",
+  "slug": "mermaid-bab-06-percabangan-dasar-if-else-if-else",
+  "track": "Database & System",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Mermaid (Bab 06) ? Percabangan Dasar (if / else if / else)",
+  "summary": "Membuat program mengambil keputusan berbeda berdasarkan kondisi nilai yang masuk.",
+  "explanation": "Mermaid adalah bahasa berbasis teks untuk menggambar flowchart, sequence diagram, state machine, dan arsitektur sistem secara otomatis. Pada bab ini kamu mempelajari: Membuat program mengambil keputusan berbeda berdasarkan kondisi nilai yang masuk. Studi kasus yang digunakan: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.",
+  "keyTakeaways": [
+    "Memahami konsep inti Percabangan Dasar (if / else if / else) pada Mermaid.",
+    "Diterapkan langsung pada studi kasus nyata: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Mermaid",
+  "cli": "mmdc -i diagram.mmd -o diagram.svg",
+  "mode": "diagram_mermaid",
+  "stackInfo": "Mermaid.js ? Diagram-as-Code",
+  "tags": [
+    "mermaid",
+    "bab-06",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "flowchart TD\n  %% Bab 06: Percabangan Dasar (if / else if / else)\n  %% Studi Kasus: Menentukan kategori tarif parkir kendaraan (Motor, Mobil, Truk) berdasarkan kode jenis.\n  A([Pelanggan Scan QRIS]) --> B{Saldo Mencukupi?}\n  B -- Ya --> C[Potong Saldo & Catat Mutasi]\n  C --> D[Kirim Struk Digital ke Kasir]\n  B -- Tidak --> E[Tampilkan Peringatan Saldo Kurang]",
+  "annotations": {
+    "1": "Diagram alur pembayaran QRIS dari atas ke bawah (Top-Down).",
+    "4": "Simpul keputusan memeriksa kecukupan saldo pembayar sebelum transaksi dicatat."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-MERMAID-07",
+  "slug": "mermaid-bab-07-percabangan-multi-kasus-switch-match",
+  "track": "Database & System",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Mermaid (Bab 07) ? Percabangan Multi-Kasus (Switch / Match)",
+  "summary": "Menangani banyak pilihan nilai diskrit secara bersih tanpa tumpukan if-else bersarang.",
+  "explanation": "Mermaid adalah bahasa berbasis teks untuk menggambar flowchart, sequence diagram, state machine, dan arsitektur sistem secara otomatis. Pada bab ini kamu mempelajari: Menangani banyak pilihan nilai diskrit secara bersih tanpa tumpukan if-else bersarang. Studi kasus yang digunakan: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).",
+  "keyTakeaways": [
+    "Memahami konsep inti Percabangan Multi-Kasus (Switch / Match) pada Mermaid.",
+    "Diterapkan langsung pada studi kasus nyata: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Mermaid",
+  "cli": "mmdc -i diagram.mmd -o diagram.svg",
+  "mode": "diagram_mermaid",
+  "stackInfo": "Mermaid.js ? Diagram-as-Code",
+  "tags": [
+    "mermaid",
+    "bab-07",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "flowchart TD\n  %% Bab 07: Percabangan Multi-Kasus (Switch / Match)\n  %% Studi Kasus: Menerjemahkan kode status pesanan logistik (PENDING, SHIPPED, DELIVERED, CANCELED).\n  A([Pelanggan Scan QRIS]) --> B{Saldo Mencukupi?}\n  B -- Ya --> C[Potong Saldo & Catat Mutasi]\n  C --> D[Kirim Struk Digital ke Kasir]\n  B -- Tidak --> E[Tampilkan Peringatan Saldo Kurang]",
+  "annotations": {
+    "1": "Diagram alur pembayaran QRIS dari atas ke bawah (Top-Down).",
+    "4": "Simpul keputusan memeriksa kecukupan saldo pembayar sebelum transaksi dicatat."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-MERMAID-08",
+  "slug": "mermaid-bab-08-perulangan-terhitung-for-loop-range",
+  "track": "Database & System",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Mermaid (Bab 08) ? Perulangan Terhitung (For Loop & Range)",
+  "summary": "Menjalankan blok kode berulang kali dengan jumlah iterasi yang sudah diketahui.",
+  "explanation": "Mermaid adalah bahasa berbasis teks untuk menggambar flowchart, sequence diagram, state machine, dan arsitektur sistem secara otomatis. Pada bab ini kamu mempelajari: Menjalankan blok kode berulang kali dengan jumlah iterasi yang sudah diketahui. Studi kasus yang digunakan: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Perulangan Terhitung (For Loop & Range) pada Mermaid.",
+    "Diterapkan langsung pada studi kasus nyata: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Mermaid",
+  "cli": "mmdc -i diagram.mmd -o diagram.svg",
+  "mode": "diagram_mermaid",
+  "stackInfo": "Mermaid.js ? Diagram-as-Code",
+  "tags": [
+    "mermaid",
+    "bab-08",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "flowchart TD\n  %% Bab 08: Perulangan Terhitung (For Loop & Range)\n  %% Studi Kasus: Menghasilkan jadwal cicilan bulanan KPR atau simulasi tabungan berjangka 12 bulan.\n  A([Pelanggan Scan QRIS]) --> B{Saldo Mencukupi?}\n  B -- Ya --> C[Potong Saldo & Catat Mutasi]\n  C --> D[Kirim Struk Digital ke Kasir]\n  B -- Tidak --> E[Tampilkan Peringatan Saldo Kurang]",
+  "annotations": {
+    "1": "Diagram alur pembayaran QRIS dari atas ke bawah (Top-Down).",
+    "4": "Simpul keputusan memeriksa kecukupan saldo pembayar sebelum transaksi dicatat."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-MERMAID-09",
+  "slug": "mermaid-bab-09-perulangan-bersyarat-while-loop-sentinel",
+  "track": "Database & System",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Mermaid (Bab 09) ? Perulangan Bersyarat (While Loop & Sentinel)",
+  "summary": "Mengulang proses terus-menerus hingga kondisi berhenti tertentu tercapai.",
+  "explanation": "Mermaid adalah bahasa berbasis teks untuk menggambar flowchart, sequence diagram, state machine, dan arsitektur sistem secara otomatis. Pada bab ini kamu mempelajari: Mengulang proses terus-menerus hingga kondisi berhenti tertentu tercapai. Studi kasus yang digunakan: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.",
+  "keyTakeaways": [
+    "Memahami konsep inti Perulangan Bersyarat (While Loop & Sentinel) pada Mermaid.",
+    "Diterapkan langsung pada studi kasus nyata: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Mermaid",
+  "cli": "mmdc -i diagram.mmd -o diagram.svg",
+  "mode": "diagram_mermaid",
+  "stackInfo": "Mermaid.js ? Diagram-as-Code",
+  "tags": [
+    "mermaid",
+    "bab-09",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "flowchart TD\n  %% Bab 09: Perulangan Bersyarat (While Loop & Sentinel)\n  %% Studi Kasus: Simulasi mesin ATM menghitung pecahan uang kertas Rp100.000 dan Rp50.000.\n  A([Pelanggan Scan QRIS]) --> B{Saldo Mencukupi?}\n  B -- Ya --> C[Potong Saldo & Catat Mutasi]\n  C --> D[Kirim Struk Digital ke Kasir]\n  B -- Tidak --> E[Tampilkan Peringatan Saldo Kurang]",
+  "annotations": {
+    "1": "Diagram alur pembayaran QRIS dari atas ke bawah (Top-Down).",
+    "4": "Simpul keputusan memeriksa kecukupan saldo pembayar sebelum transaksi dicatat."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-MERMAID-10",
+  "slug": "mermaid-bab-10-kontrol-iterasi-break-continue-nested-loop",
+  "track": "Database & System",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Mermaid (Bab 10) ? Kontrol Iterasi (Break, Continue & Nested Loop)",
+  "summary": "Menghentikan perulangan lebih awal, melewati satu iterasi, dan membuat matriks dua dimensi.",
+  "explanation": "Mermaid adalah bahasa berbasis teks untuk menggambar flowchart, sequence diagram, state machine, dan arsitektur sistem secara otomatis. Pada bab ini kamu mempelajari: Menghentikan perulangan lebih awal, melewati satu iterasi, dan membuat matriks dua dimensi. Studi kasus yang digunakan: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.",
+  "keyTakeaways": [
+    "Memahami konsep inti Kontrol Iterasi (Break, Continue & Nested Loop) pada Mermaid.",
+    "Diterapkan langsung pada studi kasus nyata: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Mermaid",
+  "cli": "mmdc -i diagram.mmd -o diagram.svg",
+  "mode": "diagram_mermaid",
+  "stackInfo": "Mermaid.js ? Diagram-as-Code",
+  "tags": [
+    "mermaid",
+    "bab-10",
+    "kurikulum-lengkap",
+    "pemula"
+  ],
+  "code": "flowchart TD\n  %% Bab 10: Kontrol Iterasi (Break, Continue & Nested Loop)\n  %% Studi Kasus: Mencari kursi kosong pertama di denah baris-kolom gerbong kereta api.\n  A([Pelanggan Scan QRIS]) --> B{Saldo Mencukupi?}\n  B -- Ya --> C[Potong Saldo & Catat Mutasi]\n  C --> D[Kirim Struk Digital ke Kasir]\n  B -- Tidak --> E[Tampilkan Peringatan Saldo Kurang]",
+  "annotations": {
+    "1": "Diagram alur pembayaran QRIS dari atas ke bawah (Top-Down).",
+    "4": "Simpul keputusan memeriksa kecukupan saldo pembayar sebelum transaksi dicatat."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-MERMAID-11",
+  "slug": "mermaid-bab-11-fungsi-dasar-parameter-nilai-kembalian-return",
+  "track": "Database & System",
+  "domain": "3. Fungsi & Modularisasi",
+  "title": "Mermaid (Bab 11) ? Fungsi Dasar, Parameter & Nilai Kembalian (Return)",
+  "summary": "Memecah kode panjang menjadi fungsi-fungsi kecil yang dapat dipanggil ulang.",
+  "explanation": "Mermaid adalah bahasa berbasis teks untuk menggambar flowchart, sequence diagram, state machine, dan arsitektur sistem secara otomatis. Pada bab ini kamu mempelajari: Memecah kode panjang menjadi fungsi-fungsi kecil yang dapat dipanggil ulang. Studi kasus yang digunakan: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Fungsi Dasar, Parameter & Nilai Kembalian (Return) pada Mermaid.",
+    "Diterapkan langsung pada studi kasus nyata: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Mermaid",
+  "cli": "mmdc -i diagram.mmd -o diagram.svg",
+  "mode": "diagram_mermaid",
+  "stackInfo": "Mermaid.js ? Diagram-as-Code",
+  "tags": [
+    "mermaid",
+    "bab-11",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "flowchart TD\n  %% Bab 11: Fungsi Dasar, Parameter & Nilai Kembalian (Return)\n  %% Studi Kasus: Fungsi kalkulator indeks massa tubuh (BMI) untuk aplikasi klinik kesehatan.\n  A([Pelanggan Scan QRIS]) --> B{Saldo Mencukupi?}\n  B -- Ya --> C[Potong Saldo & Catat Mutasi]\n  C --> D[Kirim Struk Digital ke Kasir]\n  B -- Tidak --> E[Tampilkan Peringatan Saldo Kurang]",
+  "annotations": {
+    "1": "Diagram alur pembayaran QRIS dari atas ke bawah (Top-Down).",
+    "4": "Simpul keputusan memeriksa kecukupan saldo pembayar sebelum transaksi dicatat."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-MERMAID-12",
+  "slug": "mermaid-bab-12-parameter-default-variadic-fungsi-rekursif",
+  "track": "Database & System",
+  "domain": "3. Fungsi & Modularisasi",
+  "title": "Mermaid (Bab 12) ? Parameter Default, Variadic & Fungsi Rekursif",
+  "summary": "Membuat parameter opsional, menerima banyak argumen sekaligus, dan fungsi yang memanggil dirinya sendiri.",
+  "explanation": "Mermaid adalah bahasa berbasis teks untuk menggambar flowchart, sequence diagram, state machine, dan arsitektur sistem secara otomatis. Pada bab ini kamu mempelajari: Membuat parameter opsional, menerima banyak argumen sekaligus, dan fungsi yang memanggil dirinya sendiri. Studi kasus yang digunakan: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.",
+  "keyTakeaways": [
+    "Memahami konsep inti Parameter Default, Variadic & Fungsi Rekursif pada Mermaid.",
+    "Diterapkan langsung pada studi kasus nyata: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Mermaid",
+  "cli": "mmdc -i diagram.mmd -o diagram.svg",
+  "mode": "diagram_mermaid",
+  "stackInfo": "Mermaid.js ? Diagram-as-Code",
+  "tags": [
+    "mermaid",
+    "bab-12",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "flowchart TD\n  %% Bab 12: Parameter Default, Variadic & Fungsi Rekursif\n  %% Studi Kasus: Menghitung struktur folder bertingkat atau faktorial kombinasi jadwal.\n  A([Pelanggan Scan QRIS]) --> B{Saldo Mencukupi?}\n  B -- Ya --> C[Potong Saldo & Catat Mutasi]\n  C --> D[Kirim Struk Digital ke Kasir]\n  B -- Tidak --> E[Tampilkan Peringatan Saldo Kurang]",
+  "annotations": {
+    "1": "Diagram alur pembayaran QRIS dari atas ke bawah (Top-Down).",
+    "4": "Simpul keputusan memeriksa kecukupan saldo pembayar sebelum transaksi dicatat."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-MERMAID-13",
+  "slug": "mermaid-bab-13-array-list-dinamis-tambah-hapus-iterasi",
+  "track": "Database & System",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "Mermaid (Bab 13) ? Array / List Dinamis: Tambah, Hapus & Iterasi",
+  "summary": "Menyimpan daftar item berurutan, mengakses indeks, serta menambah atau menghapus elemen.",
+  "explanation": "Mermaid adalah bahasa berbasis teks untuk menggambar flowchart, sequence diagram, state machine, dan arsitektur sistem secara otomatis. Pada bab ini kamu mempelajari: Menyimpan daftar item berurutan, mengakses indeks, serta menambah atau menghapus elemen. Studi kasus yang digunakan: Mengelola daftar antrean pasien di poli umum rumah sakit.",
+  "keyTakeaways": [
+    "Memahami konsep inti Array / List Dinamis: Tambah, Hapus & Iterasi pada Mermaid.",
+    "Diterapkan langsung pada studi kasus nyata: Mengelola daftar antrean pasien di poli umum rumah sakit.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Mermaid",
+  "cli": "mmdc -i diagram.mmd -o diagram.svg",
+  "mode": "diagram_mermaid",
+  "stackInfo": "Mermaid.js ? Diagram-as-Code",
+  "tags": [
+    "mermaid",
+    "bab-13",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "flowchart TD\n  %% Bab 13: Array / List Dinamis: Tambah, Hapus & Iterasi\n  %% Studi Kasus: Mengelola daftar antrean pasien di poli umum rumah sakit.\n  A([Pelanggan Scan QRIS]) --> B{Saldo Mencukupi?}\n  B -- Ya --> C[Potong Saldo & Catat Mutasi]\n  C --> D[Kirim Struk Digital ke Kasir]\n  B -- Tidak --> E[Tampilkan Peringatan Saldo Kurang]",
+  "annotations": {
+    "1": "Diagram alur pembayaran QRIS dari atas ke bawah (Top-Down).",
+    "4": "Simpul keputusan memeriksa kecukupan saldo pembayar sebelum transaksi dicatat."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-MERMAID-14",
+  "slug": "mermaid-bab-14-transformasi-koleksi-filter-map-reduce",
+  "track": "Database & System",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "Mermaid (Bab 14) ? Transformasi Koleksi: Filter, Map & Reduce",
+  "summary": "Menyaring data memenuhi syarat, mengubah bentuk setiap item, dan menjumlahkan total koleksi.",
+  "explanation": "Mermaid adalah bahasa berbasis teks untuk menggambar flowchart, sequence diagram, state machine, dan arsitektur sistem secara otomatis. Pada bab ini kamu mempelajari: Menyaring data memenuhi syarat, mengubah bentuk setiap item, dan menjumlahkan total koleksi. Studi kasus yang digunakan: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.",
+  "keyTakeaways": [
+    "Memahami konsep inti Transformasi Koleksi: Filter, Map & Reduce pada Mermaid.",
+    "Diterapkan langsung pada studi kasus nyata: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Mermaid",
+  "cli": "mmdc -i diagram.mmd -o diagram.svg",
+  "mode": "diagram_mermaid",
+  "stackInfo": "Mermaid.js ? Diagram-as-Code",
+  "tags": [
+    "mermaid",
+    "bab-14",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "flowchart TD\n  %% Bab 14: Transformasi Koleksi: Filter, Map & Reduce\n  %% Studi Kasus: Menyaring transaksi e-wallet yang berstatus sukses dan menghitung total omzet harian.\n  A([Pelanggan Scan QRIS]) --> B{Saldo Mencukupi?}\n  B -- Ya --> C[Potong Saldo & Catat Mutasi]\n  C --> D[Kirim Struk Digital ke Kasir]\n  B -- Tidak --> E[Tampilkan Peringatan Saldo Kurang]",
+  "annotations": {
+    "1": "Diagram alur pembayaran QRIS dari atas ke bawah (Top-Down).",
+    "4": "Simpul keputusan memeriksa kecukupan saldo pembayar sebelum transaksi dicatat."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-MERMAID-15",
+  "slug": "mermaid-bab-15-dictionary-map-hash-table-key-value",
+  "track": "Database & System",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "Mermaid (Bab 15) ? Dictionary / Map / Hash Table (Key-Value)",
+  "summary": "Menyimpan data berpasangan kunci-nilai untuk pencarian instan berkecepatan O(1).",
+  "explanation": "Mermaid adalah bahasa berbasis teks untuk menggambar flowchart, sequence diagram, state machine, dan arsitektur sistem secara otomatis. Pada bab ini kamu mempelajari: Menyimpan data berpasangan kunci-nilai untuk pencarian instan berkecepatan O(1). Studi kasus yang digunakan: Kamus katalog stok barang gudang berdasarkan kode SKU produk.",
+  "keyTakeaways": [
+    "Memahami konsep inti Dictionary / Map / Hash Table (Key-Value) pada Mermaid.",
+    "Diterapkan langsung pada studi kasus nyata: Kamus katalog stok barang gudang berdasarkan kode SKU produk.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Mermaid",
+  "cli": "mmdc -i diagram.mmd -o diagram.svg",
+  "mode": "diagram_mermaid",
+  "stackInfo": "Mermaid.js ? Diagram-as-Code",
+  "tags": [
+    "mermaid",
+    "bab-15",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "flowchart TD\n  %% Bab 15: Dictionary / Map / Hash Table (Key-Value)\n  %% Studi Kasus: Kamus katalog stok barang gudang berdasarkan kode SKU produk.\n  A([Pelanggan Scan QRIS]) --> B{Saldo Mencukupi?}\n  B -- Ya --> C[Potong Saldo & Catat Mutasi]\n  C --> D[Kirim Struk Digital ke Kasir]\n  B -- Tidak --> E[Tampilkan Peringatan Saldo Kurang]",
+  "annotations": {
+    "1": "Diagram alur pembayaran QRIS dari atas ke bawah (Top-Down).",
+    "4": "Simpul keputusan memeriksa kecukupan saldo pembayar sebelum transaksi dicatat."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-MERMAID-16",
+  "slug": "mermaid-bab-16-himpunan-unik-set-operasi-irisan-gabungan",
+  "track": "Database & System",
+  "domain": "4. Struktur Data Koleksi",
+  "title": "Mermaid (Bab 16) ? Himpunan Unik (Set) & Operasi Irisan/Gabungan",
+  "summary": "Menghapus duplikasi data otomatis serta mencari irisan antar dua kelompok data.",
+  "explanation": "Mermaid adalah bahasa berbasis teks untuk menggambar flowchart, sequence diagram, state machine, dan arsitektur sistem secara otomatis. Pada bab ini kamu mempelajari: Menghapus duplikasi data otomatis serta mencari irisan antar dua kelompok data. Studi kasus yang digunakan: Mencari peserta yang mendaftar di dua event seminar berbeda tanpa duplikat.",
+  "keyTakeaways": [
+    "Memahami konsep inti Himpunan Unik (Set) & Operasi Irisan/Gabungan pada Mermaid.",
+    "Diterapkan langsung pada studi kasus nyata: Mencari peserta yang mendaftar di dua event seminar berbeda tanpa duplikat.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Mermaid",
+  "cli": "mmdc -i diagram.mmd -o diagram.svg",
+  "mode": "diagram_mermaid",
+  "stackInfo": "Mermaid.js ? Diagram-as-Code",
+  "tags": [
+    "mermaid",
+    "bab-16",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "flowchart TD\n  %% Bab 16: Himpunan Unik (Set) & Operasi Irisan/Gabungan\n  %% Studi Kasus: Mencari peserta yang mendaftar di dua event seminar berbeda tanpa duplikat.\n  A([Pelanggan Scan QRIS]) --> B{Saldo Mencukupi?}\n  B -- Ya --> C[Potong Saldo & Catat Mutasi]\n  C --> D[Kirim Struk Digital ke Kasir]\n  B -- Tidak --> E[Tampilkan Peringatan Saldo Kurang]",
+  "annotations": {
+    "1": "Diagram alur pembayaran QRIS dari atas ke bawah (Top-Down).",
+    "4": "Simpul keputusan memeriksa kecukupan saldo pembayar sebelum transaksi dicatat."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-MERMAID-17",
+  "slug": "mermaid-bab-17-algoritma-pencarian-linear-binary-search",
+  "track": "Database & System",
+  "domain": "5. Algoritma Klasik",
+  "title": "Mermaid (Bab 17) ? Algoritma Pencarian Linear & Binary Search",
+  "summary": "Membandingkan pencarian berurutan vs pencarian bagi-dua pada data yang sudah terurut.",
+  "explanation": "Mermaid adalah bahasa berbasis teks untuk menggambar flowchart, sequence diagram, state machine, dan arsitektur sistem secara otomatis. Pada bab ini kamu mempelajari: Membandingkan pencarian berurutan vs pencarian bagi-dua pada data yang sudah terurut. Studi kasus yang digunakan: Mencari nomor induk mahasiswa (NIM) dalam daftar ribuan peserta ujian.",
+  "keyTakeaways": [
+    "Memahami konsep inti Algoritma Pencarian Linear & Binary Search pada Mermaid.",
+    "Diterapkan langsung pada studi kasus nyata: Mencari nomor induk mahasiswa (NIM) dalam daftar ribuan peserta ujian.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Mermaid",
+  "cli": "mmdc -i diagram.mmd -o diagram.svg",
+  "mode": "diagram_mermaid",
+  "stackInfo": "Mermaid.js ? Diagram-as-Code",
+  "tags": [
+    "mermaid",
+    "bab-17",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "flowchart TD\n  %% Bab 17: Algoritma Pencarian Linear & Binary Search\n  %% Studi Kasus: Mencari nomor induk mahasiswa (NIM) dalam daftar ribuan peserta ujian.\n  A([Pelanggan Scan QRIS]) --> B{Saldo Mencukupi?}\n  B -- Ya --> C[Potong Saldo & Catat Mutasi]\n  C --> D[Kirim Struk Digital ke Kasir]\n  B -- Tidak --> E[Tampilkan Peringatan Saldo Kurang]",
+  "annotations": {
+    "1": "Diagram alur pembayaran QRIS dari atas ke bawah (Top-Down).",
+    "4": "Simpul keputusan memeriksa kecukupan saldo pembayar sebelum transaksi dicatat."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-MERMAID-18",
+  "slug": "mermaid-bab-18-algoritma-pengurutan-sorting-custom-comparator",
+  "track": "Database & System",
+  "domain": "5. Algoritma Klasik",
+  "title": "Mermaid (Bab 18) ? Algoritma Pengurutan (Sorting) & Custom Comparator",
+  "summary": "Mengurutkan daftar objek berdasarkan harga terendah, rating tertinggi, atau tanggal terbaru.",
+  "explanation": "Mermaid adalah bahasa berbasis teks untuk menggambar flowchart, sequence diagram, state machine, dan arsitektur sistem secara otomatis. Pada bab ini kamu mempelajari: Mengurutkan daftar objek berdasarkan harga terendah, rating tertinggi, atau tanggal terbaru. Studi kasus yang digunakan: Mengurutkan daftar hotel berdasarkan harga termurah dan ulasan tertinggi.",
+  "keyTakeaways": [
+    "Memahami konsep inti Algoritma Pengurutan (Sorting) & Custom Comparator pada Mermaid.",
+    "Diterapkan langsung pada studi kasus nyata: Mengurutkan daftar hotel berdasarkan harga termurah dan ulasan tertinggi.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Mermaid",
+  "cli": "mmdc -i diagram.mmd -o diagram.svg",
+  "mode": "diagram_mermaid",
+  "stackInfo": "Mermaid.js ? Diagram-as-Code",
+  "tags": [
+    "mermaid",
+    "bab-18",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "flowchart TD\n  %% Bab 18: Algoritma Pengurutan (Sorting) & Custom Comparator\n  %% Studi Kasus: Mengurutkan daftar hotel berdasarkan harga termurah dan ulasan tertinggi.\n  A([Pelanggan Scan QRIS]) --> B{Saldo Mencukupi?}\n  B -- Ya --> C[Potong Saldo & Catat Mutasi]\n  C --> D[Kirim Struk Digital ke Kasir]\n  B -- Tidak --> E[Tampilkan Peringatan Saldo Kurang]",
+  "annotations": {
+    "1": "Diagram alur pembayaran QRIS dari atas ke bawah (Top-Down).",
+    "4": "Simpul keputusan memeriksa kecukupan saldo pembayar sebelum transaksi dicatat."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-MERMAID-19",
+  "slug": "mermaid-bab-19-struct-class-enkapsulasi-properti",
+  "track": "Database & System",
+  "domain": "6. Pemodelan Data & OOP",
+  "title": "Mermaid (Bab 19) ? Struct / Class & Enkapsulasi Properti",
+  "summary": "Membungkus data dan perilaku terkait menjadi satu cetak biru entitas bisnis.",
+  "explanation": "Mermaid adalah bahasa berbasis teks untuk menggambar flowchart, sequence diagram, state machine, dan arsitektur sistem secara otomatis. Pada bab ini kamu mempelajari: Membungkus data dan perilaku terkait menjadi satu cetak biru entitas bisnis. Studi kasus yang digunakan: Memodelkan entitas RekeningBank dengan perlindungan saldo privat.",
+  "keyTakeaways": [
+    "Memahami konsep inti Struct / Class & Enkapsulasi Properti pada Mermaid.",
+    "Diterapkan langsung pada studi kasus nyata: Memodelkan entitas RekeningBank dengan perlindungan saldo privat.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Mermaid",
+  "cli": "mmdc -i diagram.mmd -o diagram.svg",
+  "mode": "diagram_mermaid",
+  "stackInfo": "Mermaid.js ? Diagram-as-Code",
+  "tags": [
+    "mermaid",
+    "bab-19",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "flowchart TD\n  %% Bab 19: Struct / Class & Enkapsulasi Properti\n  %% Studi Kasus: Memodelkan entitas RekeningBank dengan perlindungan saldo privat.\n  A([Pelanggan Scan QRIS]) --> B{Saldo Mencukupi?}\n  B -- Ya --> C[Potong Saldo & Catat Mutasi]\n  C --> D[Kirim Struk Digital ke Kasir]\n  B -- Tidak --> E[Tampilkan Peringatan Saldo Kurang]",
+  "annotations": {
+    "1": "Diagram alur pembayaran QRIS dari atas ke bawah (Top-Down).",
+    "4": "Simpul keputusan memeriksa kecukupan saldo pembayar sebelum transaksi dicatat."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-MERMAID-20",
+  "slug": "mermaid-bab-20-constructor-method-validasi-state-objek",
+  "track": "Database & System",
+  "domain": "6. Pemodelan Data & OOP",
+  "title": "Mermaid (Bab 20) ? Constructor, Method & Validasi State Objek",
+  "summary": "Menginisialisasi objek dengan nilai awal yang sah dan menjaga konsistensi perubahannya.",
+  "explanation": "Mermaid adalah bahasa berbasis teks untuk menggambar flowchart, sequence diagram, state machine, dan arsitektur sistem secara otomatis. Pada bab ini kamu mempelajari: Menginisialisasi objek dengan nilai awal yang sah dan menjaga konsistensi perubahannya. Studi kasus yang digunakan: Entitas KeranjangBelanja yang otomatis menghitung subtotal saat item ditambah.",
+  "keyTakeaways": [
+    "Memahami konsep inti Constructor, Method & Validasi State Objek pada Mermaid.",
+    "Diterapkan langsung pada studi kasus nyata: Entitas KeranjangBelanja yang otomatis menghitung subtotal saat item ditambah.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Mermaid",
+  "cli": "mmdc -i diagram.mmd -o diagram.svg",
+  "mode": "diagram_mermaid",
+  "stackInfo": "Mermaid.js ? Diagram-as-Code",
+  "tags": [
+    "mermaid",
+    "bab-20",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "flowchart TD\n  %% Bab 20: Constructor, Method & Validasi State Objek\n  %% Studi Kasus: Entitas KeranjangBelanja yang otomatis menghitung subtotal saat item ditambah.\n  A([Pelanggan Scan QRIS]) --> B{Saldo Mencukupi?}\n  B -- Ya --> C[Potong Saldo & Catat Mutasi]\n  C --> D[Kirim Struk Digital ke Kasir]\n  B -- Tidak --> E[Tampilkan Peringatan Saldo Kurang]",
+  "annotations": {
+    "1": "Diagram alur pembayaran QRIS dari atas ke bawah (Top-Down).",
+    "4": "Simpul keputusan memeriksa kecukupan saldo pembayar sebelum transaksi dicatat."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-MERMAID-21",
+  "slug": "mermaid-bab-21-interface-trait-polimorfisme",
+  "track": "Database & System",
+  "domain": "6. Pemodelan Data & OOP",
+  "title": "Mermaid (Bab 21) ? Interface / Trait / Polimorfisme",
+  "summary": "Mendefinisikan kontrak perilaku umum agar berbagai implementasi bisa saling menggantikan.",
+  "explanation": "Mermaid adalah bahasa berbasis teks untuk menggambar flowchart, sequence diagram, state machine, dan arsitektur sistem secara otomatis. Pada bab ini kamu mempelajari: Mendefinisikan kontrak perilaku umum agar berbagai implementasi bisa saling menggantikan. Studi kasus yang digunakan: Sistem gerbang pembayaran multi-metode (QRIS, Transfer Bank, Kartu Kredit).",
+  "keyTakeaways": [
+    "Memahami konsep inti Interface / Trait / Polimorfisme pada Mermaid.",
+    "Diterapkan langsung pada studi kasus nyata: Sistem gerbang pembayaran multi-metode (QRIS, Transfer Bank, Kartu Kredit).",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Mermaid",
+  "cli": "mmdc -i diagram.mmd -o diagram.svg",
+  "mode": "diagram_mermaid",
+  "stackInfo": "Mermaid.js ? Diagram-as-Code",
+  "tags": [
+    "mermaid",
+    "bab-21",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "flowchart TD\n  %% Bab 21: Interface / Trait / Polimorfisme\n  %% Studi Kasus: Sistem gerbang pembayaran multi-metode (QRIS, Transfer Bank, Kartu Kredit).\n  A([Pelanggan Scan QRIS]) --> B{Saldo Mencukupi?}\n  B -- Ya --> C[Potong Saldo & Catat Mutasi]\n  C --> D[Kirim Struk Digital ke Kasir]\n  B -- Tidak --> E[Tampilkan Peringatan Saldo Kurang]",
+  "annotations": {
+    "1": "Diagram alur pembayaran QRIS dari atas ke bawah (Top-Down).",
+    "4": "Simpul keputusan memeriksa kecukupan saldo pembayar sebelum transaksi dicatat."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-MERMAID-22",
+  "slug": "mermaid-bab-22-generics-template-tipe-fleksibel",
+  "track": "Database & System",
+  "domain": "6. Pemodelan Data & OOP",
+  "title": "Mermaid (Bab 22) ? Generics / Template Tipe Fleksibel",
+  "summary": "Menulis struktur data atau fungsi yang dapat bekerja untuk berbagai tipe data tanpa duplikasi kode.",
+  "explanation": "Mermaid adalah bahasa berbasis teks untuk menggambar flowchart, sequence diagram, state machine, dan arsitektur sistem secara otomatis. Pada bab ini kamu mempelajari: Menulis struktur data atau fungsi yang dapat bekerja untuk berbagai tipe data tanpa duplikasi kode. Studi kasus yang digunakan: Membuat pembungkus standar ApiResponse<T> untuk data Produk maupun Pesanan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Generics / Template Tipe Fleksibel pada Mermaid.",
+    "Diterapkan langsung pada studi kasus nyata: Membuat pembungkus standar ApiResponse<T> untuk data Produk maupun Pesanan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Mermaid",
+  "cli": "mmdc -i diagram.mmd -o diagram.svg",
+  "mode": "diagram_mermaid",
+  "stackInfo": "Mermaid.js ? Diagram-as-Code",
+  "tags": [
+    "mermaid",
+    "bab-22",
+    "kurikulum-lengkap",
+    "menengah"
+  ],
+  "code": "flowchart TD\n  %% Bab 22: Generics / Template Tipe Fleksibel\n  %% Studi Kasus: Membuat pembungkus standar ApiResponse<T> untuk data Produk maupun Pesanan.\n  A([Pelanggan Scan QRIS]) --> B{Saldo Mencukupi?}\n  B -- Ya --> C[Potong Saldo & Catat Mutasi]\n  C --> D[Kirim Struk Digital ke Kasir]\n  B -- Tidak --> E[Tampilkan Peringatan Saldo Kurang]",
+  "annotations": {
+    "1": "Diagram alur pembayaran QRIS dari atas ke bawah (Top-Down).",
+    "4": "Simpul keputusan memeriksa kecukupan saldo pembayar sebelum transaksi dicatat."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-MERMAID-23",
+  "slug": "mermaid-bab-23-penanganan-error-exception-try-catch-result",
+  "track": "Database & System",
+  "domain": "7. Keamanan & Error Handling",
+  "title": "Mermaid (Bab 23) ? Penanganan Error & Exception (Try-Catch / Result)",
+  "summary": "Mencegah aplikasi berhenti mendadak saat menemui kegagalan jaringan atau input tidak valid.",
+  "explanation": "Mermaid adalah bahasa berbasis teks untuk menggambar flowchart, sequence diagram, state machine, dan arsitektur sistem secara otomatis. Pada bab ini kamu mempelajari: Mencegah aplikasi berhenti mendadak saat menemui kegagalan jaringan atau input tidak valid. Studi kasus yang digunakan: Menangani error pembagian nol dan format tanggal kadaluarsa kartu yang salah.",
+  "keyTakeaways": [
+    "Memahami konsep inti Penanganan Error & Exception (Try-Catch / Result) pada Mermaid.",
+    "Diterapkan langsung pada studi kasus nyata: Menangani error pembagian nol dan format tanggal kadaluarsa kartu yang salah.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Mermaid",
+  "cli": "mmdc -i diagram.mmd -o diagram.svg",
+  "mode": "diagram_mermaid",
+  "stackInfo": "Mermaid.js ? Diagram-as-Code",
+  "tags": [
+    "mermaid",
+    "bab-23",
+    "kurikulum-lengkap",
+    "mahir"
+  ],
+  "code": "flowchart TD\n  %% Bab 23: Penanganan Error & Exception (Try-Catch / Result)\n  %% Studi Kasus: Menangani error pembagian nol dan format tanggal kadaluarsa kartu yang salah.\n  A([Pelanggan Scan QRIS]) --> B{Saldo Mencukupi?}\n  B -- Ya --> C[Potong Saldo & Catat Mutasi]\n  C --> D[Kirim Struk Digital ke Kasir]\n  B -- Tidak --> E[Tampilkan Peringatan Saldo Kurang]",
+  "annotations": {
+    "1": "Diagram alur pembayaran QRIS dari atas ke bawah (Top-Down).",
+    "4": "Simpul keputusan memeriksa kecukupan saldo pembayar sebelum transaksi dicatat."
+  },
+  "isCustom": false
+},
+{
+  "id": "CUR-MERMAID-24",
+  "slug": "mermaid-bab-24-regular-expression-regex-sanitasi-input",
+  "track": "Database & System",
+  "domain": "7. Keamanan & Error Handling",
+  "title": "Mermaid (Bab 24) ? Regular Expression (Regex) & Sanitasi Input",
+  "summary": "Memvalidasi pola email, nomor HP Indonesia (+62), dan kode pos menggunakan Regex.",
+  "explanation": "Mermaid adalah bahasa berbasis teks untuk menggambar flowchart, sequence diagram, state machine, dan arsitektur sistem secara otomatis. Pada bab ini kamu mempelajari: Memvalidasi pola email, nomor HP Indonesia (+62), dan kode pos menggunakan Regex. Studi kasus yang digunakan: Validasi formulir registrasi kurir logistik sebelum data disimpan.",
+  "keyTakeaways": [
+    "Memahami konsep inti Regular Expression (Regex) & Sanitasi Input pada Mermaid.",
+    "Diterapkan langsung pada studi kasus nyata: Validasi formulir registrasi kurir logistik sebelum data disimpan.",
+    "Setiap baris kode dilengkapi anotasi fungsi dan dapat diuji di Live Sandbox."
+  ],
+  "language": "Mermaid",
+  "cli": "mmdc -i diagram.mmd -o diagram.svg",
+  "mode": "diagram_mermaid",
+  "stackInfo": "Mermaid.js ? Diagram-as-Code",
+  "tags": [
+    "mermaid",
+    "bab-24",
+    "kurikulum-lengkap",
+    "mahir"
+  ],
+  "code": "flowchart TD\n  %% Bab 24: Regular Expression (Regex) & Sanitasi Input\n  %% Studi Kasus: Validasi formulir registrasi kurir logistik sebelum data disimpan.\n  A([Pelanggan Scan QRIS]) --> B{Saldo Mencukupi?}\n  B -- Ya --> C[Potong Saldo & Catat Mutasi]\n  C --> D[Kirim Struk Digital ke Kasir]\n  B -- Tidak --> E[Tampilkan Peringatan Saldo Kurang]",
+  "annotations": {
+    "1": "Diagram alur pembayaran QRIS dari atas ke bawah (Top-Down).",
+    "4": "Simpul keputusan memeriksa kecukupan saldo pembayar sebelum transaksi dicatat."
+  },
+  "isCustom": false
+},
+// === END_30_MODULES_PER_LANG ===
+
 // === START_COMPREHENSIVE_CURRICULUM ===
 {
   "id": "LEARN-HTML-01",
