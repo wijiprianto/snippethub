@@ -31,7 +31,9 @@ function DashboardContent() {
   const queryParam = searchParams.get('q') || '';
 
   const [modules, setModules] = useState<CsModuleItem[]>(INITIAL_CS_MODULES);
+  const ITEMS_PER_PAGE = 12;
   const [selectedTrack, setSelectedTrack] = useState<string>(trackParam || 'Semua Bidang');
+  const [currentPage, setCurrentPage] = useState<number>(1);
   const [selectedLang, setSelectedLang] = useState<string>(langParam || 'ALL');
   const [localSearch, setLocalSearch] = useState<string>(queryParam);
 
@@ -67,6 +69,7 @@ function DashboardContent() {
 
   const handleSelectTrack = (label: string) => {
     setSelectedTrack(label);
+    setCurrentPage(1);
     setSelectedLang('ALL');
     if (label === 'Semua Bidang') {
       router.push('/dashboard');
@@ -129,7 +132,14 @@ function formatLangLabel(key: string): string {
   return labels[key] ?? key.toUpperCase();
 }
 
-const languageFacets = Array.from(
+const totalPages = Math.max(1, Math.ceil(filteredModules.length / ITEMS_PER_PAGE));
+  const safePage = Math.min(currentPage, totalPages);
+  const paginatedModules = filteredModules.slice(
+    (safePage - 1) * ITEMS_PER_PAGE,
+    safePage * ITEMS_PER_PAGE
+  );
+
+  const languageFacets = Array.from(
   modules.reduce((map, m) => {
     const key = normalizeLangKey(m.language);
     const prev = map.get(key);
@@ -203,7 +213,7 @@ const uniqueLanguages = languageFacets.map((item) => item.key);
           </p>
           <div className="space-y-0.5">
             <button
-              onClick={() => setSelectedLang('ALL')}
+              onClick={() => { setSelectedLang('ALL'); setCurrentPage(1); }}
               className={`w-full flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs transition cursor-pointer ${
                 selectedLang === 'ALL'
                   ? 'bg-zinc-100 text-zinc-950 font-semibold'
@@ -220,7 +230,7 @@ const uniqueLanguages = languageFacets.map((item) => item.key);
       <button
         key={item.key}
         type="button"
-        onClick={() => setSelectedLang(item.key)}
+        onClick={() => { setSelectedLang(item.key); setCurrentPage(1); }}
         className={`w-full flex items-center justify-between px-3 py-2 rounded-lg text-xs transition cursor-pointer ${
           isActive ? 'bg-zinc-100 text-zinc-950 font-semibold' : 'text-zinc-600 hover:bg-zinc-50 hover:text-zinc-900'
         }`}
@@ -320,7 +330,7 @@ const uniqueLanguages = languageFacets.map((item) => item.key);
           </div>
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
-            {filteredModules.map((mod, idx) => {
+            {paginatedModules.map((mod, idx) => {
               const workspaceHref =
                 (() => {
                   const qs = new URLSearchParams();
