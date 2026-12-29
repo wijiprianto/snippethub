@@ -533,7 +533,7 @@ for (const trackSpec of SPECS) {
           if (slot === correctPos) {
             options.push(correctOpt);
           } else {
-            options.push(wrongOpts[wIdx++]);
+            options.push(wrongOpts[wIdx++] || 'Opsi alternatif standar');
           }
         }
 

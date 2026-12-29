@@ -24,8 +24,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "P",
     "options": [
       "o",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "r"
     ],
     "correctIndex": 3,
@@ -42,8 +42,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "u",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: CSS Grid & Responsive | Konteks: menyaring hasil secara instan\n.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }",
@@ -59,8 +59,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "l",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Semantic HTML & A11y | Konteks: memvalidasi kredensial pengguna\n<button type=\"button\" aria-expanded=\"false\" aria-controls=\"menu-panel\">Menu</button>",
@@ -75,9 +75,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "a",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Specificity & Cascade | Konteks: memproses tugas latar belakang\n@layer base, components, utilities;",
@@ -92,8 +92,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -110,8 +110,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Flexbox Layout | Konteks: menghasilkan arsip terstruktur\n.box { display: flex; justify-content: space-between; align-items: center; }",
@@ -127,8 +127,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "u",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: CSS Grid & Responsive | Konteks: menjaga konsistensi mutasi\n.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }",
@@ -143,9 +143,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #08 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] E",
     "options": [
       "e",
-      null,
+      "Opsi alternatif standar",
       "l",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Semantic HTML & A11y | Konteks: melacak progres dan skor akun\n<button type=\"button\" aria-expanded=\"false\" aria-controls=\"menu-panel\">Menu</button>",
@@ -160,8 +160,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #09 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "a"
     ],
     "correctIndex": 3,
@@ -178,8 +178,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Modern CSS Units & Functions | Konteks: menelusuri anomali latensi\n.hero-title { font-size: clamp(1.5rem, 2.5vw + 1rem, 3rem); }",
@@ -195,8 +195,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Flexbox Layout | Konteks: memuat ringkasan metrik harian\n.box { display: flex; justify-content: space-between; align-items: center; }",
@@ -211,9 +211,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #12 • Fitur Live Search & Filter (50.000 entri katalog)] F",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "u",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: CSS Grid & Responsive | Konteks: menyaring hasil secara instan\n.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }",
@@ -228,8 +228,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #13 • Pipeline Autentikasi & Sesi (2.500 request/detik)] E",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "l"
     ],
     "correctIndex": 3,
@@ -246,8 +246,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Specificity & Cascade | Konteks: memproses tugas latar belakang\n@layer base, components, utilities;",
@@ -263,8 +263,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Modern CSS Units & Functions | Konteks: menyinkronkan perubahan state\n.hero-title { font-size: clamp(1.5rem, 2.5vw + 1rem, 3rem); }",
@@ -279,9 +279,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #16 • Layanan Ekspor & Laporan (250.000 baris data)] P",
     "options": [
       "o",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Flexbox Layout | Konteks: menghasilkan arsip terstruktur\n.box { display: flex; justify-content: space-between; align-items: center; }",
@@ -296,8 +296,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #17 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] F",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "u"
     ],
     "correctIndex": 3,
@@ -314,8 +314,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "l",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Semantic HTML & A11y | Konteks: melacak progres dan skor akun\n<button type=\"button\" aria-expanded=\"false\" aria-controls=\"menu-panel\">Menu</button>",
@@ -331,8 +331,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Specificity & Cascade | Konteks: menggabungkan pembaruan lokal\n@layer base, components, utilities;",
@@ -347,9 +347,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #20 • Sistem Audit Log & Observabilitas (1 juta log/hari)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Modern CSS Units & Functions | Konteks: menelusuri anomali latensi\n.hero-title { font-size: clamp(1.5rem, 2.5vw + 1rem, 3rem); }",
@@ -364,8 +364,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #21 • Modul Dashboard Analitik (10.000 pengguna aktif)] P",
     "options": [
       "o",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "r"
     ],
     "correctIndex": 3,
@@ -382,8 +382,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "u",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: CSS Grid & Responsive | Konteks: menyaring hasil secara instan\n.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }",
@@ -399,8 +399,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "l",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Semantic HTML & A11y | Konteks: memvalidasi kredensial pengguna\n<button type=\"button\" aria-expanded=\"false\" aria-controls=\"menu-panel\">Menu</button>",
@@ -415,9 +415,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #24 • Sistem Antrean & Notifikasi (100.000 event/jam)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "a",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Specificity & Cascade | Konteks: memproses tugas latar belakang\n@layer base, components, utilities;",
@@ -432,8 +432,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #25 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -450,8 +450,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Flexbox Layout | Konteks: menghasilkan arsip terstruktur\n.box { display: flex; justify-content: space-between; align-items: center; }",
@@ -467,8 +467,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "u",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: CSS Grid & Responsive | Konteks: menjaga konsistensi mutasi\n.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }",
@@ -483,9 +483,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #28 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] E",
     "options": [
       "e",
-      null,
+      "Opsi alternatif standar",
       "l",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Semantic HTML & A11y | Konteks: melacak progres dan skor akun\n<button type=\"button\" aria-expanded=\"false\" aria-controls=\"menu-panel\">Menu</button>",
@@ -500,8 +500,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #29 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "a"
     ],
     "correctIndex": 3,
@@ -518,8 +518,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Modern CSS Units & Functions | Konteks: menelusuri anomali latensi\n.hero-title { font-size: clamp(1.5rem, 2.5vw + 1rem, 3rem); }",
@@ -535,8 +535,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Flexbox Layout | Konteks: memuat ringkasan metrik harian\n.box { display: flex; justify-content: space-between; align-items: center; }",
@@ -551,9 +551,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #32 • Fitur Live Search & Filter (50.000 entri katalog)] F",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "u",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: CSS Grid & Responsive | Konteks: menyaring hasil secara instan\n.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }",
@@ -568,8 +568,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #33 • Pipeline Autentikasi & Sesi (2.500 request/detik)] E",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "l"
     ],
     "correctIndex": 3,
@@ -586,8 +586,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Specificity & Cascade | Konteks: memproses tugas latar belakang\n@layer base, components, utilities;",
@@ -603,8 +603,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Modern CSS Units & Functions | Konteks: menyinkronkan perubahan state\n.hero-title { font-size: clamp(1.5rem, 2.5vw + 1rem, 3rem); }",
@@ -619,9 +619,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #36 • Layanan Ekspor & Laporan (250.000 baris data)] P",
     "options": [
       "o",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Flexbox Layout | Konteks: menghasilkan arsip terstruktur\n.box { display: flex; justify-content: space-between; align-items: center; }",
@@ -636,8 +636,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #37 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] F",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "u"
     ],
     "correctIndex": 3,
@@ -654,8 +654,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "l",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Semantic HTML & A11y | Konteks: melacak progres dan skor akun\n<button type=\"button\" aria-expanded=\"false\" aria-controls=\"menu-panel\">Menu</button>",
@@ -671,8 +671,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Specificity & Cascade | Konteks: menggabungkan pembaruan lokal\n@layer base, components, utilities;",
@@ -687,9 +687,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #40 • Sistem Audit Log & Observabilitas (1 juta log/hari)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Modern CSS Units & Functions | Konteks: menelusuri anomali latensi\n.hero-title { font-size: clamp(1.5rem, 2.5vw + 1rem, 3rem); }",
@@ -704,8 +704,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #41 • Modul Dashboard Analitik (10.000 pengguna aktif)] P",
     "options": [
       "o",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "r"
     ],
     "correctIndex": 3,
@@ -722,8 +722,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "u",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: CSS Grid & Responsive | Konteks: menyaring hasil secara instan\n.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }",
@@ -739,8 +739,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "l",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Semantic HTML & A11y | Konteks: memvalidasi kredensial pengguna\n<button type=\"button\" aria-expanded=\"false\" aria-controls=\"menu-panel\">Menu</button>",
@@ -755,9 +755,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #44 • Sistem Antrean & Notifikasi (100.000 event/jam)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "a",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Specificity & Cascade | Konteks: memproses tugas latar belakang\n@layer base, components, utilities;",
@@ -772,8 +772,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #45 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -790,8 +790,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Flexbox Layout | Konteks: menghasilkan arsip terstruktur\n.box { display: flex; justify-content: space-between; align-items: center; }",
@@ -807,8 +807,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "u",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: CSS Grid & Responsive | Konteks: menjaga konsistensi mutasi\n.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }",
@@ -823,9 +823,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #48 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] E",
     "options": [
       "e",
-      null,
+      "Opsi alternatif standar",
       "l",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Semantic HTML & A11y | Konteks: melacak progres dan skor akun\n<button type=\"button\" aria-expanded=\"false\" aria-controls=\"menu-panel\">Menu</button>",
@@ -840,8 +840,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #49 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "a"
     ],
     "correctIndex": 3,
@@ -858,8 +858,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Modern CSS Units & Functions | Konteks: menelusuri anomali latensi\n.hero-title { font-size: clamp(1.5rem, 2.5vw + 1rem, 3rem); }",
@@ -875,8 +875,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "s",
       "u",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Flexbox Layout | Konteks: memuat ringkasan metrik harian\n.box { display: flex; justify-content: space-between; align-items: center; }",
@@ -891,9 +891,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "m",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: CSS Grid & Responsive | Konteks: menyaring hasil secara instan\n.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }",
@@ -908,8 +908,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "<",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "n"
     ],
     "correctIndex": 3,
@@ -926,8 +926,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "h",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Specificity & Cascade | Konteks: memproses tugas latar belakang\n@layer base, components, utilities;",
@@ -943,8 +943,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "m",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Modern CSS Units & Functions | Konteks: menyinkronkan perubahan state\n.hero-title { font-size: clamp(1.5rem, 2.5vw + 1rem, 3rem); }",
@@ -959,9 +959,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #06 • Layanan Ekspor & Laporan (250.000 baris data)] j",
     "options": [
       "s",
-      null,
+      "Opsi alternatif standar",
       "u",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Flexbox Layout | Konteks: menghasilkan arsip terstruktur\n.box { display: flex; justify-content: space-between; align-items: center; }",
@@ -976,8 +976,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #07 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] m",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "i"
     ],
     "correctIndex": 3,
@@ -994,8 +994,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Semantic HTML & A11y | Konteks: melacak progres dan skor akun\n<button type=\"button\" aria-expanded=\"false\" aria-controls=\"menu-panel\">Menu</button>",
@@ -1011,8 +1011,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "h",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Specificity & Cascade | Konteks: menggabungkan pembaruan lokal\n@layer base, components, utilities;",
@@ -1027,9 +1027,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #10 • Sistem Audit Log & Observabilitas (1 juta log/hari)] M",
     "options": [
       "m",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Modern CSS Units & Functions | Konteks: menelusuri anomali latensi\n.hero-title { font-size: clamp(1.5rem, 2.5vw + 1rem, 3rem); }",
@@ -1044,8 +1044,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #11 • Modul Dashboard Analitik (10.000 pengguna aktif)] j",
     "options": [
       "s",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "u"
     ],
     "correctIndex": 3,
@@ -1062,8 +1062,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: CSS Grid & Responsive | Konteks: menyaring hasil secara instan\n.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }",
@@ -1079,8 +1079,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Semantic HTML & A11y | Konteks: memvalidasi kredensial pengguna\n<button type=\"button\" aria-expanded=\"false\" aria-controls=\"menu-panel\">Menu</button>",
@@ -1095,9 +1095,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #14 • Sistem Antrean & Notifikasi (100.000 event/jam)] #",
     "options": [
       "e",
-      null,
+      "Opsi alternatif standar",
       "h",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Specificity & Cascade | Konteks: memproses tugas latar belakang\n@layer base, components, utilities;",
@@ -1112,8 +1112,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #15 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] M",
     "options": [
       "m",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -1130,8 +1130,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "u",
       "s",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Flexbox Layout | Konteks: menghasilkan arsip terstruktur\n.box { display: flex; justify-content: space-between; align-items: center; }",
@@ -1147,8 +1147,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "i",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: CSS Grid & Responsive | Konteks: menjaga konsistensi mutasi\n.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }",
@@ -1163,9 +1163,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #18 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] <",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "n",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Semantic HTML & A11y | Konteks: melacak progres dan skor akun\n<button type=\"button\" aria-expanded=\"false\" aria-controls=\"menu-panel\">Menu</button>",
@@ -1180,8 +1180,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #19 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] #",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "h"
     ],
     "correctIndex": 3,
@@ -1198,8 +1198,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "m",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Modern CSS Units & Functions | Konteks: menelusuri anomali latensi\n.hero-title { font-size: clamp(1.5rem, 2.5vw + 1rem, 3rem); }",
@@ -1215,8 +1215,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "s",
       "u",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Flexbox Layout | Konteks: memuat ringkasan metrik harian\n.box { display: flex; justify-content: space-between; align-items: center; }",
@@ -1231,9 +1231,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #22 • Fitur Live Search & Filter (50.000 entri katalog)] m",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: CSS Grid & Responsive | Konteks: menyaring hasil secara instan\n.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }",
@@ -1248,8 +1248,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #23 • Pipeline Autentikasi & Sesi (2.500 request/detik)] <",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "n"
     ],
     "correctIndex": 3,
@@ -1266,8 +1266,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "h",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Specificity & Cascade | Konteks: memproses tugas latar belakang\n@layer base, components, utilities;",
@@ -1283,8 +1283,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "m",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Modern CSS Units & Functions | Konteks: menyinkronkan perubahan state\n.hero-title { font-size: clamp(1.5rem, 2.5vw + 1rem, 3rem); }",
@@ -1299,9 +1299,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #26 • Layanan Ekspor & Laporan (250.000 baris data)] j",
     "options": [
       "s",
-      null,
+      "Opsi alternatif standar",
       "u",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Flexbox Layout | Konteks: menghasilkan arsip terstruktur\n.box { display: flex; justify-content: space-between; align-items: center; }",
@@ -1316,8 +1316,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #27 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] m",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "i"
     ],
     "correctIndex": 3,
@@ -1334,8 +1334,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Semantic HTML & A11y | Konteks: melacak progres dan skor akun\n<button type=\"button\" aria-expanded=\"false\" aria-controls=\"menu-panel\">Menu</button>",
@@ -1351,8 +1351,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "h",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Specificity & Cascade | Konteks: menggabungkan pembaruan lokal\n@layer base, components, utilities;",
@@ -1367,9 +1367,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #30 • Sistem Audit Log & Observabilitas (1 juta log/hari)] M",
     "options": [
       "m",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Modern CSS Units & Functions | Konteks: menelusuri anomali latensi\n.hero-title { font-size: clamp(1.5rem, 2.5vw + 1rem, 3rem); }",
@@ -1384,8 +1384,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #31 • Modul Dashboard Analitik (10.000 pengguna aktif)] j",
     "options": [
       "s",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "u"
     ],
     "correctIndex": 3,
@@ -1402,8 +1402,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: CSS Grid & Responsive | Konteks: menyaring hasil secara instan\n.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }",
@@ -1419,8 +1419,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Semantic HTML & A11y | Konteks: memvalidasi kredensial pengguna\n<button type=\"button\" aria-expanded=\"false\" aria-controls=\"menu-panel\">Menu</button>",
@@ -1435,9 +1435,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #34 • Sistem Antrean & Notifikasi (100.000 event/jam)] #",
     "options": [
       "e",
-      null,
+      "Opsi alternatif standar",
       "h",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Specificity & Cascade | Konteks: memproses tugas latar belakang\n@layer base, components, utilities;",
@@ -1452,8 +1452,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #35 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] M",
     "options": [
       "m",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -1470,8 +1470,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "u",
       "s",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Flexbox Layout | Konteks: menghasilkan arsip terstruktur\n.box { display: flex; justify-content: space-between; align-items: center; }",
@@ -1487,8 +1487,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "i",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: CSS Grid & Responsive | Konteks: menjaga konsistensi mutasi\n.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }",
@@ -1503,9 +1503,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #38 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] <",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "n",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Semantic HTML & A11y | Konteks: melacak progres dan skor akun\n<button type=\"button\" aria-expanded=\"false\" aria-controls=\"menu-panel\">Menu</button>",
@@ -1520,8 +1520,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #39 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] #",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "h"
     ],
     "correctIndex": 3,
@@ -1538,8 +1538,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "m",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Modern CSS Units & Functions | Konteks: menelusuri anomali latensi\n.hero-title { font-size: clamp(1.5rem, 2.5vw + 1rem, 3rem); }",
@@ -1555,8 +1555,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "s",
       "u",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Flexbox Layout | Konteks: memuat ringkasan metrik harian\n.box { display: flex; justify-content: space-between; align-items: center; }",
@@ -1571,9 +1571,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #42 • Fitur Live Search & Filter (50.000 entri katalog)] m",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: CSS Grid & Responsive | Konteks: menyaring hasil secara instan\n.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }",
@@ -1588,8 +1588,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #43 • Pipeline Autentikasi & Sesi (2.500 request/detik)] <",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "n"
     ],
     "correctIndex": 3,
@@ -1606,8 +1606,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "h",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Specificity & Cascade | Konteks: memproses tugas latar belakang\n@layer base, components, utilities;",
@@ -1623,8 +1623,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "m",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Modern CSS Units & Functions | Konteks: menyinkronkan perubahan state\n.hero-title { font-size: clamp(1.5rem, 2.5vw + 1rem, 3rem); }",
@@ -1639,9 +1639,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #46 • Layanan Ekspor & Laporan (250.000 baris data)] j",
     "options": [
       "s",
-      null,
+      "Opsi alternatif standar",
       "u",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Flexbox Layout | Konteks: menghasilkan arsip terstruktur\n.box { display: flex; justify-content: space-between; align-items: center; }",
@@ -1656,8 +1656,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #47 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] m",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "i"
     ],
     "correctIndex": 3,
@@ -1674,8 +1674,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Semantic HTML & A11y | Konteks: melacak progres dan skor akun\n<button type=\"button\" aria-expanded=\"false\" aria-controls=\"menu-panel\">Menu</button>",
@@ -1691,8 +1691,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "h",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Specificity & Cascade | Konteks: menggabungkan pembaruan lokal\n@layer base, components, utilities;",
@@ -1707,9 +1707,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #50 • Sistem Audit Log & Observabilitas (1 juta log/hari)] M",
     "options": [
       "m",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Modern CSS Units & Functions | Konteks: menelusuri anomali latensi\n.hero-title { font-size: clamp(1.5rem, 2.5vw + 1rem, 3rem); }",
@@ -2574,8 +2574,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "M",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -2592,8 +2592,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Closures & Scope | Konteks: menyaring hasil secara instan\nfunction createCounter() { let count = 0; return () => ++count; }",
@@ -2609,8 +2609,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Array & Functional Patterns | Konteks: memvalidasi kredensial pengguna\nconst grouped = Object.groupBy(items, (item) => item.category);",
@@ -2625,9 +2625,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #04 • Sistem Antrean & Notifikasi (100.000 event/jam)] M",
     "options": [
       "t",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Async & Event Loop | Konteks: memproses tugas latar belakang\nPromise.allSettled([fetchUser(), fetchStats()]).then(console.log);",
@@ -2642,8 +2642,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #05 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -2660,8 +2660,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Array & Functional Patterns | Konteks: menghasilkan arsip terstruktur\nconst grouped = Object.groupBy(items, (item) => item.category);",
@@ -2677,8 +2677,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Async & Event Loop | Konteks: menjaga konsistensi mutasi\nPromise.allSettled([fetchUser(), fetchStats()]).then(console.log);",
@@ -2693,9 +2693,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #08 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Closures & Scope | Konteks: melacak progres dan skor akun\nfunction createCounter() { let count = 0; return () => ++count; }",
@@ -2710,8 +2710,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #09 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] O",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -2728,8 +2728,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Async & Event Loop | Konteks: menelusuri anomali latensi\nPromise.allSettled([fetchUser(), fetchStats()]).then(console.log);",
@@ -2745,8 +2745,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Closures & Scope | Konteks: memuat ringkasan metrik harian\nfunction createCounter() { let count = 0; return () => ++count; }",
@@ -2761,9 +2761,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #12 • Fitur Live Search & Filter (50.000 entri katalog)] O",
     "options": [
       "e",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Array & Functional Patterns | Konteks: menyaring hasil secara instan\nconst grouped = Object.groupBy(items, (item) => item.category);",
@@ -2778,8 +2778,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #13 • Pipeline Autentikasi & Sesi (2.500 request/detik)] M",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -2796,8 +2796,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Closures & Scope | Konteks: memproses tugas latar belakang\nfunction createCounter() { let count = 0; return () => ++count; }",
@@ -2813,8 +2813,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Array & Functional Patterns | Konteks: menyinkronkan perubahan state\nconst grouped = Object.groupBy(items, (item) => item.category);",
@@ -2829,9 +2829,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #16 • Layanan Ekspor & Laporan (250.000 baris data)] M",
     "options": [
       "t",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Async & Event Loop | Konteks: menghasilkan arsip terstruktur\nPromise.allSettled([fetchUser(), fetchStats()]).then(console.log);",
@@ -2846,8 +2846,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #17 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -2864,8 +2864,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Array & Functional Patterns | Konteks: melacak progres dan skor akun\nconst grouped = Object.groupBy(items, (item) => item.category);",
@@ -2881,8 +2881,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Async & Event Loop | Konteks: menggabungkan pembaruan lokal\nPromise.allSettled([fetchUser(), fetchStats()]).then(console.log);",
@@ -2897,9 +2897,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #20 • Sistem Audit Log & Observabilitas (1 juta log/hari)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Closures & Scope | Konteks: menelusuri anomali latensi\nfunction createCounter() { let count = 0; return () => ++count; }",
@@ -2914,8 +2914,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #21 • Modul Dashboard Analitik (10.000 pengguna aktif)] O",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -2932,8 +2932,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Async & Event Loop | Konteks: menyaring hasil secara instan\nPromise.allSettled([fetchUser(), fetchStats()]).then(console.log);",
@@ -2949,8 +2949,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Closures & Scope | Konteks: memvalidasi kredensial pengguna\nfunction createCounter() { let count = 0; return () => ++count; }",
@@ -2965,9 +2965,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #24 • Sistem Antrean & Notifikasi (100.000 event/jam)] O",
     "options": [
       "e",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Array & Functional Patterns | Konteks: memproses tugas latar belakang\nconst grouped = Object.groupBy(items, (item) => item.category);",
@@ -2982,8 +2982,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #25 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] M",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -3000,8 +3000,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Closures & Scope | Konteks: menghasilkan arsip terstruktur\nfunction createCounter() { let count = 0; return () => ++count; }",
@@ -3017,8 +3017,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Array & Functional Patterns | Konteks: menjaga konsistensi mutasi\nconst grouped = Object.groupBy(items, (item) => item.category);",
@@ -3033,9 +3033,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #28 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] M",
     "options": [
       "t",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Async & Event Loop | Konteks: melacak progres dan skor akun\nPromise.allSettled([fetchUser(), fetchStats()]).then(console.log);",
@@ -3050,8 +3050,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #29 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -3068,8 +3068,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Array & Functional Patterns | Konteks: menelusuri anomali latensi\nconst grouped = Object.groupBy(items, (item) => item.category);",
@@ -3085,8 +3085,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Async & Event Loop | Konteks: memuat ringkasan metrik harian\nPromise.allSettled([fetchUser(), fetchStats()]).then(console.log);",
@@ -3101,9 +3101,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #32 • Fitur Live Search & Filter (50.000 entri katalog)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Closures & Scope | Konteks: menyaring hasil secara instan\nfunction createCounter() { let count = 0; return () => ++count; }",
@@ -3118,8 +3118,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #33 • Pipeline Autentikasi & Sesi (2.500 request/detik)] O",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -3136,8 +3136,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Async & Event Loop | Konteks: memproses tugas latar belakang\nPromise.allSettled([fetchUser(), fetchStats()]).then(console.log);",
@@ -3153,8 +3153,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Closures & Scope | Konteks: menyinkronkan perubahan state\nfunction createCounter() { let count = 0; return () => ++count; }",
@@ -3169,9 +3169,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #36 • Layanan Ekspor & Laporan (250.000 baris data)] O",
     "options": [
       "e",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Array & Functional Patterns | Konteks: menghasilkan arsip terstruktur\nconst grouped = Object.groupBy(items, (item) => item.category);",
@@ -3186,8 +3186,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #37 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] M",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -3204,8 +3204,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Closures & Scope | Konteks: melacak progres dan skor akun\nfunction createCounter() { let count = 0; return () => ++count; }",
@@ -3221,8 +3221,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Array & Functional Patterns | Konteks: menggabungkan pembaruan lokal\nconst grouped = Object.groupBy(items, (item) => item.category);",
@@ -3237,9 +3237,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #40 • Sistem Audit Log & Observabilitas (1 juta log/hari)] M",
     "options": [
       "t",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Async & Event Loop | Konteks: menelusuri anomali latensi\nPromise.allSettled([fetchUser(), fetchStats()]).then(console.log);",
@@ -3254,8 +3254,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #41 • Modul Dashboard Analitik (10.000 pengguna aktif)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -3272,8 +3272,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Array & Functional Patterns | Konteks: menyaring hasil secara instan\nconst grouped = Object.groupBy(items, (item) => item.category);",
@@ -3289,8 +3289,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Async & Event Loop | Konteks: memvalidasi kredensial pengguna\nPromise.allSettled([fetchUser(), fetchStats()]).then(console.log);",
@@ -3305,9 +3305,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #44 • Sistem Antrean & Notifikasi (100.000 event/jam)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Closures & Scope | Konteks: memproses tugas latar belakang\nfunction createCounter() { let count = 0; return () => ++count; }",
@@ -3322,8 +3322,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #45 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] O",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -3340,8 +3340,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Async & Event Loop | Konteks: menghasilkan arsip terstruktur\nPromise.allSettled([fetchUser(), fetchStats()]).then(console.log);",
@@ -3357,8 +3357,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Closures & Scope | Konteks: menjaga konsistensi mutasi\nfunction createCounter() { let count = 0; return () => ++count; }",
@@ -3373,9 +3373,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #48 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] O",
     "options": [
       "e",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Array & Functional Patterns | Konteks: melacak progres dan skor akun\nconst grouped = Object.groupBy(items, (item) => item.category);",
@@ -3390,8 +3390,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #49 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] M",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -3408,8 +3408,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Closures & Scope | Konteks: menelusuri anomali latensi\nfunction createCounter() { let count = 0; return () => ++count; }",
@@ -3425,8 +3425,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Async & Event Loop | Konteks: memuat ringkasan metrik harian\nPromise.allSettled([fetchUser(), fetchStats()]).then(console.log);",
@@ -3441,9 +3441,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "K",
     "options": [
       "m",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Closures & Scope | Konteks: menyaring hasil secara instan\nfunction createCounter() { let count = 0; return () => ++count; }",
@@ -3458,8 +3458,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "S",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -3476,8 +3476,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Async & Event Loop | Konteks: memproses tugas latar belakang\nPromise.allSettled([fetchUser(), fetchStats()]).then(console.log);",
@@ -3493,8 +3493,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "m",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Closures & Scope | Konteks: menyinkronkan perubahan state\nfunction createCounter() { let count = 0; return () => ++count; }",
@@ -3509,9 +3509,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #06 • Layanan Ekspor & Laporan (250.000 baris data)] S",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Array & Functional Patterns | Konteks: menghasilkan arsip terstruktur\nconst grouped = Object.groupBy(items, (item) => item.category);",
@@ -3526,8 +3526,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #07 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] m",
     "options": [
       "p",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "a"
     ],
     "correctIndex": 3,
@@ -3544,8 +3544,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "m",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Closures & Scope | Konteks: melacak progres dan skor akun\nfunction createCounter() { let count = 0; return () => ++count; }",
@@ -3561,8 +3561,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Array & Functional Patterns | Konteks: menggabungkan pembaruan lokal\nconst grouped = Object.groupBy(items, (item) => item.category);",
@@ -3577,9 +3577,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #10 • Sistem Audit Log & Observabilitas (1 juta log/hari)] m",
     "options": [
       "p",
-      null,
+      "Opsi alternatif standar",
       "a",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Async & Event Loop | Konteks: menelusuri anomali latensi\nPromise.allSettled([fetchUser(), fetchStats()]).then(console.log);",
@@ -3594,8 +3594,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #11 • Modul Dashboard Analitik (10.000 pengguna aktif)] K",
     "options": [
       "m",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -3612,8 +3612,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Array & Functional Patterns | Konteks: menyaring hasil secara instan\nconst grouped = Object.groupBy(items, (item) => item.category);",
@@ -3629,8 +3629,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Async & Event Loop | Konteks: memvalidasi kredensial pengguna\nPromise.allSettled([fetchUser(), fetchStats()]).then(console.log);",
@@ -3645,9 +3645,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #14 • Sistem Antrean & Notifikasi (100.000 event/jam)] K",
     "options": [
       "m",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Closures & Scope | Konteks: memproses tugas latar belakang\nfunction createCounter() { let count = 0; return () => ++count; }",
@@ -3662,8 +3662,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #15 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] S",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -3680,8 +3680,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Async & Event Loop | Konteks: menghasilkan arsip terstruktur\nPromise.allSettled([fetchUser(), fetchStats()]).then(console.log);",
@@ -3697,8 +3697,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "m",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Closures & Scope | Konteks: menjaga konsistensi mutasi\nfunction createCounter() { let count = 0; return () => ++count; }",
@@ -3713,9 +3713,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #18 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] S",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Array & Functional Patterns | Konteks: melacak progres dan skor akun\nconst grouped = Object.groupBy(items, (item) => item.category);",
@@ -3730,8 +3730,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #19 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] m",
     "options": [
       "p",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "a"
     ],
     "correctIndex": 3,
@@ -3748,8 +3748,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "m",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Closures & Scope | Konteks: menelusuri anomali latensi\nfunction createCounter() { let count = 0; return () => ++count; }",
@@ -3765,8 +3765,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Array & Functional Patterns | Konteks: memuat ringkasan metrik harian\nconst grouped = Object.groupBy(items, (item) => item.category);",
@@ -3781,9 +3781,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #22 • Fitur Live Search & Filter (50.000 entri katalog)] m",
     "options": [
       "p",
-      null,
+      "Opsi alternatif standar",
       "a",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Async & Event Loop | Konteks: menyaring hasil secara instan\nPromise.allSettled([fetchUser(), fetchStats()]).then(console.log);",
@@ -3798,8 +3798,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #23 • Pipeline Autentikasi & Sesi (2.500 request/detik)] K",
     "options": [
       "m",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -3816,8 +3816,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Array & Functional Patterns | Konteks: memproses tugas latar belakang\nconst grouped = Object.groupBy(items, (item) => item.category);",
@@ -3833,8 +3833,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Async & Event Loop | Konteks: menyinkronkan perubahan state\nPromise.allSettled([fetchUser(), fetchStats()]).then(console.log);",
@@ -3849,9 +3849,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #26 • Layanan Ekspor & Laporan (250.000 baris data)] K",
     "options": [
       "m",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Closures & Scope | Konteks: menghasilkan arsip terstruktur\nfunction createCounter() { let count = 0; return () => ++count; }",
@@ -3866,8 +3866,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #27 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] S",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -3884,8 +3884,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Async & Event Loop | Konteks: melacak progres dan skor akun\nPromise.allSettled([fetchUser(), fetchStats()]).then(console.log);",
@@ -3901,8 +3901,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "m",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Closures & Scope | Konteks: menggabungkan pembaruan lokal\nfunction createCounter() { let count = 0; return () => ++count; }",
@@ -3917,9 +3917,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #30 • Sistem Audit Log & Observabilitas (1 juta log/hari)] S",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Array & Functional Patterns | Konteks: menelusuri anomali latensi\nconst grouped = Object.groupBy(items, (item) => item.category);",
@@ -3934,8 +3934,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #31 • Modul Dashboard Analitik (10.000 pengguna aktif)] m",
     "options": [
       "p",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "a"
     ],
     "correctIndex": 3,
@@ -3952,8 +3952,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "m",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Closures & Scope | Konteks: menyaring hasil secara instan\nfunction createCounter() { let count = 0; return () => ++count; }",
@@ -3969,8 +3969,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Array & Functional Patterns | Konteks: memvalidasi kredensial pengguna\nconst grouped = Object.groupBy(items, (item) => item.category);",
@@ -3985,9 +3985,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #34 • Sistem Antrean & Notifikasi (100.000 event/jam)] m",
     "options": [
       "p",
-      null,
+      "Opsi alternatif standar",
       "a",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Async & Event Loop | Konteks: memproses tugas latar belakang\nPromise.allSettled([fetchUser(), fetchStats()]).then(console.log);",
@@ -4002,8 +4002,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #35 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] K",
     "options": [
       "m",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -4020,8 +4020,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Array & Functional Patterns | Konteks: menghasilkan arsip terstruktur\nconst grouped = Object.groupBy(items, (item) => item.category);",
@@ -4037,8 +4037,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Async & Event Loop | Konteks: menjaga konsistensi mutasi\nPromise.allSettled([fetchUser(), fetchStats()]).then(console.log);",
@@ -4053,9 +4053,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #38 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] K",
     "options": [
       "m",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Closures & Scope | Konteks: melacak progres dan skor akun\nfunction createCounter() { let count = 0; return () => ++count; }",
@@ -4070,8 +4070,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #39 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] S",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -4088,8 +4088,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Async & Event Loop | Konteks: menelusuri anomali latensi\nPromise.allSettled([fetchUser(), fetchStats()]).then(console.log);",
@@ -4105,8 +4105,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "m",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Closures & Scope | Konteks: memuat ringkasan metrik harian\nfunction createCounter() { let count = 0; return () => ++count; }",
@@ -4121,9 +4121,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #42 • Fitur Live Search & Filter (50.000 entri katalog)] S",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Array & Functional Patterns | Konteks: menyaring hasil secara instan\nconst grouped = Object.groupBy(items, (item) => item.category);",
@@ -4138,8 +4138,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #43 • Pipeline Autentikasi & Sesi (2.500 request/detik)] m",
     "options": [
       "p",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "a"
     ],
     "correctIndex": 3,
@@ -4156,8 +4156,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "m",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Closures & Scope | Konteks: memproses tugas latar belakang\nfunction createCounter() { let count = 0; return () => ++count; }",
@@ -4173,8 +4173,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Array & Functional Patterns | Konteks: menyinkronkan perubahan state\nconst grouped = Object.groupBy(items, (item) => item.category);",
@@ -4189,9 +4189,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #46 • Layanan Ekspor & Laporan (250.000 baris data)] m",
     "options": [
       "p",
-      null,
+      "Opsi alternatif standar",
       "a",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Async & Event Loop | Konteks: menghasilkan arsip terstruktur\nPromise.allSettled([fetchUser(), fetchStats()]).then(console.log);",
@@ -4206,8 +4206,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #47 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] K",
     "options": [
       "m",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -4224,8 +4224,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Array & Functional Patterns | Konteks: melacak progres dan skor akun\nconst grouped = Object.groupBy(items, (item) => item.category);",
@@ -4241,8 +4241,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Async & Event Loop | Konteks: menggabungkan pembaruan lokal\nPromise.allSettled([fetchUser(), fetchStats()]).then(console.log);",
@@ -4257,9 +4257,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #50 • Sistem Audit Log & Observabilitas (1 juta log/hari)] K",
     "options": [
       "m",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Closures & Scope | Konteks: menelusuri anomali latensi\nfunction createCounter() { let count = 0; return () => ++count; }",
@@ -5124,8 +5124,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "K",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "a"
     ],
     "correctIndex": 3,
@@ -5142,8 +5142,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "i",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: menyaring hasil secara instan\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -5159,8 +5159,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Type Narrowing & Safety | Konteks: memvalidasi kredensial pengguna\ntype ApiState = { status: \"ok\"; data: string[] } | { status: \"err\"; message: string };",
@@ -5175,9 +5175,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #04 • Sistem Antrean & Notifikasi (100.000 event/jam)] U",
     "options": [
       "i",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: memproses tugas latar belakang\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -5192,8 +5192,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #05 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] K",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "a"
     ],
     "correctIndex": 3,
@@ -5210,8 +5210,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "i",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: menghasilkan arsip terstruktur\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -5227,8 +5227,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Type Narrowing & Safety | Konteks: menjaga konsistensi mutasi\ntype ApiState = { status: \"ok\"; data: string[] } | { status: \"err\"; message: string };",
@@ -5243,9 +5243,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #08 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] U",
     "options": [
       "i",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: melacak progres dan skor akun\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -5260,8 +5260,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #09 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] K",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "a"
     ],
     "correctIndex": 3,
@@ -5278,8 +5278,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "i",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: menelusuri anomali latensi\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -5295,8 +5295,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Type Narrowing & Safety | Konteks: memuat ringkasan metrik harian\ntype ApiState = { status: \"ok\"; data: string[] } | { status: \"err\"; message: string };",
@@ -5311,9 +5311,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #12 • Fitur Live Search & Filter (50.000 entri katalog)] U",
     "options": [
       "i",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: menyaring hasil secara instan\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -5328,8 +5328,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #13 • Pipeline Autentikasi & Sesi (2.500 request/detik)] K",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "a"
     ],
     "correctIndex": 3,
@@ -5346,8 +5346,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "i",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: memproses tugas latar belakang\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -5363,8 +5363,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Type Narrowing & Safety | Konteks: menyinkronkan perubahan state\ntype ApiState = { status: \"ok\"; data: string[] } | { status: \"err\"; message: string };",
@@ -5379,9 +5379,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #16 • Layanan Ekspor & Laporan (250.000 baris data)] U",
     "options": [
       "i",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: menghasilkan arsip terstruktur\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -5396,8 +5396,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #17 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] K",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "a"
     ],
     "correctIndex": 3,
@@ -5414,8 +5414,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "i",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: melacak progres dan skor akun\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -5431,8 +5431,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Type Narrowing & Safety | Konteks: menggabungkan pembaruan lokal\ntype ApiState = { status: \"ok\"; data: string[] } | { status: \"err\"; message: string };",
@@ -5447,9 +5447,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #20 • Sistem Audit Log & Observabilitas (1 juta log/hari)] U",
     "options": [
       "i",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: menelusuri anomali latensi\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -5464,8 +5464,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #21 • Modul Dashboard Analitik (10.000 pengguna aktif)] K",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "a"
     ],
     "correctIndex": 3,
@@ -5482,8 +5482,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "i",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: menyaring hasil secara instan\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -5499,8 +5499,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Type Narrowing & Safety | Konteks: memvalidasi kredensial pengguna\ntype ApiState = { status: \"ok\"; data: string[] } | { status: \"err\"; message: string };",
@@ -5515,9 +5515,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #24 • Sistem Antrean & Notifikasi (100.000 event/jam)] U",
     "options": [
       "i",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: memproses tugas latar belakang\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -5532,8 +5532,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #25 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] K",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "a"
     ],
     "correctIndex": 3,
@@ -5550,8 +5550,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "i",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: menghasilkan arsip terstruktur\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -5567,8 +5567,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Type Narrowing & Safety | Konteks: menjaga konsistensi mutasi\ntype ApiState = { status: \"ok\"; data: string[] } | { status: \"err\"; message: string };",
@@ -5583,9 +5583,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #28 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] U",
     "options": [
       "i",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: melacak progres dan skor akun\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -5600,8 +5600,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #29 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] K",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "a"
     ],
     "correctIndex": 3,
@@ -5618,8 +5618,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "i",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: menelusuri anomali latensi\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -5635,8 +5635,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Type Narrowing & Safety | Konteks: memuat ringkasan metrik harian\ntype ApiState = { status: \"ok\"; data: string[] } | { status: \"err\"; message: string };",
@@ -5651,9 +5651,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #32 • Fitur Live Search & Filter (50.000 entri katalog)] U",
     "options": [
       "i",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: menyaring hasil secara instan\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -5668,8 +5668,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #33 • Pipeline Autentikasi & Sesi (2.500 request/detik)] K",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "a"
     ],
     "correctIndex": 3,
@@ -5686,8 +5686,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "i",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: memproses tugas latar belakang\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -5703,8 +5703,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Type Narrowing & Safety | Konteks: menyinkronkan perubahan state\ntype ApiState = { status: \"ok\"; data: string[] } | { status: \"err\"; message: string };",
@@ -5719,9 +5719,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #36 • Layanan Ekspor & Laporan (250.000 baris data)] U",
     "options": [
       "i",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: menghasilkan arsip terstruktur\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -5736,8 +5736,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #37 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] K",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "a"
     ],
     "correctIndex": 3,
@@ -5754,8 +5754,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "i",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: melacak progres dan skor akun\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -5771,8 +5771,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Type Narrowing & Safety | Konteks: menggabungkan pembaruan lokal\ntype ApiState = { status: \"ok\"; data: string[] } | { status: \"err\"; message: string };",
@@ -5787,9 +5787,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #40 • Sistem Audit Log & Observabilitas (1 juta log/hari)] U",
     "options": [
       "i",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: menelusuri anomali latensi\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -5804,8 +5804,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #41 • Modul Dashboard Analitik (10.000 pengguna aktif)] K",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "a"
     ],
     "correctIndex": 3,
@@ -5822,8 +5822,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "i",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: menyaring hasil secara instan\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -5839,8 +5839,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Type Narrowing & Safety | Konteks: memvalidasi kredensial pengguna\ntype ApiState = { status: \"ok\"; data: string[] } | { status: \"err\"; message: string };",
@@ -5855,9 +5855,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #44 • Sistem Antrean & Notifikasi (100.000 event/jam)] U",
     "options": [
       "i",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: memproses tugas latar belakang\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -5872,8 +5872,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #45 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] K",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "a"
     ],
     "correctIndex": 3,
@@ -5890,8 +5890,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "i",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: menghasilkan arsip terstruktur\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -5907,8 +5907,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Type Narrowing & Safety | Konteks: menjaga konsistensi mutasi\ntype ApiState = { status: \"ok\"; data: string[] } | { status: \"err\"; message: string };",
@@ -5923,9 +5923,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #48 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] U",
     "options": [
       "i",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: melacak progres dan skor akun\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -5940,8 +5940,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #49 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] K",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "a"
     ],
     "correctIndex": 3,
@@ -5958,8 +5958,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "i",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: menelusuri anomali latensi\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -5975,8 +5975,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Type Narrowing & Safety | Konteks: memuat ringkasan metrik harian\ntype ApiState = { status: \"ok\"; data: string[] } | { status: \"err\"; message: string };",
@@ -5991,9 +5991,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "P",
     "options": [
       "c",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: menyaring hasil secara instan\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -6008,8 +6008,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #03 • Pipeline Autentikasi & Sesi (2.500 request/detik)] i",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "n"
     ],
     "correctIndex": 3,
@@ -6026,8 +6026,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "c",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: memproses tugas latar belakang\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -6043,8 +6043,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Type Narrowing & Safety | Konteks: menyinkronkan perubahan state\ntype ApiState = { status: \"ok\"; data: string[] } | { status: \"err\"; message: string };",
@@ -6059,9 +6059,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #06 • Layanan Ekspor & Laporan (250.000 baris data)] P",
     "options": [
       "c",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: menghasilkan arsip terstruktur\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -6076,8 +6076,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #07 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] i",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "n"
     ],
     "correctIndex": 3,
@@ -6094,8 +6094,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "c",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: melacak progres dan skor akun\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -6111,8 +6111,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Type Narrowing & Safety | Konteks: menggabungkan pembaruan lokal\ntype ApiState = { status: \"ok\"; data: string[] } | { status: \"err\"; message: string };",
@@ -6127,9 +6127,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #10 • Sistem Audit Log & Observabilitas (1 juta log/hari)] P",
     "options": [
       "c",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: menelusuri anomali latensi\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -6144,8 +6144,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #11 • Modul Dashboard Analitik (10.000 pengguna aktif)] i",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "n"
     ],
     "correctIndex": 3,
@@ -6162,8 +6162,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "c",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: menyaring hasil secara instan\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -6179,8 +6179,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Type Narrowing & Safety | Konteks: memvalidasi kredensial pengguna\ntype ApiState = { status: \"ok\"; data: string[] } | { status: \"err\"; message: string };",
@@ -6195,9 +6195,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #14 • Sistem Antrean & Notifikasi (100.000 event/jam)] P",
     "options": [
       "c",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: memproses tugas latar belakang\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -6212,8 +6212,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #15 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] i",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "n"
     ],
     "correctIndex": 3,
@@ -6230,8 +6230,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "c",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: menghasilkan arsip terstruktur\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -6247,8 +6247,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Type Narrowing & Safety | Konteks: menjaga konsistensi mutasi\ntype ApiState = { status: \"ok\"; data: string[] } | { status: \"err\"; message: string };",
@@ -6263,9 +6263,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #18 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] P",
     "options": [
       "c",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: melacak progres dan skor akun\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -6280,8 +6280,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #19 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] i",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "n"
     ],
     "correctIndex": 3,
@@ -6298,8 +6298,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "c",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: menelusuri anomali latensi\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -6315,8 +6315,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Type Narrowing & Safety | Konteks: memuat ringkasan metrik harian\ntype ApiState = { status: \"ok\"; data: string[] } | { status: \"err\"; message: string };",
@@ -6331,9 +6331,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #22 • Fitur Live Search & Filter (50.000 entri katalog)] P",
     "options": [
       "c",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: menyaring hasil secara instan\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -6348,8 +6348,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #23 • Pipeline Autentikasi & Sesi (2.500 request/detik)] i",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "n"
     ],
     "correctIndex": 3,
@@ -6366,8 +6366,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "c",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: memproses tugas latar belakang\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -6383,8 +6383,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Type Narrowing & Safety | Konteks: menyinkronkan perubahan state\ntype ApiState = { status: \"ok\"; data: string[] } | { status: \"err\"; message: string };",
@@ -6399,9 +6399,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #26 • Layanan Ekspor & Laporan (250.000 baris data)] P",
     "options": [
       "c",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: menghasilkan arsip terstruktur\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -6416,8 +6416,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #27 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] i",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "n"
     ],
     "correctIndex": 3,
@@ -6434,8 +6434,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "c",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: melacak progres dan skor akun\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -6451,8 +6451,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Type Narrowing & Safety | Konteks: menggabungkan pembaruan lokal\ntype ApiState = { status: \"ok\"; data: string[] } | { status: \"err\"; message: string };",
@@ -6467,9 +6467,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #30 • Sistem Audit Log & Observabilitas (1 juta log/hari)] P",
     "options": [
       "c",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: menelusuri anomali latensi\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -6484,8 +6484,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #31 • Modul Dashboard Analitik (10.000 pengguna aktif)] i",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "n"
     ],
     "correctIndex": 3,
@@ -6502,8 +6502,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "c",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: menyaring hasil secara instan\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -6519,8 +6519,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Type Narrowing & Safety | Konteks: memvalidasi kredensial pengguna\ntype ApiState = { status: \"ok\"; data: string[] } | { status: \"err\"; message: string };",
@@ -6535,9 +6535,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #34 • Sistem Antrean & Notifikasi (100.000 event/jam)] P",
     "options": [
       "c",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: memproses tugas latar belakang\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -6552,8 +6552,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #35 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] i",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "n"
     ],
     "correctIndex": 3,
@@ -6570,8 +6570,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "c",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: menghasilkan arsip terstruktur\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -6587,8 +6587,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Type Narrowing & Safety | Konteks: menjaga konsistensi mutasi\ntype ApiState = { status: \"ok\"; data: string[] } | { status: \"err\"; message: string };",
@@ -6603,9 +6603,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #38 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] P",
     "options": [
       "c",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: melacak progres dan skor akun\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -6620,8 +6620,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #39 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] i",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "n"
     ],
     "correctIndex": 3,
@@ -6638,8 +6638,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "c",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: menelusuri anomali latensi\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -6655,8 +6655,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Type Narrowing & Safety | Konteks: memuat ringkasan metrik harian\ntype ApiState = { status: \"ok\"; data: string[] } | { status: \"err\"; message: string };",
@@ -6671,9 +6671,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #42 • Fitur Live Search & Filter (50.000 entri katalog)] P",
     "options": [
       "c",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: menyaring hasil secara instan\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -6688,8 +6688,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #43 • Pipeline Autentikasi & Sesi (2.500 request/detik)] i",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "n"
     ],
     "correctIndex": 3,
@@ -6706,8 +6706,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "c",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: memproses tugas latar belakang\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -6723,8 +6723,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Type Narrowing & Safety | Konteks: menyinkronkan perubahan state\ntype ApiState = { status: \"ok\"; data: string[] } | { status: \"err\"; message: string };",
@@ -6739,9 +6739,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #46 • Layanan Ekspor & Laporan (250.000 baris data)] P",
     "options": [
       "c",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: menghasilkan arsip terstruktur\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -6756,8 +6756,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #47 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] i",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "n"
     ],
     "correctIndex": 3,
@@ -6774,8 +6774,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "c",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: melacak progres dan skor akun\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -6791,8 +6791,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Type Narrowing & Safety | Konteks: menggabungkan pembaruan lokal\ntype ApiState = { status: \"ok\"; data: string[] } | { status: \"err\"; message: string };",
@@ -6807,9 +6807,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #50 • Sistem Audit Log & Observabilitas (1 juta log/hari)] P",
     "options": [
       "c",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Generics & Utility Types | Konteks: menelusuri anomali latensi\nfunction pickProp<T, K extends keyof T>(obj: T, key: K): T[K] { return obj[key]; }",
@@ -7674,8 +7674,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "H",
     "options": [
       "o",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -7692,8 +7692,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "l",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: menyaring hasil secara instan\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -7709,8 +7709,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hooks & Rendering | Konteks: memvalidasi kredensial pengguna\nconst [isPending, startTransition] = useTransition();",
@@ -7725,9 +7725,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #04 • Sistem Antrean & Notifikasi (100.000 event/jam)] F",
     "options": [
       "l",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: memproses tugas latar belakang\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -7742,8 +7742,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #05 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] H",
     "options": [
       "o",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -7760,8 +7760,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "l",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: menghasilkan arsip terstruktur\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -7777,8 +7777,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hooks & Rendering | Konteks: menjaga konsistensi mutasi\nconst [isPending, startTransition] = useTransition();",
@@ -7793,9 +7793,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #08 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] F",
     "options": [
       "l",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: melacak progres dan skor akun\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -7810,8 +7810,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #09 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] H",
     "options": [
       "o",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -7828,8 +7828,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "l",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: menelusuri anomali latensi\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -7845,8 +7845,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hooks & Rendering | Konteks: memuat ringkasan metrik harian\nconst [isPending, startTransition] = useTransition();",
@@ -7861,9 +7861,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #12 • Fitur Live Search & Filter (50.000 entri katalog)] F",
     "options": [
       "l",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: menyaring hasil secara instan\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -7878,8 +7878,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #13 • Pipeline Autentikasi & Sesi (2.500 request/detik)] H",
     "options": [
       "o",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -7896,8 +7896,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "l",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: memproses tugas latar belakang\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -7913,8 +7913,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hooks & Rendering | Konteks: menyinkronkan perubahan state\nconst [isPending, startTransition] = useTransition();",
@@ -7929,9 +7929,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #16 • Layanan Ekspor & Laporan (250.000 baris data)] F",
     "options": [
       "l",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: menghasilkan arsip terstruktur\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -7946,8 +7946,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #17 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] H",
     "options": [
       "o",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -7964,8 +7964,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "l",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: melacak progres dan skor akun\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -7981,8 +7981,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hooks & Rendering | Konteks: menggabungkan pembaruan lokal\nconst [isPending, startTransition] = useTransition();",
@@ -7997,9 +7997,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #20 • Sistem Audit Log & Observabilitas (1 juta log/hari)] F",
     "options": [
       "l",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: menelusuri anomali latensi\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -8014,8 +8014,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #21 • Modul Dashboard Analitik (10.000 pengguna aktif)] H",
     "options": [
       "o",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -8032,8 +8032,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "l",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: menyaring hasil secara instan\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -8049,8 +8049,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hooks & Rendering | Konteks: memvalidasi kredensial pengguna\nconst [isPending, startTransition] = useTransition();",
@@ -8065,9 +8065,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #24 • Sistem Antrean & Notifikasi (100.000 event/jam)] F",
     "options": [
       "l",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: memproses tugas latar belakang\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -8082,8 +8082,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #25 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] H",
     "options": [
       "o",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -8100,8 +8100,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "l",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: menghasilkan arsip terstruktur\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -8117,8 +8117,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hooks & Rendering | Konteks: menjaga konsistensi mutasi\nconst [isPending, startTransition] = useTransition();",
@@ -8133,9 +8133,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #28 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] F",
     "options": [
       "l",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: melacak progres dan skor akun\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -8150,8 +8150,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #29 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] H",
     "options": [
       "o",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -8168,8 +8168,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "l",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: menelusuri anomali latensi\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -8185,8 +8185,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hooks & Rendering | Konteks: memuat ringkasan metrik harian\nconst [isPending, startTransition] = useTransition();",
@@ -8201,9 +8201,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #32 • Fitur Live Search & Filter (50.000 entri katalog)] F",
     "options": [
       "l",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: menyaring hasil secara instan\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -8218,8 +8218,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #33 • Pipeline Autentikasi & Sesi (2.500 request/detik)] H",
     "options": [
       "o",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -8236,8 +8236,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "l",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: memproses tugas latar belakang\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -8253,8 +8253,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hooks & Rendering | Konteks: menyinkronkan perubahan state\nconst [isPending, startTransition] = useTransition();",
@@ -8269,9 +8269,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #36 • Layanan Ekspor & Laporan (250.000 baris data)] F",
     "options": [
       "l",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: menghasilkan arsip terstruktur\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -8286,8 +8286,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #37 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] H",
     "options": [
       "o",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -8304,8 +8304,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "l",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: melacak progres dan skor akun\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -8321,8 +8321,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hooks & Rendering | Konteks: menggabungkan pembaruan lokal\nconst [isPending, startTransition] = useTransition();",
@@ -8337,9 +8337,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #40 • Sistem Audit Log & Observabilitas (1 juta log/hari)] F",
     "options": [
       "l",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: menelusuri anomali latensi\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -8354,8 +8354,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #41 • Modul Dashboard Analitik (10.000 pengguna aktif)] H",
     "options": [
       "o",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -8372,8 +8372,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "l",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: menyaring hasil secara instan\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -8389,8 +8389,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hooks & Rendering | Konteks: memvalidasi kredensial pengguna\nconst [isPending, startTransition] = useTransition();",
@@ -8405,9 +8405,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #44 • Sistem Antrean & Notifikasi (100.000 event/jam)] F",
     "options": [
       "l",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: memproses tugas latar belakang\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -8422,8 +8422,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #45 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] H",
     "options": [
       "o",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -8440,8 +8440,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "l",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: menghasilkan arsip terstruktur\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -8457,8 +8457,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hooks & Rendering | Konteks: menjaga konsistensi mutasi\nconst [isPending, startTransition] = useTransition();",
@@ -8473,9 +8473,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #48 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] F",
     "options": [
       "l",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: melacak progres dan skor akun\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -8490,8 +8490,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #49 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] H",
     "options": [
       "o",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -8508,8 +8508,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "l",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: menelusuri anomali latensi\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -8525,8 +8525,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "s",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hooks & Rendering | Konteks: memuat ringkasan metrik harian\nconst [isPending, startTransition] = useTransition();",
@@ -8541,9 +8541,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "e",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: menyaring hasil secara instan\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -8558,8 +8558,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #03 • Pipeline Autentikasi & Sesi (2.500 request/detik)] u",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "s"
     ],
     "correctIndex": 3,
@@ -8576,8 +8576,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: memproses tugas latar belakang\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -8593,8 +8593,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "s",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hooks & Rendering | Konteks: menyinkronkan perubahan state\nconst [isPending, startTransition] = useTransition();",
@@ -8609,9 +8609,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #06 • Layanan Ekspor & Laporan (250.000 baris data)] e",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: menghasilkan arsip terstruktur\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -8626,8 +8626,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #07 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] u",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "s"
     ],
     "correctIndex": 3,
@@ -8644,8 +8644,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: melacak progres dan skor akun\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -8661,8 +8661,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "s",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hooks & Rendering | Konteks: menggabungkan pembaruan lokal\nconst [isPending, startTransition] = useTransition();",
@@ -8677,9 +8677,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #10 • Sistem Audit Log & Observabilitas (1 juta log/hari)] e",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: menelusuri anomali latensi\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -8694,8 +8694,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #11 • Modul Dashboard Analitik (10.000 pengguna aktif)] u",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "s"
     ],
     "correctIndex": 3,
@@ -8712,8 +8712,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: menyaring hasil secara instan\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -8729,8 +8729,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "s",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hooks & Rendering | Konteks: memvalidasi kredensial pengguna\nconst [isPending, startTransition] = useTransition();",
@@ -8745,9 +8745,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #14 • Sistem Antrean & Notifikasi (100.000 event/jam)] e",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: memproses tugas latar belakang\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -8762,8 +8762,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #15 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] u",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "s"
     ],
     "correctIndex": 3,
@@ -8780,8 +8780,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: menghasilkan arsip terstruktur\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -8797,8 +8797,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "s",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hooks & Rendering | Konteks: menjaga konsistensi mutasi\nconst [isPending, startTransition] = useTransition();",
@@ -8813,9 +8813,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #18 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] e",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: melacak progres dan skor akun\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -8830,8 +8830,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #19 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] u",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "s"
     ],
     "correctIndex": 3,
@@ -8848,8 +8848,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: menelusuri anomali latensi\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -8865,8 +8865,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "s",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hooks & Rendering | Konteks: memuat ringkasan metrik harian\nconst [isPending, startTransition] = useTransition();",
@@ -8881,9 +8881,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #22 • Fitur Live Search & Filter (50.000 entri katalog)] e",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: menyaring hasil secara instan\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -8898,8 +8898,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #23 • Pipeline Autentikasi & Sesi (2.500 request/detik)] u",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "s"
     ],
     "correctIndex": 3,
@@ -8916,8 +8916,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: memproses tugas latar belakang\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -8933,8 +8933,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "s",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hooks & Rendering | Konteks: menyinkronkan perubahan state\nconst [isPending, startTransition] = useTransition();",
@@ -8949,9 +8949,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #26 • Layanan Ekspor & Laporan (250.000 baris data)] e",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: menghasilkan arsip terstruktur\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -8966,8 +8966,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #27 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] u",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "s"
     ],
     "correctIndex": 3,
@@ -8984,8 +8984,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: melacak progres dan skor akun\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -9001,8 +9001,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "s",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hooks & Rendering | Konteks: menggabungkan pembaruan lokal\nconst [isPending, startTransition] = useTransition();",
@@ -9017,9 +9017,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #30 • Sistem Audit Log & Observabilitas (1 juta log/hari)] e",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: menelusuri anomali latensi\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -9034,8 +9034,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #31 • Modul Dashboard Analitik (10.000 pengguna aktif)] u",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "s"
     ],
     "correctIndex": 3,
@@ -9052,8 +9052,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: menyaring hasil secara instan\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -9069,8 +9069,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "s",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hooks & Rendering | Konteks: memvalidasi kredensial pengguna\nconst [isPending, startTransition] = useTransition();",
@@ -9085,9 +9085,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #34 • Sistem Antrean & Notifikasi (100.000 event/jam)] e",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: memproses tugas latar belakang\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -9102,8 +9102,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #35 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] u",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "s"
     ],
     "correctIndex": 3,
@@ -9120,8 +9120,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: menghasilkan arsip terstruktur\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -9137,8 +9137,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "s",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hooks & Rendering | Konteks: menjaga konsistensi mutasi\nconst [isPending, startTransition] = useTransition();",
@@ -9153,9 +9153,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #38 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] e",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: melacak progres dan skor akun\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -9170,8 +9170,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #39 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] u",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "s"
     ],
     "correctIndex": 3,
@@ -9188,8 +9188,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: menelusuri anomali latensi\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -9205,8 +9205,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "s",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hooks & Rendering | Konteks: memuat ringkasan metrik harian\nconst [isPending, startTransition] = useTransition();",
@@ -9221,9 +9221,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #42 • Fitur Live Search & Filter (50.000 entri katalog)] e",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: menyaring hasil secara instan\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -9238,8 +9238,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #43 • Pipeline Autentikasi & Sesi (2.500 request/detik)] u",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "s"
     ],
     "correctIndex": 3,
@@ -9256,8 +9256,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: memproses tugas latar belakang\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -9273,8 +9273,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "s",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hooks & Rendering | Konteks: menyinkronkan perubahan state\nconst [isPending, startTransition] = useTransition();",
@@ -9289,9 +9289,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #46 • Layanan Ekspor & Laporan (250.000 baris data)] e",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: menghasilkan arsip terstruktur\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -9306,8 +9306,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #47 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] u",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "s"
     ],
     "correctIndex": 3,
@@ -9324,8 +9324,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: melacak progres dan skor akun\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -9341,8 +9341,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "s",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hooks & Rendering | Konteks: menggabungkan pembaruan lokal\nconst [isPending, startTransition] = useTransition();",
@@ -9357,9 +9357,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #50 • Sistem Audit Log & Observabilitas (1 juta log/hari)] e",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Next.js App Router | Konteks: menelusuri anomali latensi\nexport async function generateMetadata({ params }): Promise<Metadata> { ... }",
@@ -10224,8 +10224,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "O",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -10242,8 +10242,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "d",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: menyaring hasil secara instan\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -10259,8 +10259,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Async | Konteks: memvalidasi kredensial pengguna\nFuture<String> fetchTitle() async { return await api.getTitle(); }",
@@ -10275,9 +10275,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #04 • Sistem Antrean & Notifikasi (100.000 event/jam)] W",
     "options": [
       "d",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: memproses tugas latar belakang\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -10292,8 +10292,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #05 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] O",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -10310,8 +10310,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "d",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: menghasilkan arsip terstruktur\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -10327,8 +10327,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Async | Konteks: menjaga konsistensi mutasi\nFuture<String> fetchTitle() async { return await api.getTitle(); }",
@@ -10343,9 +10343,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #08 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] W",
     "options": [
       "d",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: melacak progres dan skor akun\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -10360,8 +10360,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #09 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] O",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -10378,8 +10378,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "d",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: menelusuri anomali latensi\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -10395,8 +10395,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Async | Konteks: memuat ringkasan metrik harian\nFuture<String> fetchTitle() async { return await api.getTitle(); }",
@@ -10411,9 +10411,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #12 • Fitur Live Search & Filter (50.000 entri katalog)] W",
     "options": [
       "d",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: menyaring hasil secara instan\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -10428,8 +10428,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #13 • Pipeline Autentikasi & Sesi (2.500 request/detik)] O",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -10446,8 +10446,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "d",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: memproses tugas latar belakang\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -10463,8 +10463,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Async | Konteks: menyinkronkan perubahan state\nFuture<String> fetchTitle() async { return await api.getTitle(); }",
@@ -10479,9 +10479,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #16 • Layanan Ekspor & Laporan (250.000 baris data)] W",
     "options": [
       "d",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: menghasilkan arsip terstruktur\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -10496,8 +10496,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #17 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] O",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -10514,8 +10514,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "d",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: melacak progres dan skor akun\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -10531,8 +10531,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Async | Konteks: menggabungkan pembaruan lokal\nFuture<String> fetchTitle() async { return await api.getTitle(); }",
@@ -10547,9 +10547,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #20 • Sistem Audit Log & Observabilitas (1 juta log/hari)] W",
     "options": [
       "d",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: menelusuri anomali latensi\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -10564,8 +10564,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #21 • Modul Dashboard Analitik (10.000 pengguna aktif)] O",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -10582,8 +10582,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "d",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: menyaring hasil secara instan\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -10599,8 +10599,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Async | Konteks: memvalidasi kredensial pengguna\nFuture<String> fetchTitle() async { return await api.getTitle(); }",
@@ -10615,9 +10615,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #24 • Sistem Antrean & Notifikasi (100.000 event/jam)] W",
     "options": [
       "d",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: memproses tugas latar belakang\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -10632,8 +10632,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #25 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] O",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -10650,8 +10650,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "d",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: menghasilkan arsip terstruktur\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -10667,8 +10667,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Async | Konteks: menjaga konsistensi mutasi\nFuture<String> fetchTitle() async { return await api.getTitle(); }",
@@ -10683,9 +10683,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #28 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] W",
     "options": [
       "d",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: melacak progres dan skor akun\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -10700,8 +10700,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #29 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] O",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -10718,8 +10718,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "d",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: menelusuri anomali latensi\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -10735,8 +10735,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Async | Konteks: memuat ringkasan metrik harian\nFuture<String> fetchTitle() async { return await api.getTitle(); }",
@@ -10751,9 +10751,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #32 • Fitur Live Search & Filter (50.000 entri katalog)] W",
     "options": [
       "d",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: menyaring hasil secara instan\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -10768,8 +10768,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #33 • Pipeline Autentikasi & Sesi (2.500 request/detik)] O",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -10786,8 +10786,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "d",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: memproses tugas latar belakang\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -10803,8 +10803,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Async | Konteks: menyinkronkan perubahan state\nFuture<String> fetchTitle() async { return await api.getTitle(); }",
@@ -10819,9 +10819,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #36 • Layanan Ekspor & Laporan (250.000 baris data)] W",
     "options": [
       "d",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: menghasilkan arsip terstruktur\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -10836,8 +10836,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #37 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] O",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -10854,8 +10854,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "d",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: melacak progres dan skor akun\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -10871,8 +10871,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Async | Konteks: menggabungkan pembaruan lokal\nFuture<String> fetchTitle() async { return await api.getTitle(); }",
@@ -10887,9 +10887,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #40 • Sistem Audit Log & Observabilitas (1 juta log/hari)] W",
     "options": [
       "d",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: menelusuri anomali latensi\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -10904,8 +10904,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #41 • Modul Dashboard Analitik (10.000 pengguna aktif)] O",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -10922,8 +10922,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "d",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: menyaring hasil secara instan\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -10939,8 +10939,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Async | Konteks: memvalidasi kredensial pengguna\nFuture<String> fetchTitle() async { return await api.getTitle(); }",
@@ -10955,9 +10955,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #44 • Sistem Antrean & Notifikasi (100.000 event/jam)] W",
     "options": [
       "d",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: memproses tugas latar belakang\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -10972,8 +10972,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #45 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] O",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -10990,8 +10990,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "d",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: menghasilkan arsip terstruktur\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -11007,8 +11007,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Async | Konteks: menjaga konsistensi mutasi\nFuture<String> fetchTitle() async { return await api.getTitle(); }",
@@ -11023,9 +11023,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #48 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] W",
     "options": [
       "d",
-      null,
+      "Opsi alternatif standar",
       "i",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: melacak progres dan skor akun\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -11040,8 +11040,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #49 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] O",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -11058,8 +11058,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "i",
       "d",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: menelusuri anomali latensi\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -11075,8 +11075,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       " ",
       "?",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Async | Konteks: memuat ringkasan metrik harian\nFuture<String> fetchTitle() async { return await api.getTitle(); }",
@@ -11091,9 +11091,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "R",
     "options": [
       "w",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: menyaring hasil secara instan\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -11108,8 +11108,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #03 • Pipeline Autentikasi & Sesi (2.500 request/detik)] ?",
     "options": [
       " ",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "?"
     ],
     "correctIndex": 3,
@@ -11126,8 +11126,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "w",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: memproses tugas latar belakang\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -11143,8 +11143,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       " ",
       "?",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Async | Konteks: menyinkronkan perubahan state\nFuture<String> fetchTitle() async { return await api.getTitle(); }",
@@ -11159,9 +11159,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #06 • Layanan Ekspor & Laporan (250.000 baris data)] R",
     "options": [
       "w",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: menghasilkan arsip terstruktur\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -11176,8 +11176,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #07 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] ?",
     "options": [
       " ",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "?"
     ],
     "correctIndex": 3,
@@ -11194,8 +11194,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "w",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: melacak progres dan skor akun\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -11211,8 +11211,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       " ",
       "?",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Async | Konteks: menggabungkan pembaruan lokal\nFuture<String> fetchTitle() async { return await api.getTitle(); }",
@@ -11227,9 +11227,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #10 • Sistem Audit Log & Observabilitas (1 juta log/hari)] R",
     "options": [
       "w",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: menelusuri anomali latensi\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -11244,8 +11244,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #11 • Modul Dashboard Analitik (10.000 pengguna aktif)] ?",
     "options": [
       " ",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "?"
     ],
     "correctIndex": 3,
@@ -11262,8 +11262,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "w",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: menyaring hasil secara instan\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -11279,8 +11279,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       " ",
       "?",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Async | Konteks: memvalidasi kredensial pengguna\nFuture<String> fetchTitle() async { return await api.getTitle(); }",
@@ -11295,9 +11295,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #14 • Sistem Antrean & Notifikasi (100.000 event/jam)] R",
     "options": [
       "w",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: memproses tugas latar belakang\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -11312,8 +11312,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #15 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] ?",
     "options": [
       " ",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "?"
     ],
     "correctIndex": 3,
@@ -11330,8 +11330,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "w",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: menghasilkan arsip terstruktur\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -11347,8 +11347,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       " ",
       "?",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Async | Konteks: menjaga konsistensi mutasi\nFuture<String> fetchTitle() async { return await api.getTitle(); }",
@@ -11363,9 +11363,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #18 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] R",
     "options": [
       "w",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: melacak progres dan skor akun\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -11380,8 +11380,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #19 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] ?",
     "options": [
       " ",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "?"
     ],
     "correctIndex": 3,
@@ -11398,8 +11398,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "w",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: menelusuri anomali latensi\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -11415,8 +11415,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       " ",
       "?",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Async | Konteks: memuat ringkasan metrik harian\nFuture<String> fetchTitle() async { return await api.getTitle(); }",
@@ -11431,9 +11431,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #22 • Fitur Live Search & Filter (50.000 entri katalog)] R",
     "options": [
       "w",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: menyaring hasil secara instan\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -11448,8 +11448,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #23 • Pipeline Autentikasi & Sesi (2.500 request/detik)] ?",
     "options": [
       " ",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "?"
     ],
     "correctIndex": 3,
@@ -11466,8 +11466,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "w",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: memproses tugas latar belakang\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -11483,8 +11483,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       " ",
       "?",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Async | Konteks: menyinkronkan perubahan state\nFuture<String> fetchTitle() async { return await api.getTitle(); }",
@@ -11499,9 +11499,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #26 • Layanan Ekspor & Laporan (250.000 baris data)] R",
     "options": [
       "w",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: menghasilkan arsip terstruktur\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -11516,8 +11516,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #27 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] ?",
     "options": [
       " ",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "?"
     ],
     "correctIndex": 3,
@@ -11534,8 +11534,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "w",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: melacak progres dan skor akun\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -11551,8 +11551,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       " ",
       "?",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Async | Konteks: menggabungkan pembaruan lokal\nFuture<String> fetchTitle() async { return await api.getTitle(); }",
@@ -11567,9 +11567,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #30 • Sistem Audit Log & Observabilitas (1 juta log/hari)] R",
     "options": [
       "w",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: menelusuri anomali latensi\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -11584,8 +11584,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #31 • Modul Dashboard Analitik (10.000 pengguna aktif)] ?",
     "options": [
       " ",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "?"
     ],
     "correctIndex": 3,
@@ -11602,8 +11602,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "w",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: menyaring hasil secara instan\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -11619,8 +11619,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       " ",
       "?",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Async | Konteks: memvalidasi kredensial pengguna\nFuture<String> fetchTitle() async { return await api.getTitle(); }",
@@ -11635,9 +11635,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #34 • Sistem Antrean & Notifikasi (100.000 event/jam)] R",
     "options": [
       "w",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: memproses tugas latar belakang\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -11652,8 +11652,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #35 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] ?",
     "options": [
       " ",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "?"
     ],
     "correctIndex": 3,
@@ -11670,8 +11670,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "w",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: menghasilkan arsip terstruktur\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -11687,8 +11687,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       " ",
       "?",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Async | Konteks: menjaga konsistensi mutasi\nFuture<String> fetchTitle() async { return await api.getTitle(); }",
@@ -11703,9 +11703,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #38 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] R",
     "options": [
       "w",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: melacak progres dan skor akun\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -11720,8 +11720,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #39 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] ?",
     "options": [
       " ",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "?"
     ],
     "correctIndex": 3,
@@ -11738,8 +11738,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "w",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: menelusuri anomali latensi\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -11755,8 +11755,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       " ",
       "?",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Async | Konteks: memuat ringkasan metrik harian\nFuture<String> fetchTitle() async { return await api.getTitle(); }",
@@ -11771,9 +11771,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #42 • Fitur Live Search & Filter (50.000 entri katalog)] R",
     "options": [
       "w",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: menyaring hasil secara instan\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -11788,8 +11788,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #43 • Pipeline Autentikasi & Sesi (2.500 request/detik)] ?",
     "options": [
       " ",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "?"
     ],
     "correctIndex": 3,
@@ -11806,8 +11806,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "w",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: memproses tugas latar belakang\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -11823,8 +11823,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       " ",
       "?",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Async | Konteks: menyinkronkan perubahan state\nFuture<String> fetchTitle() async { return await api.getTitle(); }",
@@ -11839,9 +11839,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #46 • Layanan Ekspor & Laporan (250.000 baris data)] R",
     "options": [
       "w",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: menghasilkan arsip terstruktur\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -11856,8 +11856,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #47 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] ?",
     "options": [
       " ",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "?"
     ],
     "correctIndex": 3,
@@ -11874,8 +11874,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "w",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: melacak progres dan skor akun\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -11891,8 +11891,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       " ",
       "?",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Async | Konteks: menggabungkan pembaruan lokal\nFuture<String> fetchTitle() async { return await api.getTitle(); }",
@@ -11907,9 +11907,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #50 • Sistem Audit Log & Observabilitas (1 juta log/hari)] R",
     "options": [
       "w",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Flutter Widget Tree | Konteks: menelusuri anomali latensi\nListView.builder(itemCount: items.length, itemBuilder: (ctx, i) => ItemTile(items[i]))",
@@ -12774,8 +12774,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "K",
     "options": [
       "m",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -12792,8 +12792,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "m",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menyaring hasil secara instan\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -12809,8 +12809,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "m",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: memvalidasi kredensial pengguna\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -12825,9 +12825,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #04 • Sistem Antrean & Notifikasi (100.000 event/jam)] K",
     "options": [
       "m",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: memproses tugas latar belakang\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -12842,8 +12842,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #05 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] K",
     "options": [
       "m",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -12860,8 +12860,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "m",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menghasilkan arsip terstruktur\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -12877,8 +12877,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "m",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menjaga konsistensi mutasi\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -12893,9 +12893,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #08 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] K",
     "options": [
       "m",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: melacak progres dan skor akun\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -12910,8 +12910,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #09 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] K",
     "options": [
       "m",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -12928,8 +12928,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "m",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menelusuri anomali latensi\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -12945,8 +12945,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "m",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: memuat ringkasan metrik harian\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -12961,9 +12961,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #12 • Fitur Live Search & Filter (50.000 entri katalog)] K",
     "options": [
       "m",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menyaring hasil secara instan\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -12978,8 +12978,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #13 • Pipeline Autentikasi & Sesi (2.500 request/detik)] K",
     "options": [
       "m",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -12996,8 +12996,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "m",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: memproses tugas latar belakang\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13013,8 +13013,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "m",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menyinkronkan perubahan state\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13029,9 +13029,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #16 • Layanan Ekspor & Laporan (250.000 baris data)] K",
     "options": [
       "m",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menghasilkan arsip terstruktur\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13046,8 +13046,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #17 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] K",
     "options": [
       "m",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -13064,8 +13064,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "m",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: melacak progres dan skor akun\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13081,8 +13081,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "m",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menggabungkan pembaruan lokal\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13097,9 +13097,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #20 • Sistem Audit Log & Observabilitas (1 juta log/hari)] K",
     "options": [
       "m",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menelusuri anomali latensi\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13114,8 +13114,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #21 • Modul Dashboard Analitik (10.000 pengguna aktif)] K",
     "options": [
       "m",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -13132,8 +13132,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "m",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menyaring hasil secara instan\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13149,8 +13149,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "m",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: memvalidasi kredensial pengguna\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13165,9 +13165,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #24 • Sistem Antrean & Notifikasi (100.000 event/jam)] K",
     "options": [
       "m",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: memproses tugas latar belakang\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13182,8 +13182,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #25 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] K",
     "options": [
       "m",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -13200,8 +13200,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "m",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menghasilkan arsip terstruktur\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13217,8 +13217,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "m",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menjaga konsistensi mutasi\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13233,9 +13233,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #28 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] K",
     "options": [
       "m",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: melacak progres dan skor akun\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13250,8 +13250,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #29 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] K",
     "options": [
       "m",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -13268,8 +13268,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "m",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menelusuri anomali latensi\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13285,8 +13285,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "m",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: memuat ringkasan metrik harian\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13301,9 +13301,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #32 • Fitur Live Search & Filter (50.000 entri katalog)] K",
     "options": [
       "m",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menyaring hasil secara instan\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13318,8 +13318,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #33 • Pipeline Autentikasi & Sesi (2.500 request/detik)] K",
     "options": [
       "m",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -13336,8 +13336,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "m",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: memproses tugas latar belakang\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13353,8 +13353,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "m",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menyinkronkan perubahan state\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13369,9 +13369,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #36 • Layanan Ekspor & Laporan (250.000 baris data)] K",
     "options": [
       "m",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menghasilkan arsip terstruktur\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13386,8 +13386,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #37 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] K",
     "options": [
       "m",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -13404,8 +13404,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "m",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: melacak progres dan skor akun\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13421,8 +13421,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "m",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menggabungkan pembaruan lokal\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13437,9 +13437,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #40 • Sistem Audit Log & Observabilitas (1 juta log/hari)] K",
     "options": [
       "m",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menelusuri anomali latensi\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13454,8 +13454,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #41 • Modul Dashboard Analitik (10.000 pengguna aktif)] K",
     "options": [
       "m",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -13472,8 +13472,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "m",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menyaring hasil secara instan\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13489,8 +13489,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "m",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: memvalidasi kredensial pengguna\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13505,9 +13505,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #44 • Sistem Antrean & Notifikasi (100.000 event/jam)] K",
     "options": [
       "m",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: memproses tugas latar belakang\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13522,8 +13522,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #45 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] K",
     "options": [
       "m",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -13540,8 +13540,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "m",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menghasilkan arsip terstruktur\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13557,8 +13557,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "m",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menjaga konsistensi mutasi\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13573,9 +13573,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #48 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] K",
     "options": [
       "m",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: melacak progres dan skor akun\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13590,8 +13590,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #49 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] K",
     "options": [
       "m",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -13608,8 +13608,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "m",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menelusuri anomali latensi\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13625,8 +13625,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: memuat ringkasan metrik harian\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13641,9 +13641,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #02 • Fitur Live Search & Filter (50.000 entri katalog)] P",
     "options": [
       "e",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menyaring hasil secara instan\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13658,8 +13658,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #03 • Pipeline Autentikasi & Sesi (2.500 request/detik)] P",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "r"
     ],
     "correctIndex": 3,
@@ -13676,8 +13676,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: memproses tugas latar belakang\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13693,8 +13693,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menyinkronkan perubahan state\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13709,9 +13709,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #06 • Layanan Ekspor & Laporan (250.000 baris data)] P",
     "options": [
       "e",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menghasilkan arsip terstruktur\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13726,8 +13726,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #07 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] P",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "r"
     ],
     "correctIndex": 3,
@@ -13744,8 +13744,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: melacak progres dan skor akun\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13761,8 +13761,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menggabungkan pembaruan lokal\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13777,9 +13777,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #10 • Sistem Audit Log & Observabilitas (1 juta log/hari)] P",
     "options": [
       "e",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menelusuri anomali latensi\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13794,8 +13794,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #11 • Modul Dashboard Analitik (10.000 pengguna aktif)] P",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "r"
     ],
     "correctIndex": 3,
@@ -13812,8 +13812,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menyaring hasil secara instan\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13829,8 +13829,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: memvalidasi kredensial pengguna\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13845,9 +13845,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #14 • Sistem Antrean & Notifikasi (100.000 event/jam)] P",
     "options": [
       "e",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: memproses tugas latar belakang\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13862,8 +13862,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #15 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] P",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "r"
     ],
     "correctIndex": 3,
@@ -13880,8 +13880,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menghasilkan arsip terstruktur\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13897,8 +13897,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menjaga konsistensi mutasi\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13913,9 +13913,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #18 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] P",
     "options": [
       "e",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: melacak progres dan skor akun\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13930,8 +13930,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #19 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] P",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "r"
     ],
     "correctIndex": 3,
@@ -13948,8 +13948,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menelusuri anomali latensi\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13965,8 +13965,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: memuat ringkasan metrik harian\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13981,9 +13981,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #22 • Fitur Live Search & Filter (50.000 entri katalog)] P",
     "options": [
       "e",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menyaring hasil secara instan\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -13998,8 +13998,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #23 • Pipeline Autentikasi & Sesi (2.500 request/detik)] P",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "r"
     ],
     "correctIndex": 3,
@@ -14016,8 +14016,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: memproses tugas latar belakang\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -14033,8 +14033,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menyinkronkan perubahan state\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -14049,9 +14049,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #26 • Layanan Ekspor & Laporan (250.000 baris data)] P",
     "options": [
       "e",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menghasilkan arsip terstruktur\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -14066,8 +14066,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #27 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] P",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "r"
     ],
     "correctIndex": 3,
@@ -14084,8 +14084,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: melacak progres dan skor akun\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -14101,8 +14101,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menggabungkan pembaruan lokal\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -14117,9 +14117,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #30 • Sistem Audit Log & Observabilitas (1 juta log/hari)] P",
     "options": [
       "e",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menelusuri anomali latensi\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -14134,8 +14134,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #31 • Modul Dashboard Analitik (10.000 pengguna aktif)] P",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "r"
     ],
     "correctIndex": 3,
@@ -14152,8 +14152,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menyaring hasil secara instan\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -14169,8 +14169,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: memvalidasi kredensial pengguna\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -14185,9 +14185,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #34 • Sistem Antrean & Notifikasi (100.000 event/jam)] P",
     "options": [
       "e",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: memproses tugas latar belakang\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -14202,8 +14202,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #35 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] P",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "r"
     ],
     "correctIndex": 3,
@@ -14220,8 +14220,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menghasilkan arsip terstruktur\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -14237,8 +14237,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menjaga konsistensi mutasi\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -14253,9 +14253,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #38 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] P",
     "options": [
       "e",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: melacak progres dan skor akun\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -14270,8 +14270,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #39 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] P",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "r"
     ],
     "correctIndex": 3,
@@ -14288,8 +14288,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menelusuri anomali latensi\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -14305,8 +14305,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: memuat ringkasan metrik harian\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -14321,9 +14321,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #42 • Fitur Live Search & Filter (50.000 entri katalog)] P",
     "options": [
       "e",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menyaring hasil secara instan\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -14338,8 +14338,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #43 • Pipeline Autentikasi & Sesi (2.500 request/detik)] P",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "r"
     ],
     "correctIndex": 3,
@@ -14356,8 +14356,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: memproses tugas latar belakang\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -14373,8 +14373,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menyinkronkan perubahan state\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -14389,9 +14389,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #46 • Layanan Ekspor & Laporan (250.000 baris data)] P",
     "options": [
       "e",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menghasilkan arsip terstruktur\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -14406,8 +14406,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #47 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] P",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "r"
     ],
     "correctIndex": 3,
@@ -14424,8 +14424,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: melacak progres dan skor akun\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -14441,8 +14441,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menggabungkan pembaruan lokal\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -14457,9 +14457,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #50 • Sistem Audit Log & Observabilitas (1 juta log/hari)] P",
     "options": [
       "e",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Core Components & Layout | Konteks: menelusuri anomali latensi\n<Pressable onPress={handleTap} style={({ pressed }) => ({ opacity: pressed ? 0.7 : 1 })} />",
@@ -15324,8 +15324,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "O",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -15342,8 +15342,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menyaring hasil secara instan\nval length = username?.trim()?.length ?: 0",
@@ -15359,8 +15359,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: memvalidasi kredensial pengguna\nval length = username?.trim()?.length ?: 0",
@@ -15375,9 +15375,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #04 • Sistem Antrean & Notifikasi (100.000 event/jam)] O",
     "options": [
       "e",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: memproses tugas latar belakang\nval length = username?.trim()?.length ?: 0",
@@ -15392,8 +15392,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #05 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] O",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -15410,8 +15410,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menghasilkan arsip terstruktur\nval length = username?.trim()?.length ?: 0",
@@ -15427,8 +15427,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menjaga konsistensi mutasi\nval length = username?.trim()?.length ?: 0",
@@ -15443,9 +15443,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #08 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] O",
     "options": [
       "e",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: melacak progres dan skor akun\nval length = username?.trim()?.length ?: 0",
@@ -15460,8 +15460,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #09 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] O",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -15478,8 +15478,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menelusuri anomali latensi\nval length = username?.trim()?.length ?: 0",
@@ -15495,8 +15495,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: memuat ringkasan metrik harian\nval length = username?.trim()?.length ?: 0",
@@ -15511,9 +15511,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #12 • Fitur Live Search & Filter (50.000 entri katalog)] O",
     "options": [
       "e",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menyaring hasil secara instan\nval length = username?.trim()?.length ?: 0",
@@ -15528,8 +15528,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #13 • Pipeline Autentikasi & Sesi (2.500 request/detik)] O",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -15546,8 +15546,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: memproses tugas latar belakang\nval length = username?.trim()?.length ?: 0",
@@ -15563,8 +15563,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menyinkronkan perubahan state\nval length = username?.trim()?.length ?: 0",
@@ -15579,9 +15579,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #16 • Layanan Ekspor & Laporan (250.000 baris data)] O",
     "options": [
       "e",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menghasilkan arsip terstruktur\nval length = username?.trim()?.length ?: 0",
@@ -15596,8 +15596,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #17 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] O",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -15614,8 +15614,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: melacak progres dan skor akun\nval length = username?.trim()?.length ?: 0",
@@ -15631,8 +15631,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menggabungkan pembaruan lokal\nval length = username?.trim()?.length ?: 0",
@@ -15647,9 +15647,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #20 • Sistem Audit Log & Observabilitas (1 juta log/hari)] O",
     "options": [
       "e",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menelusuri anomali latensi\nval length = username?.trim()?.length ?: 0",
@@ -15664,8 +15664,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #21 • Modul Dashboard Analitik (10.000 pengguna aktif)] O",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -15682,8 +15682,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menyaring hasil secara instan\nval length = username?.trim()?.length ?: 0",
@@ -15699,8 +15699,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: memvalidasi kredensial pengguna\nval length = username?.trim()?.length ?: 0",
@@ -15715,9 +15715,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #24 • Sistem Antrean & Notifikasi (100.000 event/jam)] O",
     "options": [
       "e",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: memproses tugas latar belakang\nval length = username?.trim()?.length ?: 0",
@@ -15732,8 +15732,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #25 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] O",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -15750,8 +15750,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menghasilkan arsip terstruktur\nval length = username?.trim()?.length ?: 0",
@@ -15767,8 +15767,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menjaga konsistensi mutasi\nval length = username?.trim()?.length ?: 0",
@@ -15783,9 +15783,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #28 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] O",
     "options": [
       "e",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: melacak progres dan skor akun\nval length = username?.trim()?.length ?: 0",
@@ -15800,8 +15800,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #29 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] O",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -15818,8 +15818,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menelusuri anomali latensi\nval length = username?.trim()?.length ?: 0",
@@ -15835,8 +15835,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: memuat ringkasan metrik harian\nval length = username?.trim()?.length ?: 0",
@@ -15851,9 +15851,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #32 • Fitur Live Search & Filter (50.000 entri katalog)] O",
     "options": [
       "e",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menyaring hasil secara instan\nval length = username?.trim()?.length ?: 0",
@@ -15868,8 +15868,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #33 • Pipeline Autentikasi & Sesi (2.500 request/detik)] O",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -15886,8 +15886,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: memproses tugas latar belakang\nval length = username?.trim()?.length ?: 0",
@@ -15903,8 +15903,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menyinkronkan perubahan state\nval length = username?.trim()?.length ?: 0",
@@ -15919,9 +15919,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #36 • Layanan Ekspor & Laporan (250.000 baris data)] O",
     "options": [
       "e",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menghasilkan arsip terstruktur\nval length = username?.trim()?.length ?: 0",
@@ -15936,8 +15936,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #37 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] O",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -15954,8 +15954,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: melacak progres dan skor akun\nval length = username?.trim()?.length ?: 0",
@@ -15971,8 +15971,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menggabungkan pembaruan lokal\nval length = username?.trim()?.length ?: 0",
@@ -15987,9 +15987,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #40 • Sistem Audit Log & Observabilitas (1 juta log/hari)] O",
     "options": [
       "e",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menelusuri anomali latensi\nval length = username?.trim()?.length ?: 0",
@@ -16004,8 +16004,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #41 • Modul Dashboard Analitik (10.000 pengguna aktif)] O",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -16022,8 +16022,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menyaring hasil secara instan\nval length = username?.trim()?.length ?: 0",
@@ -16039,8 +16039,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: memvalidasi kredensial pengguna\nval length = username?.trim()?.length ?: 0",
@@ -16055,9 +16055,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #44 • Sistem Antrean & Notifikasi (100.000 event/jam)] O",
     "options": [
       "e",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: memproses tugas latar belakang\nval length = username?.trim()?.length ?: 0",
@@ -16072,8 +16072,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #45 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] O",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -16090,8 +16090,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menghasilkan arsip terstruktur\nval length = username?.trim()?.length ?: 0",
@@ -16107,8 +16107,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menjaga konsistensi mutasi\nval length = username?.trim()?.length ?: 0",
@@ -16123,9 +16123,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #48 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] O",
     "options": [
       "e",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: melacak progres dan skor akun\nval length = username?.trim()?.length ?: 0",
@@ -16140,8 +16140,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #49 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] O",
     "options": [
       "e",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -16158,8 +16158,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menelusuri anomali latensi\nval length = username?.trim()?.length ?: 0",
@@ -16175,8 +16175,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "v",
       "l",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: memuat ringkasan metrik harian\nval length = username?.trim()?.length ?: 0",
@@ -16191,9 +16191,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #02 • Fitur Live Search & Filter (50.000 entri katalog)] E",
     "options": [
       "v",
-      null,
+      "Opsi alternatif standar",
       "l",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menyaring hasil secara instan\nval length = username?.trim()?.length ?: 0",
@@ -16208,8 +16208,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #03 • Pipeline Autentikasi & Sesi (2.500 request/detik)] E",
     "options": [
       "v",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "l"
     ],
     "correctIndex": 3,
@@ -16226,8 +16226,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "l",
       "v",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: memproses tugas latar belakang\nval length = username?.trim()?.length ?: 0",
@@ -16243,8 +16243,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "v",
       "l",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menyinkronkan perubahan state\nval length = username?.trim()?.length ?: 0",
@@ -16259,9 +16259,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #06 • Layanan Ekspor & Laporan (250.000 baris data)] E",
     "options": [
       "v",
-      null,
+      "Opsi alternatif standar",
       "l",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menghasilkan arsip terstruktur\nval length = username?.trim()?.length ?: 0",
@@ -16276,8 +16276,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #07 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] E",
     "options": [
       "v",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "l"
     ],
     "correctIndex": 3,
@@ -16294,8 +16294,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "l",
       "v",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: melacak progres dan skor akun\nval length = username?.trim()?.length ?: 0",
@@ -16311,8 +16311,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "v",
       "l",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menggabungkan pembaruan lokal\nval length = username?.trim()?.length ?: 0",
@@ -16327,9 +16327,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #10 • Sistem Audit Log & Observabilitas (1 juta log/hari)] E",
     "options": [
       "v",
-      null,
+      "Opsi alternatif standar",
       "l",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menelusuri anomali latensi\nval length = username?.trim()?.length ?: 0",
@@ -16344,8 +16344,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #11 • Modul Dashboard Analitik (10.000 pengguna aktif)] E",
     "options": [
       "v",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "l"
     ],
     "correctIndex": 3,
@@ -16362,8 +16362,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "l",
       "v",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menyaring hasil secara instan\nval length = username?.trim()?.length ?: 0",
@@ -16379,8 +16379,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "v",
       "l",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: memvalidasi kredensial pengguna\nval length = username?.trim()?.length ?: 0",
@@ -16395,9 +16395,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #14 • Sistem Antrean & Notifikasi (100.000 event/jam)] E",
     "options": [
       "v",
-      null,
+      "Opsi alternatif standar",
       "l",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: memproses tugas latar belakang\nval length = username?.trim()?.length ?: 0",
@@ -16412,8 +16412,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #15 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] E",
     "options": [
       "v",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "l"
     ],
     "correctIndex": 3,
@@ -16430,8 +16430,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "l",
       "v",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menghasilkan arsip terstruktur\nval length = username?.trim()?.length ?: 0",
@@ -16447,8 +16447,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "v",
       "l",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menjaga konsistensi mutasi\nval length = username?.trim()?.length ?: 0",
@@ -16463,9 +16463,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #18 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] E",
     "options": [
       "v",
-      null,
+      "Opsi alternatif standar",
       "l",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: melacak progres dan skor akun\nval length = username?.trim()?.length ?: 0",
@@ -16480,8 +16480,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #19 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] E",
     "options": [
       "v",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "l"
     ],
     "correctIndex": 3,
@@ -16498,8 +16498,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "l",
       "v",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menelusuri anomali latensi\nval length = username?.trim()?.length ?: 0",
@@ -16515,8 +16515,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "v",
       "l",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: memuat ringkasan metrik harian\nval length = username?.trim()?.length ?: 0",
@@ -16531,9 +16531,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #22 • Fitur Live Search & Filter (50.000 entri katalog)] E",
     "options": [
       "v",
-      null,
+      "Opsi alternatif standar",
       "l",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menyaring hasil secara instan\nval length = username?.trim()?.length ?: 0",
@@ -16548,8 +16548,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #23 • Pipeline Autentikasi & Sesi (2.500 request/detik)] E",
     "options": [
       "v",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "l"
     ],
     "correctIndex": 3,
@@ -16566,8 +16566,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "l",
       "v",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: memproses tugas latar belakang\nval length = username?.trim()?.length ?: 0",
@@ -16583,8 +16583,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "v",
       "l",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menyinkronkan perubahan state\nval length = username?.trim()?.length ?: 0",
@@ -16599,9 +16599,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #26 • Layanan Ekspor & Laporan (250.000 baris data)] E",
     "options": [
       "v",
-      null,
+      "Opsi alternatif standar",
       "l",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menghasilkan arsip terstruktur\nval length = username?.trim()?.length ?: 0",
@@ -16616,8 +16616,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #27 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] E",
     "options": [
       "v",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "l"
     ],
     "correctIndex": 3,
@@ -16634,8 +16634,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "l",
       "v",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: melacak progres dan skor akun\nval length = username?.trim()?.length ?: 0",
@@ -16651,8 +16651,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "v",
       "l",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menggabungkan pembaruan lokal\nval length = username?.trim()?.length ?: 0",
@@ -16667,9 +16667,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #30 • Sistem Audit Log & Observabilitas (1 juta log/hari)] E",
     "options": [
       "v",
-      null,
+      "Opsi alternatif standar",
       "l",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menelusuri anomali latensi\nval length = username?.trim()?.length ?: 0",
@@ -16684,8 +16684,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #31 • Modul Dashboard Analitik (10.000 pengguna aktif)] E",
     "options": [
       "v",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "l"
     ],
     "correctIndex": 3,
@@ -16702,8 +16702,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "l",
       "v",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menyaring hasil secara instan\nval length = username?.trim()?.length ?: 0",
@@ -16719,8 +16719,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "v",
       "l",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: memvalidasi kredensial pengguna\nval length = username?.trim()?.length ?: 0",
@@ -16735,9 +16735,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #34 • Sistem Antrean & Notifikasi (100.000 event/jam)] E",
     "options": [
       "v",
-      null,
+      "Opsi alternatif standar",
       "l",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: memproses tugas latar belakang\nval length = username?.trim()?.length ?: 0",
@@ -16752,8 +16752,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #35 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] E",
     "options": [
       "v",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "l"
     ],
     "correctIndex": 3,
@@ -16770,8 +16770,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "l",
       "v",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menghasilkan arsip terstruktur\nval length = username?.trim()?.length ?: 0",
@@ -16787,8 +16787,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "v",
       "l",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menjaga konsistensi mutasi\nval length = username?.trim()?.length ?: 0",
@@ -16803,9 +16803,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #38 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] E",
     "options": [
       "v",
-      null,
+      "Opsi alternatif standar",
       "l",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: melacak progres dan skor akun\nval length = username?.trim()?.length ?: 0",
@@ -16820,8 +16820,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #39 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] E",
     "options": [
       "v",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "l"
     ],
     "correctIndex": 3,
@@ -16838,8 +16838,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "l",
       "v",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menelusuri anomali latensi\nval length = username?.trim()?.length ?: 0",
@@ -16855,8 +16855,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "v",
       "l",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: memuat ringkasan metrik harian\nval length = username?.trim()?.length ?: 0",
@@ -16871,9 +16871,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #42 • Fitur Live Search & Filter (50.000 entri katalog)] E",
     "options": [
       "v",
-      null,
+      "Opsi alternatif standar",
       "l",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menyaring hasil secara instan\nval length = username?.trim()?.length ?: 0",
@@ -16888,8 +16888,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #43 • Pipeline Autentikasi & Sesi (2.500 request/detik)] E",
     "options": [
       "v",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "l"
     ],
     "correctIndex": 3,
@@ -16906,8 +16906,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "l",
       "v",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: memproses tugas latar belakang\nval length = username?.trim()?.length ?: 0",
@@ -16923,8 +16923,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "v",
       "l",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menyinkronkan perubahan state\nval length = username?.trim()?.length ?: 0",
@@ -16939,9 +16939,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #46 • Layanan Ekspor & Laporan (250.000 baris data)] E",
     "options": [
       "v",
-      null,
+      "Opsi alternatif standar",
       "l",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menghasilkan arsip terstruktur\nval length = username?.trim()?.length ?: 0",
@@ -16956,8 +16956,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #47 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] E",
     "options": [
       "v",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "l"
     ],
     "correctIndex": 3,
@@ -16974,8 +16974,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "l",
       "v",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: melacak progres dan skor akun\nval length = username?.trim()?.length ?: 0",
@@ -16991,8 +16991,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "v",
       "l",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menggabungkan pembaruan lokal\nval length = username?.trim()?.length ?: 0",
@@ -17007,9 +17007,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #50 • Sistem Audit Log & Observabilitas (1 juta log/hari)] E",
     "options": [
       "v",
-      null,
+      "Opsi alternatif standar",
       "l",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Null Safety & Collections | Konteks: menelusuri anomali latensi\nval length = username?.trim()?.length ?: 0",
@@ -17874,8 +17874,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "K",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -17892,8 +17892,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menyaring hasil secara instan\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -17909,8 +17909,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: memvalidasi kredensial pengguna\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -17925,9 +17925,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #04 • Sistem Antrean & Notifikasi (100.000 event/jam)] K",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: memproses tugas latar belakang\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -17942,8 +17942,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #05 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] K",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -17960,8 +17960,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menghasilkan arsip terstruktur\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -17977,8 +17977,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menjaga konsistensi mutasi\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -17993,9 +17993,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #08 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] K",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: melacak progres dan skor akun\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18010,8 +18010,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #09 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] K",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -18028,8 +18028,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menelusuri anomali latensi\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18045,8 +18045,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: memuat ringkasan metrik harian\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18061,9 +18061,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #12 • Fitur Live Search & Filter (50.000 entri katalog)] K",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menyaring hasil secara instan\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18078,8 +18078,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #13 • Pipeline Autentikasi & Sesi (2.500 request/detik)] K",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -18096,8 +18096,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: memproses tugas latar belakang\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18113,8 +18113,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menyinkronkan perubahan state\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18129,9 +18129,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #16 • Layanan Ekspor & Laporan (250.000 baris data)] K",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menghasilkan arsip terstruktur\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18146,8 +18146,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #17 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] K",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -18164,8 +18164,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: melacak progres dan skor akun\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18181,8 +18181,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menggabungkan pembaruan lokal\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18197,9 +18197,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #20 • Sistem Audit Log & Observabilitas (1 juta log/hari)] K",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menelusuri anomali latensi\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18214,8 +18214,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #21 • Modul Dashboard Analitik (10.000 pengguna aktif)] K",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -18232,8 +18232,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menyaring hasil secara instan\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18249,8 +18249,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: memvalidasi kredensial pengguna\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18265,9 +18265,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #24 • Sistem Antrean & Notifikasi (100.000 event/jam)] K",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: memproses tugas latar belakang\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18282,8 +18282,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #25 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] K",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -18300,8 +18300,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menghasilkan arsip terstruktur\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18317,8 +18317,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menjaga konsistensi mutasi\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18333,9 +18333,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #28 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] K",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: melacak progres dan skor akun\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18350,8 +18350,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #29 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] K",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -18368,8 +18368,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menelusuri anomali latensi\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18385,8 +18385,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: memuat ringkasan metrik harian\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18401,9 +18401,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #32 • Fitur Live Search & Filter (50.000 entri katalog)] K",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menyaring hasil secara instan\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18418,8 +18418,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #33 • Pipeline Autentikasi & Sesi (2.500 request/detik)] K",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -18436,8 +18436,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: memproses tugas latar belakang\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18453,8 +18453,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menyinkronkan perubahan state\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18469,9 +18469,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #36 • Layanan Ekspor & Laporan (250.000 baris data)] K",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menghasilkan arsip terstruktur\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18486,8 +18486,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #37 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] K",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -18504,8 +18504,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: melacak progres dan skor akun\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18521,8 +18521,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menggabungkan pembaruan lokal\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18537,9 +18537,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #40 • Sistem Audit Log & Observabilitas (1 juta log/hari)] K",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menelusuri anomali latensi\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18554,8 +18554,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #41 • Modul Dashboard Analitik (10.000 pengguna aktif)] K",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -18572,8 +18572,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menyaring hasil secara instan\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18589,8 +18589,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: memvalidasi kredensial pengguna\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18605,9 +18605,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #44 • Sistem Antrean & Notifikasi (100.000 event/jam)] K",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: memproses tugas latar belakang\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18622,8 +18622,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #45 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] K",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -18640,8 +18640,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menghasilkan arsip terstruktur\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18657,8 +18657,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menjaga konsistensi mutasi\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18673,9 +18673,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #48 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] K",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: melacak progres dan skor akun\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18690,8 +18690,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #49 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] K",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -18708,8 +18708,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menelusuri anomali latensi\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18725,8 +18725,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "O",
       "D",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: memuat ringkasan metrik harian\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18741,9 +18741,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #02 • Fitur Live Search & Filter (50.000 entri katalog)] I",
     "options": [
       "O",
-      null,
+      "Opsi alternatif standar",
       "D",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menyaring hasil secara instan\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18758,8 +18758,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #03 • Pipeline Autentikasi & Sesi (2.500 request/detik)] I",
     "options": [
       "O",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "D"
     ],
     "correctIndex": 3,
@@ -18776,8 +18776,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "D",
       "O",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: memproses tugas latar belakang\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18793,8 +18793,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "O",
       "D",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menyinkronkan perubahan state\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18809,9 +18809,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #06 • Layanan Ekspor & Laporan (250.000 baris data)] I",
     "options": [
       "O",
-      null,
+      "Opsi alternatif standar",
       "D",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menghasilkan arsip terstruktur\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18826,8 +18826,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #07 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] I",
     "options": [
       "O",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "D"
     ],
     "correctIndex": 3,
@@ -18844,8 +18844,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "D",
       "O",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: melacak progres dan skor akun\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18861,8 +18861,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "O",
       "D",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menggabungkan pembaruan lokal\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18877,9 +18877,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #10 • Sistem Audit Log & Observabilitas (1 juta log/hari)] I",
     "options": [
       "O",
-      null,
+      "Opsi alternatif standar",
       "D",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menelusuri anomali latensi\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18894,8 +18894,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #11 • Modul Dashboard Analitik (10.000 pengguna aktif)] I",
     "options": [
       "O",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "D"
     ],
     "correctIndex": 3,
@@ -18912,8 +18912,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "D",
       "O",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menyaring hasil secara instan\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18929,8 +18929,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "O",
       "D",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: memvalidasi kredensial pengguna\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18945,9 +18945,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #14 • Sistem Antrean & Notifikasi (100.000 event/jam)] I",
     "options": [
       "O",
-      null,
+      "Opsi alternatif standar",
       "D",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: memproses tugas latar belakang\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18962,8 +18962,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #15 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] I",
     "options": [
       "O",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "D"
     ],
     "correctIndex": 3,
@@ -18980,8 +18980,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "D",
       "O",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menghasilkan arsip terstruktur\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -18997,8 +18997,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "O",
       "D",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menjaga konsistensi mutasi\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -19013,9 +19013,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #18 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] I",
     "options": [
       "O",
-      null,
+      "Opsi alternatif standar",
       "D",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: melacak progres dan skor akun\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -19030,8 +19030,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #19 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] I",
     "options": [
       "O",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "D"
     ],
     "correctIndex": 3,
@@ -19048,8 +19048,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "D",
       "O",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menelusuri anomali latensi\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -19065,8 +19065,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "O",
       "D",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: memuat ringkasan metrik harian\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -19081,9 +19081,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #22 • Fitur Live Search & Filter (50.000 entri katalog)] I",
     "options": [
       "O",
-      null,
+      "Opsi alternatif standar",
       "D",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menyaring hasil secara instan\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -19098,8 +19098,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #23 • Pipeline Autentikasi & Sesi (2.500 request/detik)] I",
     "options": [
       "O",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "D"
     ],
     "correctIndex": 3,
@@ -19116,8 +19116,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "D",
       "O",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: memproses tugas latar belakang\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -19133,8 +19133,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "O",
       "D",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menyinkronkan perubahan state\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -19149,9 +19149,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #26 • Layanan Ekspor & Laporan (250.000 baris data)] I",
     "options": [
       "O",
-      null,
+      "Opsi alternatif standar",
       "D",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menghasilkan arsip terstruktur\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -19166,8 +19166,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #27 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] I",
     "options": [
       "O",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "D"
     ],
     "correctIndex": 3,
@@ -19184,8 +19184,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "D",
       "O",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: melacak progres dan skor akun\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -19201,8 +19201,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "O",
       "D",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menggabungkan pembaruan lokal\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -19217,9 +19217,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #30 • Sistem Audit Log & Observabilitas (1 juta log/hari)] I",
     "options": [
       "O",
-      null,
+      "Opsi alternatif standar",
       "D",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menelusuri anomali latensi\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -19234,8 +19234,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #31 • Modul Dashboard Analitik (10.000 pengguna aktif)] I",
     "options": [
       "O",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "D"
     ],
     "correctIndex": 3,
@@ -19252,8 +19252,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "D",
       "O",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menyaring hasil secara instan\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -19269,8 +19269,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "O",
       "D",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: memvalidasi kredensial pengguna\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -19285,9 +19285,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #34 • Sistem Antrean & Notifikasi (100.000 event/jam)] I",
     "options": [
       "O",
-      null,
+      "Opsi alternatif standar",
       "D",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: memproses tugas latar belakang\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -19302,8 +19302,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #35 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] I",
     "options": [
       "O",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "D"
     ],
     "correctIndex": 3,
@@ -19320,8 +19320,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "D",
       "O",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menghasilkan arsip terstruktur\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -19337,8 +19337,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "O",
       "D",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menjaga konsistensi mutasi\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -19353,9 +19353,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #38 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] I",
     "options": [
       "O",
-      null,
+      "Opsi alternatif standar",
       "D",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: melacak progres dan skor akun\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -19370,8 +19370,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #39 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] I",
     "options": [
       "O",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "D"
     ],
     "correctIndex": 3,
@@ -19388,8 +19388,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "D",
       "O",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menelusuri anomali latensi\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -19405,8 +19405,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "O",
       "D",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: memuat ringkasan metrik harian\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -19421,9 +19421,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #42 • Fitur Live Search & Filter (50.000 entri katalog)] I",
     "options": [
       "O",
-      null,
+      "Opsi alternatif standar",
       "D",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menyaring hasil secara instan\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -19438,8 +19438,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #43 • Pipeline Autentikasi & Sesi (2.500 request/detik)] I",
     "options": [
       "O",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "D"
     ],
     "correctIndex": 3,
@@ -19456,8 +19456,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "D",
       "O",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: memproses tugas latar belakang\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -19473,8 +19473,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "O",
       "D",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menyinkronkan perubahan state\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -19489,9 +19489,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #46 • Layanan Ekspor & Laporan (250.000 baris data)] I",
     "options": [
       "O",
-      null,
+      "Opsi alternatif standar",
       "D",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menghasilkan arsip terstruktur\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -19506,8 +19506,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #47 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] I",
     "options": [
       "O",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "D"
     ],
     "correctIndex": 3,
@@ -19524,8 +19524,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "D",
       "O",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: melacak progres dan skor akun\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -19541,8 +19541,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "O",
       "D",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menggabungkan pembaruan lokal\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -19557,9 +19557,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #50 • Sistem Audit Log & Observabilitas (1 juta log/hari)] I",
     "options": [
       "O",
-      null,
+      "Opsi alternatif standar",
       "D",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Injection & Auth Defense | Konteks: menelusuri anomali latensi\nconst res = await db.query(\"SELECT id FROM users WHERE email = $1\", [email]);",
@@ -20424,8 +20424,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -20442,8 +20442,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menyaring hasil secara instan\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -20459,8 +20459,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: memvalidasi kredensial pengguna\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -20475,9 +20475,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #04 • Sistem Antrean & Notifikasi (100.000 event/jam)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: memproses tugas latar belakang\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -20492,8 +20492,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #05 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -20510,8 +20510,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menghasilkan arsip terstruktur\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -20527,8 +20527,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menjaga konsistensi mutasi\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -20543,9 +20543,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #08 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: melacak progres dan skor akun\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -20560,8 +20560,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #09 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -20578,8 +20578,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menelusuri anomali latensi\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -20595,8 +20595,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: memuat ringkasan metrik harian\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -20611,9 +20611,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #12 • Fitur Live Search & Filter (50.000 entri katalog)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menyaring hasil secara instan\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -20628,8 +20628,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #13 • Pipeline Autentikasi & Sesi (2.500 request/detik)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -20646,8 +20646,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: memproses tugas latar belakang\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -20663,8 +20663,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menyinkronkan perubahan state\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -20679,9 +20679,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #16 • Layanan Ekspor & Laporan (250.000 baris data)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menghasilkan arsip terstruktur\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -20696,8 +20696,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #17 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -20714,8 +20714,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: melacak progres dan skor akun\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -20731,8 +20731,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menggabungkan pembaruan lokal\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -20747,9 +20747,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #20 • Sistem Audit Log & Observabilitas (1 juta log/hari)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menelusuri anomali latensi\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -20764,8 +20764,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #21 • Modul Dashboard Analitik (10.000 pengguna aktif)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -20782,8 +20782,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menyaring hasil secara instan\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -20799,8 +20799,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: memvalidasi kredensial pengguna\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -20815,9 +20815,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #24 • Sistem Antrean & Notifikasi (100.000 event/jam)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: memproses tugas latar belakang\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -20832,8 +20832,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #25 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -20850,8 +20850,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menghasilkan arsip terstruktur\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -20867,8 +20867,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menjaga konsistensi mutasi\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -20883,9 +20883,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #28 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: melacak progres dan skor akun\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -20900,8 +20900,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #29 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -20918,8 +20918,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menelusuri anomali latensi\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -20935,8 +20935,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: memuat ringkasan metrik harian\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -20951,9 +20951,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #32 • Fitur Live Search & Filter (50.000 entri katalog)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menyaring hasil secara instan\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -20968,8 +20968,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #33 • Pipeline Autentikasi & Sesi (2.500 request/detik)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -20986,8 +20986,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: memproses tugas latar belakang\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21003,8 +21003,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menyinkronkan perubahan state\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21019,9 +21019,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #36 • Layanan Ekspor & Laporan (250.000 baris data)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menghasilkan arsip terstruktur\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21036,8 +21036,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #37 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -21054,8 +21054,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: melacak progres dan skor akun\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21071,8 +21071,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menggabungkan pembaruan lokal\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21087,9 +21087,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #40 • Sistem Audit Log & Observabilitas (1 juta log/hari)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menelusuri anomali latensi\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21104,8 +21104,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #41 • Modul Dashboard Analitik (10.000 pengguna aktif)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -21122,8 +21122,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menyaring hasil secara instan\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21139,8 +21139,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: memvalidasi kredensial pengguna\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21155,9 +21155,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #44 • Sistem Antrean & Notifikasi (100.000 event/jam)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: memproses tugas latar belakang\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21172,8 +21172,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #45 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -21190,8 +21190,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menghasilkan arsip terstruktur\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21207,8 +21207,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menjaga konsistensi mutasi\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21223,9 +21223,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #48 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: melacak progres dan skor akun\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21240,8 +21240,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #49 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -21258,8 +21258,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menelusuri anomali latensi\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21275,8 +21275,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: memuat ringkasan metrik harian\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21291,9 +21291,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #02 • Fitur Live Search & Filter (50.000 entri katalog)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menyaring hasil secara instan\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21308,8 +21308,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #03 • Pipeline Autentikasi & Sesi (2.500 request/detik)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -21326,8 +21326,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: memproses tugas latar belakang\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21343,8 +21343,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menyinkronkan perubahan state\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21359,9 +21359,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #06 • Layanan Ekspor & Laporan (250.000 baris data)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menghasilkan arsip terstruktur\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21376,8 +21376,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #07 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -21394,8 +21394,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: melacak progres dan skor akun\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21411,8 +21411,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menggabungkan pembaruan lokal\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21427,9 +21427,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #10 • Sistem Audit Log & Observabilitas (1 juta log/hari)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menelusuri anomali latensi\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21444,8 +21444,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #11 • Modul Dashboard Analitik (10.000 pengguna aktif)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -21462,8 +21462,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menyaring hasil secara instan\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21479,8 +21479,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: memvalidasi kredensial pengguna\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21495,9 +21495,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #14 • Sistem Antrean & Notifikasi (100.000 event/jam)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: memproses tugas latar belakang\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21512,8 +21512,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #15 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -21530,8 +21530,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menghasilkan arsip terstruktur\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21547,8 +21547,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menjaga konsistensi mutasi\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21563,9 +21563,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #18 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: melacak progres dan skor akun\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21580,8 +21580,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #19 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -21598,8 +21598,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menelusuri anomali latensi\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21615,8 +21615,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: memuat ringkasan metrik harian\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21631,9 +21631,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #22 • Fitur Live Search & Filter (50.000 entri katalog)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menyaring hasil secara instan\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21648,8 +21648,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #23 • Pipeline Autentikasi & Sesi (2.500 request/detik)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -21666,8 +21666,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: memproses tugas latar belakang\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21683,8 +21683,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menyinkronkan perubahan state\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21699,9 +21699,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #26 • Layanan Ekspor & Laporan (250.000 baris data)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menghasilkan arsip terstruktur\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21716,8 +21716,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #27 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -21734,8 +21734,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: melacak progres dan skor akun\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21751,8 +21751,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menggabungkan pembaruan lokal\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21767,9 +21767,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #30 • Sistem Audit Log & Observabilitas (1 juta log/hari)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menelusuri anomali latensi\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21784,8 +21784,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #31 • Modul Dashboard Analitik (10.000 pengguna aktif)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -21802,8 +21802,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menyaring hasil secara instan\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21819,8 +21819,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: memvalidasi kredensial pengguna\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21835,9 +21835,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #34 • Sistem Antrean & Notifikasi (100.000 event/jam)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: memproses tugas latar belakang\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21852,8 +21852,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #35 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -21870,8 +21870,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menghasilkan arsip terstruktur\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21887,8 +21887,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menjaga konsistensi mutasi\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21903,9 +21903,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #38 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: melacak progres dan skor akun\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21920,8 +21920,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #39 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -21938,8 +21938,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menelusuri anomali latensi\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21955,8 +21955,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: memuat ringkasan metrik harian\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21971,9 +21971,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #42 • Fitur Live Search & Filter (50.000 entri katalog)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menyaring hasil secara instan\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -21988,8 +21988,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #43 • Pipeline Autentikasi & Sesi (2.500 request/detik)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -22006,8 +22006,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: memproses tugas latar belakang\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -22023,8 +22023,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menyinkronkan perubahan state\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -22039,9 +22039,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #46 • Layanan Ekspor & Laporan (250.000 baris data)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menghasilkan arsip terstruktur\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -22056,8 +22056,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #47 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -22074,8 +22074,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: melacak progres dan skor akun\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -22091,8 +22091,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menggabungkan pembaruan lokal\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -22107,9 +22107,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #50 • Sistem Audit Log & Observabilitas (1 juta log/hari)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hashing, HMAC & TLS | Konteks: menelusuri anomali latensi\nconst sig = crypto.createHmac(\"sha256\", webhookSecret).update(rawBody).digest(\"hex\");",
@@ -22974,8 +22974,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "P",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -22992,8 +22992,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menyaring hasil secara instan\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23009,8 +23009,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: memvalidasi kredensial pengguna\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23025,9 +23025,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #04 • Sistem Antrean & Notifikasi (100.000 event/jam)] P",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: memproses tugas latar belakang\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23042,8 +23042,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #05 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] P",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -23060,8 +23060,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menghasilkan arsip terstruktur\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23077,8 +23077,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menjaga konsistensi mutasi\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23093,9 +23093,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #08 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] P",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: melacak progres dan skor akun\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23110,8 +23110,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #09 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] P",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -23128,8 +23128,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menelusuri anomali latensi\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23145,8 +23145,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: memuat ringkasan metrik harian\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23161,9 +23161,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #12 • Fitur Live Search & Filter (50.000 entri katalog)] P",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menyaring hasil secara instan\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23178,8 +23178,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #13 • Pipeline Autentikasi & Sesi (2.500 request/detik)] P",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -23196,8 +23196,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: memproses tugas latar belakang\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23213,8 +23213,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menyinkronkan perubahan state\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23229,9 +23229,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #16 • Layanan Ekspor & Laporan (250.000 baris data)] P",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menghasilkan arsip terstruktur\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23246,8 +23246,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #17 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] P",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -23264,8 +23264,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: melacak progres dan skor akun\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23281,8 +23281,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menggabungkan pembaruan lokal\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23297,9 +23297,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #20 • Sistem Audit Log & Observabilitas (1 juta log/hari)] P",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menelusuri anomali latensi\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23314,8 +23314,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #21 • Modul Dashboard Analitik (10.000 pengguna aktif)] P",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -23332,8 +23332,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menyaring hasil secara instan\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23349,8 +23349,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: memvalidasi kredensial pengguna\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23365,9 +23365,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #24 • Sistem Antrean & Notifikasi (100.000 event/jam)] P",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: memproses tugas latar belakang\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23382,8 +23382,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #25 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] P",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -23400,8 +23400,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menghasilkan arsip terstruktur\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23417,8 +23417,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menjaga konsistensi mutasi\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23433,9 +23433,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #28 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] P",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: melacak progres dan skor akun\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23450,8 +23450,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #29 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] P",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -23468,8 +23468,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menelusuri anomali latensi\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23485,8 +23485,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: memuat ringkasan metrik harian\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23501,9 +23501,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #32 • Fitur Live Search & Filter (50.000 entri katalog)] P",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menyaring hasil secara instan\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23518,8 +23518,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #33 • Pipeline Autentikasi & Sesi (2.500 request/detik)] P",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -23536,8 +23536,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: memproses tugas latar belakang\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23553,8 +23553,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menyinkronkan perubahan state\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23569,9 +23569,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #36 • Layanan Ekspor & Laporan (250.000 baris data)] P",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menghasilkan arsip terstruktur\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23586,8 +23586,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #37 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] P",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -23604,8 +23604,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: melacak progres dan skor akun\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23621,8 +23621,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menggabungkan pembaruan lokal\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23637,9 +23637,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #40 • Sistem Audit Log & Observabilitas (1 juta log/hari)] P",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menelusuri anomali latensi\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23654,8 +23654,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #41 • Modul Dashboard Analitik (10.000 pengguna aktif)] P",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -23672,8 +23672,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menyaring hasil secara instan\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23689,8 +23689,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: memvalidasi kredensial pengguna\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23705,9 +23705,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #44 • Sistem Antrean & Notifikasi (100.000 event/jam)] P",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: memproses tugas latar belakang\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23722,8 +23722,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #45 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] P",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -23740,8 +23740,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menghasilkan arsip terstruktur\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23757,8 +23757,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menjaga konsistensi mutasi\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23773,9 +23773,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #48 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] P",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: melacak progres dan skor akun\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23790,8 +23790,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #49 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] P",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -23808,8 +23808,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menelusuri anomali latensi\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23825,8 +23825,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "3",
       "4",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: memuat ringkasan metrik harian\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23841,9 +23841,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #02 • Fitur Live Search & Filter (50.000 entri katalog)] 4",
     "options": [
       "3",
-      null,
+      "Opsi alternatif standar",
       "4",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menyaring hasil secara instan\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23858,8 +23858,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #03 • Pipeline Autentikasi & Sesi (2.500 request/detik)] 4",
     "options": [
       "3",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "4"
     ],
     "correctIndex": 3,
@@ -23876,8 +23876,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "4",
       "3",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: memproses tugas latar belakang\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23893,8 +23893,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "3",
       "4",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menyinkronkan perubahan state\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23909,9 +23909,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #06 • Layanan Ekspor & Laporan (250.000 baris data)] 4",
     "options": [
       "3",
-      null,
+      "Opsi alternatif standar",
       "4",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menghasilkan arsip terstruktur\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23926,8 +23926,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #07 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] 4",
     "options": [
       "3",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "4"
     ],
     "correctIndex": 3,
@@ -23944,8 +23944,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "4",
       "3",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: melacak progres dan skor akun\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23961,8 +23961,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "3",
       "4",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menggabungkan pembaruan lokal\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23977,9 +23977,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #10 • Sistem Audit Log & Observabilitas (1 juta log/hari)] 4",
     "options": [
       "3",
-      null,
+      "Opsi alternatif standar",
       "4",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menelusuri anomali latensi\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -23994,8 +23994,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #11 • Modul Dashboard Analitik (10.000 pengguna aktif)] 4",
     "options": [
       "3",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "4"
     ],
     "correctIndex": 3,
@@ -24012,8 +24012,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "4",
       "3",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menyaring hasil secara instan\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -24029,8 +24029,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "3",
       "4",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: memvalidasi kredensial pengguna\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -24045,9 +24045,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #14 • Sistem Antrean & Notifikasi (100.000 event/jam)] 4",
     "options": [
       "3",
-      null,
+      "Opsi alternatif standar",
       "4",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: memproses tugas latar belakang\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -24062,8 +24062,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #15 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] 4",
     "options": [
       "3",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "4"
     ],
     "correctIndex": 3,
@@ -24080,8 +24080,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "4",
       "3",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menghasilkan arsip terstruktur\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -24097,8 +24097,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "3",
       "4",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menjaga konsistensi mutasi\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -24113,9 +24113,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #18 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] 4",
     "options": [
       "3",
-      null,
+      "Opsi alternatif standar",
       "4",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: melacak progres dan skor akun\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -24130,8 +24130,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #19 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] 4",
     "options": [
       "3",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "4"
     ],
     "correctIndex": 3,
@@ -24148,8 +24148,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "4",
       "3",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menelusuri anomali latensi\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -24165,8 +24165,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "3",
       "4",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: memuat ringkasan metrik harian\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -24181,9 +24181,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #22 • Fitur Live Search & Filter (50.000 entri katalog)] 4",
     "options": [
       "3",
-      null,
+      "Opsi alternatif standar",
       "4",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menyaring hasil secara instan\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -24198,8 +24198,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #23 • Pipeline Autentikasi & Sesi (2.500 request/detik)] 4",
     "options": [
       "3",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "4"
     ],
     "correctIndex": 3,
@@ -24216,8 +24216,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "4",
       "3",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: memproses tugas latar belakang\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -24233,8 +24233,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "3",
       "4",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menyinkronkan perubahan state\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -24249,9 +24249,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #26 • Layanan Ekspor & Laporan (250.000 baris data)] 4",
     "options": [
       "3",
-      null,
+      "Opsi alternatif standar",
       "4",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menghasilkan arsip terstruktur\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -24266,8 +24266,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #27 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] 4",
     "options": [
       "3",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "4"
     ],
     "correctIndex": 3,
@@ -24284,8 +24284,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "4",
       "3",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: melacak progres dan skor akun\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -24301,8 +24301,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "3",
       "4",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menggabungkan pembaruan lokal\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -24317,9 +24317,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #30 • Sistem Audit Log & Observabilitas (1 juta log/hari)] 4",
     "options": [
       "3",
-      null,
+      "Opsi alternatif standar",
       "4",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menelusuri anomali latensi\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -24334,8 +24334,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #31 • Modul Dashboard Analitik (10.000 pengguna aktif)] 4",
     "options": [
       "3",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "4"
     ],
     "correctIndex": 3,
@@ -24352,8 +24352,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "4",
       "3",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menyaring hasil secara instan\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -24369,8 +24369,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "3",
       "4",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: memvalidasi kredensial pengguna\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -24385,9 +24385,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #34 • Sistem Antrean & Notifikasi (100.000 event/jam)] 4",
     "options": [
       "3",
-      null,
+      "Opsi alternatif standar",
       "4",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: memproses tugas latar belakang\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -24402,8 +24402,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #35 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] 4",
     "options": [
       "3",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "4"
     ],
     "correctIndex": 3,
@@ -24420,8 +24420,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "4",
       "3",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menghasilkan arsip terstruktur\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -24437,8 +24437,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "3",
       "4",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menjaga konsistensi mutasi\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -24453,9 +24453,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #38 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] 4",
     "options": [
       "3",
-      null,
+      "Opsi alternatif standar",
       "4",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: melacak progres dan skor akun\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -24470,8 +24470,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #39 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] 4",
     "options": [
       "3",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "4"
     ],
     "correctIndex": 3,
@@ -24488,8 +24488,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "4",
       "3",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menelusuri anomali latensi\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -24505,8 +24505,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "3",
       "4",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: memuat ringkasan metrik harian\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -24521,9 +24521,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #42 • Fitur Live Search & Filter (50.000 entri katalog)] 4",
     "options": [
       "3",
-      null,
+      "Opsi alternatif standar",
       "4",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menyaring hasil secara instan\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -24538,8 +24538,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #43 • Pipeline Autentikasi & Sesi (2.500 request/detik)] 4",
     "options": [
       "3",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "4"
     ],
     "correctIndex": 3,
@@ -24556,8 +24556,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "4",
       "3",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: memproses tugas latar belakang\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -24573,8 +24573,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "3",
       "4",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menyinkronkan perubahan state\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -24589,9 +24589,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #46 • Layanan Ekspor & Laporan (250.000 baris data)] 4",
     "options": [
       "3",
-      null,
+      "Opsi alternatif standar",
       "4",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menghasilkan arsip terstruktur\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -24606,8 +24606,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #47 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] 4",
     "options": [
       "3",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "4"
     ],
     "correctIndex": 3,
@@ -24624,8 +24624,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "4",
       "3",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: melacak progres dan skor akun\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -24641,8 +24641,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "3",
       "4",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menggabungkan pembaruan lokal\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -24657,9 +24657,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #50 • Sistem Audit Log & Observabilitas (1 juta log/hari)] 4",
     "options": [
       "3",
-      null,
+      "Opsi alternatif standar",
       "4",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Hardening & TLS | Konteks: menelusuri anomali latensi\nufw default deny incoming && ufw allow 22/tcp && ufw allow 443/tcp",
@@ -25524,8 +25524,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "B",
     "options": [
       "g",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "a"
     ],
     "correctIndex": 3,
@@ -25542,8 +25542,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "g",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menyaring hasil secara instan\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -25559,8 +25559,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "g",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: memvalidasi kredensial pengguna\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -25575,9 +25575,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #04 • Sistem Antrean & Notifikasi (100.000 event/jam)] B",
     "options": [
       "g",
-      null,
+      "Opsi alternatif standar",
       "a",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: memproses tugas latar belakang\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -25592,8 +25592,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #05 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] B",
     "options": [
       "g",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "a"
     ],
     "correctIndex": 3,
@@ -25610,8 +25610,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "g",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menghasilkan arsip terstruktur\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -25627,8 +25627,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "g",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menjaga konsistensi mutasi\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -25643,9 +25643,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #08 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] B",
     "options": [
       "g",
-      null,
+      "Opsi alternatif standar",
       "a",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: melacak progres dan skor akun\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -25660,8 +25660,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #09 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] B",
     "options": [
       "g",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "a"
     ],
     "correctIndex": 3,
@@ -25678,8 +25678,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "g",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menelusuri anomali latensi\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -25695,8 +25695,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "g",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: memuat ringkasan metrik harian\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -25711,9 +25711,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #12 • Fitur Live Search & Filter (50.000 entri katalog)] B",
     "options": [
       "g",
-      null,
+      "Opsi alternatif standar",
       "a",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menyaring hasil secara instan\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -25728,8 +25728,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #13 • Pipeline Autentikasi & Sesi (2.500 request/detik)] B",
     "options": [
       "g",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "a"
     ],
     "correctIndex": 3,
@@ -25746,8 +25746,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "g",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: memproses tugas latar belakang\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -25763,8 +25763,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "g",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menyinkronkan perubahan state\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -25779,9 +25779,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #16 • Layanan Ekspor & Laporan (250.000 baris data)] B",
     "options": [
       "g",
-      null,
+      "Opsi alternatif standar",
       "a",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menghasilkan arsip terstruktur\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -25796,8 +25796,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #17 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] B",
     "options": [
       "g",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "a"
     ],
     "correctIndex": 3,
@@ -25814,8 +25814,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "g",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: melacak progres dan skor akun\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -25831,8 +25831,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "g",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menggabungkan pembaruan lokal\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -25847,9 +25847,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #20 • Sistem Audit Log & Observabilitas (1 juta log/hari)] B",
     "options": [
       "g",
-      null,
+      "Opsi alternatif standar",
       "a",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menelusuri anomali latensi\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -25864,8 +25864,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #21 • Modul Dashboard Analitik (10.000 pengguna aktif)] B",
     "options": [
       "g",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "a"
     ],
     "correctIndex": 3,
@@ -25882,8 +25882,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "g",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menyaring hasil secara instan\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -25899,8 +25899,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "g",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: memvalidasi kredensial pengguna\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -25915,9 +25915,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #24 • Sistem Antrean & Notifikasi (100.000 event/jam)] B",
     "options": [
       "g",
-      null,
+      "Opsi alternatif standar",
       "a",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: memproses tugas latar belakang\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -25932,8 +25932,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #25 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] B",
     "options": [
       "g",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "a"
     ],
     "correctIndex": 3,
@@ -25950,8 +25950,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "g",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menghasilkan arsip terstruktur\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -25967,8 +25967,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "g",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menjaga konsistensi mutasi\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -25983,9 +25983,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #28 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] B",
     "options": [
       "g",
-      null,
+      "Opsi alternatif standar",
       "a",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: melacak progres dan skor akun\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26000,8 +26000,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #29 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] B",
     "options": [
       "g",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "a"
     ],
     "correctIndex": 3,
@@ -26018,8 +26018,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "g",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menelusuri anomali latensi\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26035,8 +26035,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "g",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: memuat ringkasan metrik harian\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26051,9 +26051,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #32 • Fitur Live Search & Filter (50.000 entri katalog)] B",
     "options": [
       "g",
-      null,
+      "Opsi alternatif standar",
       "a",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menyaring hasil secara instan\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26068,8 +26068,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #33 • Pipeline Autentikasi & Sesi (2.500 request/detik)] B",
     "options": [
       "g",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "a"
     ],
     "correctIndex": 3,
@@ -26086,8 +26086,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "g",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: memproses tugas latar belakang\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26103,8 +26103,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "g",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menyinkronkan perubahan state\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26119,9 +26119,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #36 • Layanan Ekspor & Laporan (250.000 baris data)] B",
     "options": [
       "g",
-      null,
+      "Opsi alternatif standar",
       "a",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menghasilkan arsip terstruktur\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26136,8 +26136,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #37 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] B",
     "options": [
       "g",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "a"
     ],
     "correctIndex": 3,
@@ -26154,8 +26154,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "g",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: melacak progres dan skor akun\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26171,8 +26171,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "g",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menggabungkan pembaruan lokal\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26187,9 +26187,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #40 • Sistem Audit Log & Observabilitas (1 juta log/hari)] B",
     "options": [
       "g",
-      null,
+      "Opsi alternatif standar",
       "a",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menelusuri anomali latensi\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26204,8 +26204,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #41 • Modul Dashboard Analitik (10.000 pengguna aktif)] B",
     "options": [
       "g",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "a"
     ],
     "correctIndex": 3,
@@ -26222,8 +26222,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "g",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menyaring hasil secara instan\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26239,8 +26239,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "g",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: memvalidasi kredensial pengguna\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26255,9 +26255,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #44 • Sistem Antrean & Notifikasi (100.000 event/jam)] B",
     "options": [
       "g",
-      null,
+      "Opsi alternatif standar",
       "a",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: memproses tugas latar belakang\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26272,8 +26272,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #45 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] B",
     "options": [
       "g",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "a"
     ],
     "correctIndex": 3,
@@ -26290,8 +26290,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "g",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menghasilkan arsip terstruktur\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26307,8 +26307,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "g",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menjaga konsistensi mutasi\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26323,9 +26323,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #48 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] B",
     "options": [
       "g",
-      null,
+      "Opsi alternatif standar",
       "a",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: melacak progres dan skor akun\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26340,8 +26340,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #49 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] B",
     "options": [
       "g",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "a"
     ],
     "correctIndex": 3,
@@ -26358,8 +26358,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "g",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menelusuri anomali latensi\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26375,8 +26375,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: memuat ringkasan metrik harian\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26391,9 +26391,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #02 • Fitur Live Search & Filter (50.000 entri katalog)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menyaring hasil secara instan\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26408,8 +26408,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #03 • Pipeline Autentikasi & Sesi (2.500 request/detik)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -26426,8 +26426,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: memproses tugas latar belakang\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26443,8 +26443,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menyinkronkan perubahan state\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26459,9 +26459,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #06 • Layanan Ekspor & Laporan (250.000 baris data)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menghasilkan arsip terstruktur\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26476,8 +26476,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #07 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -26494,8 +26494,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: melacak progres dan skor akun\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26511,8 +26511,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menggabungkan pembaruan lokal\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26527,9 +26527,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #10 • Sistem Audit Log & Observabilitas (1 juta log/hari)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menelusuri anomali latensi\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26544,8 +26544,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #11 • Modul Dashboard Analitik (10.000 pengguna aktif)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -26562,8 +26562,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menyaring hasil secara instan\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26579,8 +26579,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: memvalidasi kredensial pengguna\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26595,9 +26595,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #14 • Sistem Antrean & Notifikasi (100.000 event/jam)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: memproses tugas latar belakang\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26612,8 +26612,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #15 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -26630,8 +26630,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menghasilkan arsip terstruktur\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26647,8 +26647,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menjaga konsistensi mutasi\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26663,9 +26663,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #18 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: melacak progres dan skor akun\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26680,8 +26680,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #19 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -26698,8 +26698,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menelusuri anomali latensi\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26715,8 +26715,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: memuat ringkasan metrik harian\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26731,9 +26731,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #22 • Fitur Live Search & Filter (50.000 entri katalog)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menyaring hasil secara instan\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26748,8 +26748,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #23 • Pipeline Autentikasi & Sesi (2.500 request/detik)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -26766,8 +26766,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: memproses tugas latar belakang\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26783,8 +26783,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menyinkronkan perubahan state\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26799,9 +26799,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #26 • Layanan Ekspor & Laporan (250.000 baris data)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menghasilkan arsip terstruktur\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26816,8 +26816,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #27 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -26834,8 +26834,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: melacak progres dan skor akun\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26851,8 +26851,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menggabungkan pembaruan lokal\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26867,9 +26867,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #30 • Sistem Audit Log & Observabilitas (1 juta log/hari)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menelusuri anomali latensi\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26884,8 +26884,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #31 • Modul Dashboard Analitik (10.000 pengguna aktif)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -26902,8 +26902,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menyaring hasil secara instan\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26919,8 +26919,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: memvalidasi kredensial pengguna\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26935,9 +26935,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #34 • Sistem Antrean & Notifikasi (100.000 event/jam)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: memproses tugas latar belakang\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26952,8 +26952,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #35 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -26970,8 +26970,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menghasilkan arsip terstruktur\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -26987,8 +26987,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menjaga konsistensi mutasi\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -27003,9 +27003,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #38 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: melacak progres dan skor akun\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -27020,8 +27020,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #39 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -27038,8 +27038,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menelusuri anomali latensi\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -27055,8 +27055,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: memuat ringkasan metrik harian\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -27071,9 +27071,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #42 • Fitur Live Search & Filter (50.000 entri katalog)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menyaring hasil secara instan\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -27088,8 +27088,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #43 • Pipeline Autentikasi & Sesi (2.500 request/detik)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -27106,8 +27106,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: memproses tugas latar belakang\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -27123,8 +27123,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menyinkronkan perubahan state\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -27139,9 +27139,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #46 • Layanan Ekspor & Laporan (250.000 baris data)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menghasilkan arsip terstruktur\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -27156,8 +27156,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #47 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -27174,8 +27174,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: melacak progres dan skor akun\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -27191,8 +27191,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menggabungkan pembaruan lokal\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -27207,9 +27207,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #50 • Sistem Audit Log & Observabilitas (1 juta log/hari)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Concurrency & Error Handling | Konteks: menelusuri anomali latensi\nif errors.Is(err, sql.ErrNoRows) { return nil, ErrNotFound }",
@@ -28074,8 +28074,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "M",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -28092,8 +28092,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menyaring hasil secara instan\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28109,8 +28109,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: memvalidasi kredensial pengguna\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28125,9 +28125,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #04 • Sistem Antrean & Notifikasi (100.000 event/jam)] M",
     "options": [
       "t",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: memproses tugas latar belakang\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28142,8 +28142,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #05 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] M",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -28160,8 +28160,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menghasilkan arsip terstruktur\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28177,8 +28177,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menjaga konsistensi mutasi\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28193,9 +28193,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #08 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] M",
     "options": [
       "t",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: melacak progres dan skor akun\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28210,8 +28210,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #09 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] M",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -28228,8 +28228,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menelusuri anomali latensi\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28245,8 +28245,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: memuat ringkasan metrik harian\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28261,9 +28261,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #12 • Fitur Live Search & Filter (50.000 entri katalog)] M",
     "options": [
       "t",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menyaring hasil secara instan\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28278,8 +28278,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #13 • Pipeline Autentikasi & Sesi (2.500 request/detik)] M",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -28296,8 +28296,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: memproses tugas latar belakang\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28313,8 +28313,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menyinkronkan perubahan state\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28329,9 +28329,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #16 • Layanan Ekspor & Laporan (250.000 baris data)] M",
     "options": [
       "t",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menghasilkan arsip terstruktur\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28346,8 +28346,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #17 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] M",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -28364,8 +28364,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: melacak progres dan skor akun\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28381,8 +28381,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menggabungkan pembaruan lokal\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28397,9 +28397,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #20 • Sistem Audit Log & Observabilitas (1 juta log/hari)] M",
     "options": [
       "t",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menelusuri anomali latensi\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28414,8 +28414,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #21 • Modul Dashboard Analitik (10.000 pengguna aktif)] M",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -28432,8 +28432,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menyaring hasil secara instan\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28449,8 +28449,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: memvalidasi kredensial pengguna\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28465,9 +28465,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #24 • Sistem Antrean & Notifikasi (100.000 event/jam)] M",
     "options": [
       "t",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: memproses tugas latar belakang\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28482,8 +28482,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #25 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] M",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -28500,8 +28500,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menghasilkan arsip terstruktur\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28517,8 +28517,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menjaga konsistensi mutasi\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28533,9 +28533,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #28 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] M",
     "options": [
       "t",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: melacak progres dan skor akun\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28550,8 +28550,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #29 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] M",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -28568,8 +28568,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menelusuri anomali latensi\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28585,8 +28585,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: memuat ringkasan metrik harian\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28601,9 +28601,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #32 • Fitur Live Search & Filter (50.000 entri katalog)] M",
     "options": [
       "t",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menyaring hasil secara instan\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28618,8 +28618,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #33 • Pipeline Autentikasi & Sesi (2.500 request/detik)] M",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -28636,8 +28636,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: memproses tugas latar belakang\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28653,8 +28653,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menyinkronkan perubahan state\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28669,9 +28669,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #36 • Layanan Ekspor & Laporan (250.000 baris data)] M",
     "options": [
       "t",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menghasilkan arsip terstruktur\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28686,8 +28686,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #37 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] M",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -28704,8 +28704,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: melacak progres dan skor akun\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28721,8 +28721,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menggabungkan pembaruan lokal\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28737,9 +28737,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #40 • Sistem Audit Log & Observabilitas (1 juta log/hari)] M",
     "options": [
       "t",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menelusuri anomali latensi\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28754,8 +28754,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #41 • Modul Dashboard Analitik (10.000 pengguna aktif)] M",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -28772,8 +28772,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menyaring hasil secara instan\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28789,8 +28789,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: memvalidasi kredensial pengguna\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28805,9 +28805,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #44 • Sistem Antrean & Notifikasi (100.000 event/jam)] M",
     "options": [
       "t",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: memproses tugas latar belakang\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28822,8 +28822,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #45 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] M",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -28840,8 +28840,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menghasilkan arsip terstruktur\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28857,8 +28857,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menjaga konsistensi mutasi\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28873,9 +28873,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #48 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] M",
     "options": [
       "t",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: melacak progres dan skor akun\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28890,8 +28890,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #49 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] M",
     "options": [
       "t",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -28908,8 +28908,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menelusuri anomali latensi\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28925,8 +28925,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "T",
       "A",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: memuat ringkasan metrik harian\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28941,9 +28941,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #02 • Fitur Live Search & Filter (50.000 entri katalog)] P",
     "options": [
       "T",
-      null,
+      "Opsi alternatif standar",
       "A",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menyaring hasil secara instan\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28958,8 +28958,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #03 • Pipeline Autentikasi & Sesi (2.500 request/detik)] P",
     "options": [
       "T",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "A"
     ],
     "correctIndex": 3,
@@ -28976,8 +28976,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "A",
       "T",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: memproses tugas latar belakang\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -28993,8 +28993,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "T",
       "A",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menyinkronkan perubahan state\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -29009,9 +29009,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #06 • Layanan Ekspor & Laporan (250.000 baris data)] P",
     "options": [
       "T",
-      null,
+      "Opsi alternatif standar",
       "A",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menghasilkan arsip terstruktur\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -29026,8 +29026,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #07 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] P",
     "options": [
       "T",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "A"
     ],
     "correctIndex": 3,
@@ -29044,8 +29044,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "A",
       "T",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: melacak progres dan skor akun\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -29061,8 +29061,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "T",
       "A",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menggabungkan pembaruan lokal\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -29077,9 +29077,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #10 • Sistem Audit Log & Observabilitas (1 juta log/hari)] P",
     "options": [
       "T",
-      null,
+      "Opsi alternatif standar",
       "A",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menelusuri anomali latensi\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -29094,8 +29094,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #11 • Modul Dashboard Analitik (10.000 pengguna aktif)] P",
     "options": [
       "T",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "A"
     ],
     "correctIndex": 3,
@@ -29112,8 +29112,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "A",
       "T",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menyaring hasil secara instan\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -29129,8 +29129,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "T",
       "A",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: memvalidasi kredensial pengguna\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -29145,9 +29145,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #14 • Sistem Antrean & Notifikasi (100.000 event/jam)] P",
     "options": [
       "T",
-      null,
+      "Opsi alternatif standar",
       "A",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: memproses tugas latar belakang\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -29162,8 +29162,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #15 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] P",
     "options": [
       "T",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "A"
     ],
     "correctIndex": 3,
@@ -29180,8 +29180,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "A",
       "T",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menghasilkan arsip terstruktur\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -29197,8 +29197,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "T",
       "A",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menjaga konsistensi mutasi\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -29213,9 +29213,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #18 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] P",
     "options": [
       "T",
-      null,
+      "Opsi alternatif standar",
       "A",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: melacak progres dan skor akun\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -29230,8 +29230,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #19 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] P",
     "options": [
       "T",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "A"
     ],
     "correctIndex": 3,
@@ -29248,8 +29248,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "A",
       "T",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menelusuri anomali latensi\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -29265,8 +29265,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "T",
       "A",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: memuat ringkasan metrik harian\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -29281,9 +29281,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #22 • Fitur Live Search & Filter (50.000 entri katalog)] P",
     "options": [
       "T",
-      null,
+      "Opsi alternatif standar",
       "A",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menyaring hasil secara instan\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -29298,8 +29298,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #23 • Pipeline Autentikasi & Sesi (2.500 request/detik)] P",
     "options": [
       "T",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "A"
     ],
     "correctIndex": 3,
@@ -29316,8 +29316,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "A",
       "T",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: memproses tugas latar belakang\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -29333,8 +29333,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "T",
       "A",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menyinkronkan perubahan state\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -29349,9 +29349,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #26 • Layanan Ekspor & Laporan (250.000 baris data)] P",
     "options": [
       "T",
-      null,
+      "Opsi alternatif standar",
       "A",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menghasilkan arsip terstruktur\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -29366,8 +29366,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #27 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] P",
     "options": [
       "T",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "A"
     ],
     "correctIndex": 3,
@@ -29384,8 +29384,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "A",
       "T",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: melacak progres dan skor akun\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -29401,8 +29401,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "T",
       "A",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menggabungkan pembaruan lokal\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -29417,9 +29417,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #30 • Sistem Audit Log & Observabilitas (1 juta log/hari)] P",
     "options": [
       "T",
-      null,
+      "Opsi alternatif standar",
       "A",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menelusuri anomali latensi\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -29434,8 +29434,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #31 • Modul Dashboard Analitik (10.000 pengguna aktif)] P",
     "options": [
       "T",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "A"
     ],
     "correctIndex": 3,
@@ -29452,8 +29452,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "A",
       "T",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menyaring hasil secara instan\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -29469,8 +29469,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "T",
       "A",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: memvalidasi kredensial pengguna\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -29485,9 +29485,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #34 • Sistem Antrean & Notifikasi (100.000 event/jam)] P",
     "options": [
       "T",
-      null,
+      "Opsi alternatif standar",
       "A",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: memproses tugas latar belakang\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -29502,8 +29502,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #35 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] P",
     "options": [
       "T",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "A"
     ],
     "correctIndex": 3,
@@ -29520,8 +29520,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "A",
       "T",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menghasilkan arsip terstruktur\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -29537,8 +29537,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "T",
       "A",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menjaga konsistensi mutasi\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -29553,9 +29553,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #38 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] P",
     "options": [
       "T",
-      null,
+      "Opsi alternatif standar",
       "A",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: melacak progres dan skor akun\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -29570,8 +29570,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #39 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] P",
     "options": [
       "T",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "A"
     ],
     "correctIndex": 3,
@@ -29588,8 +29588,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "A",
       "T",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menelusuri anomali latensi\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -29605,8 +29605,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "T",
       "A",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: memuat ringkasan metrik harian\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -29621,9 +29621,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #42 • Fitur Live Search & Filter (50.000 entri katalog)] P",
     "options": [
       "T",
-      null,
+      "Opsi alternatif standar",
       "A",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menyaring hasil secara instan\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -29638,8 +29638,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #43 • Pipeline Autentikasi & Sesi (2.500 request/detik)] P",
     "options": [
       "T",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "A"
     ],
     "correctIndex": 3,
@@ -29656,8 +29656,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "A",
       "T",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: memproses tugas latar belakang\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -29673,8 +29673,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "T",
       "A",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menyinkronkan perubahan state\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -29689,9 +29689,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #46 • Layanan Ekspor & Laporan (250.000 baris data)] P",
     "options": [
       "T",
-      null,
+      "Opsi alternatif standar",
       "A",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menghasilkan arsip terstruktur\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -29706,8 +29706,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #47 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] P",
     "options": [
       "T",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "A"
     ],
     "correctIndex": 3,
@@ -29724,8 +29724,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "A",
       "T",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: melacak progres dan skor akun\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -29741,8 +29741,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "T",
       "A",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menggabungkan pembaruan lokal\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -29757,9 +29757,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #50 • Sistem Audit Log & Observabilitas (1 juta log/hari)] P",
     "options": [
       "T",
-      null,
+      "Opsi alternatif standar",
       "A",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: REST, Streams & Auth | Konteks: menelusuri anomali latensi\nres.setHeader(\"Cache-Control\", \"private, max-age=60\");",
@@ -30624,8 +30624,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -30642,8 +30642,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menyaring hasil secara instan\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -30659,8 +30659,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: memvalidasi kredensial pengguna\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -30675,9 +30675,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #04 • Sistem Antrean & Notifikasi (100.000 event/jam)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: memproses tugas latar belakang\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -30692,8 +30692,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #05 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -30710,8 +30710,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menghasilkan arsip terstruktur\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -30727,8 +30727,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menjaga konsistensi mutasi\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -30743,9 +30743,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #08 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: melacak progres dan skor akun\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -30760,8 +30760,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #09 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -30778,8 +30778,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menelusuri anomali latensi\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -30795,8 +30795,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: memuat ringkasan metrik harian\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -30811,9 +30811,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #12 • Fitur Live Search & Filter (50.000 entri katalog)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menyaring hasil secara instan\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -30828,8 +30828,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #13 • Pipeline Autentikasi & Sesi (2.500 request/detik)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -30846,8 +30846,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: memproses tugas latar belakang\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -30863,8 +30863,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menyinkronkan perubahan state\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -30879,9 +30879,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #16 • Layanan Ekspor & Laporan (250.000 baris data)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menghasilkan arsip terstruktur\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -30896,8 +30896,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #17 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -30914,8 +30914,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: melacak progres dan skor akun\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -30931,8 +30931,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menggabungkan pembaruan lokal\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -30947,9 +30947,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #20 • Sistem Audit Log & Observabilitas (1 juta log/hari)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menelusuri anomali latensi\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -30964,8 +30964,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #21 • Modul Dashboard Analitik (10.000 pengguna aktif)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -30982,8 +30982,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menyaring hasil secara instan\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -30999,8 +30999,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: memvalidasi kredensial pengguna\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31015,9 +31015,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #24 • Sistem Antrean & Notifikasi (100.000 event/jam)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: memproses tugas latar belakang\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31032,8 +31032,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #25 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -31050,8 +31050,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menghasilkan arsip terstruktur\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31067,8 +31067,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menjaga konsistensi mutasi\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31083,9 +31083,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #28 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: melacak progres dan skor akun\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31100,8 +31100,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #29 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -31118,8 +31118,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menelusuri anomali latensi\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31135,8 +31135,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: memuat ringkasan metrik harian\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31151,9 +31151,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #32 • Fitur Live Search & Filter (50.000 entri katalog)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menyaring hasil secara instan\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31168,8 +31168,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #33 • Pipeline Autentikasi & Sesi (2.500 request/detik)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -31186,8 +31186,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: memproses tugas latar belakang\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31203,8 +31203,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menyinkronkan perubahan state\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31219,9 +31219,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #36 • Layanan Ekspor & Laporan (250.000 baris data)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menghasilkan arsip terstruktur\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31236,8 +31236,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #37 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -31254,8 +31254,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: melacak progres dan skor akun\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31271,8 +31271,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menggabungkan pembaruan lokal\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31287,9 +31287,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #40 • Sistem Audit Log & Observabilitas (1 juta log/hari)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menelusuri anomali latensi\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31304,8 +31304,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #41 • Modul Dashboard Analitik (10.000 pengguna aktif)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -31322,8 +31322,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menyaring hasil secara instan\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31339,8 +31339,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: memvalidasi kredensial pengguna\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31355,9 +31355,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #44 • Sistem Antrean & Notifikasi (100.000 event/jam)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: memproses tugas latar belakang\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31372,8 +31372,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #45 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -31390,8 +31390,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menghasilkan arsip terstruktur\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31407,8 +31407,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menjaga konsistensi mutasi\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31423,9 +31423,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #48 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: melacak progres dan skor akun\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31440,8 +31440,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #49 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -31458,8 +31458,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menelusuri anomali latensi\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31475,8 +31475,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "g",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: memuat ringkasan metrik harian\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31491,9 +31491,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #02 • Fitur Live Search & Filter (50.000 entri katalog)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "g",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menyaring hasil secara instan\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31508,8 +31508,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #03 • Pipeline Autentikasi & Sesi (2.500 request/detik)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "g"
     ],
     "correctIndex": 3,
@@ -31526,8 +31526,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "g",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: memproses tugas latar belakang\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31543,8 +31543,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "g",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menyinkronkan perubahan state\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31559,9 +31559,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #06 • Layanan Ekspor & Laporan (250.000 baris data)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "g",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menghasilkan arsip terstruktur\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31576,8 +31576,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #07 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "g"
     ],
     "correctIndex": 3,
@@ -31594,8 +31594,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "g",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: melacak progres dan skor akun\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31611,8 +31611,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "g",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menggabungkan pembaruan lokal\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31627,9 +31627,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #10 • Sistem Audit Log & Observabilitas (1 juta log/hari)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "g",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menelusuri anomali latensi\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31644,8 +31644,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #11 • Modul Dashboard Analitik (10.000 pengguna aktif)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "g"
     ],
     "correctIndex": 3,
@@ -31662,8 +31662,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "g",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menyaring hasil secara instan\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31679,8 +31679,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "g",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: memvalidasi kredensial pengguna\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31695,9 +31695,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #14 • Sistem Antrean & Notifikasi (100.000 event/jam)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "g",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: memproses tugas latar belakang\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31712,8 +31712,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #15 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "g"
     ],
     "correctIndex": 3,
@@ -31730,8 +31730,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "g",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menghasilkan arsip terstruktur\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31747,8 +31747,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "g",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menjaga konsistensi mutasi\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31763,9 +31763,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #18 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "g",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: melacak progres dan skor akun\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31780,8 +31780,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #19 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "g"
     ],
     "correctIndex": 3,
@@ -31798,8 +31798,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "g",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menelusuri anomali latensi\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31815,8 +31815,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "g",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: memuat ringkasan metrik harian\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31831,9 +31831,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #22 • Fitur Live Search & Filter (50.000 entri katalog)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "g",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menyaring hasil secara instan\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31848,8 +31848,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #23 • Pipeline Autentikasi & Sesi (2.500 request/detik)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "g"
     ],
     "correctIndex": 3,
@@ -31866,8 +31866,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "g",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: memproses tugas latar belakang\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31883,8 +31883,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "g",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menyinkronkan perubahan state\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31899,9 +31899,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #26 • Layanan Ekspor & Laporan (250.000 baris data)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "g",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menghasilkan arsip terstruktur\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31916,8 +31916,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #27 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "g"
     ],
     "correctIndex": 3,
@@ -31934,8 +31934,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "g",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: melacak progres dan skor akun\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31951,8 +31951,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "g",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menggabungkan pembaruan lokal\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31967,9 +31967,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #30 • Sistem Audit Log & Observabilitas (1 juta log/hari)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "g",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menelusuri anomali latensi\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -31984,8 +31984,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #31 • Modul Dashboard Analitik (10.000 pengguna aktif)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "g"
     ],
     "correctIndex": 3,
@@ -32002,8 +32002,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "g",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menyaring hasil secara instan\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -32019,8 +32019,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "g",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: memvalidasi kredensial pengguna\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -32035,9 +32035,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #34 • Sistem Antrean & Notifikasi (100.000 event/jam)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "g",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: memproses tugas latar belakang\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -32052,8 +32052,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #35 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "g"
     ],
     "correctIndex": 3,
@@ -32070,8 +32070,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "g",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menghasilkan arsip terstruktur\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -32087,8 +32087,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "g",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menjaga konsistensi mutasi\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -32103,9 +32103,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #38 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "g",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: melacak progres dan skor akun\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -32120,8 +32120,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #39 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "g"
     ],
     "correctIndex": 3,
@@ -32138,8 +32138,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "g",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menelusuri anomali latensi\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -32155,8 +32155,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "g",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: memuat ringkasan metrik harian\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -32171,9 +32171,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #42 • Fitur Live Search & Filter (50.000 entri katalog)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "g",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menyaring hasil secara instan\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -32188,8 +32188,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #43 • Pipeline Autentikasi & Sesi (2.500 request/detik)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "g"
     ],
     "correctIndex": 3,
@@ -32206,8 +32206,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "g",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: memproses tugas latar belakang\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -32223,8 +32223,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "g",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menyinkronkan perubahan state\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -32239,9 +32239,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #46 • Layanan Ekspor & Laporan (250.000 baris data)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "g",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menghasilkan arsip terstruktur\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -32256,8 +32256,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #47 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "g"
     ],
     "correctIndex": 3,
@@ -32274,8 +32274,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "g",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: melacak progres dan skor akun\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -32291,8 +32291,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "g",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menggabungkan pembaruan lokal\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -32307,9 +32307,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #50 • Sistem Audit Log & Observabilitas (1 juta log/hari)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "g",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: APIs & Background Workers | Konteks: menelusuri anomali latensi\nbackground_tasks.add_task(send_receipt_email, user.email)",
@@ -33174,8 +33174,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "S",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "t"
     ],
     "correctIndex": 3,
@@ -33192,8 +33192,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menyaring hasil secara instan\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33209,8 +33209,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: memvalidasi kredensial pengguna\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33225,9 +33225,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #04 • Sistem Antrean & Notifikasi (100.000 event/jam)] S",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: memproses tugas latar belakang\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33242,8 +33242,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #05 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] S",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "t"
     ],
     "correctIndex": 3,
@@ -33260,8 +33260,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menghasilkan arsip terstruktur\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33277,8 +33277,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menjaga konsistensi mutasi\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33293,9 +33293,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #08 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] S",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: melacak progres dan skor akun\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33310,8 +33310,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #09 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] S",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "t"
     ],
     "correctIndex": 3,
@@ -33328,8 +33328,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menelusuri anomali latensi\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33345,8 +33345,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: memuat ringkasan metrik harian\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33361,9 +33361,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #12 • Fitur Live Search & Filter (50.000 entri katalog)] S",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menyaring hasil secara instan\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33378,8 +33378,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #13 • Pipeline Autentikasi & Sesi (2.500 request/detik)] S",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "t"
     ],
     "correctIndex": 3,
@@ -33396,8 +33396,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: memproses tugas latar belakang\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33413,8 +33413,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menyinkronkan perubahan state\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33429,9 +33429,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #16 • Layanan Ekspor & Laporan (250.000 baris data)] S",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menghasilkan arsip terstruktur\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33446,8 +33446,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #17 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] S",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "t"
     ],
     "correctIndex": 3,
@@ -33464,8 +33464,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: melacak progres dan skor akun\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33481,8 +33481,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menggabungkan pembaruan lokal\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33497,9 +33497,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #20 • Sistem Audit Log & Observabilitas (1 juta log/hari)] S",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menelusuri anomali latensi\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33514,8 +33514,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #21 • Modul Dashboard Analitik (10.000 pengguna aktif)] S",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "t"
     ],
     "correctIndex": 3,
@@ -33532,8 +33532,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menyaring hasil secara instan\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33549,8 +33549,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: memvalidasi kredensial pengguna\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33565,9 +33565,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #24 • Sistem Antrean & Notifikasi (100.000 event/jam)] S",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: memproses tugas latar belakang\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33582,8 +33582,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #25 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] S",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "t"
     ],
     "correctIndex": 3,
@@ -33600,8 +33600,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menghasilkan arsip terstruktur\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33617,8 +33617,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menjaga konsistensi mutasi\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33633,9 +33633,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #28 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] S",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: melacak progres dan skor akun\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33650,8 +33650,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #29 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] S",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "t"
     ],
     "correctIndex": 3,
@@ -33668,8 +33668,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menelusuri anomali latensi\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33685,8 +33685,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: memuat ringkasan metrik harian\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33701,9 +33701,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #32 • Fitur Live Search & Filter (50.000 entri katalog)] S",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menyaring hasil secara instan\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33718,8 +33718,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #33 • Pipeline Autentikasi & Sesi (2.500 request/detik)] S",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "t"
     ],
     "correctIndex": 3,
@@ -33736,8 +33736,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: memproses tugas latar belakang\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33753,8 +33753,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menyinkronkan perubahan state\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33769,9 +33769,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #36 • Layanan Ekspor & Laporan (250.000 baris data)] S",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menghasilkan arsip terstruktur\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33786,8 +33786,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #37 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] S",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "t"
     ],
     "correctIndex": 3,
@@ -33804,8 +33804,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: melacak progres dan skor akun\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33821,8 +33821,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menggabungkan pembaruan lokal\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33837,9 +33837,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #40 • Sistem Audit Log & Observabilitas (1 juta log/hari)] S",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menelusuri anomali latensi\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33854,8 +33854,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #41 • Modul Dashboard Analitik (10.000 pengguna aktif)] S",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "t"
     ],
     "correctIndex": 3,
@@ -33872,8 +33872,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menyaring hasil secara instan\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33889,8 +33889,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: memvalidasi kredensial pengguna\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33905,9 +33905,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #44 • Sistem Antrean & Notifikasi (100.000 event/jam)] S",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: memproses tugas latar belakang\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33922,8 +33922,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #45 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] S",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "t"
     ],
     "correctIndex": 3,
@@ -33940,8 +33940,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menghasilkan arsip terstruktur\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33957,8 +33957,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menjaga konsistensi mutasi\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33973,9 +33973,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #48 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] S",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: melacak progres dan skor akun\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -33990,8 +33990,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #49 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] S",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "t"
     ],
     "correctIndex": 3,
@@ -34008,8 +34008,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menelusuri anomali latensi\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34025,8 +34025,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "q",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: memuat ringkasan metrik harian\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34041,9 +34041,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #02 • Fitur Live Search & Filter (50.000 entri katalog)] d",
     "options": [
       "q",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menyaring hasil secara instan\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34058,8 +34058,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #03 • Pipeline Autentikasi & Sesi (2.500 request/detik)] d",
     "options": [
       "q",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -34076,8 +34076,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "q",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: memproses tugas latar belakang\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34093,8 +34093,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "q",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menyinkronkan perubahan state\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34109,9 +34109,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #06 • Layanan Ekspor & Laporan (250.000 baris data)] d",
     "options": [
       "q",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menghasilkan arsip terstruktur\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34126,8 +34126,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #07 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] d",
     "options": [
       "q",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -34144,8 +34144,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "q",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: melacak progres dan skor akun\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34161,8 +34161,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "q",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menggabungkan pembaruan lokal\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34177,9 +34177,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #10 • Sistem Audit Log & Observabilitas (1 juta log/hari)] d",
     "options": [
       "q",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menelusuri anomali latensi\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34194,8 +34194,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #11 • Modul Dashboard Analitik (10.000 pengguna aktif)] d",
     "options": [
       "q",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -34212,8 +34212,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "q",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menyaring hasil secara instan\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34229,8 +34229,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "q",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: memvalidasi kredensial pengguna\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34245,9 +34245,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #14 • Sistem Antrean & Notifikasi (100.000 event/jam)] d",
     "options": [
       "q",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: memproses tugas latar belakang\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34262,8 +34262,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #15 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] d",
     "options": [
       "q",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -34280,8 +34280,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "q",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menghasilkan arsip terstruktur\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34297,8 +34297,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "q",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menjaga konsistensi mutasi\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34313,9 +34313,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #18 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] d",
     "options": [
       "q",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: melacak progres dan skor akun\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34330,8 +34330,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #19 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] d",
     "options": [
       "q",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -34348,8 +34348,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "q",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menelusuri anomali latensi\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34365,8 +34365,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "q",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: memuat ringkasan metrik harian\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34381,9 +34381,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #22 • Fitur Live Search & Filter (50.000 entri katalog)] d",
     "options": [
       "q",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menyaring hasil secara instan\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34398,8 +34398,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #23 • Pipeline Autentikasi & Sesi (2.500 request/detik)] d",
     "options": [
       "q",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -34416,8 +34416,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "q",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: memproses tugas latar belakang\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34433,8 +34433,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "q",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menyinkronkan perubahan state\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34449,9 +34449,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #26 • Layanan Ekspor & Laporan (250.000 baris data)] d",
     "options": [
       "q",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menghasilkan arsip terstruktur\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34466,8 +34466,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #27 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] d",
     "options": [
       "q",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -34484,8 +34484,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "q",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: melacak progres dan skor akun\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34501,8 +34501,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "q",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menggabungkan pembaruan lokal\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34517,9 +34517,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #30 • Sistem Audit Log & Observabilitas (1 juta log/hari)] d",
     "options": [
       "q",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menelusuri anomali latensi\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34534,8 +34534,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #31 • Modul Dashboard Analitik (10.000 pengguna aktif)] d",
     "options": [
       "q",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -34552,8 +34552,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "q",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menyaring hasil secara instan\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34569,8 +34569,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "q",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: memvalidasi kredensial pengguna\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34585,9 +34585,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #34 • Sistem Antrean & Notifikasi (100.000 event/jam)] d",
     "options": [
       "q",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: memproses tugas latar belakang\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34602,8 +34602,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #35 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] d",
     "options": [
       "q",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -34620,8 +34620,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "q",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menghasilkan arsip terstruktur\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34637,8 +34637,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "q",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menjaga konsistensi mutasi\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34653,9 +34653,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #38 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] d",
     "options": [
       "q",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: melacak progres dan skor akun\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34670,8 +34670,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #39 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] d",
     "options": [
       "q",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -34688,8 +34688,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "q",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menelusuri anomali latensi\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34705,8 +34705,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "q",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: memuat ringkasan metrik harian\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34721,9 +34721,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #42 • Fitur Live Search & Filter (50.000 entri katalog)] d",
     "options": [
       "q",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menyaring hasil secara instan\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34738,8 +34738,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #43 • Pipeline Autentikasi & Sesi (2.500 request/detik)] d",
     "options": [
       "q",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -34756,8 +34756,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "q",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: memproses tugas latar belakang\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34773,8 +34773,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "q",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menyinkronkan perubahan state\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34789,9 +34789,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #46 • Layanan Ekspor & Laporan (250.000 baris data)] d",
     "options": [
       "q",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menghasilkan arsip terstruktur\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34806,8 +34806,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #47 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] d",
     "options": [
       "q",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -34824,8 +34824,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "q",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: melacak progres dan skor akun\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34841,8 +34841,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "q",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menggabungkan pembaruan lokal\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -34857,9 +34857,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #50 • Sistem Audit Log & Observabilitas (1 juta log/hari)] d",
     "options": [
       "q",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Data Structures & Complexity | Konteks: menelusuri anomali latensi\nfrom collections import Counter\nfreq = Counter(tokens)",
@@ -35724,8 +35724,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "U",
     "options": [
       "u",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "r"
     ],
     "correctIndex": 3,
@@ -35742,8 +35742,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "u",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menyaring hasil secara instan\nconst mid = left + ((right - left) >> 1);",
@@ -35759,8 +35759,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "u",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: memvalidasi kredensial pengguna\nconst mid = left + ((right - left) >> 1);",
@@ -35775,9 +35775,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #04 • Sistem Antrean & Notifikasi (100.000 event/jam)] U",
     "options": [
       "u",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: memproses tugas latar belakang\nconst mid = left + ((right - left) >> 1);",
@@ -35792,8 +35792,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #05 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] U",
     "options": [
       "u",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "r"
     ],
     "correctIndex": 3,
@@ -35810,8 +35810,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "u",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menghasilkan arsip terstruktur\nconst mid = left + ((right - left) >> 1);",
@@ -35827,8 +35827,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "u",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menjaga konsistensi mutasi\nconst mid = left + ((right - left) >> 1);",
@@ -35843,9 +35843,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #08 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] U",
     "options": [
       "u",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: melacak progres dan skor akun\nconst mid = left + ((right - left) >> 1);",
@@ -35860,8 +35860,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #09 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] U",
     "options": [
       "u",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "r"
     ],
     "correctIndex": 3,
@@ -35878,8 +35878,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "u",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menelusuri anomali latensi\nconst mid = left + ((right - left) >> 1);",
@@ -35895,8 +35895,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "u",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: memuat ringkasan metrik harian\nconst mid = left + ((right - left) >> 1);",
@@ -35911,9 +35911,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #12 • Fitur Live Search & Filter (50.000 entri katalog)] U",
     "options": [
       "u",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menyaring hasil secara instan\nconst mid = left + ((right - left) >> 1);",
@@ -35928,8 +35928,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #13 • Pipeline Autentikasi & Sesi (2.500 request/detik)] U",
     "options": [
       "u",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "r"
     ],
     "correctIndex": 3,
@@ -35946,8 +35946,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "u",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: memproses tugas latar belakang\nconst mid = left + ((right - left) >> 1);",
@@ -35963,8 +35963,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "u",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menyinkronkan perubahan state\nconst mid = left + ((right - left) >> 1);",
@@ -35979,9 +35979,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #16 • Layanan Ekspor & Laporan (250.000 baris data)] U",
     "options": [
       "u",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menghasilkan arsip terstruktur\nconst mid = left + ((right - left) >> 1);",
@@ -35996,8 +35996,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #17 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] U",
     "options": [
       "u",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "r"
     ],
     "correctIndex": 3,
@@ -36014,8 +36014,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "u",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: melacak progres dan skor akun\nconst mid = left + ((right - left) >> 1);",
@@ -36031,8 +36031,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "u",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menggabungkan pembaruan lokal\nconst mid = left + ((right - left) >> 1);",
@@ -36047,9 +36047,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #20 • Sistem Audit Log & Observabilitas (1 juta log/hari)] U",
     "options": [
       "u",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menelusuri anomali latensi\nconst mid = left + ((right - left) >> 1);",
@@ -36064,8 +36064,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #21 • Modul Dashboard Analitik (10.000 pengguna aktif)] U",
     "options": [
       "u",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "r"
     ],
     "correctIndex": 3,
@@ -36082,8 +36082,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "u",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menyaring hasil secara instan\nconst mid = left + ((right - left) >> 1);",
@@ -36099,8 +36099,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "u",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: memvalidasi kredensial pengguna\nconst mid = left + ((right - left) >> 1);",
@@ -36115,9 +36115,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #24 • Sistem Antrean & Notifikasi (100.000 event/jam)] U",
     "options": [
       "u",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: memproses tugas latar belakang\nconst mid = left + ((right - left) >> 1);",
@@ -36132,8 +36132,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #25 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] U",
     "options": [
       "u",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "r"
     ],
     "correctIndex": 3,
@@ -36150,8 +36150,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "u",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menghasilkan arsip terstruktur\nconst mid = left + ((right - left) >> 1);",
@@ -36167,8 +36167,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "u",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menjaga konsistensi mutasi\nconst mid = left + ((right - left) >> 1);",
@@ -36183,9 +36183,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #28 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] U",
     "options": [
       "u",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: melacak progres dan skor akun\nconst mid = left + ((right - left) >> 1);",
@@ -36200,8 +36200,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #29 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] U",
     "options": [
       "u",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "r"
     ],
     "correctIndex": 3,
@@ -36218,8 +36218,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "u",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menelusuri anomali latensi\nconst mid = left + ((right - left) >> 1);",
@@ -36235,8 +36235,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "u",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: memuat ringkasan metrik harian\nconst mid = left + ((right - left) >> 1);",
@@ -36251,9 +36251,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #32 • Fitur Live Search & Filter (50.000 entri katalog)] U",
     "options": [
       "u",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menyaring hasil secara instan\nconst mid = left + ((right - left) >> 1);",
@@ -36268,8 +36268,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #33 • Pipeline Autentikasi & Sesi (2.500 request/detik)] U",
     "options": [
       "u",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "r"
     ],
     "correctIndex": 3,
@@ -36286,8 +36286,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "u",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: memproses tugas latar belakang\nconst mid = left + ((right - left) >> 1);",
@@ -36303,8 +36303,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "u",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menyinkronkan perubahan state\nconst mid = left + ((right - left) >> 1);",
@@ -36319,9 +36319,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #36 • Layanan Ekspor & Laporan (250.000 baris data)] U",
     "options": [
       "u",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menghasilkan arsip terstruktur\nconst mid = left + ((right - left) >> 1);",
@@ -36336,8 +36336,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #37 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] U",
     "options": [
       "u",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "r"
     ],
     "correctIndex": 3,
@@ -36354,8 +36354,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "u",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: melacak progres dan skor akun\nconst mid = left + ((right - left) >> 1);",
@@ -36371,8 +36371,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "u",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menggabungkan pembaruan lokal\nconst mid = left + ((right - left) >> 1);",
@@ -36387,9 +36387,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #40 • Sistem Audit Log & Observabilitas (1 juta log/hari)] U",
     "options": [
       "u",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menelusuri anomali latensi\nconst mid = left + ((right - left) >> 1);",
@@ -36404,8 +36404,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #41 • Modul Dashboard Analitik (10.000 pengguna aktif)] U",
     "options": [
       "u",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "r"
     ],
     "correctIndex": 3,
@@ -36422,8 +36422,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "u",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menyaring hasil secara instan\nconst mid = left + ((right - left) >> 1);",
@@ -36439,8 +36439,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "u",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: memvalidasi kredensial pengguna\nconst mid = left + ((right - left) >> 1);",
@@ -36455,9 +36455,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #44 • Sistem Antrean & Notifikasi (100.000 event/jam)] U",
     "options": [
       "u",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: memproses tugas latar belakang\nconst mid = left + ((right - left) >> 1);",
@@ -36472,8 +36472,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #45 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] U",
     "options": [
       "u",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "r"
     ],
     "correctIndex": 3,
@@ -36490,8 +36490,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "u",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menghasilkan arsip terstruktur\nconst mid = left + ((right - left) >> 1);",
@@ -36507,8 +36507,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "u",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menjaga konsistensi mutasi\nconst mid = left + ((right - left) >> 1);",
@@ -36523,9 +36523,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #48 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] U",
     "options": [
       "u",
-      null,
+      "Opsi alternatif standar",
       "r",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: melacak progres dan skor akun\nconst mid = left + ((right - left) >> 1);",
@@ -36540,8 +36540,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #49 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] U",
     "options": [
       "u",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "r"
     ],
     "correctIndex": 3,
@@ -36558,8 +36558,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "u",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menelusuri anomali latensi\nconst mid = left + ((right - left) >> 1);",
@@ -36575,8 +36575,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "-",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: memuat ringkasan metrik harian\nconst mid = left + ((right - left) >> 1);",
@@ -36591,9 +36591,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #02 • Fitur Live Search & Filter (50.000 entri katalog)] I",
     "options": [
       "-",
-      null,
+      "Opsi alternatif standar",
       "n",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menyaring hasil secara instan\nconst mid = left + ((right - left) >> 1);",
@@ -36608,8 +36608,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #03 • Pipeline Autentikasi & Sesi (2.500 request/detik)] I",
     "options": [
       "-",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "n"
     ],
     "correctIndex": 3,
@@ -36626,8 +36626,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "-",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: memproses tugas latar belakang\nconst mid = left + ((right - left) >> 1);",
@@ -36643,8 +36643,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "-",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menyinkronkan perubahan state\nconst mid = left + ((right - left) >> 1);",
@@ -36659,9 +36659,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #06 • Layanan Ekspor & Laporan (250.000 baris data)] I",
     "options": [
       "-",
-      null,
+      "Opsi alternatif standar",
       "n",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menghasilkan arsip terstruktur\nconst mid = left + ((right - left) >> 1);",
@@ -36676,8 +36676,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #07 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] I",
     "options": [
       "-",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "n"
     ],
     "correctIndex": 3,
@@ -36694,8 +36694,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "-",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: melacak progres dan skor akun\nconst mid = left + ((right - left) >> 1);",
@@ -36711,8 +36711,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "-",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menggabungkan pembaruan lokal\nconst mid = left + ((right - left) >> 1);",
@@ -36727,9 +36727,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #10 • Sistem Audit Log & Observabilitas (1 juta log/hari)] I",
     "options": [
       "-",
-      null,
+      "Opsi alternatif standar",
       "n",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menelusuri anomali latensi\nconst mid = left + ((right - left) >> 1);",
@@ -36744,8 +36744,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #11 • Modul Dashboard Analitik (10.000 pengguna aktif)] I",
     "options": [
       "-",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "n"
     ],
     "correctIndex": 3,
@@ -36762,8 +36762,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "-",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menyaring hasil secara instan\nconst mid = left + ((right - left) >> 1);",
@@ -36779,8 +36779,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "-",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: memvalidasi kredensial pengguna\nconst mid = left + ((right - left) >> 1);",
@@ -36795,9 +36795,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #14 • Sistem Antrean & Notifikasi (100.000 event/jam)] I",
     "options": [
       "-",
-      null,
+      "Opsi alternatif standar",
       "n",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: memproses tugas latar belakang\nconst mid = left + ((right - left) >> 1);",
@@ -36812,8 +36812,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #15 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] I",
     "options": [
       "-",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "n"
     ],
     "correctIndex": 3,
@@ -36830,8 +36830,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "-",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menghasilkan arsip terstruktur\nconst mid = left + ((right - left) >> 1);",
@@ -36847,8 +36847,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "-",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menjaga konsistensi mutasi\nconst mid = left + ((right - left) >> 1);",
@@ -36863,9 +36863,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #18 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] I",
     "options": [
       "-",
-      null,
+      "Opsi alternatif standar",
       "n",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: melacak progres dan skor akun\nconst mid = left + ((right - left) >> 1);",
@@ -36880,8 +36880,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #19 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] I",
     "options": [
       "-",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "n"
     ],
     "correctIndex": 3,
@@ -36898,8 +36898,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "-",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menelusuri anomali latensi\nconst mid = left + ((right - left) >> 1);",
@@ -36915,8 +36915,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "-",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: memuat ringkasan metrik harian\nconst mid = left + ((right - left) >> 1);",
@@ -36931,9 +36931,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #22 • Fitur Live Search & Filter (50.000 entri katalog)] I",
     "options": [
       "-",
-      null,
+      "Opsi alternatif standar",
       "n",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menyaring hasil secara instan\nconst mid = left + ((right - left) >> 1);",
@@ -36948,8 +36948,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #23 • Pipeline Autentikasi & Sesi (2.500 request/detik)] I",
     "options": [
       "-",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "n"
     ],
     "correctIndex": 3,
@@ -36966,8 +36966,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "-",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: memproses tugas latar belakang\nconst mid = left + ((right - left) >> 1);",
@@ -36983,8 +36983,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "-",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menyinkronkan perubahan state\nconst mid = left + ((right - left) >> 1);",
@@ -36999,9 +36999,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #26 • Layanan Ekspor & Laporan (250.000 baris data)] I",
     "options": [
       "-",
-      null,
+      "Opsi alternatif standar",
       "n",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menghasilkan arsip terstruktur\nconst mid = left + ((right - left) >> 1);",
@@ -37016,8 +37016,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #27 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] I",
     "options": [
       "-",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "n"
     ],
     "correctIndex": 3,
@@ -37034,8 +37034,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "-",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: melacak progres dan skor akun\nconst mid = left + ((right - left) >> 1);",
@@ -37051,8 +37051,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "-",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menggabungkan pembaruan lokal\nconst mid = left + ((right - left) >> 1);",
@@ -37067,9 +37067,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #30 • Sistem Audit Log & Observabilitas (1 juta log/hari)] I",
     "options": [
       "-",
-      null,
+      "Opsi alternatif standar",
       "n",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menelusuri anomali latensi\nconst mid = left + ((right - left) >> 1);",
@@ -37084,8 +37084,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #31 • Modul Dashboard Analitik (10.000 pengguna aktif)] I",
     "options": [
       "-",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "n"
     ],
     "correctIndex": 3,
@@ -37102,8 +37102,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "-",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menyaring hasil secara instan\nconst mid = left + ((right - left) >> 1);",
@@ -37119,8 +37119,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "-",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: memvalidasi kredensial pengguna\nconst mid = left + ((right - left) >> 1);",
@@ -37135,9 +37135,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #34 • Sistem Antrean & Notifikasi (100.000 event/jam)] I",
     "options": [
       "-",
-      null,
+      "Opsi alternatif standar",
       "n",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: memproses tugas latar belakang\nconst mid = left + ((right - left) >> 1);",
@@ -37152,8 +37152,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #35 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] I",
     "options": [
       "-",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "n"
     ],
     "correctIndex": 3,
@@ -37170,8 +37170,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "-",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menghasilkan arsip terstruktur\nconst mid = left + ((right - left) >> 1);",
@@ -37187,8 +37187,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "-",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menjaga konsistensi mutasi\nconst mid = left + ((right - left) >> 1);",
@@ -37203,9 +37203,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #38 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] I",
     "options": [
       "-",
-      null,
+      "Opsi alternatif standar",
       "n",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: melacak progres dan skor akun\nconst mid = left + ((right - left) >> 1);",
@@ -37220,8 +37220,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #39 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] I",
     "options": [
       "-",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "n"
     ],
     "correctIndex": 3,
@@ -37238,8 +37238,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "-",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menelusuri anomali latensi\nconst mid = left + ((right - left) >> 1);",
@@ -37255,8 +37255,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "-",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: memuat ringkasan metrik harian\nconst mid = left + ((right - left) >> 1);",
@@ -37271,9 +37271,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #42 • Fitur Live Search & Filter (50.000 entri katalog)] I",
     "options": [
       "-",
-      null,
+      "Opsi alternatif standar",
       "n",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menyaring hasil secara instan\nconst mid = left + ((right - left) >> 1);",
@@ -37288,8 +37288,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #43 • Pipeline Autentikasi & Sesi (2.500 request/detik)] I",
     "options": [
       "-",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "n"
     ],
     "correctIndex": 3,
@@ -37306,8 +37306,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "-",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: memproses tugas latar belakang\nconst mid = left + ((right - left) >> 1);",
@@ -37323,8 +37323,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "-",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menyinkronkan perubahan state\nconst mid = left + ((right - left) >> 1);",
@@ -37339,9 +37339,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #46 • Layanan Ekspor & Laporan (250.000 baris data)] I",
     "options": [
       "-",
-      null,
+      "Opsi alternatif standar",
       "n",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menghasilkan arsip terstruktur\nconst mid = left + ((right - left) >> 1);",
@@ -37356,8 +37356,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #47 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] I",
     "options": [
       "-",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "n"
     ],
     "correctIndex": 3,
@@ -37374,8 +37374,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "-",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: melacak progres dan skor akun\nconst mid = left + ((right - left) >> 1);",
@@ -37391,8 +37391,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "-",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menggabungkan pembaruan lokal\nconst mid = left + ((right - left) >> 1);",
@@ -37407,9 +37407,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #50 • Sistem Audit Log & Observabilitas (1 juta log/hari)] I",
     "options": [
       "-",
-      null,
+      "Opsi alternatif standar",
       "n",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Trees, Graphs & Sorting | Konteks: menelusuri anomali latensi\nconst mid = left + ((right - left) >> 1);",
@@ -38274,8 +38274,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "K",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -38292,8 +38292,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menyaring hasil secara instan\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -38309,8 +38309,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: memvalidasi kredensial pengguna\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -38325,9 +38325,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #04 • Sistem Antrean & Notifikasi (100.000 event/jam)] K",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: memproses tugas latar belakang\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -38342,8 +38342,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #05 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] K",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -38360,8 +38360,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menghasilkan arsip terstruktur\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -38377,8 +38377,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menjaga konsistensi mutasi\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -38393,9 +38393,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #08 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] K",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: melacak progres dan skor akun\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -38410,8 +38410,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #09 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] K",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -38428,8 +38428,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menelusuri anomali latensi\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -38445,8 +38445,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: memuat ringkasan metrik harian\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -38461,9 +38461,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #12 • Fitur Live Search & Filter (50.000 entri katalog)] K",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menyaring hasil secara instan\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -38478,8 +38478,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #13 • Pipeline Autentikasi & Sesi (2.500 request/detik)] K",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -38496,8 +38496,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: memproses tugas latar belakang\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -38513,8 +38513,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menyinkronkan perubahan state\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -38529,9 +38529,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #16 • Layanan Ekspor & Laporan (250.000 baris data)] K",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menghasilkan arsip terstruktur\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -38546,8 +38546,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #17 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] K",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -38564,8 +38564,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: melacak progres dan skor akun\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -38581,8 +38581,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menggabungkan pembaruan lokal\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -38597,9 +38597,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #20 • Sistem Audit Log & Observabilitas (1 juta log/hari)] K",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menelusuri anomali latensi\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -38614,8 +38614,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #21 • Modul Dashboard Analitik (10.000 pengguna aktif)] K",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -38632,8 +38632,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menyaring hasil secara instan\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -38649,8 +38649,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: memvalidasi kredensial pengguna\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -38665,9 +38665,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #24 • Sistem Antrean & Notifikasi (100.000 event/jam)] K",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: memproses tugas latar belakang\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -38682,8 +38682,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #25 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] K",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -38700,8 +38700,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menghasilkan arsip terstruktur\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -38717,8 +38717,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menjaga konsistensi mutasi\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -38733,9 +38733,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #28 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] K",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: melacak progres dan skor akun\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -38750,8 +38750,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #29 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] K",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -38768,8 +38768,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menelusuri anomali latensi\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -38785,8 +38785,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: memuat ringkasan metrik harian\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -38801,9 +38801,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #32 • Fitur Live Search & Filter (50.000 entri katalog)] K",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menyaring hasil secara instan\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -38818,8 +38818,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #33 • Pipeline Autentikasi & Sesi (2.500 request/detik)] K",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -38836,8 +38836,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: memproses tugas latar belakang\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -38853,8 +38853,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menyinkronkan perubahan state\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -38869,9 +38869,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #36 • Layanan Ekspor & Laporan (250.000 baris data)] K",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menghasilkan arsip terstruktur\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -38886,8 +38886,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #37 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] K",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -38904,8 +38904,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: melacak progres dan skor akun\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -38921,8 +38921,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menggabungkan pembaruan lokal\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -38937,9 +38937,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #40 • Sistem Audit Log & Observabilitas (1 juta log/hari)] K",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menelusuri anomali latensi\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -38954,8 +38954,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #41 • Modul Dashboard Analitik (10.000 pengguna aktif)] K",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -38972,8 +38972,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menyaring hasil secara instan\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -38989,8 +38989,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: memvalidasi kredensial pengguna\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39005,9 +39005,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #44 • Sistem Antrean & Notifikasi (100.000 event/jam)] K",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: memproses tugas latar belakang\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39022,8 +39022,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #45 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] K",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -39040,8 +39040,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menghasilkan arsip terstruktur\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39057,8 +39057,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "o",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menjaga konsistensi mutasi\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39073,9 +39073,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #48 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] K",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "o",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: melacak progres dan skor akun\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39090,8 +39090,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #49 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] K",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "o"
     ],
     "correctIndex": 3,
@@ -39108,8 +39108,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "o",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menelusuri anomali latensi\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39125,8 +39125,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "d",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: memuat ringkasan metrik harian\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39141,9 +39141,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #02 • Fitur Live Search & Filter (50.000 entri katalog)] s",
     "options": [
       "d",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menyaring hasil secara instan\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39158,8 +39158,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #03 • Pipeline Autentikasi & Sesi (2.500 request/detik)] s",
     "options": [
       "d",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "t"
     ],
     "correctIndex": 3,
@@ -39176,8 +39176,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "d",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: memproses tugas latar belakang\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39193,8 +39193,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "d",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menyinkronkan perubahan state\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39209,9 +39209,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #06 • Layanan Ekspor & Laporan (250.000 baris data)] s",
     "options": [
       "d",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menghasilkan arsip terstruktur\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39226,8 +39226,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #07 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] s",
     "options": [
       "d",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "t"
     ],
     "correctIndex": 3,
@@ -39244,8 +39244,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "d",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: melacak progres dan skor akun\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39261,8 +39261,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "d",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menggabungkan pembaruan lokal\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39277,9 +39277,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #10 • Sistem Audit Log & Observabilitas (1 juta log/hari)] s",
     "options": [
       "d",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menelusuri anomali latensi\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39294,8 +39294,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #11 • Modul Dashboard Analitik (10.000 pengguna aktif)] s",
     "options": [
       "d",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "t"
     ],
     "correctIndex": 3,
@@ -39312,8 +39312,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "d",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menyaring hasil secara instan\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39329,8 +39329,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "d",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: memvalidasi kredensial pengguna\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39345,9 +39345,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #14 • Sistem Antrean & Notifikasi (100.000 event/jam)] s",
     "options": [
       "d",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: memproses tugas latar belakang\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39362,8 +39362,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #15 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] s",
     "options": [
       "d",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "t"
     ],
     "correctIndex": 3,
@@ -39380,8 +39380,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "d",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menghasilkan arsip terstruktur\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39397,8 +39397,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "d",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menjaga konsistensi mutasi\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39413,9 +39413,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #18 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] s",
     "options": [
       "d",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: melacak progres dan skor akun\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39430,8 +39430,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #19 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] s",
     "options": [
       "d",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "t"
     ],
     "correctIndex": 3,
@@ -39448,8 +39448,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "d",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menelusuri anomali latensi\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39465,8 +39465,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "d",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: memuat ringkasan metrik harian\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39481,9 +39481,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #22 • Fitur Live Search & Filter (50.000 entri katalog)] s",
     "options": [
       "d",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menyaring hasil secara instan\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39498,8 +39498,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #23 • Pipeline Autentikasi & Sesi (2.500 request/detik)] s",
     "options": [
       "d",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "t"
     ],
     "correctIndex": 3,
@@ -39516,8 +39516,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "d",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: memproses tugas latar belakang\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39533,8 +39533,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "d",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menyinkronkan perubahan state\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39549,9 +39549,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #26 • Layanan Ekspor & Laporan (250.000 baris data)] s",
     "options": [
       "d",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menghasilkan arsip terstruktur\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39566,8 +39566,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #27 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] s",
     "options": [
       "d",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "t"
     ],
     "correctIndex": 3,
@@ -39584,8 +39584,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "d",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: melacak progres dan skor akun\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39601,8 +39601,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "d",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menggabungkan pembaruan lokal\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39617,9 +39617,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #30 • Sistem Audit Log & Observabilitas (1 juta log/hari)] s",
     "options": [
       "d",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menelusuri anomali latensi\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39634,8 +39634,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #31 • Modul Dashboard Analitik (10.000 pengguna aktif)] s",
     "options": [
       "d",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "t"
     ],
     "correctIndex": 3,
@@ -39652,8 +39652,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "d",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menyaring hasil secara instan\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39669,8 +39669,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "d",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: memvalidasi kredensial pengguna\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39685,9 +39685,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #34 • Sistem Antrean & Notifikasi (100.000 event/jam)] s",
     "options": [
       "d",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: memproses tugas latar belakang\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39702,8 +39702,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #35 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] s",
     "options": [
       "d",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "t"
     ],
     "correctIndex": 3,
@@ -39720,8 +39720,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "d",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menghasilkan arsip terstruktur\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39737,8 +39737,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "d",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menjaga konsistensi mutasi\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39753,9 +39753,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #38 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] s",
     "options": [
       "d",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: melacak progres dan skor akun\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39770,8 +39770,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #39 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] s",
     "options": [
       "d",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "t"
     ],
     "correctIndex": 3,
@@ -39788,8 +39788,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "d",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menelusuri anomali latensi\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39805,8 +39805,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "d",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: memuat ringkasan metrik harian\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39821,9 +39821,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #42 • Fitur Live Search & Filter (50.000 entri katalog)] s",
     "options": [
       "d",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menyaring hasil secara instan\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39838,8 +39838,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #43 • Pipeline Autentikasi & Sesi (2.500 request/detik)] s",
     "options": [
       "d",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "t"
     ],
     "correctIndex": 3,
@@ -39856,8 +39856,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "d",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: memproses tugas latar belakang\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39873,8 +39873,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "d",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menyinkronkan perubahan state\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39889,9 +39889,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #46 • Layanan Ekspor & Laporan (250.000 baris data)] s",
     "options": [
       "d",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menghasilkan arsip terstruktur\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39906,8 +39906,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #47 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] s",
     "options": [
       "d",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "t"
     ],
     "correctIndex": 3,
@@ -39924,8 +39924,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "t",
       "d",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: melacak progres dan skor akun\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39941,8 +39941,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "d",
       "t",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menggabungkan pembaruan lokal\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -39957,9 +39957,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #50 • Sistem Audit Log & Observabilitas (1 juta log/hari)] s",
     "options": [
       "d",
-      null,
+      "Opsi alternatif standar",
       "t",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: STL & Competitive Algos | Konteks: menelusuri anomali latensi\npriority_queue<int, vector<int>, greater<int>> minHeap;",
@@ -40824,8 +40824,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "P",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -40842,8 +40842,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menyaring hasil secara instan\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -40859,8 +40859,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: memvalidasi kredensial pengguna\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -40875,9 +40875,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #04 • Sistem Antrean & Notifikasi (100.000 event/jam)] P",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: memproses tugas latar belakang\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -40892,8 +40892,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #05 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] P",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -40910,8 +40910,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menghasilkan arsip terstruktur\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -40927,8 +40927,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menjaga konsistensi mutasi\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -40943,9 +40943,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #08 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] P",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: melacak progres dan skor akun\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -40960,8 +40960,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #09 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] P",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -40978,8 +40978,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menelusuri anomali latensi\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -40995,8 +40995,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: memuat ringkasan metrik harian\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41011,9 +41011,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #12 • Fitur Live Search & Filter (50.000 entri katalog)] P",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menyaring hasil secara instan\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41028,8 +41028,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #13 • Pipeline Autentikasi & Sesi (2.500 request/detik)] P",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -41046,8 +41046,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: memproses tugas latar belakang\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41063,8 +41063,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menyinkronkan perubahan state\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41079,9 +41079,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #16 • Layanan Ekspor & Laporan (250.000 baris data)] P",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menghasilkan arsip terstruktur\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41096,8 +41096,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #17 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] P",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -41114,8 +41114,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: melacak progres dan skor akun\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41131,8 +41131,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menggabungkan pembaruan lokal\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41147,9 +41147,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #20 • Sistem Audit Log & Observabilitas (1 juta log/hari)] P",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menelusuri anomali latensi\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41164,8 +41164,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #21 • Modul Dashboard Analitik (10.000 pengguna aktif)] P",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -41182,8 +41182,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menyaring hasil secara instan\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41199,8 +41199,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: memvalidasi kredensial pengguna\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41215,9 +41215,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #24 • Sistem Antrean & Notifikasi (100.000 event/jam)] P",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: memproses tugas latar belakang\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41232,8 +41232,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #25 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] P",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -41250,8 +41250,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menghasilkan arsip terstruktur\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41267,8 +41267,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menjaga konsistensi mutasi\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41283,9 +41283,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #28 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] P",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: melacak progres dan skor akun\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41300,8 +41300,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #29 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] P",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -41318,8 +41318,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menelusuri anomali latensi\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41335,8 +41335,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: memuat ringkasan metrik harian\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41351,9 +41351,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #32 • Fitur Live Search & Filter (50.000 entri katalog)] P",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menyaring hasil secara instan\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41368,8 +41368,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #33 • Pipeline Autentikasi & Sesi (2.500 request/detik)] P",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -41386,8 +41386,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: memproses tugas latar belakang\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41403,8 +41403,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menyinkronkan perubahan state\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41419,9 +41419,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #36 • Layanan Ekspor & Laporan (250.000 baris data)] P",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menghasilkan arsip terstruktur\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41436,8 +41436,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #37 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] P",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -41454,8 +41454,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: melacak progres dan skor akun\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41471,8 +41471,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menggabungkan pembaruan lokal\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41487,9 +41487,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #40 • Sistem Audit Log & Observabilitas (1 juta log/hari)] P",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menelusuri anomali latensi\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41504,8 +41504,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #41 • Modul Dashboard Analitik (10.000 pengguna aktif)] P",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -41522,8 +41522,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menyaring hasil secara instan\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41539,8 +41539,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: memvalidasi kredensial pengguna\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41555,9 +41555,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #44 • Sistem Antrean & Notifikasi (100.000 event/jam)] P",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: memproses tugas latar belakang\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41572,8 +41572,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #45 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] P",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -41590,8 +41590,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menghasilkan arsip terstruktur\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41607,8 +41607,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "r",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menjaga konsistensi mutasi\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41623,9 +41623,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #48 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] P",
     "options": [
       "r",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: melacak progres dan skor akun\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41640,8 +41640,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #49 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] P",
     "options": [
       "r",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -41658,8 +41658,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "r",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menelusuri anomali latensi\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41675,8 +41675,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "P",
       "X",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: memuat ringkasan metrik harian\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41691,9 +41691,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #02 • Fitur Live Search & Filter (50.000 entri katalog)] E",
     "options": [
       "P",
-      null,
+      "Opsi alternatif standar",
       "X",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menyaring hasil secara instan\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41708,8 +41708,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #03 • Pipeline Autentikasi & Sesi (2.500 request/detik)] E",
     "options": [
       "P",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "X"
     ],
     "correctIndex": 3,
@@ -41726,8 +41726,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "X",
       "P",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: memproses tugas latar belakang\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41743,8 +41743,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "P",
       "X",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menyinkronkan perubahan state\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41759,9 +41759,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #06 • Layanan Ekspor & Laporan (250.000 baris data)] E",
     "options": [
       "P",
-      null,
+      "Opsi alternatif standar",
       "X",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menghasilkan arsip terstruktur\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41776,8 +41776,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #07 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] E",
     "options": [
       "P",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "X"
     ],
     "correctIndex": 3,
@@ -41794,8 +41794,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "X",
       "P",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: melacak progres dan skor akun\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41811,8 +41811,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "P",
       "X",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menggabungkan pembaruan lokal\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41827,9 +41827,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #10 • Sistem Audit Log & Observabilitas (1 juta log/hari)] E",
     "options": [
       "P",
-      null,
+      "Opsi alternatif standar",
       "X",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menelusuri anomali latensi\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41844,8 +41844,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #11 • Modul Dashboard Analitik (10.000 pengguna aktif)] E",
     "options": [
       "P",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "X"
     ],
     "correctIndex": 3,
@@ -41862,8 +41862,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "X",
       "P",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menyaring hasil secara instan\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41879,8 +41879,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "P",
       "X",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: memvalidasi kredensial pengguna\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41895,9 +41895,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #14 • Sistem Antrean & Notifikasi (100.000 event/jam)] E",
     "options": [
       "P",
-      null,
+      "Opsi alternatif standar",
       "X",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: memproses tugas latar belakang\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41912,8 +41912,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #15 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] E",
     "options": [
       "P",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "X"
     ],
     "correctIndex": 3,
@@ -41930,8 +41930,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "X",
       "P",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menghasilkan arsip terstruktur\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41947,8 +41947,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "P",
       "X",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menjaga konsistensi mutasi\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41963,9 +41963,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #18 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] E",
     "options": [
       "P",
-      null,
+      "Opsi alternatif standar",
       "X",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: melacak progres dan skor akun\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -41980,8 +41980,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #19 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] E",
     "options": [
       "P",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "X"
     ],
     "correctIndex": 3,
@@ -41998,8 +41998,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "X",
       "P",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menelusuri anomali latensi\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -42015,8 +42015,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "P",
       "X",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: memuat ringkasan metrik harian\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -42031,9 +42031,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #22 • Fitur Live Search & Filter (50.000 entri katalog)] E",
     "options": [
       "P",
-      null,
+      "Opsi alternatif standar",
       "X",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menyaring hasil secara instan\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -42048,8 +42048,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #23 • Pipeline Autentikasi & Sesi (2.500 request/detik)] E",
     "options": [
       "P",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "X"
     ],
     "correctIndex": 3,
@@ -42066,8 +42066,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "X",
       "P",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: memproses tugas latar belakang\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -42083,8 +42083,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "P",
       "X",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menyinkronkan perubahan state\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -42099,9 +42099,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #26 • Layanan Ekspor & Laporan (250.000 baris data)] E",
     "options": [
       "P",
-      null,
+      "Opsi alternatif standar",
       "X",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menghasilkan arsip terstruktur\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -42116,8 +42116,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #27 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] E",
     "options": [
       "P",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "X"
     ],
     "correctIndex": 3,
@@ -42134,8 +42134,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "X",
       "P",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: melacak progres dan skor akun\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -42151,8 +42151,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "P",
       "X",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menggabungkan pembaruan lokal\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -42167,9 +42167,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #30 • Sistem Audit Log & Observabilitas (1 juta log/hari)] E",
     "options": [
       "P",
-      null,
+      "Opsi alternatif standar",
       "X",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menelusuri anomali latensi\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -42184,8 +42184,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #31 • Modul Dashboard Analitik (10.000 pengguna aktif)] E",
     "options": [
       "P",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "X"
     ],
     "correctIndex": 3,
@@ -42202,8 +42202,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "X",
       "P",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menyaring hasil secara instan\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -42219,8 +42219,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "P",
       "X",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: memvalidasi kredensial pengguna\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -42235,9 +42235,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #34 • Sistem Antrean & Notifikasi (100.000 event/jam)] E",
     "options": [
       "P",
-      null,
+      "Opsi alternatif standar",
       "X",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: memproses tugas latar belakang\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -42252,8 +42252,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #35 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] E",
     "options": [
       "P",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "X"
     ],
     "correctIndex": 3,
@@ -42270,8 +42270,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "X",
       "P",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menghasilkan arsip terstruktur\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -42287,8 +42287,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "P",
       "X",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menjaga konsistensi mutasi\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -42303,9 +42303,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #38 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] E",
     "options": [
       "P",
-      null,
+      "Opsi alternatif standar",
       "X",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: melacak progres dan skor akun\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -42320,8 +42320,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #39 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] E",
     "options": [
       "P",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "X"
     ],
     "correctIndex": 3,
@@ -42338,8 +42338,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "X",
       "P",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menelusuri anomali latensi\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -42355,8 +42355,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "P",
       "X",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: memuat ringkasan metrik harian\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -42371,9 +42371,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #42 • Fitur Live Search & Filter (50.000 entri katalog)] E",
     "options": [
       "P",
-      null,
+      "Opsi alternatif standar",
       "X",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menyaring hasil secara instan\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -42388,8 +42388,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #43 • Pipeline Autentikasi & Sesi (2.500 request/detik)] E",
     "options": [
       "P",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "X"
     ],
     "correctIndex": 3,
@@ -42406,8 +42406,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "X",
       "P",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: memproses tugas latar belakang\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -42423,8 +42423,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "P",
       "X",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menyinkronkan perubahan state\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -42439,9 +42439,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #46 • Layanan Ekspor & Laporan (250.000 baris data)] E",
     "options": [
       "P",
-      null,
+      "Opsi alternatif standar",
       "X",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menghasilkan arsip terstruktur\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -42456,8 +42456,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #47 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] E",
     "options": [
       "P",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "X"
     ],
     "correctIndex": 3,
@@ -42474,8 +42474,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "X",
       "P",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: melacak progres dan skor akun\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -42491,8 +42491,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "P",
       "X",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menggabungkan pembaruan lokal\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -42507,9 +42507,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #50 • Sistem Audit Log & Observabilitas (1 juta log/hari)] E",
     "options": [
       "P",
-      null,
+      "Opsi alternatif standar",
       "X",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Indexing & Query Tuning | Konteks: menelusuri anomali latensi\nEXPLAIN (ANALYZE, BUFFERS) SELECT * FROM snippets WHERE user_id = $1;",
@@ -43374,8 +43374,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "F",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "u"
     ],
     "correctIndex": 3,
@@ -43392,8 +43392,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "u",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menyaring hasil secara instan\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -43409,8 +43409,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "u",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: memvalidasi kredensial pengguna\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -43425,9 +43425,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #04 • Sistem Antrean & Notifikasi (100.000 event/jam)] F",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "u",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: memproses tugas latar belakang\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -43442,8 +43442,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #05 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] F",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "u"
     ],
     "correctIndex": 3,
@@ -43460,8 +43460,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "u",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menghasilkan arsip terstruktur\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -43477,8 +43477,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "u",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menjaga konsistensi mutasi\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -43493,9 +43493,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #08 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] F",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "u",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: melacak progres dan skor akun\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -43510,8 +43510,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #09 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] F",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "u"
     ],
     "correctIndex": 3,
@@ -43528,8 +43528,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "u",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menelusuri anomali latensi\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -43545,8 +43545,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "u",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: memuat ringkasan metrik harian\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -43561,9 +43561,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #12 • Fitur Live Search & Filter (50.000 entri katalog)] F",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "u",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menyaring hasil secara instan\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -43578,8 +43578,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #13 • Pipeline Autentikasi & Sesi (2.500 request/detik)] F",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "u"
     ],
     "correctIndex": 3,
@@ -43596,8 +43596,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "u",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: memproses tugas latar belakang\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -43613,8 +43613,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "u",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menyinkronkan perubahan state\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -43629,9 +43629,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #16 • Layanan Ekspor & Laporan (250.000 baris data)] F",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "u",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menghasilkan arsip terstruktur\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -43646,8 +43646,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #17 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] F",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "u"
     ],
     "correctIndex": 3,
@@ -43664,8 +43664,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "u",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: melacak progres dan skor akun\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -43681,8 +43681,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "u",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menggabungkan pembaruan lokal\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -43697,9 +43697,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #20 • Sistem Audit Log & Observabilitas (1 juta log/hari)] F",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "u",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menelusuri anomali latensi\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -43714,8 +43714,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #21 • Modul Dashboard Analitik (10.000 pengguna aktif)] F",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "u"
     ],
     "correctIndex": 3,
@@ -43732,8 +43732,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "u",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menyaring hasil secara instan\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -43749,8 +43749,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "u",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: memvalidasi kredensial pengguna\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -43765,9 +43765,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #24 • Sistem Antrean & Notifikasi (100.000 event/jam)] F",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "u",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: memproses tugas latar belakang\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -43782,8 +43782,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #25 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] F",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "u"
     ],
     "correctIndex": 3,
@@ -43800,8 +43800,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "u",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menghasilkan arsip terstruktur\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -43817,8 +43817,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "u",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menjaga konsistensi mutasi\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -43833,9 +43833,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #28 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] F",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "u",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: melacak progres dan skor akun\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -43850,8 +43850,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #29 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] F",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "u"
     ],
     "correctIndex": 3,
@@ -43868,8 +43868,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "u",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menelusuri anomali latensi\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -43885,8 +43885,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "u",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: memuat ringkasan metrik harian\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -43901,9 +43901,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #32 • Fitur Live Search & Filter (50.000 entri katalog)] F",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "u",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menyaring hasil secara instan\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -43918,8 +43918,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #33 • Pipeline Autentikasi & Sesi (2.500 request/detik)] F",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "u"
     ],
     "correctIndex": 3,
@@ -43936,8 +43936,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "u",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: memproses tugas latar belakang\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -43953,8 +43953,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "u",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menyinkronkan perubahan state\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -43969,9 +43969,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #36 • Layanan Ekspor & Laporan (250.000 baris data)] F",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "u",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menghasilkan arsip terstruktur\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -43986,8 +43986,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #37 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] F",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "u"
     ],
     "correctIndex": 3,
@@ -44004,8 +44004,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "u",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: melacak progres dan skor akun\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44021,8 +44021,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "u",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menggabungkan pembaruan lokal\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44037,9 +44037,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #40 • Sistem Audit Log & Observabilitas (1 juta log/hari)] F",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "u",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menelusuri anomali latensi\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44054,8 +44054,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #41 • Modul Dashboard Analitik (10.000 pengguna aktif)] F",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "u"
     ],
     "correctIndex": 3,
@@ -44072,8 +44072,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "u",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menyaring hasil secara instan\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44089,8 +44089,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "u",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: memvalidasi kredensial pengguna\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44105,9 +44105,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #44 • Sistem Antrean & Notifikasi (100.000 event/jam)] F",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "u",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: memproses tugas latar belakang\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44122,8 +44122,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #45 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] F",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "u"
     ],
     "correctIndex": 3,
@@ -44140,8 +44140,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "u",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menghasilkan arsip terstruktur\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44157,8 +44157,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "u",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menjaga konsistensi mutasi\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44173,9 +44173,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #48 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] F",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "u",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: melacak progres dan skor akun\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44190,8 +44190,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #49 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] F",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "u"
     ],
     "correctIndex": 3,
@@ -44208,8 +44208,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "u",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menelusuri anomali latensi\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44225,8 +44225,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "U",
       "O",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: memuat ringkasan metrik harian\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44241,9 +44241,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #02 • Fitur Live Search & Filter (50.000 entri katalog)] C",
     "options": [
       "U",
-      null,
+      "Opsi alternatif standar",
       "O",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menyaring hasil secara instan\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44258,8 +44258,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #03 • Pipeline Autentikasi & Sesi (2.500 request/detik)] C",
     "options": [
       "U",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "O"
     ],
     "correctIndex": 3,
@@ -44276,8 +44276,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "O",
       "U",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: memproses tugas latar belakang\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44293,8 +44293,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "U",
       "O",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menyinkronkan perubahan state\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44309,9 +44309,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #06 • Layanan Ekspor & Laporan (250.000 baris data)] C",
     "options": [
       "U",
-      null,
+      "Opsi alternatif standar",
       "O",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menghasilkan arsip terstruktur\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44326,8 +44326,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #07 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] C",
     "options": [
       "U",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "O"
     ],
     "correctIndex": 3,
@@ -44344,8 +44344,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "O",
       "U",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: melacak progres dan skor akun\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44361,8 +44361,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "U",
       "O",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menggabungkan pembaruan lokal\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44377,9 +44377,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #10 • Sistem Audit Log & Observabilitas (1 juta log/hari)] C",
     "options": [
       "U",
-      null,
+      "Opsi alternatif standar",
       "O",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menelusuri anomali latensi\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44394,8 +44394,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #11 • Modul Dashboard Analitik (10.000 pengguna aktif)] C",
     "options": [
       "U",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "O"
     ],
     "correctIndex": 3,
@@ -44412,8 +44412,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "O",
       "U",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menyaring hasil secara instan\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44429,8 +44429,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "U",
       "O",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: memvalidasi kredensial pengguna\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44445,9 +44445,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #14 • Sistem Antrean & Notifikasi (100.000 event/jam)] C",
     "options": [
       "U",
-      null,
+      "Opsi alternatif standar",
       "O",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: memproses tugas latar belakang\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44462,8 +44462,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #15 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] C",
     "options": [
       "U",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "O"
     ],
     "correctIndex": 3,
@@ -44480,8 +44480,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "O",
       "U",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menghasilkan arsip terstruktur\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44497,8 +44497,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "U",
       "O",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menjaga konsistensi mutasi\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44513,9 +44513,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #18 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] C",
     "options": [
       "U",
-      null,
+      "Opsi alternatif standar",
       "O",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: melacak progres dan skor akun\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44530,8 +44530,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #19 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] C",
     "options": [
       "U",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "O"
     ],
     "correctIndex": 3,
@@ -44548,8 +44548,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "O",
       "U",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menelusuri anomali latensi\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44565,8 +44565,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "U",
       "O",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: memuat ringkasan metrik harian\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44581,9 +44581,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #22 • Fitur Live Search & Filter (50.000 entri katalog)] C",
     "options": [
       "U",
-      null,
+      "Opsi alternatif standar",
       "O",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menyaring hasil secara instan\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44598,8 +44598,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #23 • Pipeline Autentikasi & Sesi (2.500 request/detik)] C",
     "options": [
       "U",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "O"
     ],
     "correctIndex": 3,
@@ -44616,8 +44616,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "O",
       "U",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: memproses tugas latar belakang\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44633,8 +44633,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "U",
       "O",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menyinkronkan perubahan state\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44649,9 +44649,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #26 • Layanan Ekspor & Laporan (250.000 baris data)] C",
     "options": [
       "U",
-      null,
+      "Opsi alternatif standar",
       "O",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menghasilkan arsip terstruktur\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44666,8 +44666,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #27 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] C",
     "options": [
       "U",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "O"
     ],
     "correctIndex": 3,
@@ -44684,8 +44684,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "O",
       "U",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: melacak progres dan skor akun\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44701,8 +44701,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "U",
       "O",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menggabungkan pembaruan lokal\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44717,9 +44717,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #30 • Sistem Audit Log & Observabilitas (1 juta log/hari)] C",
     "options": [
       "U",
-      null,
+      "Opsi alternatif standar",
       "O",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menelusuri anomali latensi\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44734,8 +44734,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #31 • Modul Dashboard Analitik (10.000 pengguna aktif)] C",
     "options": [
       "U",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "O"
     ],
     "correctIndex": 3,
@@ -44752,8 +44752,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "O",
       "U",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menyaring hasil secara instan\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44769,8 +44769,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "U",
       "O",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: memvalidasi kredensial pengguna\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44785,9 +44785,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #34 • Sistem Antrean & Notifikasi (100.000 event/jam)] C",
     "options": [
       "U",
-      null,
+      "Opsi alternatif standar",
       "O",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: memproses tugas latar belakang\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44802,8 +44802,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #35 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] C",
     "options": [
       "U",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "O"
     ],
     "correctIndex": 3,
@@ -44820,8 +44820,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "O",
       "U",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menghasilkan arsip terstruktur\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44837,8 +44837,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "U",
       "O",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menjaga konsistensi mutasi\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44853,9 +44853,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #38 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] C",
     "options": [
       "U",
-      null,
+      "Opsi alternatif standar",
       "O",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: melacak progres dan skor akun\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44870,8 +44870,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #39 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] C",
     "options": [
       "U",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "O"
     ],
     "correctIndex": 3,
@@ -44888,8 +44888,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "O",
       "U",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menelusuri anomali latensi\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44905,8 +44905,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "U",
       "O",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: memuat ringkasan metrik harian\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44921,9 +44921,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #42 • Fitur Live Search & Filter (50.000 entri katalog)] C",
     "options": [
       "U",
-      null,
+      "Opsi alternatif standar",
       "O",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menyaring hasil secara instan\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44938,8 +44938,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #43 • Pipeline Autentikasi & Sesi (2.500 request/detik)] C",
     "options": [
       "U",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "O"
     ],
     "correctIndex": 3,
@@ -44956,8 +44956,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "O",
       "U",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: memproses tugas latar belakang\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44973,8 +44973,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "U",
       "O",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menyinkronkan perubahan state\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -44989,9 +44989,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #46 • Layanan Ekspor & Laporan (250.000 baris data)] C",
     "options": [
       "U",
-      null,
+      "Opsi alternatif standar",
       "O",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menghasilkan arsip terstruktur\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -45006,8 +45006,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #47 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] C",
     "options": [
       "U",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "O"
     ],
     "correctIndex": 3,
@@ -45024,8 +45024,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "O",
       "U",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: melacak progres dan skor akun\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -45041,8 +45041,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "U",
       "O",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menggabungkan pembaruan lokal\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -45057,9 +45057,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #50 • Sistem Audit Log & Observabilitas (1 juta log/hari)] C",
     "options": [
       "U",
-      null,
+      "Opsi alternatif standar",
       "O",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Normalization & Aggregations | Konteks: menelusuri anomali latensi\nSELECT track, AVG(points_earned) OVER (PARTITION BY track) FROM quiz_progress;",
@@ -45924,8 +45924,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -45942,8 +45942,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menyaring hasil secara instan\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -45959,8 +45959,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: memvalidasi kredensial pengguna\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -45975,9 +45975,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #04 • Sistem Antrean & Notifikasi (100.000 event/jam)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: memproses tugas latar belakang\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -45992,8 +45992,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #05 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -46010,8 +46010,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menghasilkan arsip terstruktur\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46027,8 +46027,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menjaga konsistensi mutasi\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46043,9 +46043,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #08 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: melacak progres dan skor akun\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46060,8 +46060,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #09 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -46078,8 +46078,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menelusuri anomali latensi\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46095,8 +46095,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: memuat ringkasan metrik harian\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46111,9 +46111,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #12 • Fitur Live Search & Filter (50.000 entri katalog)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menyaring hasil secara instan\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46128,8 +46128,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #13 • Pipeline Autentikasi & Sesi (2.500 request/detik)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -46146,8 +46146,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: memproses tugas latar belakang\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46163,8 +46163,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menyinkronkan perubahan state\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46179,9 +46179,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #16 • Layanan Ekspor & Laporan (250.000 baris data)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menghasilkan arsip terstruktur\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46196,8 +46196,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #17 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -46214,8 +46214,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: melacak progres dan skor akun\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46231,8 +46231,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menggabungkan pembaruan lokal\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46247,9 +46247,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #20 • Sistem Audit Log & Observabilitas (1 juta log/hari)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menelusuri anomali latensi\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46264,8 +46264,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #21 • Modul Dashboard Analitik (10.000 pengguna aktif)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -46282,8 +46282,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menyaring hasil secara instan\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46299,8 +46299,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: memvalidasi kredensial pengguna\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46315,9 +46315,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #24 • Sistem Antrean & Notifikasi (100.000 event/jam)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: memproses tugas latar belakang\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46332,8 +46332,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #25 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -46350,8 +46350,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menghasilkan arsip terstruktur\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46367,8 +46367,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menjaga konsistensi mutasi\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46383,9 +46383,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #28 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: melacak progres dan skor akun\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46400,8 +46400,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #29 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -46418,8 +46418,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menelusuri anomali latensi\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46435,8 +46435,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: memuat ringkasan metrik harian\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46451,9 +46451,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #32 • Fitur Live Search & Filter (50.000 entri katalog)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menyaring hasil secara instan\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46468,8 +46468,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #33 • Pipeline Autentikasi & Sesi (2.500 request/detik)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -46486,8 +46486,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: memproses tugas latar belakang\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46503,8 +46503,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menyinkronkan perubahan state\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46519,9 +46519,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #36 • Layanan Ekspor & Laporan (250.000 baris data)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menghasilkan arsip terstruktur\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46536,8 +46536,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #37 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -46554,8 +46554,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: melacak progres dan skor akun\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46571,8 +46571,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menggabungkan pembaruan lokal\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46587,9 +46587,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #40 • Sistem Audit Log & Observabilitas (1 juta log/hari)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menelusuri anomali latensi\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46604,8 +46604,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #41 • Modul Dashboard Analitik (10.000 pengguna aktif)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -46622,8 +46622,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menyaring hasil secara instan\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46639,8 +46639,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: memvalidasi kredensial pengguna\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46655,9 +46655,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #44 • Sistem Antrean & Notifikasi (100.000 event/jam)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: memproses tugas latar belakang\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46672,8 +46672,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #45 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -46690,8 +46690,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menghasilkan arsip terstruktur\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46707,8 +46707,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "a",
       "p",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menjaga konsistensi mutasi\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46723,9 +46723,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #48 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] A",
     "options": [
       "a",
-      null,
+      "Opsi alternatif standar",
       "p",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: melacak progres dan skor akun\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46740,8 +46740,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #49 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] A",
     "options": [
       "a",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "p"
     ],
     "correctIndex": 3,
@@ -46758,8 +46758,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "p",
       "a",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menelusuri anomali latensi\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46775,8 +46775,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: memuat ringkasan metrik harian\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46791,9 +46791,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #02 • Fitur Live Search & Filter (50.000 entri katalog)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menyaring hasil secara instan\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46808,8 +46808,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #03 • Pipeline Autentikasi & Sesi (2.500 request/detik)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -46826,8 +46826,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: memproses tugas latar belakang\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46843,8 +46843,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menyinkronkan perubahan state\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46859,9 +46859,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #06 • Layanan Ekspor & Laporan (250.000 baris data)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menghasilkan arsip terstruktur\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46876,8 +46876,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #07 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -46894,8 +46894,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: melacak progres dan skor akun\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46911,8 +46911,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menggabungkan pembaruan lokal\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46927,9 +46927,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #10 • Sistem Audit Log & Observabilitas (1 juta log/hari)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menelusuri anomali latensi\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46944,8 +46944,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #11 • Modul Dashboard Analitik (10.000 pengguna aktif)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -46962,8 +46962,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menyaring hasil secara instan\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46979,8 +46979,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: memvalidasi kredensial pengguna\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -46995,9 +46995,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #14 • Sistem Antrean & Notifikasi (100.000 event/jam)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: memproses tugas latar belakang\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -47012,8 +47012,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #15 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -47030,8 +47030,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menghasilkan arsip terstruktur\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -47047,8 +47047,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menjaga konsistensi mutasi\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -47063,9 +47063,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #18 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: melacak progres dan skor akun\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -47080,8 +47080,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #19 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -47098,8 +47098,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menelusuri anomali latensi\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -47115,8 +47115,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: memuat ringkasan metrik harian\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -47131,9 +47131,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #22 • Fitur Live Search & Filter (50.000 entri katalog)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menyaring hasil secara instan\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -47148,8 +47148,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #23 • Pipeline Autentikasi & Sesi (2.500 request/detik)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -47166,8 +47166,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: memproses tugas latar belakang\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -47183,8 +47183,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menyinkronkan perubahan state\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -47199,9 +47199,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #26 • Layanan Ekspor & Laporan (250.000 baris data)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menghasilkan arsip terstruktur\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -47216,8 +47216,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #27 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -47234,8 +47234,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: melacak progres dan skor akun\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -47251,8 +47251,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menggabungkan pembaruan lokal\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -47267,9 +47267,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #30 • Sistem Audit Log & Observabilitas (1 juta log/hari)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menelusuri anomali latensi\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -47284,8 +47284,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #31 • Modul Dashboard Analitik (10.000 pengguna aktif)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -47302,8 +47302,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menyaring hasil secara instan\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -47319,8 +47319,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: memvalidasi kredensial pengguna\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -47335,9 +47335,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #34 • Sistem Antrean & Notifikasi (100.000 event/jam)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: memproses tugas latar belakang\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -47352,8 +47352,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #35 • Editor & Workspace Kolaboratif (500 sesi bersamaan)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -47370,8 +47370,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menghasilkan arsip terstruktur\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -47387,8 +47387,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menjaga konsistensi mutasi\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -47403,9 +47403,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #38 • Katalog Modul & Evaluasi Kuis (3.000 soal interaktif)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: melacak progres dan skor akun\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -47420,8 +47420,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #39 • Layanan Sinkronisasi Offline-First (15.000 perangkat mobile)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -47438,8 +47438,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menelusuri anomali latensi\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -47455,8 +47455,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: memuat ringkasan metrik harian\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -47471,9 +47471,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #42 • Fitur Live Search & Filter (50.000 entri katalog)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menyaring hasil secara instan\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -47488,8 +47488,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #43 • Pipeline Autentikasi & Sesi (2.500 request/detik)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -47506,8 +47506,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: memproses tugas latar belakang\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -47523,8 +47523,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menyinkronkan perubahan state\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -47539,9 +47539,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #46 • Layanan Ekspor & Laporan (250.000 baris data)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menghasilkan arsip terstruktur\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -47556,8 +47556,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #47 • Gateway Pembayaran & Webhook (1.200 transaksi/menit)] M",
     "options": [
       "n",
-      null,
-      null,
+      "Opsi alternatif standar",
+      "Opsi alternatif standar",
       "e"
     ],
     "correctIndex": 3,
@@ -47574,8 +47574,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "e",
       "n",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 0,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: melacak progres dan skor akun\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -47591,8 +47591,8 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "options": [
       "n",
       "e",
-      null,
-      null
+      "Opsi alternatif standar",
+      "Opsi alternatif standar"
     ],
     "correctIndex": 1,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menggabungkan pembaruan lokal\nSET lock:job:42 \"worker-1\" NX PX 10000",
@@ -47607,9 +47607,9 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "question": "[Kasus #50 • Sistem Audit Log & Observabilitas (1 juta log/hari)] M",
     "options": [
       "n",
-      null,
+      "Opsi alternatif standar",
       "e",
-      null
+      "Opsi alternatif standar"
     ],
     "correctIndex": 2,
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menelusuri anomali latensi\nSET lock:job:42 \"worker-1\" NX PX 10000",
