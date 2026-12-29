@@ -36,7 +36,7 @@ export default function CommandPalette({ open, query, onClose }: { open: boolean
       item.category.toLowerCase().includes(query.toLowerCase())
   );
 
-  if (!mounted || !open) return null;
+  if (!open) return null;
   return (
     <div
       className="absolute left-0 top-full mt-2 w-[26rem] max-w-[calc(100vw-2rem)] z-50 rounded-xl bg-white border border-zinc-200 shadow-xl overflow-hidden"
