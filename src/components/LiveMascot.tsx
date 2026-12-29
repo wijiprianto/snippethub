@@ -33,7 +33,7 @@ export default function LiveMascot() {
   const clickResetTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const dragOffsetRef = useRef({ x: 0, y: 0 });
 
-  const SIZE = 104;
+  const SIZE = 74;
 
   const say = (mood: MascotMood, duration = 3000) => {
     const pool = SPEECH_LINES[mood];
@@ -43,7 +43,7 @@ export default function LiveMascot() {
 
   useEffect(() => {
     setMounted(true);
-    posRef.current = { x: 120, y: window.innerHeight - SIZE + 15 };
+    posRef.current = { x: 120, y: window.innerHeight - SIZE + 11 };
   }, []);
 
   useEffect(() => {
@@ -203,8 +203,9 @@ export default function LiveMascot() {
     headGroup.position.set(0, 0.58, 0);
     root.add(headGroup);
 
-    const hoodOuter = new THREE.Mesh(new THREE.SphereGeometry(0.68, 32, 28), navyMat);
-    hoodOuter.scale.set(1.06, 0.96, 1.0);
+    const hoodOuter = new THREE.Mesh(new THREE.SphereGeometry(0.64, 32, 28), navyMat);
+    hoodOuter.position.set(0, 0, -0.06);
+    hoodOuter.scale.set(1.08, 0.98, 0.95);
     headGroup.add(hoodOuter);
 
     const hoodRim = new THREE.Mesh(new THREE.TorusGeometry(0.51, 0.085, 16, 36), darkNavyMat);
@@ -212,30 +213,30 @@ export default function LiveMascot() {
     hoodRim.scale.set(1.05, 0.92, 0.85);
     headGroup.add(hoodRim);
 
-    const faceSphere = new THREE.Mesh(new THREE.SphereGeometry(0.52, 32, 24), skinMat);
-    faceSphere.position.set(0, -0.03, 0.24);
-    faceSphere.scale.set(1.03, 0.92, 0.82);
+    const faceSphere = new THREE.Mesh(new THREE.SphereGeometry(0.51, 32, 24), skinMat);
+    faceSphere.position.set(0, -0.02, 0.31);
+    faceSphere.scale.set(1.02, 0.93, 0.78);
     headGroup.add(faceSphere);
 
     const mouthPlane = new THREE.Mesh(
       new THREE.PlaneGeometry(0.68, 0.34),
       new THREE.MeshBasicMaterial({ map: mouthTexture, transparent: true, depthWrite: false })
     );
-    mouthPlane.position.set(0, -0.17, 0.675);
+    mouthPlane.position.set(0, -0.16, 0.715);
     headGroup.add(mouthPlane);
 
     const leftBrow = new THREE.Mesh(new THREE.CapsuleGeometry(0.022, 0.11, 6, 10), browMat);
     leftBrow.rotation.z = Math.PI / 2;
-    leftBrow.position.set(-0.2, 0.15, 0.66);
+    leftBrow.position.set(-0.2, 0.15, 0.70);
 
     const rightBrow = new THREE.Mesh(new THREE.CapsuleGeometry(0.022, 0.11, 6, 10), browMat);
     rightBrow.rotation.z = Math.PI / 2;
-    rightBrow.position.set(0.2, 0.15, 0.66);
+    rightBrow.position.set(0.2, 0.15, 0.70);
     headGroup.add(leftBrow, rightBrow);
 
     const createEye3D = (xPos: number) => {
       const eyeSocket = new THREE.Group();
-      eyeSocket.position.set(xPos, 0.01, 0.62);
+      eyeSocket.position.set(xPos, 0.01, 0.665);
 
       const eyeball = new THREE.Mesh(new THREE.SphereGeometry(0.115, 20, 20), eyeDarkMat);
       eyeball.scale.set(0.95, 1.08, 0.55);
@@ -363,7 +364,7 @@ export default function LiveMascot() {
         document.querySelectorAll('article, aside, .card-hover-smooth, button, [data-mascot-perch]')
       );
       const centerX = x + SIZE / 2;
-      const footY = y + SIZE - 15;
+      const footY = y + SIZE - 11;
       let best: { top: number; left: number; right: number; dist: number } | null = null;
 
       for (const el of els) {
@@ -403,7 +404,7 @@ export default function LiveMascot() {
       stateTimerRef.current += dt;
 
       const maxX = window.innerWidth - SIZE - 6;
-      const floorY = window.innerHeight - SIZE + 15;
+      const floorY = window.innerHeight - SIZE + 11;
       let { x, y } = posRef.current;
       const act = actionRef.current;
 
@@ -436,7 +437,7 @@ export default function LiveMascot() {
           stateTimerRef.current = 0;
           say('CHASE', 2400);
         } else if (surf) {
-          y = surf.top - SIZE + 19;
+          y = surf.top - SIZE + 14;
           if (x <= surf.left - 8) {
             x = surf.left - 8;
             dirRef.current = 1;
@@ -484,13 +485,13 @@ export default function LiveMascot() {
         if (Math.abs(diff) < 28 && Math.abs(mouseRef.current.y - centerY) < 65) {
           actionRef.current = 'SIT';
           moodRef.current = 'SMILE';
-          y = floorY + 8;
+          y = floorY + 5;
           stateTimerRef.current = 0;
           say('SMILE', 2600);
         } else if (stateTimerRef.current > 3.6) {
           actionRef.current = 'SIT';
           moodRef.current = 'CRY';
-          y = floorY + 8;
+          y = floorY + 5;
           stateTimerRef.current = 0;
           say('CRY', 3200);
         }
@@ -499,10 +500,10 @@ export default function LiveMascot() {
         if (!surf) {
           actionRef.current = 'FALL';
         } else {
-          const targetY = surf.top - SIZE + 19;
+          const targetY = surf.top - SIZE + 14;
           y -= 78 * dt;
           if (y <= targetY) {
-            y = surf.top - SIZE + 28;
+            y = surf.top - SIZE + 20;
             x = Math.max(surf.left + 4, Math.min(surf.right - SIZE - 4, x + dirRef.current * 14));
             actionRef.current = 'SIT';
             moodRef.current = 'LOOK_CURSOR';
@@ -512,9 +513,9 @@ export default function LiveMascot() {
         }
       } else if (act === 'SIT') {
         if (targetSurfaceRef.current) {
-          y = targetSurfaceRef.current.top - SIZE + 28;
+          y = targetSurfaceRef.current.top - SIZE + 20;
         } else {
-          y = floorY + 8;
+          y = floorY + 5;
         }
         if ((moodRef.current === 'CRY' || moodRef.current === 'ANGRY') && stateTimerRef.current > 3.5) {
           moodRef.current = 'SMILE';
@@ -533,9 +534,9 @@ export default function LiveMascot() {
         }
       } else if (act === 'SLEEP') {
         if (targetSurfaceRef.current) {
-          y = targetSurfaceRef.current.top - SIZE + 29;
+          y = targetSurfaceRef.current.top - SIZE + 21;
         } else {
-          y = floorY + 9;
+          y = floorY + 6;
         }
         if (stateTimerRef.current > 8.5) {
           actionRef.current = 'WALK';
@@ -545,14 +546,14 @@ export default function LiveMascot() {
       } else if (act === 'FALL') {
         y += 360 * dt;
         const landed = findPerchTarget(x, y, 'land');
-        if (landed && y + SIZE - 15 >= landed.top) {
-          y = landed.top - SIZE + 28;
+        if (landed && y + SIZE - 11 >= landed.top) {
+          y = landed.top - SIZE + 20;
           targetSurfaceRef.current = landed;
           actionRef.current = 'SIT';
           moodRef.current = 'SMILE';
           stateTimerRef.current = 0;
         } else if (y >= floorY) {
-          y = floorY + 8;
+          y = floorY + 5;
           targetSurfaceRef.current = null;
           actionRef.current = 'SIT';
           moodRef.current = 'CRY';
