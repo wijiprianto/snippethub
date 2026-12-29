@@ -276,7 +276,7 @@ export default function TopNavbar() {
               <span className="truncate">Search snippets, modules, docs...</span>
             </span>
             <kbd className="font-mono text-[10px] font-medium text-zinc-500 bg-white border border-zinc-200 px-1.5 py-0.5 rounded">
-              \u2318K
+              ?K
             </kbd>
           </button>
 

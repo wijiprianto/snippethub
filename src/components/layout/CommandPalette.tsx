@@ -57,11 +57,11 @@ export default function CommandPalette() {
 
   if (!mounted || !open) return null;
   return createPortal(<div
-      className="fixed inset-0 z-[200] bg-zinc-950/45 backdrop-blur-xs flex items-start justify-center pt-[12vh] px-4"
+      className="fixed inset-0 z-[200] bg-zinc-950/50 backdrop-blur-sm flex items-center justify-center p-4"
       onClick={() => setOpen(false)}
     >
       <div
-        className="w-full max-w-lg rounded-2xl bg-white border border-zinc-200 shadow-2xl overflow-hidden"
+        className="w-full max-w-xl rounded-2xl bg-white border border-zinc-200 shadow-2xl overflow-hidden"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-center gap-3 px-4 py-3 border-b border-zinc-200">
