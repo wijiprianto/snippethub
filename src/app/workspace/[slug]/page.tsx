@@ -56,6 +56,13 @@ function WorkspaceContent() {
   const params = useParams<{ slug: string }>();
   const searchParams = useSearchParams();
   const trackFilter = searchParams.get('track');
+  const langFilter = searchParams.get('lang');
+
+  const normLang = (val: string) => {
+    const v = val.trim().toLowerCase();
+    if (v === 'c++' || v === 'cpp') return 'cpp';
+    return v;
+  };
 
   const [modules, setModules] = useState<CsModuleItem[]>(INITIAL_CS_MODULES);
   const [activeBlock, setActiveBlock] = useState<CsModuleItem>(INITIAL_CS_MODULES[0]);
@@ -79,29 +86,37 @@ function WorkspaceContent() {
           ? data.modules
           : INITIAL_CS_MODULES;
         const found = all.find((m) => m.slug === params?.slug) || all[0];
-        const targetTrack = trackFilter || found.track;
-        const scopedModules = trackFilter ? all.filter((m) => m.track === targetTrack) : all;
+        const scopedModules = all.filter((m) => {
+          const okTrack = !trackFilter || m.track === trackFilter;
+          const okLang = !langFilter || normLang(m.language) === normLang(langFilter);
+          return okTrack && okLang;
+        });
+        const finalList = scopedModules.length > 0 ? scopedModules : all;
+        const initialActive = finalList.find((m) => m.slug === params?.slug) || finalList[0] || found;
 
-        setModules(scopedModules.length > 0 ? scopedModules : all);
-        setActiveBlock(found);
+        setModules(finalList);
+        setActiveBlock(initialActive);
         setVisualTab('code');
       })
       .catch(() => {
         const found =
           INITIAL_CS_MODULES.find((m) => m.slug === params?.slug) || INITIAL_CS_MODULES[0];
-        const targetTrack = trackFilter || found.track;
-        const scopedModules = trackFilter
-          ? INITIAL_CS_MODULES.filter((m) => m.track === targetTrack)
-          : INITIAL_CS_MODULES;
+        const scopedModules = INITIAL_CS_MODULES.filter((m) => {
+          const okTrack = !trackFilter || m.track === trackFilter;
+          const okLang = !langFilter || normLang(m.language) === normLang(langFilter);
+          return okTrack && okLang;
+        });
+        const finalList = scopedModules.length > 0 ? scopedModules : INITIAL_CS_MODULES;
+        const initialActive = finalList.find((m) => m.slug === params?.slug) || finalList[0] || found;
 
-        setModules(scopedModules.length > 0 ? scopedModules : INITIAL_CS_MODULES);
-        setActiveBlock(found);
+        setModules(finalList);
+        setActiveBlock(initialActive);
         setVisualTab('code');
       });
     return () => {
       active = false;
     };
-  }, [params?.slug, trackFilter]);
+  }, [params?.slug, trackFilter, langFilter]);
 
   const handleSelectBlock = (block: CsModuleItem) => {
     setActiveBlock(block);
@@ -205,9 +220,9 @@ function WorkspaceContent() {
           <div className="space-y-1">
             <div className="px-2.5 flex items-center justify-between">
               <p className="text-[10px] font-semibold uppercase tracking-wider text-zinc-400">
-                Modules ({modules.length})
+                {langFilter ? `${langFilter} Modules` : 'Modules'} ({modules.length})
               </p>
-              {trackFilter && (
+              {(trackFilter || langFilter) && (
                 <Link
                   href={`/workspace/${activeBlock.slug}`}
                   className="text-[10px] font-medium text-blue-600 hover:underline"
@@ -261,7 +276,7 @@ function WorkspaceContent() {
               {SIDEBAR_LANGUAGES.map((lang) => (
                 <Link
                   key={lang.name}
-                  href={`/dashboard?q=${encodeURIComponent(lang.name)}`}
+                  href={trackFilter ? `/dashboard?track=${encodeURIComponent(trackFilter)}&lang=${encodeURIComponent(lang.name)}` : `/dashboard?lang=${encodeURIComponent(lang.name)}`}
                   className="flex items-center gap-2.5 px-2.5 py-1.5 rounded-lg text-xs text-zinc-600 hover:bg-zinc-100/80 hover:text-zinc-950 transition"
                 >
                   <LanguageLogo language={lang.name} className="w-4 h-4" />

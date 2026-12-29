@@ -27,11 +27,12 @@ function DashboardContent() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const trackParam = searchParams.get('track');
+  const langParam = searchParams.get('lang');
   const queryParam = searchParams.get('q') || '';
 
   const [modules, setModules] = useState<CsModuleItem[]>(INITIAL_CS_MODULES);
   const [selectedTrack, setSelectedTrack] = useState<string>(trackParam || 'Semua Bidang');
-  const [selectedLang, setSelectedLang] = useState<string>('ALL');
+  const [selectedLang, setSelectedLang] = useState<string>(langParam || 'ALL');
   const [localSearch, setLocalSearch] = useState<string>(queryParam);
 
   useEffect(() => {
@@ -321,9 +322,13 @@ const uniqueLanguages = languageFacets.map((item) => item.key);
           <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
             {filteredModules.map((mod) => {
               const workspaceHref =
-                selectedTrack !== 'Semua Bidang'
-                  ? `/workspace/${mod.slug}?track=${encodeURIComponent(selectedTrack)}`
-                  : `/workspace/${mod.slug}`;
+                (() => {
+                  const qs = new URLSearchParams();
+                  if (selectedTrack !== 'Semua Bidang') qs.set('track', selectedTrack);
+                  if (selectedLang !== 'ALL') qs.set('lang', selectedLang);
+                  const queryStr = qs.toString();
+                  return queryStr ? `/workspace/${mod.slug}?${queryStr}` : `/workspace/${mod.slug}`;
+                })();
 
               return (
                 <Link
