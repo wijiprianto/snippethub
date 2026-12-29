@@ -115,3 +115,34 @@ drop policy if exists "User hanya bisa menghapus diagram miliknya" on public.dia
 create policy "User hanya bisa menghapus diagram miliknya"
   on public.diagrams for delete
   using (auth.uid() = user_id);
+-- 4. Tabel Quiz Progress (Riwayat Poin & Penyelesaian Kuis Per Akun)
+create table if not exists public.quiz_progress (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid not null references auth.users(id) on delete cascade,
+  question_id text not null,
+  track text not null,
+  language text not null,
+  level text not null,
+  selected_option integer not null,
+  is_correct boolean not null default false,
+  points_earned integer not null default 0,
+  updated_at timestamptz default now(),
+  unique (user_id, question_id)
+);
+
+alter table public.quiz_progress enable row level security;
+
+drop policy if exists "User dapat membaca progres kuis sendiri" on public.quiz_progress;
+create policy "User dapat membaca progres kuis sendiri"
+  on public.quiz_progress for select
+  using (auth.uid() = user_id);
+
+drop policy if exists "User dapat menyimpan progres kuis sendiri" on public.quiz_progress;
+create policy "User dapat menyimpan progres kuis sendiri"
+  on public.quiz_progress for insert
+  with check (auth.uid() = user_id);
+
+drop policy if exists "User dapat memperbarui progres kuis sendiri" on public.quiz_progress;
+create policy "User dapat memperbarui progres kuis sendiri"
+  on public.quiz_progress for update
+  using (auth.uid() = user_id);

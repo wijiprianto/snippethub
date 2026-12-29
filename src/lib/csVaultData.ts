@@ -327,6 +327,364 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     correctIndex: 1,
     simpleExplanation: 'Fungsi hash bersifat satu arah sehingga nilai kunci asli tidak dapat direkonstruksi dari salinan basis data.',
   },
+
+  {
+    "id": "Q-WEB-04",
+    "track": "Web Development",
+    "language": "HTML/CSS",
+    "level": "Menengah",
+    "points": 20,
+    "question": "Properti CSS manakah yang membuat elemen tetap menempel di bagian atas viewport saat halaman di-scroll tanpa keluar dari alur dokumen?",
+    "options": [
+      "position: fixed",
+      "position: sticky",
+      "position: absolute",
+      "position: relative"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": ".navbar {\n  position: sticky;\n  top: 0;\n  z-index: 50;\n}",
+    "simpleExplanation": "position: sticky menggabungkan perilaku relative dan fixed sehingga elemen tetap berada di alur dokumen hingga mencapai batas offset top: 0."
+  },
+  {
+    "id": "Q-WEB-05",
+    "track": "Web Development",
+    "language": "TypeScript",
+    "level": "Pemula",
+    "points": 10,
+    "question": "Apa kegunaan operator optional chaining (?.) pada TypeScript saat mengakses properti objek bersarang?",
+    "options": [
+      "Memaksa nilai null berubah menjadi string kosong",
+      "Mengembalikan undefined secara aman tanpa error runtime jika referensi sebelum ?. bernilai null atau undefined",
+      "Menghapus properti dari objek secara permanen",
+      "Mengubah properti menjadi wajib diisi saat kompilasi"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "const city = user?.address?.city ?? \"Unknown\";",
+    "simpleExplanation": "Optional chaining (?.) menghentikan evaluasi ekspresi dan langsung mengembalikan undefined bila nilai di sebelah kirinya nullish."
+  },
+  {
+    "id": "Q-WEB-06",
+    "track": "Web Development",
+    "language": "TypeScript",
+    "level": "Mahir",
+    "points": 30,
+    "question": "Utility type TypeScript manakah yang membuat seluruh properti dari tipe T menjadi opsional satu tingkat?",
+    "options": [
+      "Required<T>",
+      "Partial<T>",
+      "Readonly<T>",
+      "Pick<T, K>"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "interface User { id: string; name: string; }\nconst patchUser = (data: Partial<User>) => data;",
+    "simpleExplanation": "Partial<T> mengubah semua properti tingkat pertama pada tipe T menjadi opsional (?), sangat berguna untuk payload update/PATCH."
+  },
+  {
+    "id": "Q-WEB-07",
+    "track": "Web Development",
+    "language": "React / Next.js",
+    "level": "Pemula",
+    "points": 10,
+    "question": "Di Next.js App Router, direktif apa yang wajib ditulis di baris paling atas file komponen agar dapat menggunakan useState dan useEffect?",
+    "options": [
+      "'use server'",
+      "'use client'",
+      "'use strict'",
+      "'use cache'"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "'use client';\nimport { useState } from 'react';",
+    "simpleExplanation": "Komponen di App Router secara default adalah Server Component; direktif \"use client\" menandai batas interaktivitas sisi klien."
+  },
+  {
+    "id": "Q-WEB-08",
+    "track": "Web Development",
+    "language": "React / Next.js",
+    "level": "Menengah",
+    "points": 20,
+    "question": "Kapan hook useMemo sebaiknya digunakan di dalam komponen React?",
+    "options": [
+      "Untuk menjalankan side-effect seperti fetch API saat mount",
+      "Untuk menyimpan hasil komputasi berat agar tidak dihitung ulang selama dependency array tidak berubah",
+      "Untuk menggantikan semua pemanggilan useState",
+      "Untuk memicu render ulang komponen secara paksa"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "const sorted = useMemo(() => items.slice().sort(compareFn), [items]);",
+    "simpleExplanation": "useMemo melakukan memoization terhadap nilai hasil kalkulasi mahal di antara siklus render selama dependensinya tetap."
+  },
+  {
+    "id": "Q-MOB-02",
+    "track": "Mobile App Dev",
+    "language": "Dart",
+    "level": "Menengah",
+    "points": 20,
+    "question": "Apa perbedaan utama antara StatelessWidget dan StatefulWidget pada Flutter?",
+    "options": [
+      "StatelessWidget tidak bisa memiliki child widget",
+      "StatefulWidget memiliki objek State terpisah yang dapat memicu pembaruan UI melalui setState()",
+      "StatelessWidget hanya berjalan di Android sedangkan StatefulWidget di iOS",
+      "StatefulWidget tidak memerlukan metode build()"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "setState(() {\n  _counter++;\n});",
+    "simpleExplanation": "StatefulWidget menyimpan data mutable di dalam class State<T> dan memanggil build() ulang setiap kali setState() dieksekusi."
+  },
+  {
+    "id": "Q-MOB-03",
+    "track": "Mobile App Dev",
+    "language": "Dart",
+    "level": "Mahir",
+    "points": 30,
+    "question": "Mengapa Isolates digunakan pada Dart/Flutter untuk memproses parsing JSON berukuran sangat besar?",
+    "options": [
+      "Karena Dart berbagi memori heap antar thread secara bebas",
+      "Karena Isolates memiliki memory heap terpisah dan berjalan di thread berbeda tanpa memblokir UI frame 60/120fps",
+      "Untuk memperkecil ukuran APK secara otomatis",
+      "Karena async/await tidak mendukung operasi JSON"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "final parsed = await Isolate.run(() => jsonDecode(rawPayload));",
+    "simpleExplanation": "Event loop utama UI berjalan di satu isolate; memindahkan komputasi berat ke isolate terpisah mencegah frame drop (jank)."
+  },
+  {
+    "id": "Q-MOB-04",
+    "track": "Mobile App Dev",
+    "language": "React Native",
+    "level": "Pemula",
+    "points": 10,
+    "question": "Komponen bawaan React Native manakah yang dirancang khusus untuk merender daftar panjang secara efisien menggunakan virtualisasi?",
+    "options": [
+      "ScrollView",
+      "FlatList",
+      "View",
+      "SafeAreaView"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "<FlatList\n  data={items}\n  keyExtractor={(item) => item.id}\n  renderItem={({ item }) => <Row item={item} />}\n/>",
+    "simpleExplanation": "FlatList hanya merender item yang sedang terlihat di layar (windowing), sehingga hemat memori dibanding ScrollView."
+  },
+  {
+    "id": "Q-MOB-05",
+    "track": "Mobile App Dev",
+    "language": "React Native",
+    "level": "Menengah",
+    "points": 20,
+    "question": "Apa fungsi utama SafeAreaView pada pengembangan aplikasi mobile lintas platform?",
+    "options": [
+      "Mengenkripsi penyimpanan lokal AsyncStorage",
+      "Memberi padding otomatis agar konten tidak tertutup notch, status bar, atau home indicator",
+      "Menonaktifkan rotasi layar secara global",
+      "Mengompresi gambar sebelum dirender"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "<SafeAreaView className=\"flex-1 bg-white\">\n  <MainScreen />\n</SafeAreaView>",
+    "simpleExplanation": "SafeAreaView menyesuaikan batas render terhadap inset fisik layar perangkat modern (poni/notch dan gesture bar)."
+  },
+  {
+    "id": "Q-SEC-01",
+    "track": "Cyber Security",
+    "language": "SQL / Web",
+    "level": "Pemula",
+    "points": 10,
+    "question": "Langkah mitigasi paling efektif untuk mencegah serangan SQL Injection pada aplikasi web adalah?",
+    "options": [
+      "Menyembunyikan pesan error database di browser",
+      "Menggunakan Parameterized Queries (Prepared Statements)",
+      "Mengganti nama tabel database menjadi acak",
+      "Membatasi panjang input maksimal 100 karakter saja"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "const { rows } = await db.query(\n  \"SELECT * FROM users WHERE email = $1\",\n  [userInput]\n);",
+    "simpleExplanation": "Parameterized query memisahkan struktur perintah SQL dari data input pengguna sehingga input tidak pernah dieksekusi sebagai sintaks SQL."
+  },
+  {
+    "id": "Q-SEC-02",
+    "track": "Cyber Security",
+    "language": "JavaScript",
+    "level": "Menengah",
+    "points": 20,
+    "question": "Mengapa menyimpan JWT access token di HttpOnly Cookie lebih tahan terhadap serangan XSS dibanding localStorage?",
+    "options": [
+      "Karena cookie tidak pernah dikirim ke server",
+      "Karena cookie dengan flag HttpOnly tidak dapat dibaca melalui document.cookie oleh skrip JavaScript",
+      "Karena localStorage otomatis menghapus data tiap 5 menit",
+      "Karena HttpOnly otomatis mengenkripsi seluruh body HTTP"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "Set-Cookie: session=xyz; HttpOnly; Secure; SameSite=Lax",
+    "simpleExplanation": "Flag HttpOnly memblokir akses JavaScript ke cookie tersebut sehingga skrip berbahaya XSS tidak bisa mencuri token sesi secara langsung."
+  },
+  {
+    "id": "Q-SEC-03",
+    "track": "Cyber Security",
+    "language": "Cryptography",
+    "level": "Mahir",
+    "points": 30,
+    "question": "Mengapa algoritma hashing seperti Argon2id atau bcrypt jauh lebih aman untuk menyimpan password dibanding SHA-256?",
+    "options": [
+      "Karena SHA-256 bisa di-decrypt kembali ke teks asli",
+      "Karena Argon2id dan bcrypt dirancang lambat (key stretching) serta memakai salt unik untuk menahan brute-force GPU",
+      "Karena SHA-256 menghasilkan output lebih panjang dari 1024 bit",
+      "Karena bcrypt tidak membutuhkan CPU saat verifikasi"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "const hash = await argon2.hash(plainPassword, { type: argon2.argon2id });",
+    "simpleExplanation": "SHA-256 sangat cepat dihitung sehingga rentan serangan GPU hashcat; Argon2id/bcrypt memperlambat komputasi dan tahan serangan paralel."
+  },
+  {
+    "id": "Q-BE-01",
+    "track": "Backend & Cloud",
+    "language": "Go",
+    "level": "Pemula",
+    "points": 10,
+    "question": "Kata kunci apa yang digunakan di bahasa Go untuk menjalankan fungsi secara konkuren sebagai goroutine?",
+    "options": [
+      "async",
+      "spawn",
+      "go",
+      "thread"
+    ],
+    "correctIndex": 2,
+    "codeSnippet": "go processWebhook(payload)",
+    "simpleExplanation": "Keyword \"go\" menjadwalkan eksekusi fungsi di dalam lightweight goroutine yang dikelola oleh Go runtime scheduler."
+  },
+  {
+    "id": "Q-BE-02",
+    "track": "Backend & Cloud",
+    "language": "Go",
+    "level": "Menengah",
+    "points": 20,
+    "question": "Apa tujuan utama meneruskan context.Context pada pemanggilan HTTP request atau query database di Go?",
+    "options": [
+      "Untuk menyimpan file statis HTML",
+      "Untuk menyebarkan sinyal pembatalan (cancellation), batas waktu (timeout), dan metadata lintas goroutine",
+      "Untuk mengompresi response JSON menjadi biner",
+      "Untuk menggantikan struct model database"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "ctx, cancel := context.WithTimeout(r.Context(), 3*time.Second)\ndefer cancel()",
+    "simpleExplanation": "context.Context mencegah kebocoran goroutine dan resource dengan menghentikan operasi hilir saat klien memutus koneksi atau timeout tercapai."
+  },
+  {
+    "id": "Q-BE-03",
+    "track": "Backend & Cloud",
+    "language": "Node.js / API",
+    "level": "Mahir",
+    "points": 30,
+    "question": "Apa yang dimaksud dengan sifat Idempotent pada endpoint REST API (seperti PUT atau pembayaran dengan Idempotency-Key)?",
+    "options": [
+      "Endpoint selalu mengembalikan status 200 OK meskipun payload salah",
+      "Pengulangan request yang sama berkali-kali menghasilkan state sistem yang sama tanpa efek samping ganda",
+      "Endpoint hanya bisa dipanggil satu kali seumur hidup aplikasi",
+      "Response API tidak pernah di-cache oleh CDN"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "POST /api/payments\nIdempotency-Key: order-99281-attempt-1",
+    "simpleExplanation": "Idempotency memastikan retry akibat gangguan jaringan tidak memicu transaksi atau mutasi data ganda di backend."
+  },
+  {
+    "id": "Q-ALG-01",
+    "track": "Logic & Algorithms",
+    "language": "Python",
+    "level": "Pemula",
+    "points": 10,
+    "question": "Berapa kompleksitas waktu rata-rata pencarian elemen berdasarkan key di dalam dictionary (hash map) Python?",
+    "options": [
+      "O(n)",
+      "O(log n)",
+      "O(1)",
+      "O(n^2)"
+    ],
+    "correctIndex": 2,
+    "codeSnippet": "seen = {\"user_1\": True}\nexists = \"user_1\" in seen  # O(1)",
+    "simpleExplanation": "Dictionary Python menggunakan tabel hash sehingga lookup rata-rata berjalan dalam waktu konstan O(1)."
+  },
+  {
+    "id": "Q-ALG-02",
+    "track": "Logic & Algorithms",
+    "language": "Python",
+    "level": "Menengah",
+    "points": 20,
+    "question": "Algoritma manakah yang paling tepat untuk mencari jalur terpendek pada graf tak berbobot (unweighted graph)?",
+    "options": [
+      "Depth-First Search (DFS)",
+      "Breadth-First Search (BFS)",
+      "Bubble Sort",
+      "Binary Search"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "from collections import deque\nqueue = deque([start_node])",
+    "simpleExplanation": "BFS menelusuri simpul lapis demi lapis berdasarkan jarak hop dari titik awal, sehingga node tujuan pertama yang dicapai pasti terpendek."
+  },
+  {
+    "id": "Q-ALG-03",
+    "track": "Logic & Algorithms",
+    "language": "TypeScript",
+    "level": "Mahir",
+    "points": 30,
+    "question": "Teknik algoritmik apa yang memecah masalah menjadi sub-masalah tumpang tindih dan menyimpan hasilnya agar tidak dihitung berulang?",
+    "options": [
+      "Greedy Heuristic",
+      "Dynamic Programming (Memoization / Tabulation)",
+      "Brute Force Backtracking",
+      "Linear Scan"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "const dp = new Array(n + 1).fill(0);",
+    "simpleExplanation": "Dynamic Programming memanfaatkan optimal substructure dan overlapping subproblems untuk memangkas kompleksitas eksponensial menjadi polinomial."
+  },
+  {
+    "id": "Q-DB-01",
+    "track": "Database & System",
+    "language": "PostgreSQL",
+    "level": "Pemula",
+    "points": 10,
+    "question": "Klausa SQL manakah yang digunakan untuk menyaring hasil setelah proses agregasi GROUP BY dilakukan?",
+    "options": [
+      "WHERE",
+      "HAVING",
+      "ORDER BY",
+      "DISTINCT"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "SELECT track, COUNT(*) FROM quiz_progress\nGROUP BY track\nHAVING COUNT(*) >= 5;",
+    "simpleExplanation": "WHERE menyaring baris sebelum pengelompokan, sedangkan HAVING menyaring grup setelah fungsi agregat seperti COUNT() atau SUM() dihitung."
+  },
+  {
+    "id": "Q-DB-02",
+    "track": "Database & System",
+    "language": "PostgreSQL",
+    "level": "Menengah",
+    "points": 20,
+    "question": "Apa fungsi Row Level Security (RLS) pada PostgreSQL / Supabase?",
+    "options": [
+      "Mempercepat backup harian database",
+      "Membatasi baris tabel mana yang boleh dibaca atau dimodifikasi oleh setiap user berdasarkan kebijakan SQL",
+      "Mengubah semua kolom teks menjadi huruf kapital",
+      "Menghapus index yang jarang dipakai secara otomatis"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "CREATE POLICY \"own_rows\" ON quiz_progress\nFOR SELECT USING (auth.uid() = user_id);",
+    "simpleExplanation": "RLS menegakkan kontrol akses tingkat baris langsung di mesin database sehingga klien tidak bisa mengakses data milik user lain."
+  },
+  {
+    "id": "Q-DB-03",
+    "track": "Database & System",
+    "language": "PostgreSQL",
+    "level": "Mahir",
+    "points": 30,
+    "question": "Kapan indeks GIN (Generalized Inverted Index) lebih unggul dibanding B-Tree standar di PostgreSQL?",
+    "options": [
+      "Untuk pencarian rentang tanggal (BETWEEN) pada kolom timestamp",
+      "Untuk pencarian elemen di dalam kolom JSONB, array, atau Full-Text Search (tsvector)",
+      "Untuk kolom primary key integer auto-increment",
+      "Untuk mengurutkan hasil dengan ORDER BY id ASC"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "CREATE INDEX idx_snippets_tags ON snippets USING GIN (tags);",
+    "simpleExplanation": "GIN memetakan setiap elemen internal (seperti tag dalam array atau key-value JSONB) ke daftar baris yang memuatnya."
+  },
 ];
 
 export const INITIAL_CS_MODULES: CsModuleItem[] = [
