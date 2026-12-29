@@ -15,7 +15,7 @@ export interface ExpandedQuizQuestion {
   simpleExplanation: string;
 }
 
-export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
+export const EXPANDED_QUIZ_BANK = ([
   {
     "id": "WEB-CSS-BEG-01",
     "track": "Web Development",
@@ -48466,4 +48466,4 @@ export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = [
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menelusuri anomali latensi\nSET lock:job:42 \"worker-1\" NX PX 10000",
     "simpleExplanation": "undefined (Konteks penerapan: Sistem Audit Log & Observabilitas saat menelusuri anomali latensi)."
   }
-];
+]) as unknown as ExpandedQuizQuestion[];

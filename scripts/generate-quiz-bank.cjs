@@ -576,7 +576,7 @@ const fileBody = [
   '  simpleExplanation: string;',
   '}',
   '',
-  'export const EXPANDED_QUIZ_BANK: ExpandedQuizQuestion[] = ' + JSON.stringify(output, null, 2) + ';',
+  'export const EXPANDED_QUIZ_BANK = (' + JSON.stringify(output, null, 2) + ') as unknown as ExpandedQuizQuestion[];',
   ''
 ].join('\n');
 
