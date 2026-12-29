@@ -58,8 +58,8 @@ export default function LiveMascot() {
   const dragOffsetRef = useRef({ x: 0, y: 0 });
 
   const SIZE = 74;
-  const STAND_OFFSET = 8;
-  const SIT_OFFSET = 16;
+  const STAND_OFFSET = 5;
+  const SIT_OFFSET = 12;
 
   const sayKey = (key: keyof typeof SPEECH_BY_CONTEXT, duration = 2600, force = false) => {
     if (!force && bubbleCooldownRef.current > 0) return;
@@ -72,23 +72,19 @@ export default function LiveMascot() {
   };
 
   // Hanya garis struktur besar (bukan divider kecil di tengah kartu)
-    const scanStructuralLines = (): SurfaceLine[] => {
+      const scanStructuralLines = (): SurfaceLine[] => {
     const els = Array.from(
-      document.querySelectorAll('header, nav, article, [data-mascot-perch], [class*="border-t"], [class*="border-b"], [class*="divide-y"] > *')
+      document.querySelectorAll('header, nav, article, [data-mascot-perch]')
     );
     const lines: SurfaceLine[] = [];
 
     for (const el of els) {
       if (el.closest('[data-mascot-ui]') || el.closest('footer')) continue;
       const rect = el.getBoundingClientRect();
-      // Harus horizontal & cukup lebar (hindari garis vertikal sidebar)
-      if (rect.width < 140 || rect.height < 16 || rect.height > 900) continue;
-      if (rect.top < 56 || rect.top > window.innerHeight - 36) continue;
+      if (rect.width < 180 || rect.height < 120) continue;
+      if (rect.top < 64 || rect.top > window.innerHeight - 48) continue;
 
-      const cs = window.getComputedStyle(el);
-      const hasLine = parseFloat(cs.borderTopWidth) > 0 || parseFloat(cs.borderBottomWidth) > 0 || el.tagName === 'HEADER' || el.tagName === 'NAV';
-      if (!hasLine) continue;
-
+      // Pakai tepi atas kartu/header/nav sebagai lantai yang jelas (bukan divider kecil di tengah)
       lines.push({ el, top: rect.top, left: rect.left, right: rect.right });
     }
     return lines;
@@ -518,9 +514,10 @@ export default function LiveMascot() {
           .filter((l) => centerX >= l.left + 12 && centerX <= l.right - 12 && l.top >= footY - 12 && l.top <= footY + 26)
           .sort((a, b) => a.top - b.top)[0];
 
-        if (candidateLine) {
-          y = candidateLine.top - SIZE + SIT_OFFSET;
-          surfaceElRef.current = candidateLine.el;
+        const safeCandidate = candidateLine && candidateLine.top > 72 ? candidateLine : null;
+        if (safeCandidate) {
+          y = safeCandidate.top - SIZE + SIT_OFFSET;
+          surfaceElRef.current = safeCandidate.el;
           actionRef.current = 'SIT';
           moodRef.current = 'SMILE';
           stateTimerRef.current = 0;
