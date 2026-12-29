@@ -1,3 +1,4 @@
+import { EXPANDED_QUIZ_BANK } from './quizBankExpanded';
 export type StudioMode = 'ui_preview' | 'terminal_run' | 'diagram_mermaid' | 'diagram_erd';
 export type QuizLevel = 'Pemula' | 'Menengah' | 'Mahir';
 
@@ -1485,6 +1486,7 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     "codeSnippet": "// Tambahkan random jitter pada TTL: baseTTL + Math.floor(Math.random() * 30)",
     "simpleExplanation": "Cache stampede terjadi saat ribuan request bersamaan mengalami cache miss dan serentak menghantam database; singleflight/lock menahan duplikat query."
   },
+  ...EXPANDED_QUIZ_BANK,
 ];
 
 export const INITIAL_CS_MODULES: CsModuleItem[] = [

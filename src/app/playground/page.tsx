@@ -43,6 +43,7 @@ interface SavedAnswerRecord {
 }
 
 const LOCAL_STORAGE_KEY = 'snippethub_quiz_progress_v1';
+const PAGE_SIZE = 50;
 
 export default function QuizArenaPage() {
   const supabase = useMemo(() => createClient(), []);
@@ -219,6 +220,10 @@ export default function QuizArenaPage() {
     resetSession();
   };
 
+  const totalPages = Math.max(1, Math.ceil(filteredQuestions.length / PAGE_SIZE));
+  const currentPage = Math.floor(currentIdx / PAGE_SIZE);
+  const pageStart = currentPage * PAGE_SIZE;
+  const paginatedSidebarQuestions = filteredQuestions.slice(pageStart, pageStart + PAGE_SIZE);
   const currentQuestion = filteredQuestions[currentIdx];
 
   const handleChooseOption = async (idx: number) => {
@@ -333,8 +338,44 @@ export default function QuizArenaPage() {
             </label>
           </div>
 
+          {totalPages > 1 && (
+            <div className="px-2 flex items-center justify-between text-[11px] text-zinc-500">
+              <span>
+                Hal {currentPage + 1}/{totalPages} ({pageStart + 1}-
+                {Math.min(pageStart + PAGE_SIZE, filteredQuestions.length)})
+              </span>
+              <div className="inline-flex items-center gap-1">
+                <button
+                  type="button"
+                  disabled={currentPage === 0}
+                  onClick={() => {
+                    setCurrentIdx(Math.max(0, (currentPage - 1) * PAGE_SIZE));
+                    setSelectedOption(null);
+                    setFinished(false);
+                  }}
+                  className="px-1.5 py-0.5 rounded border border-zinc-200 bg-zinc-50 disabled:opacity-40 cursor-pointer"
+                >
+                  Prev
+                </button>
+                <button
+                  type="button"
+                  disabled={currentPage + 1 >= totalPages}
+                  onClick={() => {
+                    setCurrentIdx(Math.min(filteredQuestions.length - 1, (currentPage + 1) * PAGE_SIZE));
+                    setSelectedOption(null);
+                    setFinished(false);
+                  }}
+                  className="px-1.5 py-0.5 rounded border border-zinc-200 bg-zinc-50 disabled:opacity-40 cursor-pointer"
+                >
+                  Next
+                </button>
+              </div>
+            </div>
+          )}
+
           <div className="max-h-64 overflow-y-auto space-y-1 pr-1">
-            {filteredQuestions.map((q, idx) => {
+            {paginatedSidebarQuestions.map((q, localIdx) => {
+              const idx = pageStart + localIdx;
               const active = idx === currentIdx && !finished && activeTab === 'arena';
               const saved = savedMap[q.id];
               return (
