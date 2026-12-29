@@ -5,7 +5,6 @@ import { Inter, JetBrains_Mono } from 'next/font/google';
 import './globals.css';
 import TopNavbar from '@/components/layout/TopNavbar';
 import Footer from '@/components/layout/Footer';
-import CommandPalette from '@/components/layout/CommandPalette';
 
 import SupportWidget from '@/components/SupportWidget';
 import LiveMascot from '@/components/LiveMascot';
@@ -38,7 +37,6 @@ export default function RootLayout({
       >
         <SessionGuard />
         <TopNavbar />
-        <CommandPalette />
         <div className="min-h-screen flex flex-col"><PageTransition>{children}</PageTransition>
         <Footer /></div>
               <Suspense fallback={null}>

@@ -1,4 +1,5 @@
 'use client';
+import CommandPalette from '@/components/layout/CommandPalette';
 
 import { PetToggleButton } from '@/components/PetToggleButton';
 
@@ -266,7 +267,8 @@ export default function TopNavbar() {
         <div className="hidden lg:block h-5 w-px bg-zinc-200" />
 
         <div className="flex items-center gap-3">
-          <button
+          <div className="relative">
+            <button
             type="button"
             onClick={openCommandPalette}
             className="flex items-center justify-between gap-6 h-8 w-56 sm:w-64 px-3 rounded-lg bg-zinc-50 hover:bg-zinc-100/80 border border-zinc-200 text-xs text-zinc-400 transition cursor-pointer"
@@ -277,6 +279,8 @@ export default function TopNavbar() {
             </span>
             <kbd className="font-mono text-[10px] font-medium text-zinc-500 bg-white border border-zinc-200 px-1.5 py-0.5 rounded">{'\u2318K'}</kbd>
           </button>
+            <CommandPalette />
+          </div>
 
           <Suspense fallback={null}>
             <NavLinks />

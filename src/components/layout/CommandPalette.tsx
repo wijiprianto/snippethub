@@ -1,5 +1,4 @@
 'use client';
-import { createPortal } from 'react-dom';
 
 import React, { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
@@ -56,58 +55,59 @@ export default function CommandPalette() {
   );
 
   if (!mounted || !open) return null;
-  return createPortal(<div
-      className="fixed inset-0 z-[200] bg-zinc-950/50 backdrop-blur-sm flex items-center justify-center p-4"
-      onClick={() => setOpen(false)}
+  return (
+    <div
+      className="absolute left-0 top-full mt-2 w-[26rem] max-w-[calc(100vw-2rem)] z-50 rounded-xl bg-white border border-zinc-200 shadow-xl overflow-hidden"
+      onClick={(e) => e.stopPropagation()}
     >
-      <div
-        className="w-full max-w-xl rounded-2xl bg-white border border-zinc-200 shadow-2xl overflow-hidden"
-        onClick={(e) => e.stopPropagation()}
-      >
-        <div className="flex items-center gap-3 px-4 py-3 border-b border-zinc-200">
-          <Search className="w-4 h-4 text-zinc-400" />
-          <input
-            autoFocus
-            type="text"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search snippets, modules, docs..."
-            className="w-full bg-transparent text-sm text-zinc-900 placeholder-zinc-400 focus:outline-none"
-          />
-          <kbd className="font-mono text-[10px] font-medium text-zinc-500 bg-zinc-100 border border-zinc-200 px-1.5 py-0.5 rounded">
-            ESC
-          </kbd>
-        </div>
-
-        <div className="max-h-72 overflow-y-auto p-1.5 space-y-0.5">
-          {filtered.length === 0 ? (
-            <div className="py-8 text-center text-xs text-zinc-500">
-              Tidak ada modul atau dokumentasi yang cocok.
-            </div>
-          ) : (
-            filtered.map((item) => {
-              const Icon = item.icon;
-              return (
-                <button
-                  key={item.href}
-                  onClick={() => {
-                    router.push(item.href);
-                    setOpen(false);
-                  }}
-                  className="w-full flex items-center justify-between px-3 py-2.5 rounded-lg hover:bg-zinc-100 text-zinc-800 transition text-left group cursor-pointer"
-                >
-                  <div className="flex items-center gap-2.5">
-                    <Icon className="w-4 h-4 text-blue-600" />
-                    <span className="text-xs font-medium">{item.title}</span>
-                  </div>
-                  <span className="font-mono text-[10px] font-medium text-zinc-500 bg-zinc-100 group-hover:bg-white border border-zinc-200 px-2 py-0.5 rounded-md">
-                    {item.category}
-                  </span>
-                </button>
-              );
-            })
-          )}
-        </div>
+      <div className="flex items-center gap-2.5 px-3.5 py-2.5 border-b border-zinc-200 bg-zinc-50/70">
+        <Search className="w-4 h-4 text-zinc-400 shrink-0" />
+        <input
+          autoFocus
+          type="text"
+          value={query}
+          onChange={(e) => setQuery(e.target.value)}
+          placeholder="Search snippets, modules, docs..."
+          className="w-full bg-transparent text-xs text-zinc-900 placeholder:text-zinc-400 focus:outline-none"
+        />
+        <button
+          type="button"
+          onClick={() => setOpen(false)}
+          className="font-mono text-[10px] font-medium text-zinc-500 bg-white border border-zinc-200 px-1.5 py-0.5 rounded hover:bg-zinc-100 cursor-pointer"
+        >
+          ESC
+        </button>
       </div>
-    </div>, document.body);
+      <div className="max-h-80 overflow-y-auto divide-y divide-zinc-100">
+        {filteredItems.length === 0 ? (
+          <div className="px-4 py-6 text-center text-xs text-zinc-400">
+            No matching results found.
+          </div>
+        ) : (
+          filteredItems.map((item) => {
+            const Icon = item.icon;
+            return (
+              <button
+                key={item.href}
+                type="button"
+                onClick={() => {
+                  setOpen(false);
+                  router.push(item.href);
+                }}
+                className="w-full flex items-center justify-between gap-3 px-3.5 py-2.5 text-left hover:bg-zinc-50 transition cursor-pointer"
+              >
+                <span className="flex items-center gap-2.5 min-w-0">
+                  <Icon className="w-4 h-4 text-blue-600 shrink-0" />
+                  <span className="text-xs font-medium text-zinc-800 truncate">{item.title}</span>
+                </span>
+                <span className="text-[10px] font-medium text-zinc-500 bg-zinc-100 px-2 py-0.5 rounded-md shrink-0">
+                  {item.category}
+                </span>
+              </button>
+            );
+          })
+        )}
+      </div>
+    </div>
+  );
 }
