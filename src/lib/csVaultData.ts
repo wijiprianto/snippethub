@@ -685,6 +685,806 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
     "codeSnippet": "CREATE INDEX idx_snippets_tags ON snippets USING GIN (tags);",
     "simpleExplanation": "GIN memetakan setiap elemen internal (seperti tag dalam array atau key-value JSONB) ke daftar baris yang memuatnya."
   },
+
+  {
+    "id": "Q-BULK-01",
+    "track": "Web Development",
+    "language": "HTML/CSS",
+    "level": "Pemula",
+    "points": 10,
+    "question": "Properti Flexbox manakah yang mengatur perataan item di sepanjang sumbu utama (main axis)?",
+    "options": [
+      "align-items",
+      "justify-content",
+      "align-content",
+      "place-items"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": ".row {\n  display: flex;\n  justify-content: space-between;\n}",
+    "simpleExplanation": "justify-content mengatur distribusi ruang antar item sepanjang main axis (horizontal secara default)."
+  },
+  {
+    "id": "Q-BULK-02",
+    "track": "Web Development",
+    "language": "HTML/CSS",
+    "level": "Pemula",
+    "points": 10,
+    "question": "Satuan CSS manakah yang relatif terhadap ukuran font elemen root (<html>)?",
+    "options": [
+      "em",
+      "rem",
+      "vh",
+      "px"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "html { font-size: 16px; }\n.title { font-size: 1.5rem; } /* 24px */",
+    "simpleExplanation": "rem (root em) selalu mengacu pada font-size elemen <html> sehingga konsisten di seluruh komponen."
+  },
+  {
+    "id": "Q-BULK-03",
+    "track": "Web Development",
+    "language": "HTML/CSS",
+    "level": "Mahir",
+    "points": 30,
+    "question": "Apa dampak penggunaan properti CSS contain: layout paint pada komponen kompleks?",
+    "options": [
+      "Menonaktifkan seluruh animasi GPU",
+      "Mengisolasi kalkulasi layout dan repaint elemen agar perubahan di dalamnya tidak memicu reflow seluruh halaman",
+      "Mengubah elemen menjadi display: none",
+      "Memaksa elemen selalu berada di layer z-index tertinggi"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": ".widget-card {\n  contain: layout paint;\n}",
+    "simpleExplanation": "CSS Containment memberi tahu browser bahwa subtree elemen terisolasi sehingga browser dapat memangkas biaya reflow/repaint global."
+  },
+  {
+    "id": "Q-BULK-04",
+    "track": "Web Development",
+    "language": "JavaScript",
+    "level": "Pemula",
+    "points": 10,
+    "question": "Metode array JavaScript manakah yang mengembalikan array baru berisi elemen yang lolos kondisi tertentu tanpa mengubah array asli?",
+    "options": [
+      "forEach()",
+      "filter()",
+      "splice()",
+      "sort()"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "const activeUsers = users.filter((u) => u.isActive);",
+    "simpleExplanation": "filter() bersifat immutable dan menghasilkan array baru berisi elemen yang mengembalikan nilai truthy."
+  },
+  {
+    "id": "Q-BULK-05",
+    "track": "Web Development",
+    "language": "JavaScript",
+    "level": "Menengah",
+    "points": 20,
+    "question": "Apa hasil ekspresi `null ?? \"default\"` dibandingkan `\"\" ?? \"default\"` pada JavaScript?",
+    "options": [
+      "Keduanya menghasilkan \"default\"",
+      "\"default\" dan \"\" (string kosong)",
+      "null dan \"default\"",
+      "Keduanya menghasilkan undefined"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "const a = null ?? \"default\"; // \"default\"\nconst b = \"\" ?? \"default\";   // \"\"",
+    "simpleExplanation": "Operator Nullish Coalescing (??) hanya memicu fallback untuk nilai null atau undefined, bukan falsy lain seperti \"\" atau 0."
+  },
+  {
+    "id": "Q-BULK-06",
+    "track": "Web Development",
+    "language": "JavaScript",
+    "level": "Mahir",
+    "points": 30,
+    "question": "Urutan eksekusi Event Loop: manakah yang diproses lebih dulu setelah call stack kosong?",
+    "options": [
+      "setTimeout(..., 0)",
+      "Microtask Queue (Promise.then / queueMicrotask)",
+      "requestAnimationFrame",
+      "I/O Callback"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "setTimeout(() => console.log(\"macro\"), 0);\nPromise.resolve().then(() => console.log(\"micro\"));\n// Output: micro -> macro",
+    "simpleExplanation": "Event loop selalu menguras seluruh Microtask Queue terlebih dahulu sebelum mengambil satu tugas berikutnya dari Macrotask Queue."
+  },
+  {
+    "id": "Q-BULK-07",
+    "track": "Web Development",
+    "language": "TypeScript",
+    "level": "Pemula",
+    "points": 10,
+    "question": "Apa perbedaan utama antara tipe `unknown` dan `any` di TypeScript?",
+    "options": [
+      "Tidak ada perbedaan sama sekali",
+      "`unknown` mewajibkan pengecekan tipe (type narrowing) sebelum propertinya diakses, sedangkan `any` mematikan type checking",
+      "`unknown` hanya bisa menampung angka",
+      "`any` hanya dipakai untuk fungsi async"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "function parse(val: unknown) {\n  if (typeof val === \"string\") return val.toUpperCase();\n}",
+    "simpleExplanation": "unknown adalah pasangan type-safe dari any karena memaksa developer memvalidasi tipe data terlebih dahulu sebelum operasi dilakukan."
+  },
+  {
+    "id": "Q-BULK-08",
+    "track": "Web Development",
+    "language": "TypeScript",
+    "level": "Menengah",
+    "points": 20,
+    "question": "Utility type `Record<K, V>` di TypeScript digunakan untuk mendefinisikan?",
+    "options": [
+      "Array dua dimensi dengan panjang tetap",
+      "Tipe objek dictionary dengan key bertipe K dan value bertipe V",
+      "Tuple hanya-baca",
+      "Promise yang mengembalikan dua nilai"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "const scores: Record<string, number> = {\n  alice: 95,\n  bob: 88,\n};",
+    "simpleExplanation": "Record<K, V> memetakan setiap kunci pada union tipe K ke tipe nilai V secara ketat."
+  },
+  {
+    "id": "Q-BULK-09",
+    "track": "Web Development",
+    "language": "TypeScript",
+    "level": "Mahir",
+    "points": 30,
+    "question": "Apa fungsi kata kunci `infer` di dalam Conditional Types TypeScript?",
+    "options": [
+      "Menghapus properti opsional dari interface",
+      "Mengekstrak dan menangkap tipe bagian dalam (misalnya return type fungsi atau isi Promise) untuk digunakan kembali",
+      "Mengubah union menjadi intersection",
+      "Memaksa kompilator melewati pengecekan generic"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "type UnwrapPromise<T> = T extends Promise<infer U> ? U : T;",
+    "simpleExplanation": "Keyword infer memungkinkan TypeScript menyimpulkan tipe internal di dalam pola conditional type secara otomatis."
+  },
+  {
+    "id": "Q-BULK-10",
+    "track": "Web Development",
+    "language": "React / Next.js",
+    "level": "Pemula",
+    "points": 10,
+    "question": "Mengapa atribut `key` yang unik dan stabil wajib diberikan saat merender daftar komponen menggunakan `.map()` di React?",
+    "options": [
+      "Agar CSS Tailwind otomatis aktif",
+      "Membantu algoritma reconciler React melacak item mana yang berubah, ditambah, atau dihapus secara akurat",
+      "Untuk mengurutkan array secara alfabetis",
+      "Agar komponen tidak pernah re-render"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "{items.map((item) => (\n  <SnippetCard key={item.id} data={item} />\n))}",
+    "simpleExplanation": "Key yang stabil mencegah bug state tertukar dan menghindari pembuatan ulang node DOM yang tidak perlu saat daftar berubah."
+  },
+  {
+    "id": "Q-BULK-11",
+    "track": "Web Development",
+    "language": "React / Next.js",
+    "level": "Menengah",
+    "points": 20,
+    "question": "Apa keuntungan utama menggunakan React Server Components (RSC) di Next.js App Router?",
+    "options": [
+      "Bisa memakai window.localStorage langsung di server",
+      "Kode komponen dan query database berjalan di server tanpa mengirim bundle JavaScript komponen tersebut ke browser",
+      "Menghapus kebutuhan CSS sepenuhnya",
+      "Membuat semua route otomatis menjadi static HTML tanpa data dinamis"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "export default async function Page() {\n  const rows = await db.query(\"SELECT * FROM snippets\");\n  return <SnippetList items={rows} />;\n}",
+    "simpleExplanation": "Server Component mengurangi ukuran JavaScript client-side secara signifikan dan memungkinkan akses langsung ke sumber data backend yang aman."
+  },
+  {
+    "id": "Q-BULK-12",
+    "track": "Web Development",
+    "language": "React / Next.js",
+    "level": "Mahir",
+    "points": 30,
+    "question": "Apa fungsi `revalidateTag()` pada mekanisme caching Next.js?",
+    "options": [
+      "Menghapus cookie sesi pengguna di browser",
+      "Melakukan invalidasi cache data secara selektif (on-demand) hanya untuk fetch/cache yang memiliki tag tertentu",
+      "Me-restart server Node.js secara penuh",
+      "Menonaktifkan SSR pada seluruh aplikasi"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "import { revalidateTag } from \"next/cache\";\nrevalidateTag(\"snippets-feed\");",
+    "simpleExplanation": "revalidateTag memungkinkan pembaruan cache granular tepat saat data berubah tanpa harus membangun ulang seluruh halaman statis."
+  },
+  {
+    "id": "Q-BULK-13",
+    "track": "Mobile App Dev",
+    "language": "Dart",
+    "level": "Pemula",
+    "points": 10,
+    "question": "Apa perbedaan antara kata kunci `final` dan `const` pada bahasa Dart?",
+    "options": [
+      "`final` hanya untuk angka, `const` hanya untuk teks",
+      "`final` diinisialisasi satu kali saat runtime, sedangkan `const` harus sudah diketahui nilainya saat compile-time",
+      "`const` nilainya bisa diubah sekali lagi",
+      "Keduanya identik di semua kondisi"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "final now = DateTime.now(); // runtime\nconst maxRetry = 3;         // compile-time",
+    "simpleExplanation": "const menciptakan canonicalized compile-time constant, sedangkan final mengunci referensi variabel setelah nilai runtime ditetapkan."
+  },
+  {
+    "id": "Q-BULK-14",
+    "track": "Mobile App Dev",
+    "language": "Dart",
+    "level": "Menengah",
+    "points": 20,
+    "question": "Apa fungsi operator cascade (`..`) pada bahasa Dart?",
+    "options": [
+      "Melakukan pembagian bilangan bulat",
+      "Memanggil beberapa metode atau mengatur beberapa properti pada objek yang sama secara berantai",
+      "Mengecek apakah objek bernilai null",
+      "Menggabungkan dua List menjadi satu"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "final paint = Paint()\n  ..color = Colors.blue\n  ..strokeWidth = 4.0;",
+    "simpleExplanation": "Cascade notation (..) mengembalikan referensi objek penerima aslinya sehingga konfigurasi objek dapat ditulis ringkas tanpa variabel sementara."
+  },
+  {
+    "id": "Q-BULK-15",
+    "track": "Mobile App Dev",
+    "language": "Dart",
+    "level": "Mahir",
+    "points": 30,
+    "question": "Kapan `const` constructor pada Widget Flutter memberikan peningkatan performa render yang nyata?",
+    "options": [
+      "Saat widget selalu menampilkan animasi Lottie",
+      "Ketika widget dan seluruh argumennya konstan sehingga Flutter dapat melewati tahap rebuild subtree tersebut",
+      "Hanya ketika aplikasi berjalan di mode debug",
+      "Ketika widget menggunakan GlobalKey"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "const SizedBox(height: 16);",
+    "simpleExplanation": "Widget dengan const constructor di-canonicalize pada compile-time sehingga Flutter mengenali instance-nya identik dan melewati diffing ulang."
+  },
+  {
+    "id": "Q-BULK-16",
+    "track": "Mobile App Dev",
+    "language": "React Native",
+    "level": "Pemula",
+    "points": 10,
+    "question": "Secara default, nilai `flexDirection` pada komponen `<View>` di React Native adalah?",
+    "options": [
+      "row",
+      "column",
+      "row-reverse",
+      "grid"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "<View style={{ flex: 1 }}>\n  {/* Tersusun vertikal (column) secara default */}\n</View>",
+    "simpleExplanation": "Berbeda dengan CSS web yang default-nya row, Yoga layout engine di React Native menetapkan flexDirection: column sebagai default."
+  },
+  {
+    "id": "Q-BULK-17",
+    "track": "Mobile App Dev",
+    "language": "React Native",
+    "level": "Menengah",
+    "points": 20,
+    "question": "Mengapa `KeyboardAvoidingView` sering dibutuhkan pada layar form login atau chat di aplikasi mobile?",
+    "options": [
+      "Untuk menyembunyikan tombol back sistem",
+      "Untuk menyesuaikan posisi atau padding tampilan otomatis agar input teks tidak tertutup keyboard virtual",
+      "Untuk memvalidasi format email otomatis",
+      "Untuk mempercepat animasi navigasi"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "<KeyboardAvoidingView behavior={Platform.OS === \"ios\" ? \"padding\" : \"height\"}>\n  <TextInput />\n</KeyboardAvoidingView>",
+    "simpleExplanation": "KeyboardAvoidingView mendengarkan event kemunculan keyboard OS dan menggeser container agar field input tetap terlihat oleh pengguna."
+  },
+  {
+    "id": "Q-BULK-18",
+    "track": "Mobile App Dev",
+    "language": "React Native",
+    "level": "Mahir",
+    "points": 30,
+    "question": "Apa keunggulan utama arsitektur baru React Native (JSI - JavaScript Interface) dibanding legacy Bridge?",
+    "options": [
+      "Menggunakan serialisasi JSON asinkron untuk semua pemanggilan native",
+      "Memungkinkan pemanggilan sinkron langsung antara JavaScript dan C++/Native host object tanpa overhead serialisasi JSON",
+      "Menghapus dukungan TypeScript",
+      "Hanya berjalan pada perangkat iOS"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "// JSI memungkinkan modul seperti Reanimated & MMKV berkomunikasi langsung ke C++",
+    "simpleExplanation": "JSI menggantikan antrean pesan JSON asinkron dengan referensi C++ langsung sehingga latensi komunikasi JS-Native turun drastis."
+  },
+  {
+    "id": "Q-BULK-19",
+    "track": "Mobile App Dev",
+    "language": "Kotlin",
+    "level": "Pemula",
+    "points": 10,
+    "question": "Apa perbedaan deklarasi variabel `val` dan `var` pada Kotlin?",
+    "options": [
+      "`val` bersifat read-only (immutable reference), sedangkan `var` dapat diubah nilainya (mutable)",
+      "`val` hanya untuk tipe String",
+      "`var` otomatis nullable",
+      "Tidak ada perbedaan"
+    ],
+    "correctIndex": 0,
+    "codeSnippet": "val appName = \"SnippetHub\"\nvar attempt = 1",
+    "simpleExplanation": "Kotlin mendorong immutability dengan membedakan val (value/tetap) dan var (variable/dapat diubah)."
+  },
+  {
+    "id": "Q-BULK-20",
+    "track": "Mobile App Dev",
+    "language": "Kotlin",
+    "level": "Menengah",
+    "points": 20,
+    "question": "Apa kegunaan `data class` pada bahasa Kotlin?",
+    "options": [
+      "Membuat koneksi HTTP secara otomatis",
+      "Otomatis menghasilkan metode equals(), hashCode(), toString(), dan copy() untuk kelas penyimpan data",
+      "Menjalankan thread background tanpa coroutine",
+      "Menonaktifkan null-safety"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "data class Snippet(val id: String, val title: String)",
+    "simpleExplanation": "data class memangkas boilerplate untuk model data immutable dan memudahkan cloning parsial lewat fungsi .copy()."
+  },
+  {
+    "id": "Q-BULK-21",
+    "track": "Mobile App Dev",
+    "language": "Kotlin",
+    "level": "Mahir",
+    "points": 30,
+    "question": "Dispatcher Kotlin Coroutines manakah yang paling tepat untuk operasi I/O disk atau jaringan seperti membaca database lokal?",
+    "options": [
+      "Dispatchers.Main",
+      "Dispatchers.IO",
+      "Dispatchers.Unconfined",
+      "Dispatchers.Default"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "withContext(Dispatchers.IO) {\n  repository.fetchSnippets()\n}",
+    "simpleExplanation": "Dispatchers.IO memiliki thread pool elastis yang dioptimalkan untuk operasi blocking I/O tanpa menahan Main UI thread."
+  },
+  {
+    "id": "Q-BULK-22",
+    "track": "Cyber Security",
+    "language": "SQL / Web",
+    "level": "Pemula",
+    "points": 10,
+    "question": "Serangan web di mana skrip JavaScript berbahaya disisipkan ke halaman yang dilihat pengguna lain disebut?",
+    "options": [
+      "Cross-Site Scripting (XSS)",
+      "ARP Spoofing",
+      "DNS Amplification",
+      "Directory Traversal"
+    ],
+    "correctIndex": 0,
+    "codeSnippet": "// Selalu lakukan output encoding / sanitasi sebelum merender HTML dinamis",
+    "simpleExplanation": "XSS terjadi ketika input tidak terpercaya dirender ke DOM tanpa escaping/sanitasi sehingga dieksekusi oleh browser korban."
+  },
+  {
+    "id": "Q-BULK-23",
+    "track": "Cyber Security",
+    "language": "SQL / Web",
+    "level": "Menengah",
+    "points": 20,
+    "question": "Apa fungsi atribut `SameSite=Strict` atau `SameSite=Lax` pada cookie sesi?",
+    "options": [
+      "Memperbesar kapasitas cookie hingga 10 MB",
+      "Melindungi aplikasi dari serangan Cross-Site Request Forgery (CSRF) dengan membatasi pengiriman cookie pada request lintas situs",
+      "Mengenkripsi isi cookie menggunakan AES-256",
+      "Mencegah cookie dihapus oleh pengguna"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "Set-Cookie: sid=abc123; Path=/; HttpOnly; Secure; SameSite=Lax",
+    "simpleExplanation": "SameSite mencegah browser melampirkan cookie autentikasi pada permintaan POST berbahaya yang dipicu dari domain pihak ketiga."
+  },
+  {
+    "id": "Q-BULK-24",
+    "track": "Cyber Security",
+    "language": "SQL / Web",
+    "level": "Mahir",
+    "points": 30,
+    "question": "Header HTTP manakah yang memungkinkan administrator membatasi sumber skrip, gaya, dan koneksi API yang diizinkan browser untuk memitigasi XSS?",
+    "options": [
+      "Content-Security-Policy (CSP)",
+      "X-Powered-By",
+      "Accept-Encoding",
+      "Cache-Control"
+    ],
+    "correctIndex": 0,
+    "codeSnippet": "Content-Security-Policy: default-src 'self'; script-src 'self' https://trusted.cdn.com;",
+    "simpleExplanation": "CSP bertindak sebagai pertahanan berlapis (defense-in-depth) dengan memblokir eksekusi inline script tak sah dan domain asing."
+  },
+  {
+    "id": "Q-BULK-25",
+    "track": "Cyber Security",
+    "language": "Cryptography",
+    "level": "Pemula",
+    "points": 10,
+    "question": "Apa perbedaan mendasar antara Encoding (seperti Base64) dan Encryption (seperti AES-256)?",
+    "options": [
+      "Base64 membutuhkan kunci rahasia sedangkan AES tidak",
+      "Encoding bertujuan mengubah format representasi data tanpa kunci rahasia, sedangkan Encryption melindungi kerahasiaan data memakai kunci",
+      "Keduanya merupakan fungsi hash satu arah",
+      "Encoding jauh lebih aman untuk menyimpan password"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "const encoded = Buffer.from(\"hello\").toString(\"base64\"); // Mudah di-decode siapa saja",
+    "simpleExplanation": "Base64 bukan mekanisme keamanan karena siapa pun dapat membalikkannya tanpa kunci; kerahasiaan membutuhkan enkripsi terautentikasi seperti AES-GCM."
+  },
+  {
+    "id": "Q-BULK-26",
+    "track": "Cyber Security",
+    "language": "Cryptography",
+    "level": "Menengah",
+    "points": 20,
+    "question": "Mengapa mode enkripsi modern seperti AES-256-GCM lebih disarankan dibanding AES-ECB?",
+    "options": [
+      "AES-ECB membutuhkan kunci 2048-bit",
+      "AES-ECB mengenkripsi blok identik menjadi ciphertext identik (membocorkan pola data) dan tidak memiliki integritas, sedangkan GCM menyediakan Authenticated Encryption (AEAD)",
+      "AES-GCM tidak memerlukan IV/Nonce",
+      "AES-ECB hanya bekerja pada teks ASCII"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "// Selalu gunakan AEAD (AES-GCM atau ChaCha20-Poly1305) dengan nonce unik per enkripsi",
+    "simpleExplanation": "AEAD menjamin kerahasiaan sekaligus keaslian (integrity tag) sehingga ciphertext yang dimodifikasi penyerang langsung ditolak."
+  },
+  {
+    "id": "Q-BULK-27",
+    "track": "Cyber Security",
+    "language": "Network & Linux",
+    "level": "Pemula",
+    "points": 10,
+    "question": "Perintah Linux manakah yang mengubah izin akses file menjadi rwxr-xr-x (pemilik bisa baca/tulis/eksekusi, grup & lainnya hanya baca/eksekusi)?",
+    "options": [
+      "chmod 644 script.sh",
+      "chmod 755 script.sh",
+      "chown 755 script.sh",
+      "chmod 700 script.sh"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "chmod 755 deploy.sh",
+    "simpleExplanation": "7 = rwx (4+2+1) untuk owner, 5 = r-x (4+0+1) untuk group, dan 5 = r-x (4+0+1) untuk others."
+  },
+  {
+    "id": "Q-BULK-28",
+    "track": "Cyber Security",
+    "language": "Network & Linux",
+    "level": "Menengah",
+    "points": 20,
+    "question": "Mengapa autentikasi SSH berbasis Public/Private Key (Ed25519) jauh lebih aman dibanding login password SSH?",
+    "options": [
+      "Karena kunci SSH dikirim dalam bentuk plaintext yang mudah diaudit",
+      "Karena private key tidak pernah dikirim melalui jaringan dan kebal terhadap serangan brute-force kamus password",
+      "Karena SSH key otomatis membuka semua port firewall",
+      "Karena login password tidak menggunakan enkripsi"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "ssh-keygen -t ed25519 -C \"wiji@snippethub\"",
+    "simpleExplanation": "Pada autentikasi kunci publik, server memverifikasi tanda tangan kriptografis klien tanpa klien pernah mengirimkan kunci privatnya."
+  },
+  {
+    "id": "Q-BULK-29",
+    "track": "Cyber Security",
+    "language": "Network & Linux",
+    "level": "Mahir",
+    "points": 30,
+    "question": "Dalam prinsip Zero Trust Architecture, aturan akses jaringan manakah yang diterapkan?",
+    "options": [
+      "Semua trafik di dalam subnet lokal otomatis dipercaya penuh",
+      "Never trust, always verify: setiap permintaan wajib diautentikasi, diotorisasi, dan dienkripsi terlepas dari lokasi jaringannya",
+      "Firewall hanya dipasang di batas luar internet",
+      "Cukup memakai satu VPN bersama untuk semua layanan"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "// mTLS + short-lived identity token antar microservice",
+    "simpleExplanation": "Zero Trust menghilangkan asumsi kepercayaan implisit berbasis perimeter jaringan dan menerapkan verifikasi identitas per permintaan."
+  },
+  {
+    "id": "Q-BULK-30",
+    "track": "Backend & Cloud",
+    "language": "Go",
+    "level": "Mahir",
+    "points": 30,
+    "question": "Apa penyebab umum terjadinya `concurrent map read and map write` panic di Go dan bagaimana cara mengatasinya?",
+    "options": [
+      "Penggunaan slice tanpa kapasitas awal",
+      "Akses baca-tulis bersamaan ke map bawaan Go tanpa sinkronisasi; diatasi dengan sync.RWMutex atau sync.Map",
+      "Pemanggilan defer di dalam loop",
+      "Penggunaan channel buffered"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "var mu sync.RWMutex\nmu.Lock()\ncache[key] = val\nmu.Unlock()",
+    "simpleExplanation": "Built-in map di Go tidak thread-safe untuk operasi tulis bersamaan; runtime Go sengaja memicu fatal panic demi mencegah korupsi memori."
+  },
+  {
+    "id": "Q-BULK-31",
+    "track": "Backend & Cloud",
+    "language": "Node.js / API",
+    "level": "Pemula",
+    "points": 10,
+    "question": "Kode status HTTP manakah yang paling tepat dikembalikan ketika klien mengirimkan payload JSON yang gagal validasi skema?",
+    "options": [
+      "200 OK",
+      "400 Bad Request (atau 422 Unprocessable Entity)",
+      "502 Bad Gateway",
+      "301 Moved Permanently"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "return NextResponse.json({ error: \"Invalid email format\" }, { status: 400 });",
+    "simpleExplanation": "Kelompok status 4xx menandakan kesalahan dari sisi permintaan klien, bukan kegagalan internal server (5xx)."
+  },
+  {
+    "id": "Q-BULK-32",
+    "track": "Backend & Cloud",
+    "language": "Node.js / API",
+    "level": "Menengah",
+    "points": 20,
+    "question": "Apa tujuan penerapan Rate Limiting (misalnya algoritma Token Bucket atau Sliding Window) pada API publik?",
+    "options": [
+      "Memperbesar ukuran payload JSON",
+      "Melindungi server dari penyalahgunaan, brute-force OTP/login, dan lonjakan trafik berlebih",
+      "Menghapus kebutuhan autentikasi JWT",
+      "Mengubah koneksi HTTP menjadi WebSocket"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "// Kembalikan HTTP 429 Too Many Requests + header Retry-After saat kuota habis",
+    "simpleExplanation": "Rate limiting menjaga ketersediaan layanan (availability) dan mencegah satu klien menghabiskan seluruh kapasitas server."
+  },
+  {
+    "id": "Q-BULK-33",
+    "track": "Backend & Cloud",
+    "language": "Python",
+    "level": "Pemula",
+    "points": 10,
+    "question": "Pada FastAPI / backend Python modern, library apa yang digunakan untuk validasi tipe data request dan serialisasi otomatis?",
+    "options": [
+      "Pydantic",
+      "Matplotlib",
+      "BeautifulSoup",
+      "Pygame"
+    ],
+    "correctIndex": 0,
+    "codeSnippet": "class SnippetCreate(BaseModel):\n    title: str\n    language: str",
+    "simpleExplanation": "Pydantic memvalidasi struktur input berdasarkan Python type hints dan menghasilkan pesan error terstruktur secara otomatis."
+  },
+  {
+    "id": "Q-BULK-34",
+    "track": "Backend & Cloud",
+    "language": "Python",
+    "level": "Menengah",
+    "points": 20,
+    "question": "Apa keuntungan menggunakan `async def` dengan driver I/O non-blocking pada layanan backend Python?",
+    "options": [
+      "Membuat CPU berjalan dua kali lipat lebih cepat untuk kalkulasi matriks",
+      "Memungkinkan satu worker menangani ribuan koneksi I/O (HTTP/DB) secara konkuren saat menunggu respons jaringan",
+      "Menghapus batas memori RAM",
+      "Mengompilasi Python menjadi kode mesin C"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "async def get_profile(user_id: str):\n    return await db.fetch_one(query, user_id)",
+    "simpleExplanation": "Asynchronous I/O membebaskan event loop untuk melayani request lain ketika suatu coroutine sedang menunggu respons jaringan atau database."
+  },
+  {
+    "id": "Q-BULK-35",
+    "track": "Backend & Cloud",
+    "language": "Python",
+    "level": "Mahir",
+    "points": 30,
+    "question": "Apa fungsi pola Circuit Breaker pada komunikasi antar layanan microservice di cloud?",
+    "options": [
+      "Menggandakan setiap request ke dua server sekaligus",
+      "Memutus sementara panggilan ke layanan hilir yang sedang gagal berulang agar sistem tidak mengalami cascading failure",
+      "Menghapus log error secara otomatis",
+      "Mengubah semua query menjadi transaksi serializable"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "// State: Closed -> Open (fail fast) -> Half-Open (uji pemulihan)",
+    "simpleExplanation": "Circuit breaker mencegah antrean thread/koneksi menumpuk saat dependency eksternal down dan memberi waktu layanan tersebut untuk pulih."
+  },
+  {
+    "id": "Q-BULK-36",
+    "track": "Logic & Algorithms",
+    "language": "Python",
+    "level": "Mahir",
+    "points": 30,
+    "question": "Apa kompleksitas waktu algoritma Dijkstra menggunakan Min-Heap (priority queue) pada graf dengan V simpul dan E sisi?",
+    "options": [
+      "O(V^2)",
+      "O((V + E) log V)",
+      "O(V * E)",
+      "O(log V)"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "import heapq\nheapq.heappush(pq, (dist, neighbor))",
+    "simpleExplanation": "Setiap operasi extract-min dan relax edge menggunakan binary heap memerlukan O(log V), menghasilkan total kompleksitas O((V + E) log V)."
+  },
+  {
+    "id": "Q-BULK-37",
+    "track": "Logic & Algorithms",
+    "language": "TypeScript",
+    "level": "Pemula",
+    "points": 10,
+    "question": "Struktur data manakah yang mengikuti prinsip LIFO (Last-In, First-Out), seperti riwayat Undo atau call stack?",
+    "options": [
+      "Queue",
+      "Stack",
+      "Hash Table",
+      "Binary Search Tree"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "const stack: string[] = [];\nstack.push(\"step1\");\nconst last = stack.pop();",
+    "simpleExplanation": "Stack menambahkan dan mengeluarkan elemen dari ujung yang sama (puncak tumpukan) sesuai prinsip Last-In, First-Out."
+  },
+  {
+    "id": "Q-BULK-38",
+    "track": "Logic & Algorithms",
+    "language": "TypeScript",
+    "level": "Menengah",
+    "points": 20,
+    "question": "Kapan teknik Two Pointers sangat efektif digunakan pada persoalan array atau string?",
+    "options": [
+      "Ketika graf memiliki bobot negatif",
+      "Untuk mencari pasangan elemen atau subarray pada data terurut/linear dalam waktu O(n) tanpa memori ekstra O(n)",
+      "Untuk menghitung hash kriptografis",
+      "Untuk melakukan traversal tree secara level-order"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "let left = 0, right = arr.length - 1;\nwhile (left < right) { /* geser pointer */ }",
+    "simpleExplanation": "Two pointers memangkas pencarian pasangan elemen dari O(n^2) menjadi satu kali lintasan linear O(n) dengan ruang konstan O(1)."
+  },
+  {
+    "id": "Q-BULK-39",
+    "track": "Logic & Algorithms",
+    "language": "C++",
+    "level": "Pemula",
+    "points": 10,
+    "question": "Berapa kompleksitas waktu algoritma Binary Search pada array terurut berukuran N elemen?",
+    "options": [
+      "O(N)",
+      "O(log N)",
+      "O(N log N)",
+      "O(1)"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "int mid = left + (right - left) / 2;",
+    "simpleExplanation": "Binary Search membagi ruang pencarian menjadi dua bagian sama besar di setiap langkah sehingga membutuhkan maksimal log2(N) iterasi."
+  },
+  {
+    "id": "Q-BULK-40",
+    "track": "Logic & Algorithms",
+    "language": "C++",
+    "level": "Menengah",
+    "points": 20,
+    "question": "Mengapa penulisan `mid = left + (right - left) / 2` lebih aman daripada `(left + right) / 2` pada C++?",
+    "options": [
+      "Lebih cepat dieksekusi oleh cache L1",
+      "Mencegah integer overflow ketika nilai left + right melebihi batas maksimum tipe int",
+      "Menghasilkan bilangan pecahan presisi ganda",
+      "Wajib agar kompilator mengaktifkan optimasi O3"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "int mid = left + (right - left) / 2; // Aman dari signed 32-bit overflow",
+    "simpleExplanation": "Jika left dan right mendekati INT_MAX, penjumlahan langsung left + right akan meluap (overflow) menjadi negatif."
+  },
+  {
+    "id": "Q-BULK-41",
+    "track": "Logic & Algorithms",
+    "language": "C++",
+    "level": "Mahir",
+    "points": 30,
+    "question": "Struktur data manakah yang efisien untuk menjawab kueri jumlah rentang (range sum query) sekaligus pembaruan elemen titik (point update) dalam O(log N)?",
+    "options": [
+      "Prefix Sum statis",
+      "Fenwick Tree (Binary Indexed Tree) atau Segment Tree",
+      "Linked List tunggal",
+      "Hash Set"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "void update(int idx, int delta) {\n  for (; idx <= n; idx += idx & -idx) bit[idx] += delta;\n}",
+    "simpleExplanation": "Prefix sum biasa membutuhkan O(N) saat update; Fenwick/Segment Tree mendukung keduanya dalam O(log N)."
+  },
+  {
+    "id": "Q-BULK-42",
+    "track": "Database & System",
+    "language": "SQL / Web",
+    "level": "Pemula",
+    "points": 10,
+    "question": "Apa perbedaan utama antara `INNER JOIN` dan `LEFT JOIN` pada SQL?",
+    "options": [
+      "INNER JOIN hanya menampilkan baris yang cocok di kedua tabel, sedangkan LEFT JOIN mempertahankan seluruh baris tabel kiri meskipun tidak ada pasangan di tabel kanan",
+      "LEFT JOIN lebih lambat 100x dan tidak boleh memakai index",
+      "INNER JOIN hanya bisa menggabungkan dua kolom bertipe integer",
+      "Tidak ada perbedaan hasil di antara keduanya"
+    ],
+    "correctIndex": 0,
+    "codeSnippet": "SELECT u.email, q.score FROM profiles u\nLEFT JOIN quiz_progress q ON u.id = q.user_id;",
+    "simpleExplanation": "LEFT JOIN mengisi kolom tabel kanan dengan NULL apabila tidak ditemukan baris yang cocok pada tabel kanan."
+  },
+  {
+    "id": "Q-BULK-43",
+    "track": "Database & System",
+    "language": "SQL / Web",
+    "level": "Menengah",
+    "points": 20,
+    "question": "Apa yang dimaksud dengan masalah `N+1 Query` pada aplikasi backend dan bagaimana cara menghindarinya?",
+    "options": [
+      "Database memiliki lebih dari N tabel; diatasi dengan menghapus foreign key",
+      "Aplikasi menjalankan 1 query induk lalu N query tambahan di dalam loop; diatasi dengan JOIN, IN (...), atau DataLoader batching",
+      "Koneksi database terputus setelah N menit",
+      "Index B-Tree memiliki kedalaman N+1"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "// Hindari query di dalam loop; gunakan WHERE user_id = ANY($1)",
+    "simpleExplanation": "N+1 query menyebabkan latensi round-trip jaringan membengkak seiring bertambahnya jumlah item induk."
+  },
+  {
+    "id": "Q-BULK-44",
+    "track": "Database & System",
+    "language": "SQL / Web",
+    "level": "Mahir",
+    "points": 30,
+    "question": "Dalam transaksi database ACID, properti **Isolation** berfungsi untuk?",
+    "options": [
+      "Menjamin data tetap tersimpan permanen meskipun listrik padam",
+      "Mengatur sejauh mana perubahan transaksi konkuren terlihat oleh transaksi lain untuk mencegah dirty/non-repeatable/phantom read",
+      "Memastikan semua constraint foreign key terpenuhi",
+      "Membatalkan transaksi secara otomatis setiap 10 detik"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "BEGIN TRANSACTION ISOLATION LEVEL REPEATABLE READ;",
+    "simpleExplanation": "Isolation mengendalikan interferensi antar transaksi yang berjalan bersamaan melalui mekanisme MVCC atau locking."
+  },
+  {
+    "id": "Q-BULK-45",
+    "track": "Database & System",
+    "language": "Redis / System",
+    "level": "Pemula",
+    "points": 10,
+    "question": "Mengapa Redis sering digunakan sebagai lapisan caching di depan database relasional seperti PostgreSQL?",
+    "options": [
+      "Karena Redis menyimpan seluruh data secara in-memory (RAM) dengan latensi sub-milidetik",
+      "Karena Redis menggantikan kebutuhan backup permanen",
+      "Karena Redis hanya mendukung query SQL kompleks",
+      "Karena Redis tidak memerlukan koneksi jaringan"
+    ],
+    "correctIndex": 0,
+    "codeSnippet": "SET user:profile:42 \"{\"xp\":340}\" EX 300",
+    "simpleExplanation": "Akses memori utama (RAM) jauh lebih cepat dibanding disk I/O, sehingga Redis efektif meredam beban pembacaan berulang ke database utama."
+  },
+  {
+    "id": "Q-BULK-46",
+    "track": "Database & System",
+    "language": "Redis / System",
+    "level": "Menengah",
+    "points": 20,
+    "question": "Apa yang terjadi pada strategi caching **Cache-Aside (Lazy Loading)** ketika terjadi *cache miss*?",
+    "options": [
+      "Aplikasi langsung mengembalikan error 404 ke pengguna",
+      "Aplikasi membaca data dari database utama, menyimpannya ke cache dengan TTL, lalu mengembalikannya ke klien",
+      "Database menghapus baris data tersebut",
+      "Cache otomatis me-restart"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "let data = await redis.get(key);\nif (!data) {\n  data = await db.query(...);\n  await redis.set(key, data, { EX: 60 });\n}",
+    "simpleExplanation": "Cache-Aside hanya mengisi cache saat data benar-benar diminta sehingga memori tidak terbuang untuk data yang jarang diakses."
+  },
+  {
+    "id": "Q-BULK-47",
+    "track": "Database & System",
+    "language": "Redis / System",
+    "level": "Mahir",
+    "points": 30,
+    "question": "Bagaimana cara mencegah fenomena **Cache Stampede (Thundering Herd)** ketika sebuah key cache populer kedaluwarsa secara bersamaan di trafik tinggi?",
+    "options": [
+      "Menghapus seluruh cache setiap menit",
+      "Menggunakan distributed lock / singleflight coalescing, jitter pada TTL, atau probabilistic early expiration agar hanya satu worker yang me-refresh DB",
+      "Menonaktifkan TTL selamanya",
+      "Menambah ukuran kolom VARCHAR"
+    ],
+    "correctIndex": 1,
+    "codeSnippet": "// Tambahkan random jitter pada TTL: baseTTL + Math.floor(Math.random() * 30)",
+    "simpleExplanation": "Cache stampede terjadi saat ribuan request bersamaan mengalami cache miss dan serentak menghantam database; singleflight/lock menahan duplikat query."
+  },
 ];
 
 export const INITIAL_CS_MODULES: CsModuleItem[] = [
