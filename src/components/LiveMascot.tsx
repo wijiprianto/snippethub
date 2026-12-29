@@ -369,6 +369,14 @@ export default function LiveMascot() {
     window.addEventListener('keydown', registerActivity);
     window.addEventListener('scroll', registerActivity, { passive: true });
     window.addEventListener('click', registerActivity);
+    const onResize = () => {
+      const fy = window.innerHeight - SIZE + STAND_OFFSET;
+      posRef.current = {
+        x: Math.max(4, Math.min(Math.max(4, window.innerWidth - SIZE - 4), posRef.current.x)),
+        y: Math.max(0, Math.min(fy, posRef.current.y)),
+      };
+    };
+    window.addEventListener('resize', onResize);
 
     const getLiveSurfaceLine = (el: Element | null, centerX: number): SurfaceLine | null => {
       if (!el || !document.body.contains(el)) return null;
@@ -474,7 +482,7 @@ export default function LiveMascot() {
           actionRef.current = 'FALL';
           fallStartYRef.current = y;
         } else {
-          const targetY = surfRect.top - SIZE + SIT_OFFSET;
+          const targetY = Math.max(6, Math.min(floorY, surfRect.top - SIZE + SIT_OFFSET));
           y += Math.sign(targetY - y) * Math.min(Math.abs(targetY - y), 85 * dt);
           if (Math.abs(targetY - y) < 3) {
             y = targetY;
@@ -565,6 +573,14 @@ export default function LiveMascot() {
       }
 
       contactShadow.visible = act !== 'DRAG' && act !== 'FALL';
+      
+      if (!Number.isFinite(x) || !Number.isFinite(y)) {
+        x = 24;
+        y = floorY;
+      }
+      x = Math.max(4, Math.min(Math.max(4, window.innerWidth - SIZE - 4), x));
+      y = Math.max(0, Math.min(Math.max(0, window.innerHeight - SIZE + SIT_OFFSET), y));
+
       posRef.current = { x, y };
       if (mountEl.parentElement) {
         mountEl.parentElement.style.transform = `translate3d(${x}px, ${y}px, 0)`;
@@ -581,6 +597,7 @@ export default function LiveMascot() {
       window.removeEventListener('keydown', registerActivity);
       window.removeEventListener('scroll', registerActivity);
       window.removeEventListener('click', registerActivity);
+      window.removeEventListener('resize', onResize);
       renderer.dispose();
     };
   }, [mounted, visible]);
