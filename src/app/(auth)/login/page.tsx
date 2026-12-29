@@ -517,7 +517,7 @@ export default function LoginPage() {
                 type="button"
                 disabled={resending}
                 onClick={handleResendOtp}
-                className="inline-flex items-center gap-1 text-emerald-600 hover:text-emerald-700 font-medium disabled:opacity-50 cursor-pointer"
+                className="inline-flex items-center gap-1 text-emerald-600 hover:text-emerald-700 font-medium disabled:opacity-50 cursor-pointer shrink-0 whitespace-nowrap"
               >
                 <RefreshCw className={`w-3.5 h-3.5 ${resending ? 'animate-spin' : ''}`} />
                 Kirim ulang OTP

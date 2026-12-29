@@ -242,7 +242,7 @@ export default function QuizArenaPage() {
 
             <button
               onClick={resetProgress}
-              className="h-9 px-3 rounded-lg bg-white hover:bg-zinc-50 border border-zinc-200 text-xs font-medium text-zinc-700 inline-flex items-center gap-1.5 transition cursor-pointer"
+              className="h-9 px-3 rounded-lg bg-white hover:bg-zinc-50 border border-zinc-200 text-xs font-medium text-zinc-700 inline-flex items-center gap-1.5 transition cursor-pointer shrink-0 whitespace-nowrap"
             >
               <RotateCcw className="w-3.5 h-3.5 text-zinc-500" />
               Reset
@@ -287,7 +287,7 @@ export default function QuizArenaPage() {
 
             <button
               onClick={resetProgress}
-              className="inline-flex items-center gap-1.5 h-9 px-4 rounded-lg bg-zinc-900 hover:bg-zinc-800 text-white text-xs font-medium transition cursor-pointer"
+              className="inline-flex items-center gap-1.5 h-9 px-4 rounded-lg bg-zinc-900 hover:bg-zinc-800 text-white text-xs font-medium transition cursor-pointer shrink-0 whitespace-nowrap"
             >
               <RotateCcw className="w-3.5 h-3.5" />
               Ulangi Sesi Kuis
@@ -378,7 +378,7 @@ export default function QuizArenaPage() {
                   <div className="flex justify-end">
                     <button
                       onClick={handleNextQuestion}
-                      className="inline-flex items-center gap-1.5 h-8 px-4 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-xs font-medium transition cursor-pointer"
+                      className="inline-flex items-center gap-1.5 h-8 px-4 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-xs font-medium transition cursor-pointer shrink-0 whitespace-nowrap"
                     >
                       {currentIdx + 1 < filteredQuestions.length
                         ? 'Pertanyaan Berikutnya'

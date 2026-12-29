@@ -193,7 +193,7 @@ export default function AiAssistantDrawer({
           type="submit"
           disabled={loading || !prompt.trim()}
           aria-label="Kirim ke AI"
-          className="h-8 w-8 rounded-lg bg-zinc-900 hover:bg-zinc-800 disabled:opacity-40 text-white inline-flex items-center justify-center transition cursor-pointer"
+          className="h-8 w-8 rounded-lg bg-zinc-900 hover:bg-zinc-800 disabled:opacity-40 text-white inline-flex items-center justify-center transition cursor-pointer shrink-0 whitespace-nowrap"
         >
           <Send className="w-3.5 h-3.5" />
         </button>

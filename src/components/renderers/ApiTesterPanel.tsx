@@ -122,7 +122,7 @@ export default function ApiTesterPanel() {
             type="button"
             onClick={handleSend}
             disabled={loading}
-            className="h-9 px-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 disabled:opacity-50 text-slate-950 text-xs font-semibold inline-flex items-center gap-1.5 transition cursor-pointer shrink-0"
+            className="h-9 px-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 disabled:opacity-50 text-slate-950 text-xs font-semibold inline-flex items-center gap-1.5 transition cursor-pointer shrink-0 shrink-0 whitespace-nowrap"
           >
             <Send className="w-3.5 h-3.5" />
             <span>{loading ? 'Sending...' : 'Send'}</span>

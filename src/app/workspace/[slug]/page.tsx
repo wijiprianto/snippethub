@@ -355,7 +355,7 @@ function WorkspaceContent() {
 
             <button
               onClick={handleShareUrl}
-              className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-white hover:bg-zinc-50 border border-zinc-200 text-zinc-700 text-xs font-medium transition cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-white hover:bg-zinc-50 border border-zinc-200 text-zinc-700 text-xs font-medium transition cursor-pointer shrink-0 whitespace-nowrap"
             >
               <Share2 className="w-3.5 h-3.5 text-zinc-500" />
               {shared ? 'Copied' : 'Share'}
@@ -443,18 +443,18 @@ function WorkspaceContent() {
           <section className="xl:col-span-7 p-4 sm:p-5 bg-[#F8FAFC] flex flex-col gap-4 min-h-[540px] lg:min-h-0">
             <div className="flex-1 min-h-0 rounded-xl bg-[#0F172A] border border-slate-800 shadow-sm flex flex-col overflow-hidden">
               <div className="shrink-0 h-11 px-3.5 bg-[#1E293B]/70 border-b border-slate-800 flex items-center justify-between gap-2">
-                <div className="flex items-center gap-1.5">
+                <div className="flex items-center gap-1.5 min-w-0 flex-1 overflow-hidden">
                   <button
                     type="button"
                     onClick={() => setVisualTab('code')}
-                    className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md font-mono text-xs transition cursor-pointer ${
+                    className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md font-mono text-xs min-w-0 max-w-full transition cursor-pointer ${
                       !isVisualModule || visualTab === 'code'
                         ? 'bg-[#0F172A] border border-slate-700/80 text-slate-100'
                         : 'text-slate-400 hover:text-slate-200'
                     }`}
                   >
-                    <FileCode2 className="w-3.5 h-3.5 text-sky-400" />
-                    {fileName}
+                    <FileCode2 className="w-3.5 h-3.5 text-sky-400 shrink-0" />
+                    <span className="truncate">{fileName}</span>
                   </button>
 
                   {isVisualModule && (
@@ -473,11 +473,11 @@ function WorkspaceContent() {
                   )}
                 </div>
 
-                <div className="flex items-center gap-2">
+                <div className="flex items-center gap-2 shrink-0">
                   <button
                     onClick={handleCopyCode}
                     title="Salin kode"
-                    className="h-7 px-2.5 rounded-md bg-slate-800 hover:bg-slate-700 text-slate-200 font-mono text-[11px] inline-flex items-center gap-1 transition cursor-pointer"
+                    className="h-7 px-2.5 rounded-md bg-slate-800 hover:bg-slate-700 text-slate-200 font-mono text-[11px] inline-flex items-center gap-1 shrink-0 whitespace-nowrap transition cursor-pointer"
                   >
                     {copied ? (
                       <Check className="w-3.5 h-3.5 text-emerald-400" />
@@ -490,7 +490,7 @@ function WorkspaceContent() {
                   <button
                     onClick={handleRunExample}
                     disabled={isRunning}
-                    className="h-7 px-3 rounded-md bg-emerald-500 hover:bg-emerald-400 disabled:opacity-50 text-slate-950 font-semibold text-xs inline-flex items-center gap-1.5 shadow-xs transition cursor-pointer"
+                    className="h-7 px-3 rounded-md bg-emerald-500 hover:bg-emerald-400 disabled:opacity-50 text-slate-950 font-semibold text-xs inline-flex items-center gap-1.5 shrink-0 whitespace-nowrap shadow-xs transition cursor-pointer"
                   >
                     <Play className="w-3 h-3 fill-slate-950" />
                     {isRunning

@@ -652,7 +652,7 @@ export default function SupportWidget() {
               type="submit"
               disabled={!input.trim() || typing}
               aria-label="Kirim pertanyaan ke CS Bot"
-              className="h-9 w-9 rounded-xl bg-zinc-900 hover:bg-zinc-800 disabled:opacity-40 text-white inline-flex items-center justify-center transition cursor-pointer shrink-0"
+              className="h-9 w-9 rounded-xl bg-zinc-900 hover:bg-zinc-800 disabled:opacity-40 text-white inline-flex items-center justify-center transition cursor-pointer shrink-0 shrink-0 whitespace-nowrap"
             >
               <Send className="w-3.5 h-3.5" />
             </button>

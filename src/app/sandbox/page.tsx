@@ -362,7 +362,7 @@ export default function FreeSandboxPage() {
           <button
             type="button"
             onClick={handleCopy}
-            className="h-8 px-3 rounded-lg bg-white hover:bg-zinc-50 border border-zinc-200 text-xs font-medium text-zinc-700 inline-flex items-center gap-1.5 transition cursor-pointer"
+            className="h-8 px-3 rounded-lg bg-white hover:bg-zinc-50 border border-zinc-200 text-xs font-medium text-zinc-700 inline-flex items-center gap-1.5 transition cursor-pointer shrink-0 whitespace-nowrap"
           >
             {copied ? (
               <Check className="w-3.5 h-3.5 text-emerald-600" />
@@ -376,7 +376,7 @@ export default function FreeSandboxPage() {
             type="button"
             onClick={runCode}
             disabled={running}
-            className="h-8 px-4 rounded-lg bg-emerald-500 hover:bg-emerald-400 disabled:opacity-50 text-slate-950 text-xs font-semibold inline-flex items-center gap-1.5 shadow-2xs transition cursor-pointer"
+            className="h-8 px-4 rounded-lg bg-emerald-500 hover:bg-emerald-400 disabled:opacity-50 text-slate-950 text-xs font-semibold inline-flex items-center gap-1.5 shadow-2xs transition cursor-pointer shrink-0 whitespace-nowrap"
           >
             <Play className="w-3.5 h-3.5 fill-slate-950" />
             {running ? 'Running...' : target.mode === 'terminal_run' ? 'Run Code' : 'Render Preview'}

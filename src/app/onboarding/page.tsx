@@ -205,7 +205,7 @@ export default function OnboardingPage() {
         <button
           type="button"
           onClick={handleComplete}
-          className="inline-flex items-center justify-center gap-2 rounded-xl bg-zinc-900 hover:bg-zinc-800 text-white text-xs font-semibold px-6 py-3.5 shadow-xs transition cursor-pointer shrink-0"
+          className="inline-flex items-center justify-center gap-2 rounded-xl bg-zinc-900 hover:bg-zinc-800 text-white text-xs font-semibold px-6 py-3.5 shadow-xs transition cursor-pointer shrink-0 shrink-0 whitespace-nowrap"
         >
           Inisialisasi Workspace
           <ArrowRight className="w-4 h-4" />
