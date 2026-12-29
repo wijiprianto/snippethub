@@ -3,16 +3,36 @@
 import React, { useEffect, useRef, useState } from 'react';
 import * as THREE from 'three';
 
-type MascotMood = 'SMILE' | 'LOOK_CURSOR' | 'CHASE' | 'CRY' | 'ANGRY' | 'SLEEP' | 'SURPRISED';
-type MascotAction = 'WALK' | 'CLIMB' | 'SIT' | 'SLEEP' | 'CHASE_CURSOR' | 'DRAG' | 'FALL';
+type MascotMood =
+  | 'SMILE'
+  | 'CURIOUS'
+  | 'PLAYFUL'
+  | 'MATURE'
+  | 'CRY'
+  | 'ANGRY'
+  | 'PAIN'
+  | 'SLEEP'
+  | 'SURPRISED';
+
+type MascotAction =
+  | 'WALK'
+  | 'CLIMB'
+  | 'SIT'
+  | 'SLEEP'
+  | 'TINKER_ICON'
+  | 'DRAG'
+  | 'FALL'
+  | 'RECOVER_PAIN';
 
 const SPEECH_LINES: Record<MascotMood, string[]> = {
-  SMILE: ['Halo! Ngoding apa hari ini?', 'Tekan Ctrl+K buat cari cepat!', 'Kode rapi = hidup tenang </>'],
-  LOOK_CURSOR: ['Eh, ada kursor lewat~', 'Lagi ngapain di situ?'],
-  CHASE: ['Sini kursor! Kutangkap!', 'Jangan kabur woy!'],
-  CRY: ['Huhu kursornya kabur...', 'Jahat banget dijatuhin... T_T'],
-  ANGRY: ['Hmph! Jangan diklik-klik terus!', 'Awas ya! Lagi fokus nih!'],
-  SLEEP: ['Zzz... ngantuk...', 'Zzz...'],
+  SMILE: ['Halo! Ngoding apa hari ini?', 'Semangat ngodingnya </>'],
+  CURIOUS: ['Eh, tombol apa nih? Kepo...', 'Wah, isinya apaan tuh?', 'Hmm menarik juga...'],
+  PLAYFUL: ['Hehe ikonnya copot gak ya~', 'Yeeey main!', 'Bosen ah, iseng dikit ah~'],
+  MATURE: ['Istirahat sebentar, jangan lupa minum.', 'Kode bersih bikin maintenance damai.', 'Pelan-pelan aja, yang penting kelar.'],
+  CRY: ['Huhu sakit tau dijatuhin... T_T', 'Jahaaat... hiks...'],
+  ANGRY: ['Hmph! Jangan ganggu orang lagi fokus!', 'Berisik ah! Klik-klik mulu!'],
+  PAIN: ['Aduh!! Kepala benjol...', 'Ouch! Tinggi banget jatuhnya >_<'],
+  SLEEP: ['Zzz... kamu diem aja, ikut tidur ah...', 'Zzz... ngantuk...'],
   SURPRISED: ['Waaa! Jangan diangkat tinggi-tinggi!'],
 };
 
@@ -30,10 +50,14 @@ export default function LiveMascot() {
 
   const containerRef = useRef<HTMLDivElement | null>(null);
   const posRef = useRef({ x: 120, y: 0 });
-  const actionRef = useRef<MascotAction>('WALK');
+  const actionRef = useRef<MascotAction>('SIT');
   const moodRef = useRef<MascotMood>('SMILE');
   const dirRef = useRef<1 | -1>(1);
   const surfaceElRef = useRef<Element | null>(null);
+  const tinkerIconRef = useRef<HTMLElement | null>(null);
+  const fallStartYRef = useRef<number>(0);
+
+  const userLastActiveRef = useRef<number>(Date.now());
   const mouseRef = useRef({ x: 400, y: 300, active: false, lastMove: 0 });
   const stateTimerRef = useRef(0);
   const glanceTimerRef = useRef(0);
@@ -43,8 +67,8 @@ export default function LiveMascot() {
   const dragOffsetRef = useRef({ x: 0, y: 0 });
 
   const SIZE = 74;
-  const STAND_OFFSET = 8; // kalibrasi agar sol sepatu menempel pas di garis
-  const SIT_OFFSET = 16;  // kalibrasi agar posisi duduk menempel pas di garis
+  const STAND_OFFSET = 8;
+  const SIT_OFFSET = 16;
 
   const say = (mood: MascotMood, duration = 2800) => {
     const pool = SPEECH_LINES[mood];
@@ -52,9 +76,59 @@ export default function LiveMascot() {
     setTimeout(() => setBubble(null), duration);
   };
 
+  // Helper mencari elemen bergaris nyata (button, navbar, card, dll) di seluruh viewport termasuk navbar atas
+  const scanAllSurfaceLines = (): SurfaceLine[] => {
+    const els = Array.from(
+      document.querySelectorAll('button, nav, header, article, aside, .card-hover-smooth, [class*="border"], [data-mascot-perch]')
+    );
+    const lines: SurfaceLine[] = [];
+
+    for (const el of els) {
+      if (el.closest('[data-mascot-ui]') || el.closest('footer')) continue;
+      const rect = el.getBoundingClientRect();
+      if (rect.width < 58 || rect.height < 20) continue;
+      if (rect.top < 2 || rect.top > window.innerHeight - 20) continue;
+
+      const style = window.getComputedStyle(el);
+      const hasVisibleEdge =
+        parseFloat(style.borderTopWidth) > 0 ||
+        parseFloat(style.borderBottomWidth) > 0 ||
+        (style.backgroundColor !== 'rgba(0, 0, 0, 0)' && style.backgroundColor !== 'transparent');
+      if (!hasVisibleEdge) continue;
+
+      lines.push({ el, top: rect.top, left: rect.left, right: rect.right });
+    }
+    return lines;
+  };
+
   useEffect(() => {
     setMounted(true);
-    posRef.current = { x: 120, y: window.innerHeight - SIZE + STAND_OFFSET };
+
+    // Spawn acak di mana saja (bisa langsung di atas button, navbar, kartu, atau lantai bawah!)
+    const timer = setTimeout(() => {
+      const candidates = scanAllSurfaceLines();
+      if (candidates.length > 0 && Math.random() < 0.82) {
+        const chosen = candidates[Math.floor(Math.random() * candidates.length)];
+        surfaceElRef.current = chosen.el;
+        const spawnX = chosen.left + (chosen.right - chosen.left) * (0.25 + Math.random() * 0.5) - SIZE / 2;
+        posRef.current = {
+          x: Math.max(4, Math.min(window.innerWidth - SIZE - 4, spawnX)),
+          y: chosen.top - SIZE + SIT_OFFSET,
+        };
+        actionRef.current = 'SIT';
+        const initialMoods: MascotMood[] = ['CURIOUS', 'SMILE', 'MATURE', 'PLAYFUL'];
+        const pickedMood = initialMoods[Math.floor(Math.random() * initialMoods.length)];
+        moodRef.current = pickedMood;
+        say(pickedMood, 3000);
+      } else {
+        surfaceElRef.current = null;
+        posRef.current = { x: 120, y: window.innerHeight - SIZE + STAND_OFFSET };
+        actionRef.current = 'WALK';
+        moodRef.current = 'SMILE';
+      }
+    }, 180);
+
+    return () => clearTimeout(timer);
   }, []);
 
   useEffect(() => {
@@ -89,7 +163,7 @@ export default function LiveMascot() {
     rimLight.position.set(-2.5, 3, -3.5);
     scene.add(rimLight);
 
-    // Tekstur Mulut, Pipi, & Air Mata
+    // Tekstur Mulut, Pipi, Air Mata, & Ekspresi Kesakitan
     const mouthCanvas = document.createElement('canvas');
     mouthCanvas.width = 256;
     mouthCanvas.height = 128;
@@ -100,13 +174,16 @@ export default function LiveMascot() {
     const drawMouthAndBlush = (mood: MascotMood, tearY: number) => {
       mCtx.clearRect(0, 0, 256, 128);
 
-      mCtx.fillStyle = mood === 'ANGRY' ? 'rgba(239, 68, 68, 0.5)' : 'rgba(248, 113, 113, 0.36)';
+      mCtx.fillStyle =
+        mood === 'ANGRY' || mood === 'PAIN'
+          ? 'rgba(239, 68, 68, 0.55)'
+          : 'rgba(248, 113, 113, 0.36)';
       mCtx.beginPath();
       mCtx.ellipse(54, 52, 24, 13, 0, 0, Math.PI * 2);
       mCtx.ellipse(202, 52, 24, 13, 0, 0, Math.PI * 2);
       mCtx.fill();
 
-      if (mood === 'CRY') {
+      if (mood === 'CRY' || mood === 'PAIN') {
         mCtx.fillStyle = '#38BDF8';
         for (let i = 0; i < 3; i++) {
           const yDrop = 22 + ((tearY + i * 28) % 86);
@@ -123,23 +200,34 @@ export default function LiveMascot() {
       mCtx.strokeStyle = '#9F3A38';
 
       mCtx.beginPath();
-      if (mood === 'SMILE' || mood === 'CHASE' || mood === 'LOOK_CURSOR') {
+      if (mood === 'SMILE' || mood === 'PLAYFUL') {
         mCtx.arc(128, 56, 20, 0.08 * Math.PI, 0.92 * Math.PI);
         mCtx.closePath();
+        mCtx.fillStyle = '#E15B64';
+        mCtx.fill();
+        mCtx.stroke();
+      } else if (mood === 'MATURE') {
+        // Senyum tipis kalem dewasa
+        mCtx.arc(128, 58, 16, 0.18 * Math.PI, 0.82 * Math.PI);
+        mCtx.stroke();
+      } else if (mood === 'CURIOUS') {
+        // Mulut 'o' kecil penasaran
+        mCtx.arc(128, 66, 9, 0, Math.PI * 2);
         mCtx.fillStyle = '#E15B64';
         mCtx.fill();
         mCtx.stroke();
       } else if (mood === 'CRY') {
         mCtx.arc(128, 84, 18, 1.15 * Math.PI, 1.85 * Math.PI);
         mCtx.stroke();
-      } else if (mood === 'ANGRY') {
-        mCtx.moveTo(106, 72);
-        mCtx.lineTo(120, 62);
-        mCtx.lineTo(136, 72);
-        mCtx.lineTo(150, 62);
+      } else if (mood === 'ANGRY' || mood === 'PAIN') {
+        mCtx.moveTo(104, 72);
+        mCtx.lineTo(118, 61);
+        mCtx.lineTo(128, 71);
+        mCtx.lineTo(138, 61);
+        mCtx.lineTo(152, 72);
         mCtx.stroke();
       } else if (mood === 'SURPRISED') {
-        mCtx.arc(128, 68, 11, 0, Math.PI * 2);
+        mCtx.arc(128, 68, 12, 0, Math.PI * 2);
         mCtx.fillStyle = '#E15B64';
         mCtx.fill();
         mCtx.stroke();
@@ -199,7 +287,7 @@ export default function LiveMascot() {
     const root = new THREE.Group();
     scene.add(root);
 
-    // Bayangan Kontak 3D tepat di bawah telapak sepatu
+    // Bayangan Kontak 3D di bawah telapak sepatu
     const contactShadow = new THREE.Mesh(
       new THREE.CircleGeometry(0.46, 24),
       new THREE.MeshBasicMaterial({ color: 0x0f172a, transparent: true, opacity: 0.24, depthWrite: false })
@@ -238,11 +326,11 @@ export default function LiveMascot() {
 
     const leftBrow = new THREE.Mesh(new THREE.CapsuleGeometry(0.022, 0.11, 6, 10), browMat);
     leftBrow.rotation.z = Math.PI / 2;
-    leftBrow.position.set(-0.2, 0.15, 0.70);
+    leftBrow.position.set(-0.2, 0.15, 0.7);
 
     const rightBrow = new THREE.Mesh(new THREE.CapsuleGeometry(0.022, 0.11, 6, 10), browMat);
     rightBrow.rotation.z = Math.PI / 2;
-    rightBrow.position.set(0.2, 0.15, 0.70);
+    rightBrow.position.set(0.2, 0.15, 0.7);
     headGroup.add(leftBrow, rightBrow);
 
     const createEye3D = (xPos: number) => {
@@ -294,13 +382,14 @@ export default function LiveMascot() {
       headGroup.add(glowRing);
     });
 
-    const angerMark = new THREE.Mesh(
+    // Simbol Marah / Benjol Kesakitan
+    const statusMark = new THREE.Mesh(
       new THREE.OctahedronGeometry(0.13, 0),
       new THREE.MeshStandardMaterial({ color: 0xef4444, emissive: 0xdc2626, emissiveIntensity: 0.85 })
     );
-    angerMark.position.set(0.46, 0.65, 0.25);
-    angerMark.visible = false;
-    headGroup.add(angerMark);
+    statusMark.position.set(0.46, 0.65, 0.25);
+    statusMark.visible = false;
+    headGroup.add(statusMark);
 
     // 2. Badan Hoodie + Logo </> + Tas Punggung Belakang
     const bodyGroup = new THREE.Group();
@@ -364,61 +453,137 @@ export default function LiveMascot() {
     const rightLeg = createLeg(false);
     bodyGroup.add(leftLeg, rightLeg);
 
-    const onMouseMove = (e: MouseEvent) => {
-      mouseRef.current = { x: e.clientX, y: e.clientY, active: true, lastMove: performance.now() };
+    // Deteksi Aktivitas Pengguna (jika pengguna diam -> maskot menguap & tertidur)
+    const registerUserActivity = (e?: Event) => {
+      userLastActiveRef.current = Date.now();
+      if (e && e.type === 'mousemove') {
+        const me = e as MouseEvent;
+        mouseRef.current = { x: me.clientX, y: me.clientY, active: true, lastMove: performance.now() };
+      }
+      // Jika sedang tidur dan pengguna kembali bergerak/mengetik/scroll, dia bangun!
+      if (actionRef.current === 'SLEEP' && stateTimerRef.current > 2.5) {
+        actionRef.current = 'SIT';
+        moodRef.current = 'CURIOUS';
+        stateTimerRef.current = 0;
+        say('CURIOUS', 2200);
+      }
     };
-    window.addEventListener('mousemove', onMouseMove);
 
-    // Validasi garis pijakan nyata (harus ada border/garis lantai elemen di bawah kakinya)
+    window.addEventListener('mousemove', registerUserActivity);
+    window.addEventListener('keydown', registerUserActivity);
+    window.addEventListener('scroll', registerUserActivity, { passive: true });
+    window.addEventListener('click', registerUserActivity);
+
+    // Cek garis pijakan tempat dia berada sekarang (tetap di garis itu walau tertutup footer!)
     const getLiveSurfaceLine = (el: Element | null, centerX: number): SurfaceLine | null => {
       if (!el || !document.body.contains(el)) return null;
       const rect = el.getBoundingClientRect();
-      if (rect.width < 56 || rect.height < 20) return null;
-      if (rect.top < 56 || rect.top > window.innerHeight - 16) return null;
-      if (centerX < rect.left + 8 || centerX > rect.right - 8) return null;
+      if (rect.width < 48 || rect.height < 16) return null;
+      if (centerX < rect.left + 6 || centerX > rect.right - 6) return null;
       return { el, top: rect.top, left: rect.left, right: rect.right };
     };
 
     const findPerchTarget = (x: number, y: number, mode: 'climb' | 'land'): SurfaceLine | null => {
-      // Hanya pilih elemen yang benar-benar memiliki garis batas atas (card, header, nav, aside, button, border)
-      const els = Array.from(
-        document.querySelectorAll('article, aside, header, nav, .card-hover-smooth, [class*="border"], button, [data-mascot-perch]')
-      );
+      const lines = scanAllSurfaceLines();
       const centerX = x + SIZE / 2;
       const footY = y + SIZE - STAND_OFFSET;
       let best: { line: SurfaceLine; dist: number } | null = null;
 
-      for (const el of els) {
-        if (el.closest('[data-mascot-ui]')) continue;
-        const rect = el.getBoundingClientRect();
-        if (rect.width < 68 || rect.height < 24) continue;
-        if (rect.top < 56 || rect.top > window.innerHeight - 24) continue;
-
-        const style = window.getComputedStyle(el);
-        const hasVisibleLine =
-          parseFloat(style.borderTopWidth) > 0 ||
-          parseFloat(style.borderBottomWidth) > 0 ||
-          (style.backgroundColor !== 'rgba(0, 0, 0, 0)' && style.backgroundColor !== 'transparent');
-        if (!hasVisibleLine) continue;
-
+      for (const line of lines) {
         if (mode === 'land') {
-          if (centerX >= rect.left + 10 && centerX <= rect.right - 10 && rect.top >= footY - 14) {
-            const dist = rect.top - footY;
-            if (!best || dist < best.dist) {
-              best = { line: { el, top: rect.top, left: rect.left, right: rect.right }, dist };
-            }
+          if (centerX >= line.left + 8 && centerX <= line.right - 8 && line.top >= footY - 12) {
+            const dist = line.top - footY;
+            if (!best || dist < best.dist) best = { line, dist };
           }
         } else {
-          const dist = Math.min(Math.abs(centerX - rect.left), Math.abs(centerX - rect.right));
-          if (dist < 115 && (!best || dist < best.dist)) {
-            best = { line: { el, top: rect.top, left: rect.left, right: rect.right }, dist };
+          // Bisa memanjat ke garis mana saja (termasuk navbar di atas!)
+          const dist = Math.hypot(centerX - (line.left + line.right) / 2, footY - line.top);
+          if (dist < 240 && (!best || dist < best.dist)) {
+            best = { line, dist };
           }
         }
       }
       return best ? best.line : null;
     };
 
-    // Loop Animasi & AI 3D
+    // Cari ikon (SVG) di dekat posisi maskot untuk diisengi/dicopot
+    const findNearbyIcon = (centerX: number, centerY: number): HTMLElement | null => {
+      const icons = Array.from(document.querySelectorAll('button svg, nav svg, header svg, a svg'));
+      let best: { el: HTMLElement; dist: number } | null = null;
+      for (const svg of icons) {
+        if (svg.closest('[data-mascot-ui]') || svg.closest('footer')) continue;
+        const rect = svg.getBoundingClientRect();
+        if (rect.width < 10 || rect.height < 10 || rect.top < 0 || rect.top > window.innerHeight) continue;
+        const dist = Math.hypot(centerX - (rect.left + rect.width / 2), centerY - (rect.top + rect.height / 2));
+        if (dist < 85 && (!best || dist < best.dist)) {
+          best = { el: svg as unknown as HTMLElement, dist };
+        }
+      }
+      return best ? best.el : null;
+    };
+
+    // Pilih sifat/perilaku manusiawi secara alami
+    const pickNextHumanBehavior = (centerX: number, centerY: number, hasSurface: boolean) => {
+      const roll = Math.random();
+      if (roll < 0.24) {
+        // Kepo mengamati sekitar
+        actionRef.current = 'SIT';
+        moodRef.current = 'CURIOUS';
+        say('CURIOUS', 2600);
+      } else if (roll < 0.44) {
+        // Mode kekanak-kanakan / iseng nyopot ikon!
+        const nearbySvg = findNearbyIcon(centerX, centerY);
+        if (nearbySvg) {
+          tinkerIconRef.current = nearbySvg;
+          actionRef.current = 'TINKER_ICON';
+          moodRef.current = 'PLAYFUL';
+          say('PLAYFUL', 2800);
+        } else {
+          actionRef.current = 'WALK';
+          moodRef.current = 'PLAYFUL';
+          say('PLAYFUL', 2400);
+        }
+      } else if (roll < 0.64) {
+        // Mode dewasa kalem
+        actionRef.current = 'SIT';
+        moodRef.current = 'MATURE';
+        say('MATURE', 3200);
+      } else if (roll < 0.88) {
+        // Jalan-jalan eksplorasi atau panjat ke garis lain (navbar / button / card)
+        if (Math.random() < 0.45) {
+          const nextLine = findPerchTarget(posRef.current.x, posRef.current.y, 'climb');
+          if (nextLine && nextLine.el !== surfaceElRef.current) {
+            surfaceElRef.current = nextLine.el;
+            actionRef.current = 'CLIMB';
+            moodRef.current = 'CURIOUS';
+            return;
+          }
+        }
+        actionRef.current = 'WALK';
+        moodRef.current = 'SMILE';
+      } else {
+        // Tiba-tiba spontan pindah/muncul di tombol atau garis lain seperti manusia aktif!
+        const lines = scanAllSurfaceLines();
+        if (lines.length > 0 && hasSurface) {
+          const jumpTo = lines[Math.floor(Math.random() * lines.length)];
+          surfaceElRef.current = jumpTo.el;
+          posRef.current.x = Math.max(
+            4,
+            Math.min(window.innerWidth - SIZE - 4, jumpTo.left + (jumpTo.right - jumpTo.left) * 0.4 - SIZE / 2)
+          );
+          posRef.current.y = jumpTo.top - SIZE + SIT_OFFSET;
+          actionRef.current = 'SIT';
+          moodRef.current = 'PLAYFUL';
+          say('CURIOUS', 2400);
+        } else {
+          actionRef.current = 'WALK';
+          moodRef.current = 'SMILE';
+        }
+      }
+      stateTimerRef.current = 0;
+    };
+
+    // Loop Animasi & AI Manusiawi
     let rafId: number;
     let lastTime = performance.now();
     let clock = 0;
@@ -439,76 +604,74 @@ export default function LiveMascot() {
       let { x, y } = posRef.current;
       const act = actionRef.current;
       const centerX = x + SIZE / 2;
+      const centerY = y + SIZE * 0.45;
 
       const blink = Math.sin(clock * 1.35) > 0.985;
       tearOffset += dt * 65;
 
-      // Sesekali saja melirik kursor (tidak terus-menerus menatap kursor)
-      if (!isGlancingRef.current && glanceTimerRef.current > 5.5 + Math.random() * 4) {
-        if (mouseRef.current.active && now - mouseRef.current.lastMove < 2500) {
+      // 1. Cek apakah pengguna diam selama >= 12 detik -> maskot mengantuk & tidur di garis tempatnya berada!
+      const userIdleMs = Date.now() - userLastActiveRef.current;
+      if (
+        userIdleMs > 12000 &&
+        act !== 'SLEEP' &&
+        act !== 'DRAG' &&
+        act !== 'FALL' &&
+        act !== 'CLIMB'
+      ) {
+        actionRef.current = 'SLEEP';
+        moodRef.current = 'SLEEP';
+        stateTimerRef.current = 0;
+        say('SLEEP', 3000);
+      }
+
+      // 2. Melirik kursor sesekali saja saat kepo, bukan terus-terusan
+      if (!isGlancingRef.current && glanceTimerRef.current > 6.5 + Math.random() * 5) {
+        if (mouseRef.current.active && now - mouseRef.current.lastMove < 2000) {
           isGlancingRef.current = true;
           glanceTimerRef.current = 0;
         }
-      } else if (isGlancingRef.current && glanceTimerRef.current > 1.8) {
+      } else if (isGlancingRef.current && glanceTimerRef.current > 1.7) {
         isGlancingRef.current = false;
         glanceTimerRef.current = 0;
       }
 
-      const centerY = y + SIZE * 0.42;
       const dxCursor = mouseRef.current.x - centerX;
       const dyCursor = mouseRef.current.y - centerY;
-      const distCursor = Math.hypot(dxCursor, dyCursor) || 1;
-
-      const shouldTrackCursor =
-        act === 'CHASE_CURSOR' || isGlancingRef.current || moodRef.current === 'LOOK_CURSOR';
-
-      const targetLookX = shouldTrackCursor ? Math.max(-1, Math.min(1, dxCursor / 220)) : 0;
-      const targetLookY = shouldTrackCursor ? Math.max(-1, Math.min(1, dyCursor / 220)) : 0;
+      const shouldGlance = isGlancingRef.current || moodRef.current === 'CURIOUS';
+      const targetLookX = shouldGlance ? Math.max(-1, Math.min(1, dxCursor / 230)) : 0;
+      const targetLookY = shouldGlance ? Math.max(-1, Math.min(1, dyCursor / 230)) : 0;
       smoothLookX += (targetLookX - smoothLookX) * 0.12;
       smoothLookY += (targetLookY - smoothLookY) * 0.12;
 
-      // Sinkronkan pijakan garis secara real-time (mengikuti scroll/layout shift)
+      // 3. Kunci pijakan pada garis elemen (tetap menempel di garis itu walau tertutup footer!)
       const activeSurf = getLiveSurfaceLine(surfaceElRef.current, centerX);
       if (surfaceElRef.current && !activeSurf && act !== 'CLIMB' && act !== 'DRAG') {
-        // Garis lantai di bawahnya hilang / ter-scroll / kaki sudah melewati ujung garis -> langsung jatuh!
         surfaceElRef.current = null;
+        fallStartYRef.current = y;
         actionRef.current = 'FALL';
         stateTimerRef.current = 0;
       }
 
-      if (act === 'WALK') {
-        x += dirRef.current * 54 * dt;
+      // Reset animasi ikon kalau selesai iseng nyopot ikon
+      if (act !== 'TINKER_ICON' && tinkerIconRef.current) {
+        tinkerIconRef.current.style.transform = '';
+        tinkerIconRef.current = null;
+      }
 
-        if (
-          !activeSurf &&
-          mouseRef.current.active &&
-          now - mouseRef.current.lastMove < 900 &&
-          distCursor < 220 &&
-          distCursor > 60 &&
-          stateTimerRef.current > 4.5 &&
-          Math.random() < 0.012
-        ) {
-          actionRef.current = 'CHASE_CURSOR';
-          moodRef.current = 'CHASE';
-          stateTimerRef.current = 0;
-          say('CHASE', 2200);
-        } else if (activeSurf) {
-          // Napak pas di atas garis elemen
+      if (act === 'WALK') {
+        const speed = moodRef.current === 'PLAYFUL' ? 74 : moodRef.current === 'MATURE' ? 40 : 52;
+        x += dirRef.current * speed * dt;
+
+        if (activeSurf) {
           y = activeSurf.top - SIZE + STAND_OFFSET;
-          if (x + SIZE / 2 <= activeSurf.left + 12) {
-            x = activeSurf.left + 12 - SIZE / 2;
+          if (x + SIZE / 2 <= activeSurf.left + 10) {
+            x = activeSurf.left + 10 - SIZE / 2;
             dirRef.current = 1;
-          } else if (x + SIZE / 2 >= activeSurf.right - 12) {
-            x = activeSurf.right - 12 - SIZE / 2;
+          } else if (x + SIZE / 2 >= activeSurf.right - 10) {
+            x = activeSurf.right - 10 - SIZE / 2;
             dirRef.current = -1;
           }
-          if (stateTimerRef.current > 3.5 && Math.random() < 0.025) {
-            actionRef.current = 'SIT';
-            moodRef.current = 'SMILE';
-            stateTimerRef.current = 0;
-          }
         } else {
-          // Napak pas di garis dasar layar
           y = floorY;
           if (x <= 6) {
             x = 6;
@@ -517,130 +680,142 @@ export default function LiveMascot() {
             x = maxX;
             dirRef.current = -1;
           }
-
-          if (stateTimerRef.current > 3.8 && Math.random() < 0.02) {
-            const target = findPerchTarget(x, y, 'climb');
-            if (target) {
-              surfaceElRef.current = target.el;
-              x =
-                Math.abs(centerX - target.left) < Math.abs(centerX - target.right)
-                  ? target.left + 14 - SIZE / 2
-                  : target.right - 14 - SIZE / 2;
-              x = Math.max(4, Math.min(maxX, x));
-              actionRef.current = 'CLIMB';
-              moodRef.current = 'SMILE';
-              stateTimerRef.current = 0;
-            }
-          }
         }
-      } else if (act === 'CHASE_CURSOR') {
-        const targetX = Math.max(8, Math.min(maxX, mouseRef.current.x - SIZE / 2));
-        const diff = targetX - x;
-        dirRef.current = diff >= 0 ? 1 : -1;
-        x += dirRef.current * 140 * dt;
-        y = floorY - Math.abs(Math.sin(clock * 14)) * 10;
 
-        if (Math.abs(diff) < 28 && Math.abs(mouseRef.current.y - centerY) < 65) {
-          actionRef.current = 'SIT';
-          moodRef.current = 'SMILE';
-          y = floorY + (SIT_OFFSET - STAND_OFFSET);
-          stateTimerRef.current = 0;
-          say('SMILE', 2400);
-        } else if (stateTimerRef.current > 3.2) {
-          actionRef.current = 'SIT';
-          moodRef.current = 'CRY';
-          y = floorY + (SIT_OFFSET - STAND_OFFSET);
-          stateTimerRef.current = 0;
-          say('CRY', 2800);
+        if (stateTimerRef.current > 4.2 && Math.random() < 0.025) {
+          pickNextHumanBehavior(centerX, centerY, Boolean(activeSurf));
         }
       } else if (act === 'CLIMB') {
         const surfRect = surfaceElRef.current?.getBoundingClientRect();
-        if (!surfRect || surfRect.top < 56 || surfRect.top > window.innerHeight - 20) {
+        if (!surfRect || surfRect.width < 48) {
           surfaceElRef.current = null;
+          fallStartYRef.current = y;
           actionRef.current = 'FALL';
         } else {
-          const targetY = surfRect.top - SIZE + STAND_OFFSET;
-          y -= 76 * dt;
-          if (y <= targetY) {
-            y = surfRect.top - SIZE + SIT_OFFSET;
-            x = Math.max(surfRect.left + 12 - SIZE / 2, Math.min(surfRect.right - 12 - SIZE / 2, x));
+          const targetX = Math.max(surfRect.left + 12 - SIZE / 2, Math.min(surfRect.right - 12 - SIZE / 2, x));
+          x += (targetX - x) * 0.12;
+          const targetY = surfRect.top - SIZE + SIT_OFFSET;
+          const dy = targetY - y;
+          y += Math.sign(dy) * Math.min(Math.abs(dy), 92 * dt);
+
+          if (Math.abs(dy) < 3) {
+            y = targetY;
             actionRef.current = 'SIT';
-            moodRef.current = 'SMILE';
+            moodRef.current = 'CURIOUS';
             stateTimerRef.current = 0;
-            if (Math.random() < 0.6) say('SMILE', 2600);
+            say('CURIOUS', 2400);
           }
         }
+      } else if (act === 'TINKER_ICON') {
+        // Gaya iseng mencoba mencopot/menggoyang ikon di button/navbar!
+        if (activeSurf) {
+          y = activeSurf.top - SIZE + STAND_OFFSET;
+        }
+        const iconEl = tinkerIconRef.current;
+        if (iconEl && document.body.contains(iconEl)) {
+          const iRect = iconEl.getBoundingClientRect();
+          const targetX = iRect.left + iRect.width / 2 - SIZE / 2;
+          x += (targetX - x) * 0.12;
+          dirRef.current = iRect.left >= centerX ? 1 : -1;
+
+          // Ikon ikut miring dan bergetar seolah mau copot!
+          const wiggle = Math.sin(clock * 24) * 18;
+          const pullY = Math.abs(Math.sin(clock * 12)) * -4;
+          iconEl.style.transition = 'none';
+          iconEl.style.transform = `translateY(${pullY}px) rotate(${wiggle}deg)`;
+        }
+
+        if (stateTimerRef.current > 3.6) {
+          if (iconEl) iconEl.style.transform = '';
+          tinkerIconRef.current = null;
+          actionRef.current = 'SIT';
+          moodRef.current = 'SMILE';
+          stateTimerRef.current = 0;
+        }
       } else if (act === 'SIT') {
-        // Kunci posisi duduk tepat di atas garis lantai/kolom (anti-melayang!)
         if (activeSurf) {
           y = activeSurf.top - SIZE + SIT_OFFSET;
         } else {
           y = floorY + (SIT_OFFSET - STAND_OFFSET);
         }
 
-        if ((moodRef.current === 'CRY' || moodRef.current === 'ANGRY') && stateTimerRef.current > 3.5) {
-          moodRef.current = 'SMILE';
+        if (stateTimerRef.current > 5.5 && Math.random() < 0.025) {
+          pickNextHumanBehavior(centerX, centerY, Boolean(activeSurf));
         }
-        if (stateTimerRef.current > 6.0) {
-          if (Math.random() < 0.45) {
-            actionRef.current = 'SLEEP';
-            moodRef.current = 'SLEEP';
-            stateTimerRef.current = 0;
-            say('SLEEP', 2400);
-          } else {
-            actionRef.current = 'WALK';
-            moodRef.current = 'SMILE';
-            stateTimerRef.current = 0;
-          }
+      } else if (act === 'RECOVER_PAIN') {
+        if (activeSurf) {
+          y = activeSurf.top - SIZE + SIT_OFFSET;
+        } else {
+          y = floorY + (SIT_OFFSET - STAND_OFFSET);
+        }
+        if (stateTimerRef.current > 3.2) {
+          actionRef.current = 'SIT';
+          moodRef.current = 'CRY';
+          stateTimerRef.current = 0;
+          say('CRY', 2500);
         }
       } else if (act === 'SLEEP') {
-        // Pastikan hanya tidur saat benar-benar menempel di garis lantai/kolom
+        // Tidur menempel di garis tempat dia berada (walau ikut ter-scroll ke belakang footer)
         if (activeSurf) {
           y = activeSurf.top - SIZE + SIT_OFFSET + 1;
         } else {
           y = floorY + (SIT_OFFSET - STAND_OFFSET) + 1;
         }
-
-        if (stateTimerRef.current > 8.0) {
-          actionRef.current = 'WALK';
-          moodRef.current = 'SMILE';
-          stateTimerRef.current = 0;
-        }
       } else if (act === 'FALL') {
-        y += 380 * dt;
+        y += 400 * dt;
         const landed = findPerchTarget(x, y, 'land');
+        const fallDist = y - fallStartYRef.current;
+
         if (landed && y + SIZE - STAND_OFFSET >= landed.top) {
           y = landed.top - SIZE + SIT_OFFSET;
           surfaceElRef.current = landed.el;
-          actionRef.current = 'SIT';
-          moodRef.current = 'SMILE';
+          if (fallDist > 150) {
+            actionRef.current = 'RECOVER_PAIN';
+            moodRef.current = 'PAIN';
+            say('PAIN', 2800);
+          } else {
+            actionRef.current = 'SIT';
+            moodRef.current = 'SMILE';
+          }
           stateTimerRef.current = 0;
         } else if (y >= floorY) {
           y = floorY + (SIT_OFFSET - STAND_OFFSET);
           surfaceElRef.current = null;
-          actionRef.current = 'SIT';
-          moodRef.current = 'CRY';
+          if (fallDist > 150) {
+            actionRef.current = 'RECOVER_PAIN';
+            moodRef.current = 'PAIN';
+            say('PAIN', 2800);
+          } else {
+            actionRef.current = 'SIT';
+            moodRef.current = 'CRY';
+            say('CRY', 2500);
+          }
           stateTimerRef.current = 0;
-          say('CRY', 2600);
         }
       }
 
       const mood = moodRef.current;
 
-      if (mood === 'CRY' || mood !== lastMood) {
+      if (mood === 'CRY' || mood === 'PAIN' || mood !== lastMood) {
         drawMouthAndBlush(mood, tearOffset);
         lastMood = mood;
       }
 
-      if (mood === 'ANGRY') {
-        leftBrow.rotation.z = Math.PI / 2 - 0.38;
-        rightBrow.rotation.z = Math.PI / 2 + 0.38;
+      // Ekspresi alis manusiawi
+      if (mood === 'ANGRY' || mood === 'PAIN') {
+        leftBrow.rotation.z = Math.PI / 2 - 0.42;
+        rightBrow.rotation.z = Math.PI / 2 + 0.42;
         leftBrow.position.y = 0.13;
         rightBrow.position.y = 0.13;
       } else if (mood === 'CRY') {
-        leftBrow.rotation.z = Math.PI / 2 + 0.32;
-        rightBrow.rotation.z = Math.PI / 2 - 0.32;
+        leftBrow.rotation.z = Math.PI / 2 + 0.34;
+        rightBrow.rotation.z = Math.PI / 2 - 0.34;
         leftBrow.position.y = 0.15;
+        rightBrow.position.y = 0.15;
+      } else if (mood === 'CURIOUS') {
+        leftBrow.rotation.z = Math.PI / 2 + 0.22;
+        rightBrow.rotation.z = Math.PI / 2 - 0.05;
+        leftBrow.position.y = 0.18;
         rightBrow.position.y = 0.15;
       } else {
         leftBrow.rotation.z = Math.PI / 2 + 0.08;
@@ -649,7 +824,7 @@ export default function LiveMascot() {
         rightBrow.position.y = 0.16;
       }
 
-      const isEyeClosed = mood === 'SLEEP' || blink;
+      const isEyeClosed = mood === 'SLEEP' || mood === 'PAIN' || blink;
       [leftEye, rightEye].forEach((eye) => {
         eye.eyeball.visible = !isEyeClosed;
         eye.pupilGroup.visible = !isEyeClosed;
@@ -658,35 +833,44 @@ export default function LiveMascot() {
         eye.pupilGroup.position.y = -smoothLookY * 0.025;
       });
 
-      angerMark.visible = mood === 'ANGRY';
-      if (angerMark.visible) {
-        angerMark.rotation.y += dt * 5;
-        angerMark.scale.setScalar(1 + Math.sin(clock * 12) * 0.15);
+      statusMark.visible = mood === 'ANGRY' || mood === 'PAIN';
+      if (statusMark.visible) {
+        statusMark.rotation.y += dt * 6;
+        statusMark.scale.setScalar(1 + Math.sin(clock * 14) * 0.18);
       }
 
-      // Rotasi tubuh alami (fokus ke arah aktivitas sendiri, sesekali saja melirik kursor)
+      // Rotasi & Bahasa Tubuh Manusiawi
       let targetRotY = 0;
       if (act === 'CLIMB') {
         targetRotY = Math.PI;
-      } else if (act === 'WALK' || act === 'CHASE_CURSOR') {
+      } else if (act === 'WALK' || act === 'TINKER_ICON') {
         targetRotY = dirRef.current * 0.56;
-      } else if (shouldTrackCursor) {
+      } else if (shouldGlance) {
         targetRotY = smoothLookX * 0.35;
       } else {
-        targetRotY = Math.sin(clock * 0.8) * 0.12;
+        targetRotY = Math.sin(clock * 0.7) * 0.14;
       }
       root.rotation.y += (targetRotY - root.rotation.y) * 0.14;
 
       if (act === 'CLIMB') {
         headGroup.rotation.y = 0;
         headGroup.rotation.x = -0.28;
+        headGroup.rotation.z = 0;
       } else if (act === 'SLEEP') {
         headGroup.rotation.y = 0.1;
-        headGroup.rotation.x = 0.28;
-        headGroup.rotation.z = 0.22;
-      } else if (shouldTrackCursor) {
+        headGroup.rotation.x = 0.3;
+        headGroup.rotation.z = 0.24;
+      } else if (mood === 'PAIN') {
+        headGroup.rotation.y = Math.sin(clock * 18) * 0.16;
+        headGroup.rotation.x = 0.24;
+        headGroup.rotation.z = -0.18;
+      } else if (mood === 'CURIOUS') {
         headGroup.rotation.y += (smoothLookX * 0.45 - headGroup.rotation.y) * 0.18;
-        headGroup.rotation.x += (smoothLookY * 0.32 - headGroup.rotation.x) * 0.18;
+        headGroup.rotation.x += (smoothLookY * 0.3 - headGroup.rotation.x) * 0.18;
+        headGroup.rotation.z = 0.22; // Kepala miring kepo!
+      } else if (shouldGlance) {
+        headGroup.rotation.y += (smoothLookX * 0.42 - headGroup.rotation.y) * 0.18;
+        headGroup.rotation.x += (smoothLookY * 0.3 - headGroup.rotation.x) * 0.18;
         headGroup.rotation.z = Math.sin(clock * 2.2) * 0.04;
       } else {
         headGroup.rotation.y += (Math.sin(clock * 0.9) * 0.14 - headGroup.rotation.y) * 0.12;
@@ -694,8 +878,9 @@ export default function LiveMascot() {
         headGroup.rotation.z = Math.sin(clock * 2.0) * 0.04;
       }
 
-      if (act === 'WALK' || act === 'CHASE_CURSOR') {
-        const freq = act === 'CHASE_CURSOR' ? 16 : 9;
+      // Gerakan Tangan & Kaki sesuai Sifat/Mood
+      if (act === 'WALK') {
+        const freq = mood === 'PLAYFUL' ? 14 : mood === 'MATURE' ? 7 : 9.5;
         const swing = Math.sin(clock * freq) * 0.65;
         leftLeg.rotation.x = swing;
         rightLeg.rotation.x = -swing;
@@ -703,18 +888,46 @@ export default function LiveMascot() {
         rightArm.rotation.x = swing * 0.8;
         leftArm.rotation.z = -0.18;
         rightArm.rotation.z = 0.18;
-        bodyGroup.position.y = -0.24 + Math.abs(Math.sin(clock * freq)) * 0.04;
+        const hop = mood === 'PLAYFUL' ? Math.abs(Math.sin(clock * freq)) * 0.09 : Math.abs(Math.sin(clock * freq)) * 0.04;
+        bodyGroup.position.y = -0.24 + hop;
+      } else if (act === 'TINKER_ICON') {
+        // Kedua tangan meraih ke depan & menarik-narik ikon!
+        leftLeg.rotation.x = 0.12;
+        rightLeg.rotation.x = -0.12;
+        leftArm.rotation.x = -1.65 + Math.sin(clock * 22) * 0.35;
+        rightArm.rotation.x = -1.65 - Math.sin(clock * 22) * 0.35;
+        leftArm.rotation.z = 0.12;
+        rightArm.rotation.z = -0.12;
+        bodyGroup.position.y = -0.24 + Math.abs(Math.sin(clock * 11)) * 0.04;
       } else if (act === 'CLIMB') {
         const climbSwing = Math.sin(clock * 11) * 0.75;
         leftArm.rotation.x = -2.3 + climbSwing * 0.5;
         rightArm.rotation.x = -2.3 - climbSwing * 0.5;
         leftLeg.rotation.x = -climbSwing * 0.6;
         rightLeg.rotation.x = climbSwing * 0.6;
+      } else if (act === 'RECOVER_PAIN') {
+        // Tangan kanan memegangi kepala kesakitan!
+        leftLeg.rotation.x = -1.2;
+        rightLeg.rotation.x = -1.2;
+        rightArm.rotation.x = -2.55;
+        rightArm.rotation.z = -0.35;
+        leftArm.rotation.x = -0.2;
+        leftArm.rotation.z = -0.25;
+        bodyGroup.position.y = -0.29;
       } else if (act === 'SIT' || act === 'SLEEP') {
-        leftLeg.rotation.x = -1.25 + Math.sin(clock * 2.5) * 0.14;
-        rightLeg.rotation.x = -1.25 - Math.sin(clock * 2.5) * 0.14;
-        leftArm.rotation.x = mood === 'ANGRY' ? -0.45 : -0.15;
-        rightArm.rotation.x = mood === 'ANGRY' ? -0.45 : -0.15;
+        leftLeg.rotation.x = -1.25 + Math.sin(clock * 2.5) * 0.12;
+        rightLeg.rotation.x = -1.25 - Math.sin(clock * 2.5) * 0.12;
+        if (mood === 'MATURE') {
+          // Gaya dewasa: satu tangan santai, kepala sesekali mengangguk bijak
+          leftArm.rotation.x = -0.35;
+          rightArm.rotation.x = -0.1;
+        } else if (mood === 'ANGRY') {
+          leftArm.rotation.x = -0.55;
+          rightArm.rotation.x = -0.55;
+        } else {
+          leftArm.rotation.x = -0.15;
+          rightArm.rotation.x = -0.15;
+        }
         leftArm.rotation.z = -0.26;
         rightArm.rotation.z = 0.26;
         bodyGroup.position.y = -0.29 + Math.sin(clock * 2.2) * 0.02;
@@ -725,9 +938,12 @@ export default function LiveMascot() {
         rightLeg.rotation.x = -Math.sin(clock * 18) * 0.5;
       }
 
-      // Bayangan pijak selalu tampil saat menempel di garis lantai maupun garis kolom!
       contactShadow.visible =
-        act === 'WALK' || act === 'CHASE_CURSOR' || act === 'SIT' || act === 'SLEEP';
+        act === 'WALK' ||
+        act === 'TINKER_ICON' ||
+        act === 'SIT' ||
+        act === 'SLEEP' ||
+        act === 'RECOVER_PAIN';
       if (contactShadow.visible) {
         const bounceScale = act === 'WALK' ? 1 - Math.abs(Math.sin(clock * 9)) * 0.14 : 1;
         contactShadow.scale.set(1.15 * bounceScale, 0.55 * bounceScale, 1);
@@ -748,13 +964,18 @@ export default function LiveMascot() {
 
     return () => {
       cancelAnimationFrame(rafId);
-      window.removeEventListener('mousemove', onMouseMove);
+      window.removeEventListener('mousemove', registerUserActivity);
+      window.removeEventListener('keydown', registerUserActivity);
+      window.removeEventListener('scroll', registerUserActivity);
+      window.removeEventListener('click', registerUserActivity);
+      if (tinkerIconRef.current) tinkerIconRef.current.style.transform = '';
       renderer.dispose();
     };
   }, [mounted, visible]);
 
   const handlePointerDown = (e: React.PointerEvent) => {
     e.preventDefault();
+    userLastActiveRef.current = Date.now();
 
     clickCountRef.current += 1;
     if (clickResetTimerRef.current) clearTimeout(clickResetTimerRef.current);
@@ -780,13 +1001,14 @@ export default function LiveMascot() {
 
     const onMove = (ev: PointerEvent) => {
       const nx = Math.max(0, Math.min(window.innerWidth - SIZE, ev.clientX - dragOffsetRef.current.x));
-      const ny = Math.max(40, Math.min(window.innerHeight - SIZE, ev.clientY - dragOffsetRef.current.y));
+      const ny = Math.max(0, Math.min(window.innerHeight - SIZE, ev.clientY - dragOffsetRef.current.y));
       posRef.current = { x: nx, y: ny };
     };
 
     const onUp = () => {
       window.removeEventListener('pointermove', onMove);
       window.removeEventListener('pointerup', onUp);
+      fallStartYRef.current = posRef.current.y;
       actionRef.current = 'FALL';
       stateTimerRef.current = 0;
     };
@@ -797,7 +1019,9 @@ export default function LiveMascot() {
 
   if (!mounted) return null;
 
-  const badgeDotClass = visible ? 'w-2 h-2 rounded-full bg-emerald-500 animate-pulse' : 'w-2 h-2 rounded-full bg-zinc-300';
+  const badgeDotClass = visible
+    ? 'w-2 h-2 rounded-full bg-emerald-500 animate-pulse'
+    : 'w-2 h-2 rounded-full bg-zinc-300';
   const initialTransform = ['translate3d(', posRef.current.x, 'px, ', posRef.current.y, 'px, 0)'].join('');
 
   return (
@@ -822,7 +1046,7 @@ export default function LiveMascot() {
             width: SIZE,
             height: SIZE,
           }}
-          className="fixed top-0 left-0 z-50 select-none cursor-grab active:cursor-grabbing touch-none"
+          className="fixed top-0 left-0 z-30 select-none cursor-grab active:cursor-grabbing touch-none"
         >
           {bubble && (
             <div className="absolute -top-9 left-1/2 -translate-x-1/2 whitespace-nowrap px-2.5 py-1 rounded-xl bg-zinc-900 text-white text-[11px] font-medium shadow-lg pointer-events-none animate-bounce">
