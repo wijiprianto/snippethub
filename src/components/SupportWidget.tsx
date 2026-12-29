@@ -1,5 +1,7 @@
 'use client';
 
+import { MascotAvatarFace } from '@/components/MascotAvatarFace';
+
 import React, { useState, useRef, useEffect } from 'react';
 import { usePathname } from 'next/navigation';
 import {
