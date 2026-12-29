@@ -2,6 +2,7 @@
 
 import React, { Suspense, useEffect, useState } from 'react';
 import Link from 'next/link';
+import { motion } from 'framer-motion';
 import { useParams, useSearchParams } from 'next/navigation';
 import {
   Play,
@@ -365,7 +366,13 @@ function WorkspaceContent() {
 
         <div className="flex-1 min-h-0 grid grid-cols-1 xl:grid-cols-12">
           {/* Column 2: Documentation Reading Pane */}
-          <article className="xl:col-span-5 p-6 space-y-6 overflow-y-auto border-b xl:border-b-0 xl:border-r border-zinc-200 bg-white">
+          <motion.article
+            key={activeBlock.id}
+            initial={{ opacity: 0, y: 6 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
+            className="xl:col-span-5 p-6 space-y-6 overflow-y-auto border-b xl:border-b-0 xl:border-r border-zinc-200 bg-white"
+          >
             <section className="space-y-2">
               <h2 className="text-sm font-semibold text-zinc-950">Overview</h2>
               <p className="text-xs sm:text-[13px] text-zinc-600 leading-relaxed">
@@ -437,7 +444,7 @@ function WorkspaceContent() {
                 </li>
               </ul>
             </section>
-          </article>
+          </motion.article>
 
           {/* Column 3: Code Editor & Live Preview / Output Console */}
           <section className="xl:col-span-7 p-4 sm:p-5 bg-[#F8FAFC] flex flex-col gap-4 min-h-[540px] lg:min-h-0">

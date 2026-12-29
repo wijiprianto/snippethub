@@ -8,6 +8,7 @@ import Footer from '@/components/layout/Footer';
 import CommandPalette from '@/components/layout/CommandPalette';
 
 import SupportWidget from '@/components/SupportWidget';
+import PageTransition from '@/components/PageTransition';
 const inter = Inter({ subsets: ['latin'], variable: '--font-sans' });
 const jetbrainsMono = JetBrains_Mono({
   subsets: ['latin'],
@@ -37,7 +38,7 @@ export default function RootLayout({
         <SessionGuard />
         <TopNavbar />
         <CommandPalette />
-        <div>{children}
+        <div className="min-h-screen flex flex-col"><PageTransition>{children}</PageTransition>
         <Footer /></div>
               <Suspense fallback={null}>
           <SupportWidget />
