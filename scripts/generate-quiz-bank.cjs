@@ -563,9 +563,11 @@ const fileBody = [
   '// Auto-generated expanded quiz bank: 50 questions per (Track x Language x Level)',
   `// Total questions: ${output.length}`,
   '',
-  'export interface ExpandedQuizQuestion {',
+  "import type { CareerTrack } from './csVaultData';",
+  '',
+  'export interface ExpandedQuizQuestion {'
   '  id: string;',
-  '  track: string;',
+  '  track: CareerTrack;',
   '  language: string;',
   "  level: 'Pemula' | 'Menengah' | 'Mahir';",
   '  points: number;',
