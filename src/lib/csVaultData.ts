@@ -330,6 +330,1224 @@ export const QUIZ_QUESTIONS: QuizQuestion[] = [
 ];
 
 export const INITIAL_CS_MODULES: CsModuleItem[] = [
+// === START_COMPREHENSIVE_CURRICULUM ===
+{
+  "id": "LEARN-HTML-01",
+  "slug": "html-pengenalan-dasar-dan-struktur",
+  "track": "Web Development",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "HTML ? Apa Itu HTML & Struktur Dasar Halaman Web",
+  "summary": "Mengenal fungsi HTML sebagai kerangka utama setiap website, anatomi tag pembuka-penutup, serta struktur dokumen HTML5.",
+  "explanation": "HTML (HyperText Markup Language) bukan bahasa pemrograman, melainkan bahasa markah (markup) yang bertugas menyusun kerangka dan makna konten di browser?seperti judul, paragraf, gambar, tautan, dan tombol. Tanpa HTML, browser tidak tahu bagian mana yang menjadi kepala halaman (head) dan mana yang menjadi isi tampilan (body).",
+  "keyTakeaways": [
+    "HTML menyusun struktur semantik halaman web, bukan logika perhitungan.",
+    "Setiap elemen umumnya terdiri dari tag pembuka <tag>, isi konten, dan tag penutup </tag>.",
+    "Tag <head> menyimpan metadata & judul tab, sedangkan <body> berisi elemen yang tampil di layar."
+  ],
+  "language": "html",
+  "cli": "open index.html",
+  "mode": "ui_preview",
+  "stackInfo": "HTML5 ? Tailwind CSS",
+  "tags": [
+    "html",
+    "dasar",
+    "pengenalan",
+    "web",
+    "pemula"
+  ],
+  "code": "<!DOCTYPE html>\n<html lang=\"id\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <title>Belajar HTML Dasar - Snippet.Hub</title>\n  <script src=\"https://cdn.tailwindcss.com\"></script>\n</head>\n<body class=\"bg-slate-950 text-slate-100 p-8 font-sans\">\n  <header class=\"mb-6 border-b border-slate-800 pb-4\">\n    <h1 class=\"text-2xl font-bold text-emerald-400\">Halo, Selamat Datang di HTML!</h1>\n    <p class=\"text-sm text-slate-400\">HTML adalah kerangka tulang punggung seluruh halaman web.</p>\n  </header>\n  <main class=\"space-y-3\">\n    <p>Paragraf ini ditulis menggunakan tag <code>&lt;p&gt;</code>.</p>\n    <a href=\"#mulai\" class=\"inline-block px-4 py-2 bg-emerald-600 rounded-lg text-sm font-semibold\">\n      Mulai Belajar Sintaks\n    </a>\n  </main>\n</body>\n</html>",
+  "annotations": {
+    "1": "Memberi tahu browser bahwa dokumen ini menggunakan standar HTML5 modern.",
+    "2": "Tag akar (root) pembungkus seluruh dokumen; atribut lang=\"id\" menandakan bahasa Indonesia.",
+    "3": "Bagian <head> berisi informasi metadata yang tidak tampil langsung di area konten utama.",
+    "4": "Mengatur encoding karakter UTF-8 agar simbol dan huruf tampil sempurna.",
+    "5": "Menentukan teks judul yang muncul pada tab browser.",
+    "6": "Memuat Tailwind CSS via CDN agar class styling langsung bekerja di preview.",
+    "8": "Bagian <body> berisi semua elemen visual yang dilihat pengguna di layar.",
+    "9": "Tag semantik <header> untuk bagian kepala halaman.",
+    "10": "Heading utama (<h1>) ? sebaiknya hanya ada satu per halaman untuk SEO yang baik.",
+    "11": "Tag <p> digunakan untuk membuat blok paragraf teks.",
+    "13": "Tag <main> menandai konten inti utama dari halaman web.",
+    "15": "Tag <a> (anchor) membuat tautan/link yang dapat diklik menuju alamat href."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-HTML-02",
+  "slug": "html-sintaks-teks-list-dan-media",
+  "track": "Web Development",
+  "domain": "2. Sintaks Inti & Elemen Konten",
+  "title": "HTML ? Sintaks Teks, Daftar (List), Gambar & Tabel",
+  "summary": "Memahami aturan atribut HTML, perbedaan daftar berurutan (<ol>) dan tak berurutan (<ul>), penyisipan gambar, serta tabel data.",
+  "explanation": "Sintaks HTML bekerja menggunakan pasangan tag dan atribut di dalam tag pembuka (misalnya src, alt, href, class). Untuk menyajikan data terstruktur, HTML menyediakan elemen list (ul/ol/li), gambar (img), dan tabel (table/thead/tbody/tr/td).",
+  "keyTakeaways": [
+    "Atribut ditulis di dalam tag pembuka dengan format nama=\"nilai\".",
+    "Tag <img> bersifat self-closing (tidak punya tag penutup) dan wajib memiliki atribut alt.",
+    "Gunakan <ul> untuk daftar poin tanpa urutan dan <ol> untuk langkah berurutan."
+  ],
+  "language": "html",
+  "cli": "open elements.html",
+  "mode": "ui_preview",
+  "stackInfo": "HTML5 ? Semantic Elements",
+  "tags": [
+    "html",
+    "sintaks",
+    "tabel",
+    "list",
+    "pemula"
+  ],
+  "code": "<div class=\"p-6 bg-slate-900 text-slate-100 rounded-xl space-y-5\">\n  <section>\n    <h2 class=\"text-lg font-bold text-orange-400\">1. Daftar Bahasa Web</h2>\n    <ul class=\"list-disc pl-5 text-sm text-slate-300 mt-1\">\n      <li><strong>HTML</strong> ? Menyusun struktur konten</li>\n      <li><strong>CSS</strong> ? Mengatur tampilan & tata letak</li>\n      <li><strong>JavaScript</strong> ? Menambahkan logika interaktif</li>\n    </ul>\n  </section>\n\n  <section>\n    <h2 class=\"text-lg font-bold text-orange-400\">2. Tabel Ringkasan Tag</h2>\n    <table class=\"w-full text-left text-sm border border-slate-700 mt-2\">\n      <thead class=\"bg-slate-800 text-emerald-400\">\n        <tr><th class=\"p-2\">Tag</th><th class=\"p-2\">Kegunaan</th></tr>\n      </thead>\n      <tbody>\n        <tr class=\"border-t border-slate-700\"><td class=\"p-2 font-mono\">&lt;div&gt;</td><td class=\"p-2\">Wadah blok umum</td></tr>\n        <tr class=\"border-t border-slate-700\"><td class=\"p-2 font-mono\">&lt;span&gt;</td><td class=\"p-2\">Wadah teks sebaris (inline)</td></tr>\n      </tbody>\n    </table>\n  </section>\n</div>",
+  "annotations": {
+    "1": "Tag <div> adalah kontainer blok generik untuk mengelompokkan elemen.",
+    "4": "<ul> (Unordered List) membuat daftar berpoin (bullet).",
+    "5": "<li> (List Item) adalah tiap butir di dalam daftar; <strong> memberi penekanan tebal.",
+    "13": "<table> memulai struktur tabel dua dimensi (baris dan kolom).",
+    "14": "<thead> mengelompokkan baris judul kolom tabel.",
+    "15": "<tr> (Table Row) adalah satu baris tabel; <th> (Table Header) adalah sel judul.",
+    "18": "<td> (Table Data) adalah sel isi data pada baris tabel."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-HTML-03",
+  "slug": "html-formulir-input-dan-validasi",
+  "track": "Web Development",
+  "domain": "3. Interaksi Pengguna & Formulir",
+  "title": "HTML ? Formulir (<form>), Tipe Input & Validasi Bawaan",
+  "summary": "Cara menangkap masukan pengguna menggunakan form, label, berbagai tipe input, dropdown select, serta validasi HTML5 tanpa JavaScript.",
+  "explanation": "Formulir (<form>) adalah jembatan komunikasi dua arah antara pengguna dan aplikasi web?mulai dari halaman login, pendaftaran OTP, hingga pencarian data. HTML5 sudah menyediakan validasi bawaan seperti required, type=\"email\", dan minLength.",
+  "keyTakeaways": [
+    "Hubungkan <label for=\"id\"> dengan <input id=\"id\"> agar mudah diklik dan ramah aksesibilitas.",
+    "Atribut name pada input adalah kunci nama data saat formulir dikirim ke server.",
+    "Atribut required dan type=\"email\" mencegah pengiriman jika format belum valid."
+  ],
+  "language": "html",
+  "cli": "open form.html",
+  "mode": "ui_preview",
+  "stackInfo": "HTML5 Forms ? Validation",
+  "tags": [
+    "html",
+    "form",
+    "input",
+    "validasi",
+    "menengah"
+  ],
+  "code": "<form class=\"max-w-md p-6 bg-slate-900 text-slate-100 rounded-xl border border-slate-800 space-y-4\">\n  <h2 class=\"text-lg font-bold text-emerald-400\">Formulir Pendaftaran Cepat</h2>\n  <div>\n    <label for=\"email\" class=\"block text-xs text-slate-400 mb-1\">Alamat Email</label>\n    <input id=\"email\" name=\"email\" type=\"email\" required placeholder=\"nama@domain.com\"\n      class=\"w-full px-3 py-2 rounded bg-slate-950 border border-slate-700 text-sm\" />\n  </div>\n  <div>\n    <label for=\"role\" class=\"block text-xs text-slate-400 mb-1\">Fokus Belajar</label>\n    <select id=\"role\" name=\"role\" class=\"w-full px-3 py-2 rounded bg-slate-950 border border-slate-700 text-sm\">\n      <option value=\"web\">Web Development</option>\n      <option value=\"cyber\">Cyber Security</option>\n      <option value=\"backend\">Backend & Cloud</option>\n    </select>\n  </div>\n  <button type=\"submit\" class=\"w-full py-2 bg-emerald-600 hover:bg-emerald-500 rounded font-semibold text-sm\">\n    Kirim Data\n  </button>\n</form>",
+  "annotations": {
+    "1": "Tag <form> membungkus seluruh kontrol masukan yang akan dikirim bersamaan.",
+    "4": "Tag <label> menjelaskan fungsi kolom input kepada pengguna maupun screen reader.",
+    "5": "type=\"email\" memvalidasi format @ secara otomatis; required mewajibkan kolom diisi.",
+    "10": "Tag <select> membuat menu dropdown pilihan.",
+    "11": "Tag <option> mendefinisikan setiap opsi dan nilai (value) yang dikirim.",
+    "16": "type=\"submit\" memicu pengiriman formulir ketika tombol diklik."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-HTML-04",
+  "slug": "html-layout-modern-flexbox-grid-semantik",
+  "track": "Web Development",
+  "domain": "4. Arsitektur UI & Tata Letak Modern",
+  "title": "HTML + Tailwind ? Tata Letak Responsif Grid, Flexbox & Aksesibilitas",
+  "summary": "Membangun tata letak dashboard modern menggunakan struktur semantik HTML5, CSS Flexbox, dan CSS Grid responsif.",
+  "explanation": "Pada aplikasi web skala produksi, struktur HTML tidak boleh penuh dengan <div> acak (\"div soup\"). Kombinasi tag semantik (<nav>, <article>, <aside>, <footer>) dengan sistem tata letak Grid dan Flexbox membuat halaman rapi di layar HP maupun desktop sekaligus mudah dirawat.",
+  "keyTakeaways": [
+    "Gunakan Flexbox untuk penyusunan satu dimensi (baris navbar atau kolom sejajar).",
+    "Gunakan CSS Grid untuk tata letak dua dimensi seperti kartu katalog multi-kolom.",
+    "Tambahkan atribut aria-label pada tombol ikon agar aksesibel."
+  ],
+  "language": "html",
+  "cli": "open layout.html",
+  "mode": "ui_preview",
+  "stackInfo": "HTML5 ? CSS Grid & Flexbox",
+  "tags": [
+    "html",
+    "tailwind",
+    "grid",
+    "flexbox",
+    "mahir"
+  ],
+  "code": "<div class=\"p-6 bg-slate-950 text-slate-100 rounded-xl space-y-6\">\n  <nav aria-label=\"Navigasi Utama\" class=\"flex items-center justify-between bg-slate-900 px-4 py-3 rounded-lg border border-slate-800\">\n    <span class=\"font-bold text-emerald-400\">Snippet.Hub</span>\n    <span class=\"text-xs px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-300\">9 Bahasa Aktif</span>\n  </nav>\n\n  <section class=\"grid grid-cols-1 md:grid-cols-3 gap-4\">\n    <article class=\"p-4 bg-slate-900 rounded-lg border border-slate-800\">\n      <h3 class=\"font-semibold text-orange-400\">Frontend</h3>\n      <p class=\"text-xs text-slate-400 mt-1\">HTML, CSS, dan React TSX untuk antarmuka interaktif.</p>\n    </article>\n    <article class=\"p-4 bg-slate-900 rounded-lg border border-slate-800\">\n      <h3 class=\"font-semibold text-cyan-400\">Backend</h3>\n      <p class=\"text-xs text-slate-400 mt-1\">Go, Python, dan SQL untuk API berkecepatan tinggi.</p>\n    </article>\n    <article class=\"p-4 bg-slate-900 rounded-lg border border-slate-800\">\n      <h3 class=\"font-semibold text-emerald-400\">DevOps</h3>\n      <p class=\"text-xs text-slate-400 mt-1\">Bash CLI dan otomasi server Linux.</p>\n    </article>\n  </section>\n</div>",
+  "annotations": {
+    "2": "Tag <nav> menandai area navigasi utama; class \"flex justify-between\" memisahkan logo ke kiri dan badge ke kanan.",
+    "7": "CSS Grid responsif: 1 kolom di layar kecil (grid-cols-1) dan otomatis 3 kolom di layar menengah ke atas (md:grid-cols-3).",
+    "8": "Tag <article> merepresentasikan blok konten mandiri yang dapat berdiri sendiri."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-TSX-01",
+  "slug": "tsx-pengenalan-react-dan-jsx",
+  "track": "Web Development",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "React (TSX) ? Apa Itu TypeScript + JSX & Komponen Pertama",
+  "summary": "Memahami apa itu React, mengapa menggabungkan TypeScript dengan sintaks mirip HTML (TSX), dan cara kerja komponen UI.",
+  "explanation": "React adalah pustaka JavaScript untuk membangun antarmuka pengguna (UI) berbasis komponen yang dapat digunakan ulang. Ekstensi .tsx berarti file tersebut menggunakan TypeScript (untuk keamanan tipe data) sekaligus JSX (sintaks yang mengizinkan penulisan tag mirip HTML langsung di dalam fungsi JavaScript).",
+  "keyTakeaways": [
+    "Komponen React adalah fungsi JavaScript/TypeScript yang mengembalikan tampilan UI (JSX).",
+    "Nama komponen React wajib diawali huruf kapital (misalnya KartuProfil).",
+    "Ekspresi TypeScript/JavaScript disisipkan di dalam JSX menggunakan tanda kurung kurawal { }."
+  ],
+  "language": "tsx",
+  "cli": "npx tsx component.tsx",
+  "mode": "ui_preview",
+  "stackInfo": "React 19 ? TypeScript ? TSX",
+  "tags": [
+    "tsx",
+    "react",
+    "typescript",
+    "dasar",
+    "pemula"
+  ],
+  "code": "import React from 'react';\n\nexport default function SalamKomponen() {\n  const platform: string = 'Snippet.Hub';\n  const tahun: number = 2026;\n\n  return (\n    <div className=\"p-6 bg-slate-900 text-slate-100 rounded-xl border border-slate-800\">\n      <h1 className=\"text-xl font-bold text-sky-400\">Selamat Datang di {platform}</h1>\n      <p className=\"text-sm text-slate-300 mt-2\">\n        Komponen React TSX ini dirender pada tahun {tahun}.\n      </p>\n    </div>\n  );\n}",
+  "annotations": {
+    "1": "Mengimpor pustaka inti React agar sintaks JSX dikenali.",
+    "3": "Mendeklarasikan komponen fungsi bernama SalamKomponen yang diekspor sebagai default.",
+    "4": "Mendefinisikan variabel bertipe string secara eksplisit menggunakan TypeScript.",
+    "5": "Mendefinisikan variabel bertipe number (angka).",
+    "7": "Perintah return mengembalikan struktur JSX yang akan dirender ke DOM.",
+    "8": "Di JSX, atribut HTML \"class\" ditulis sebagai \"className\" karena \"class\" adalah kata kunci JavaScript.",
+    "9": "Kurung kurawal {platform} menyisipkan nilai variabel TypeScript ke dalam tampilan HTML."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-TSX-02",
+  "slug": "tsx-props-dan-interface-typescript",
+  "track": "Web Development",
+  "domain": "2. Sintaks Inti & Tipe Data Komponen",
+  "title": "React (TSX) ? Mengirim Data Antar Komponen dengan Props & Interface",
+  "summary": "Belajar mendefinisikan kontrak tipe data menggunakan interface TypeScript dan mengirimkannya sebagai Props ke komponen anak.",
+  "explanation": "Props (Properties) adalah parameter yang dikirim dari komponen induk ke komponen anak agar satu komponen dapat menampilkan data berbeda-beda secara dinamis. Dengan TypeScript interface, editor langsung memberi peringatan jika ada prop yang lupa diisi atau salah tipe data.",
+  "keyTakeaways": [
+    "Props bersifat read-only (hanya dibaca) oleh komponen penerima.",
+    "Gunakan interface untuk mendokumentasikan bentuk data yang diterima komponen.",
+    "Tanda tanya (?) pada properti interface menandakan prop bersifat opsional."
+  ],
+  "language": "tsx",
+  "cli": "npx tsx props.tsx",
+  "mode": "ui_preview",
+  "stackInfo": "TypeScript Interface ? Props",
+  "tags": [
+    "tsx",
+    "props",
+    "interface",
+    "typescript",
+    "pemula"
+  ],
+  "code": "import React from 'react';\n\ninterface KartuBahasaProps {\n  nama: string;\n  tingkat: 'Pemula' | 'Menengah' | 'Mahir';\n  deskripsi?: string;\n}\n\nfunction KartuBahasa({ nama, tingkat, deskripsi = 'Siap dipelajari di sandbox.' }: KartuBahasaProps) {\n  return (\n    <div className=\"p-4 bg-slate-900 border border-slate-800 rounded-lg\">\n      <div className=\"flex justify-between items-center\">\n        <h3 className=\"font-bold text-sky-400\">{nama}</h3>\n        <span className=\"text-xs px-2 py-0.5 rounded bg-sky-500/10 text-sky-300\">{tingkat}</span>\n      </div>\n      <p className=\"text-xs text-slate-400 mt-2\">{deskripsi}</p>\n    </div>\n  );\n}\n\nexport default function App() {\n  return (\n    <div className=\"p-4 space-y-3 bg-slate-950 text-white\">\n      <KartuBahasa nama=\"TypeScript\" tingkat=\"Pemula\" deskripsi=\"JavaScript dengan sistem tipe statis.\" />\n      <KartuBahasa nama=\"Go (Golang)\" tingkat=\"Menengah\" />\n    </div>\n  );\n}",
+  "annotations": {
+    "3": "Mendefinisikan kontrak tipe data untuk props komponen KartuBahasa.",
+    "5": "Union Type membatasi nilai prop tingkat hanya boleh salah satu dari 3 pilihan teks tersebut.",
+    "6": "Tanda ? menandakan prop deskripsi tidak wajib diisi saat komponen dipanggil.",
+    "9": "Destructuring props langsung di parameter fungsi sekaligus memberi nilai default pada deskripsi.",
+    "24": "Memanggil komponen KartuBahasa dengan mengirim seluruh props.",
+    "25": "Memanggil komponen tanpa prop deskripsi sehingga nilai default otomatis dipakai."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-TSX-03",
+  "slug": "tsx-state-useState-dan-event-handling",
+  "track": "Web Development",
+  "domain": "3. Interaktivitas & State Management",
+  "title": "React (TSX) ? Mengelola Data Dinamis dengan useState & Event Handler",
+  "summary": "Memahami cara membuat komponen bereaksi terhadap klik tombol atau ketikan pengguna menggunakan hook useState.",
+  "explanation": "Variabel biasa di dalam fungsi React tidak akan memperbarui tampilan layar ketika nilainya berubah. Untuk menyimpan data yang dapat berubah dan memicu render ulang UI otomatis, React menyediakan hook useState.",
+  "keyTakeaways": [
+    "useState mengembalikan pasangan [nilaiSaatIni, fungsiPengubah].",
+    "Jangan pernah mengubah state secara langsung (mis. count = 5); selalu gunakan setter-nya (setCount(5)).",
+    "Event klik ditulis menggunakan camelCase: onClick={() => ...}."
+  ],
+  "language": "tsx",
+  "cli": "npx tsx state.tsx",
+  "mode": "ui_preview",
+  "stackInfo": "React Hooks ? useState",
+  "tags": [
+    "tsx",
+    "usestate",
+    "hooks",
+    "event",
+    "menengah"
+  ],
+  "code": "import React, { useState } from 'react';\n\nexport default function PenghitungBelajar() {\n  const [modulSelesai, setModulSelesai] = useState<number>(0);\n\n  return (\n    <div className=\"p-6 bg-slate-900 text-slate-100 rounded-xl border border-slate-800 space-y-4\">\n      <h2 className=\"text-lg font-bold text-sky-400\">Progres Modul Hari Ini</h2>\n      <p className=\"text-3xl font-mono font-bold text-emerald-400\">{modulSelesai} Modul</p>\n      <div className=\"flex gap-2\">\n        <button\n          onClick={() => setModulSelesai((prev) => prev + 1)}\n          className=\"px-4 py-2 bg-sky-600 hover:bg-sky-500 rounded text-sm font-semibold\"\n        >\n          + Tandai Selesai\n        </button>\n        <button\n          onClick={() => setModulSelesai(0)}\n          className=\"px-4 py-2 bg-slate-800 hover:bg-slate-700 rounded text-sm\"\n        >\n          Reset\n        </button>\n      </div>\n    </div>\n  );\n}",
+  "annotations": {
+    "1": "Mengimpor hook useState dari pustaka React.",
+    "4": "Menginisialisasi state bertipe number dengan nilai awal 0.",
+    "12": "Menggunakan callback (prev => prev + 1) agar pembaruan nilai selalu akurat berdasarkan state terbaru.",
+    "18": "Mereset kembali state modulSelesai ke 0 saat tombol Reset diklik."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-TSX-04",
+  "slug": "tsx-useEffect-fetch-api-dan-rendering-list",
+  "track": "Web Development",
+  "domain": "4. Siklus Hidup & Integrasi API",
+  "title": "React (TSX) ? Mengambil Data API (useEffect) & Rendering List (.map)",
+  "summary": "Pola standar mengambil data asinkron dari API eksternal saat komponen dimuat, menangani status loading, dan merender daftar item.",
+  "explanation": "Pada aplikasi nyata, data diambil dari server menggunakan fetch di dalam useEffect. Penggunaan .map() mengubah array data menjadi elemen UI, dengan atribut wajib key agar React melacak perubahan setiap item secara efisien.",
+  "keyTakeaways": [
+    "Array dependensi kosong [] pada useEffect memastikan efek hanya berjalan satu kali saat komponen pertama kali muncul.",
+    "Selalu sediakan state loading dan error untuk pengalaman pengguna yang baik.",
+    "Setiap elemen hasil .map() wajib memiliki atribut key unik."
+  ],
+  "language": "tsx",
+  "cli": "npx tsx fetch.tsx",
+  "mode": "ui_preview",
+  "stackInfo": "useEffect ? Async Fetch ? List",
+  "tags": [
+    "tsx",
+    "useeffect",
+    "api",
+    "map",
+    "mahir"
+  ],
+  "code": "import React, { useEffect, useState } from 'react';\n\ninterface RepoItem {\n  id: number;\n  name: string;\n  language: string;\n}\n\nexport default function DaftarProyek() {\n  const [items, setItems] = useState<RepoItem[]>([]);\n  const [loading, setLoading] = useState<boolean>(true);\n\n  useEffect(() => {\n    const timer = setTimeout(() => {\n      setItems([\n        { id: 1, name: 'snippethub', language: 'TypeScript' },\n        { id: 2, name: 'nori-bot', language: 'Go' },\n        { id: 3, name: 'krsscheduler', language: 'Next.js' },\n      ]);\n      setLoading(false);\n    }, 300);\n    return () => clearTimeout(timer);\n  }, []);\n\n  if (loading) return <div className=\"p-4 text-sky-400 text-sm\">Memuat daftar proyek...</div>;\n\n  return (\n    <ul className=\"p-4 bg-slate-900 text-slate-100 rounded-xl space-y-2\">\n      {items.map((item) => (\n        <li key={item.id} className=\"flex justify-between p-3 bg-slate-950 rounded border border-slate-800\">\n          <span className=\"font-mono text-sm font-semibold\">{item.name}</span>\n          <span className=\"text-xs text-sky-400\">{item.language}</span>\n        </li>\n      ))}\n    </ul>\n  );\n}",
+  "annotations": {
+    "3": "Mendefinisikan bentuk objek data proyek menggunakan TypeScript interface.",
+    "13": "useEffect menjalankan efek samping setelah render; [] berarti hanya dijalankan sekali saat mount.",
+    "22": "Fungsi cleanup clearTimeout mencegah kebocoran memori jika komponen ditutup sebelum selesai.",
+    "25": "Conditional rendering menampilkan pesan loading selama data belum siap.",
+    "29": "Metode .map() memetakan setiap objek dalam array items menjadi komponen <li> dengan key={item.id}."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-PY-01",
+  "slug": "python-pengenalan-dasar-dan-sintaks",
+  "track": "Logic & Algorithms",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Python 3 ? Apa Itu Python, Aturan Indentasi & Variabel Dasar",
+  "summary": "Mengenal bahasa pemrograman Python yang ramah pemula, aturan indentasi sebagai pengganti kurung kurawal, serta variabel dinamis.",
+  "explanation": "Python adalah bahasa pemrograman tingkat tinggi yang terkenal karena sintaksnya yang bersih dan menyerupai bahasa manusia. Python digunakan secara luas di bidang Backend Web, Data Science, Kecerdasan Buatan (AI), hingga otomasi Cyber Security. Ciri khas utama Python adalah penggunaan spasi menjorok ke dalam (indentasi) untuk menandai blok kode.",
+  "keyTakeaways": [
+    "Python menggunakan indentasi (4 spasi), bukan kurung kurawal { }, untuk memisahkan blok kode.",
+    "Tipe data variabel ditentukan otomatis saat nilai diberikan (Dynamic Typing).",
+    "Gunakan f-string (f\"Halo {nama}\") untuk menyisipkan variabel ke dalam teks dengan rapi."
+  ],
+  "language": "python",
+  "cli": "python3 dasar.py",
+  "mode": "terminal_run",
+  "stackInfo": "Python 3.10 ? Core Syntax",
+  "tags": [
+    "python",
+    "dasar",
+    "pengenalan",
+    "variabel",
+    "pemula"
+  ],
+  "code": "# Komentar diawali tanda pagar (#) dan tidak dieksekusi oleh Python\nnama_platform = \"Snippet.Hub\"\njumlah_bahasa = 9\nrating_user = 4.95\naktif = True\n\nprint(f\"Platform: {nama_platform}\")\nprint(f\"Total Bahasa: {jumlah_bahasa} | Rating: {rating_user} | Aktif: {aktif}\")\nprint(\"Tipe data jumlah_bahasa:\", type(jumlah_bahasa))",
+  "annotations": {
+    "1": "Komentar satu baris untuk catatan penjelasan kode.",
+    "2": "Variabel bertipe str (string / teks).",
+    "3": "Variabel bertipe int (integer / bilangan bulat).",
+    "4": "Variabel bertipe float (bilangan desimal).",
+    "5": "Variabel bertipe bool (boolean: True atau False dengan huruf awal kapital).",
+    "7": "Fungsi print() mencetak output ke terminal; huruf f di depan string mengaktifkan f-string.",
+    "9": "Fungsi bawaan type() memeriksa tipe data dari sebuah variabel."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-PY-02",
+  "slug": "python-percabangan-dan-perulangan",
+  "track": "Logic & Algorithms",
+  "domain": "2. Kontrol Alur & Logika",
+  "title": "Python 3 ? Percabangan (if/elif/else) & Perulangan (for/while)",
+  "summary": "Mengatur alur keputusan program menggunakan if/elif/else serta mengulang proses secara efisien dengan for loop dan range().",
+  "explanation": "Setiap program membutuhkan logika pengambilan keputusan dan pengulangan tugas. Di Python, percabangan menggunakan kata kunci if, elif (else if), dan else yang diakhiri tanda titik dua (:).",
+  "keyTakeaways": [
+    "Setiap baris kondisi if, elif, else, for, dan while wajib diakhiri titik dua (:).",
+    "Fungsi range(1, 6) menghasilkan urutan angka mulai dari 1 sampai 5 (batas atas tidak ikut).",
+    "Operator logika di Python ditulis dengan kata bahasa Inggris: and, or, not."
+  ],
+  "language": "python",
+  "cli": "python3 kontrol_alur.py",
+  "mode": "terminal_run",
+  "stackInfo": "Python 3.10 ? Control Flow",
+  "tags": [
+    "python",
+    "if-else",
+    "loop",
+    "for",
+    "pemula"
+  ],
+  "code": "skor_kuis = 85\n\nif skor_kuis >= 90:\n    predikat = \"Sangat Baik (A)\"\nelif skor_kuis >= 75:\n    predikat = \"Lulus Memuaskan (B)\"\nelse:\n    predikat = \"Perlu Mengulang (C)\"\n\nprint(f\"Skor {skor_kuis} -> Predikat: {predikat}\")\n\nprint(\"Hitung mundur mulai sandbox:\")\nfor detik in range(3, 0, -1):\n    print(f\"  Mulai dalam {detik}...\")",
+  "annotations": {
+    "3": "Mengecek kondisi pertama; blok di bawahnya menjorok 4 spasi.",
+    "5": "elif mengecek kondisi alternatif jika kondisi sebelumnya bernilai False.",
+    "7": "else dijalankan jika semua kondisi di atasnya tidak terpenuhi.",
+    "13": "range(3, 0, -1) menghitung mundur dari 3 turun -1 sampai sebelum 0 (yaitu 3, 2, 1)."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-PY-03",
+  "slug": "python-struktur-data-list-dict-dan-fungsi",
+  "track": "Logic & Algorithms",
+  "domain": "3. Struktur Data & Modularisasi",
+  "title": "Python 3 ? List, Dictionary & Fungsi (def)",
+  "summary": "Mengelola kumpulan data menggunakan List dan pasangan kunci-nilai Dictionary, serta membungkus logika ke dalam fungsi def.",
+  "explanation": "List ([]) menyimpan urutan item yang bisa diubah, sedangkan Dictionary ({}) menyimpan pasangan key: value yang sangat mirip format JSON. Fungsi didefinisikan dengan kata kunci def agar kode bisa dipanggil berulang kali.",
+  "keyTakeaways": [
+    "List diakses menggunakan indeks angka mulai dari 0 (misal bahasa[0]).",
+    "Dictionary diakses menggunakan nama kuncinya (misal modul[\"judul\"]).",
+    "Gunakan metode .get(\"kunci\") pada dictionary agar aman dari error KeyError jika kunci tidak ada."
+  ],
+  "language": "python",
+  "cli": "python3 struktur_data.py",
+  "mode": "terminal_run",
+  "stackInfo": "Python 3.10 ? List & Dict",
+  "tags": [
+    "python",
+    "list",
+    "dictionary",
+    "fungsi",
+    "menengah"
+  ],
+  "code": "def hitung_rata_rata(nilai_list: list[int]) -> float:\n    if not nilai_list:\n        return 0.0\n    return sum(nilai_list) / len(nilai_list)\n\nmodul_python = {\n    \"kode\": \"PY-03\",\n    \"topik\": \"Struktur Data\",\n    \"skor_latihan\": [80, 90, 95]\n}\n\nrata2 = hitung_rata_rata(modul_python[\"skor_latihan\"])\nprint(f\"[{modul_python['kode']}] {modul_python['topik']} -> Rata-rata: {rata2:.2f}\")",
+  "annotations": {
+    "1": "Kata kunci def mendefinisikan fungsi; type hint -> float memberi petunjuk tipe kembalian.",
+    "2": "Memeriksa apakah list kosong sebelum melakukan pembagian agar terhindar dari ZeroDivisionError.",
+    "4": "sum() menjumlahkan seluruh elemen angka, len() menghitung jumlah elemen.",
+    "6": "Membuat Dictionary dengan pasangan key dan value.",
+    "13": "Format :.2f membulatkan angka desimal menjadi 2 angka di belakang koma."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-PY-04",
+  "slug": "python-oop-class-dan-error-handling",
+  "track": "Backend & Cloud",
+  "domain": "4. Pemrograman Berorientasi Objek & Keamanan",
+  "title": "Python 3 ? Class (OOP), List Comprehension & Try-Except",
+  "summary": "Membangun cetak biru objek dengan Class, memfilter data ringkas dengan List Comprehension, dan menangani error secara aman.",
+  "explanation": "Pemrograman Berorientasi Objek (OOP) di Python menggunakan class untuk menyatukan data (atribut) dan perilaku (method) dalam satu entitas. Ditambah blok try-except, program tidak akan langsung crash saat menemui input yang salah.",
+  "keyTakeaways": [
+    "Method __init__ adalah konstruktor yang otomatis berjalan saat objek baru dibuat.",
+    "Parameter self merujuk pada instans objek yang sedang aktif.",
+    "Blok try-except menangkap pengecualian (exception) saat runtime agar aplikasi tetap stabil."
+  ],
+  "language": "python",
+  "cli": "python3 oop_safe.py",
+  "mode": "terminal_run",
+  "stackInfo": "Python 3.10 ? OOP & Exceptions",
+  "tags": [
+    "python",
+    "oop",
+    "class",
+    "try-except",
+    "mahir"
+  ],
+  "code": "class AkunBelajar:\n    def __init__(self, username: str, poin: int = 0):\n        self.username = username\n        self.poin = poin\n\n    def tambah_poin(self, nilai: int):\n        if nilai < 0:\n            raise ValueError(\"Poin tidak boleh negatif\")\n        self.poin += nilai\n\nuser = AkunBelajar(\"wiji\", 100)\ntry:\n    user.tambah_poin(50)\n    skor_valid = [x for x in [40, 85, 92, 60] if x >= 75]\n    print(f\"User {user.username}: {user.poin} poin | Lulus: {skor_valid}\")\nexcept ValueError as err:\n    print(\"Terjadi kesalahan:\", err)",
+  "annotations": {
+    "1": "Mendefinisikan cetak biru (Class) bernama AkunBelajar.",
+    "2": "Konstruktor __init__ menginisialisasi atribut awal objek.",
+    "8": "Kata kunci raise melempar error secara sengaja jika aturan bisnis dilanggar.",
+    "12": "Blok try membungkus kode yang berpotensi memunculkan error.",
+    "14": "List Comprehension: membuat list baru berisi angka >= 75 hanya dalam satu baris."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-GO-01",
+  "slug": "go-pengenalan-dasar-dan-struktur-program",
+  "track": "Backend & Cloud",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "Go (Golang) ? Apa Itu Go, Package Main & Deklarasi Variabel",
+  "summary": "Mengenal bahasa Go buatan Google yang super cepat dan dikompilasi ke binary tunggal, struktur package main, serta deklarasi variabel :=.",
+  "explanation": "Go (Golang) adalah bahasa pemrograman kompilasi (compiled) bertipe statis yang dikembangkan oleh Google. Go sangat populer untuk membangun layanan Backend Microservices, Cloud Infrastructure (seperti Docker & Kubernetes), dan CLI karena eksekusinya sangat cepat, hemat memori, serta punya sintaks yang ringkas.",
+  "keyTakeaways": [
+    "Setiap program Go yang bisa dijalankan langsung wajib memiliki package main dan fungsi func main().",
+    "Go melarang adanya import paket atau variabel lokal yang dideklarasikan tetapi tidak dipakai.",
+    "Operator := adalah singkatan praktis untuk mendeklarasikan sekaligus mengisi nilai variabel di dalam fungsi."
+  ],
+  "language": "go",
+  "cli": "go run main.go",
+  "mode": "terminal_run",
+  "stackInfo": "Go 1.22 ? Core Runtime",
+  "tags": [
+    "go",
+    "golang",
+    "dasar",
+    "pengenalan",
+    "pemula"
+  ],
+  "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n    platform := \"Snippet.Hub\"\n    var versi float64 = 1.0\n    aktif := true\n\n    fmt.Printf(\"Platform: %s (v%.1f) | Status Aktif: %v\\n\", platform, versi, aktif)\n}",
+  "annotations": {
+    "1": "Menandakan file ini adalah program utama yang dapat dieksekusi langsung.",
+    "3": "Mengimpor paket standar \"fmt\" (format) untuk mencetak teks ke terminal.",
+    "5": "Titik masuk (entry point) utama tempat eksekusi program Go dimulai.",
+    "6": "Deklarasi singkat (short variable declaration): Go otomatis mengenali tipe string.",
+    "7": "Deklarasi eksplisit menggunakan kata kunci var dan tipe float64.",
+    "10": "fmt.Printf mencetak teks terformat (%s untuk string, %.1f untuk 1 angka desimal, %v untuk nilai umum)."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-GO-02",
+  "slug": "go-perulangan-for-dan-percabangan",
+  "track": "Logic & Algorithms",
+  "domain": "2. Kontrol Alur & Perulangan",
+  "title": "Go (Golang) ? Percabangan (if/switch) & Satu-Satunya Loop: for",
+  "summary": "Memahami keunikan Go yang hanya memiliki satu kata kunci perulangan (for) untuk gaya standar, while, maupun infinite loop.",
+  "explanation": "Go menyederhanakan sintaks kontrol alur dengan menghilangkan kata kunci while dan do-while. Semua bentuk perulangan di Go ditulis menggunakan kata kunci for, tanpa tanda kurung ( ) di sekitar kondisi.",
+  "keyTakeaways": [
+    "Kondisi if dan for di Go tidak memakai tanda kurung (), tetapi wajib memakai kurung kurawal {}.",
+    "Go mendukung statement inisialisasi singkat langsung di dalam header if.",
+    "Bentuk \"for kondisi { ... }\" di Go berfungsi persis seperti perulangan while di bahasa lain."
+  ],
+  "language": "go",
+  "cli": "go run loop.go",
+  "mode": "terminal_run",
+  "stackInfo": "Go ? Control Flow",
+  "tags": [
+    "go",
+    "golang",
+    "for",
+    "if",
+    "pemula"
+  ],
+  "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n    // 1. Perulangan gaya klasik\n    total := 0\n    for i := 1; i <= 5; i++ {\n        total += i\n    }\n    fmt.Println(\"Jumlah 1..5 =\", total)\n\n    // 2. Perulangan gaya while (berhenti saat kondisi tercapai)\n    bilangan := 1234\n    digit := 0\n    for bilangan != 0 {\n        bilangan /= 10\n        digit++\n    }\n    fmt.Println(\"Jumlah digit =\", digit)\n}",
+  "annotations": {
+    "8": "Perulangan for klasik dengan inisialisasi i := 1, kondisi i <= 5, dan post-statement i++.",
+    "16": "Perulangan gaya while: terus berjalan selama bilangan tidak sama dengan 0.",
+    "17": "Pembagian integer (bilangan /= 10) membuang satu digit terakhir pada setiap iterasi."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-GO-03",
+  "slug": "go-slice-map-dan-multiple-return-function",
+  "track": "Backend & Cloud",
+  "domain": "3. Struktur Data & Fungsi Multi-Return",
+  "title": "Go (Golang) ? Slice, Map & Fungsi dengan Multiple Return Values",
+  "summary": "Mengelola array dinamis (Slice), tabel hash (Map), dan keistimewaan fungsi Go yang dapat mengembalikan nilai sekaligus error.",
+  "explanation": "Di Go, struktur koleksi utama yang paling sering dipakai adalah Slice ([]T) sebagai array dinamis dan Map (map[K]V) sebagai pasangan kunci-nilai. Selain itu, fungsi di Go lazim mengembalikan dua nilai sekaligus: hasil utama dan status error.",
+  "keyTakeaways": [
+    "Gunakan fungsi bawaan append() untuk menambahkan elemen baru ke dalam Slice.",
+    "Fungsi Go dapat mengembalikan lebih dari satu nilai, pola standarnya adalah (hasil, error).",
+    "Perulangan for index, value := range slice memudahkan iterasi seluruh isi koleksi."
+  ],
+  "language": "go",
+  "cli": "go run slice_map.go",
+  "mode": "terminal_run",
+  "stackInfo": "Go ? Slices, Maps & Errors",
+  "tags": [
+    "go",
+    "golang",
+    "slice",
+    "map",
+    "menengah"
+  ],
+  "code": "package main\n\nimport (\n    \"errors\"\n    \"fmt\"\n)\n\nfunc bagiAman(a, b float64) (float64, error) {\n    if b == 0 {\n        return 0, errors.New(\"pembagi tidak boleh nol\")\n    }\n    return a / b, nil\n}\n\nfunc main() {\n    bahasa := []string{\"Go\", \"Python\", \"TypeScript\"}\n    bahasa = append(bahasa, \"SQL\")\n\n    hasil, err := bagiAman(20, 4)\n    if err != nil {\n        fmt.Println(\"Error:\", err)\n        return\n    }\n    fmt.Printf(\"Bahasa: %v | Hasil Bagi: %.2f\\n\", bahasa, hasil)\n}",
+  "annotations": {
+    "8": "Tanda tangan fungsi mengembalikan dua nilai bertipe float64 dan error.",
+    "10": "Jika pembagi nol, kembalikan nilai 0 beserta pesan error baru.",
+    "12": "nil menandakan tidak ada error yang terjadi.",
+    "16": "Membuat Slice bertipe string berisi 3 elemen awal.",
+    "17": "append() menambahkan elemen \"SQL\" ke akhir Slice."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-GO-04",
+  "slug": "go-struct-method-dan-goroutine-concurrency",
+  "track": "Backend & Cloud",
+  "domain": "4. Konkurensi & Arsitektur Sistem",
+  "title": "Go (Golang) ? Struct, Pointer Receiver & Goroutine + Channel",
+  "summary": "Memahami pemodelan data dengan Struct dan kekuatan utama Go dalam menjalankan ribuan proses paralel ringan via Goroutine dan Channel.",
+  "explanation": "Go tidak memiliki class, melainkan menggunakan Struct yang dipasangkan dengan Method. Untuk pemrosesan paralel, Go menyediakan Goroutine (thread ringan yang dikelola runtime Go) dan Channel sebagai jalur komunikasi aman antar-goroutine.",
+  "keyTakeaways": [
+    "Struct mengelompokkan beberapa field data menjadi satu tipe bentukan baru.",
+    "Menambahkan kata kunci \"go\" sebelum pemanggilan fungsi menjalankannya secara konkuren (asinkron).",
+    "Channel (make(chan T)) mencegah race condition saat mengirim data antar Goroutine."
+  ],
+  "language": "go",
+  "cli": "go run concurrency.go",
+  "mode": "terminal_run",
+  "stackInfo": "Go ? Struct & Goroutines",
+  "tags": [
+    "go",
+    "golang",
+    "struct",
+    "goroutine",
+    "mahir"
+  ],
+  "code": "package main\n\nimport \"fmt\"\n\ntype Layanan struct {\n    Nama   string\n    Status string\n}\n\nfunc cekLayanan(nama string, ch chan<- Layanan) {\n    ch <- Layanan{Nama: nama, Status: \"ONLINE\"}\n}\n\nfunc main() {\n    ch := make(chan Layanan, 2)\n\n    go cekLayanan(\"Auth OTP Service\", ch)\n    go cekLayanan(\"Sandbox Runner\", ch)\n\n    l1, l2 := <-ch, <-ch\n    fmt.Printf(\"%s: %s | %s: %s\\n\", l1.Nama, l1.Status, l2.Nama, l2.Status)\n}",
+  "annotations": {
+    "5": "Mendefinisikan tipe bentukan struct bernama Layanan.",
+    "10": "Parameter ch chan<- Layanan adalah channel khusus kirim (send-only).",
+    "11": "Mengirim objek struct Layanan ke dalam channel menggunakan operator <-.",
+    "15": "Membuat buffered channel berkapasitas 2 pesan.",
+    "17": "Kata kunci \"go\" menjalankan fungsi cekLayanan secara konkuren di goroutine terpisah.",
+    "20": "Menerima dua hasil dari channel (<-ch) ke variabel l1 dan l2."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-CPP-01",
+  "slug": "cpp-pengenalan-dasar-dan-io",
+  "track": "Logic & Algorithms",
+  "domain": "1. Dasar & Pengenalan Bahasa",
+  "title": "C++ ? Apa Itu C++, Header <iostream> & Struktur Program Dasar",
+  "summary": "Mengenal bahasa C++ yang berperforma tinggi dekat dengan perangkat keras, fungsi header #include, serta input-output standar std::cout.",
+  "explanation": "C++ adalah bahasa pemrograman kompilasi yang memberikan kendali penuh atas memori dan performa perangkat keras. C++ menjadi tulang punggung pengembangan game engine (Unreal Engine), sistem operasi, compiler, dan kompetisi pemrograman (Competitive Programming).",
+  "keyTakeaways": [
+    "Baris #include <iostream> menyertakan pustaka standar untuk operasi input/output terminal.",
+    "Setiap pernyataan (statement) di C++ wajib diakhiri titik koma (;).",
+    "Fungsi int main() mengembalikan angka 0 sebagai tanda program selesai tanpa error."
+  ],
+  "language": "cpp",
+  "cli": "g++ -std=c++17 main.cpp -o main && ./main",
+  "mode": "terminal_run",
+  "stackInfo": "C++17 ? GCC Compiler",
+  "tags": [
+    "cpp",
+    "c++",
+    "dasar",
+    "pengenalan",
+    "pemula"
+  ],
+  "code": "#include <iostream>\n#include <string>\n\nint main() {\n    std::string bahasa = \"C++17\";\n    int kecepatan = 100;\n\n    std::cout << \"Belajar \" << bahasa << \" di Snippet.Hub!\\n\";\n    std::cout << \"Skor Performa: \" << kecepatan << \"%\\n\";\n    return 0;\n}",
+  "annotations": {
+    "1": "Direktif preprocessor untuk mengimpor pustaka input/output standar.",
+    "2": "Mengimpor tipe data std::string untuk manipulasi teks modern.",
+    "4": "Fungsi utama program C++ yang wajib ada.",
+    "5": "Mendeklarasikan variabel teks menggunakan std::string.",
+    "8": "std::cout mencetak output ke konsol menggunakan operator penyisipan <<.",
+    "10": "Mengembalikan kode status 0 ke sistem operasi."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-CPP-02",
+  "slug": "cpp-percabangan-dan-perulangan",
+  "track": "Logic & Algorithms",
+  "domain": "2. Logika & Kontrol Alur",
+  "title": "C++ ? Percabangan (if/else/switch) & Perulangan (for/while)",
+  "summary": "Menulis struktur logika keputusan dan perulangan berkecepatan tinggi di C++ dengan tipe data eksplisit.",
+  "explanation": "Berbeda dengan Python atau Go, kondisi di dalam if, while, dan for pada C++ wajib diapit tanda kurung ( ) dan blok kodenya diapit kurung kurawal { }.",
+  "keyTakeaways": [
+    "Kondisi percabangan dan perulangan wajib berada di dalam tanda kurung ( ).",
+    "Gunakan ++i atau i++ untuk menaikkan nilai pencacah perulangan.",
+    "Gunakan switch-case untuk memeriksa kesamaan nilai bilangan bulat atau karakter secara ringkas."
+  ],
+  "language": "cpp",
+  "cli": "g++ -std=c++17 flow.cpp -o flow && ./flow",
+  "mode": "terminal_run",
+  "stackInfo": "C++17 ? Control Flow",
+  "tags": [
+    "cpp",
+    "c++",
+    "loop",
+    "if-else",
+    "pemula"
+  ],
+  "code": "#include <iostream>\n\nint main() {\n    int faktorial = 1;\n    int n = 5;\n\n    for (int i = 1; i <= n; ++i) {\n        faktorial *= i;\n    }\n\n    if (faktorial > 100) {\n        std::cout << n << \"! = \" << faktorial << \" (Lebih dari 100)\\n\";\n    } else {\n        std::cout << n << \"! = \" << faktorial << \"\\n\";\n    }\n    return 0;\n}",
+  "annotations": {
+    "4": "Menyimpan hasil perkalian faktorial yang dimulai dari 1.",
+    "7": "Perulangan for berjalan dari i = 1 hingga i <= n.",
+    "8": "Operator *= mengalikan variabel faktorial dengan i lalu menyimpannya kembali.",
+    "11": "Memeriksa apakah hasil faktorial lebih besar dari 100."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-CPP-03",
+  "slug": "cpp-vector-stl-dan-fungsi-referensi",
+  "track": "Logic & Algorithms",
+  "domain": "3. Standard Template Library (STL)",
+  "title": "C++ ? Array Dinamis (std::vector) & Pass-by-Reference (&)",
+  "summary": "Menggunakan std::vector sebagai pengganti array statis yang aman serta mengirim parameter via referensi (&) tanpa menyalin memori.",
+  "explanation": "C++ modern sangat mengandalkan Standard Template Library (STL) seperti std::vector untuk menyimpan daftar elemen yang ukurannya dapat bertambah otomatis. Mengirim vector ke fungsi menggunakan const std::vector<int>& mencegah penyalinan data besar di memori.",
+  "keyTakeaways": [
+    "Selalu utamakan std::vector dibanding array gaya C lama (int arr[10]).",
+    "Gunakan .push_back() untuk menambah elemen baru ke ujung vector.",
+    "Tanda & pada parameter fungsi berarti mengirim referensi alamat memori asli, bukan salinan."
+  ],
+  "language": "cpp",
+  "cli": "g++ -std=c++17 stl.cpp -o stl && ./stl",
+  "mode": "terminal_run",
+  "stackInfo": "C++17 ? STL Vector",
+  "tags": [
+    "cpp",
+    "c++",
+    "vector",
+    "stl",
+    "menengah"
+  ],
+  "code": "#include <iostream>\n#include <vector>\n#include <algorithm>\n\nint cariMaksimum(const std::vector<int>& data) {\n    return *std::max_element(data.begin(), data.end());\n}\n\nint main() {\n    std::vector<int> angka = {42, 15, 89, 23};\n    angka.push_back(97);\n\n    std::cout << \"Jumlah elemen: \" << angka.size() << \"\\n\";\n    std::cout << \"Nilai terbesar: \" << cariMaksimum(angka) << \"\\n\";\n    return 0;\n}",
+  "annotations": {
+    "2": "Mengimpor kontainer dinamis std::vector.",
+    "3": "Mengimpor pustaka algoritma bawaan STL seperti std::max_element dan std::sort.",
+    "5": "const std::vector<int>& menerima referensi baca-saja sehingga sangat cepat dan hemat memori.",
+    "6": "std::max_element mengembalikan iterator ke elemen terbesar; tanda * mengambil nilainya.",
+    "11": "Menambahkan angka 97 ke posisi paling belakang vector."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-CPP-04",
+  "slug": "cpp-pointer-smart-pointer-dan-class",
+  "track": "Database & System",
+  "domain": "4. Manajemen Memori & OOP Sistem",
+  "title": "C++ ? Class, Enkapsulasi & Smart Pointer (std::unique_ptr)",
+  "summary": "Memahami manajemen memori otomatis modern menggunakan std::unique_ptr (RAII) dan pembuatan Class di C++.",
+  "explanation": "Salah satu kekuatan sekaligus tantangan terbesar di C++ adalah manajemen memori. Pada C++ modern, penggunaan new dan delete manual digantikan oleh Smart Pointer (std::unique_ptr) agar memori otomatis dibebaskan ketika objek keluar dari cakupan (scope), mencegah memory leak.",
+  "keyTakeaways": [
+    "Gunakan std::make_unique<T>() alih-alih operator new manual.",
+    "Smart pointer menjamin memori otomatis dibersihkan saat blok fungsi berakhir (prinsip RAII).",
+    "Gunakan operator panah (->) untuk memanggil method pada objek yang dipegang pointer."
+  ],
+  "language": "cpp",
+  "cli": "g++ -std=c++17 memory.cpp -o memory && ./memory",
+  "mode": "terminal_run",
+  "stackInfo": "C++17 ? Smart Pointers & RAII",
+  "tags": [
+    "cpp",
+    "c++",
+    "pointer",
+    "memory",
+    "mahir"
+  ],
+  "code": "#include <iostream>\n#include <memory>\n#include <string>\n\nclass MesinSandbox {\nprivate:\n    std::string nama_;\npublic:\n    explicit MesinSandbox(std::string nama) : nama_(std::move(nama)) {}\n    void jalankan() const {\n        std::cout << \"[OK] Menjalankan \" << nama_ << \" dengan aman.\\n\";\n    }\n};\n\nint main() {\n    auto mesin = std::make_unique<MesinSandbox>(\"Compiler C++17\");\n    mesin->jalankan();\n    return 0;\n}",
+  "annotations": {
+    "2": "Mengimpor pustaka <memory> untuk menggunakan std::unique_ptr dan std::make_unique.",
+    "6": "Bagian private melindungi data internal class agar tidak diubah sembarangan dari luar.",
+    "9": "Konstruktor dengan member initializer list untuk efisiensi inisialisasi.",
+    "16": "Membuat objek di heap yang kepemilikannya dikelola otomatis oleh std::unique_ptr.",
+    "17": "Operator -> digunakan untuk mengakses member fungsi dari pointer objek."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-BASH-01",
+  "slug": "bash-pengenalan-terminal-linux-dan-navigasi",
+  "track": "Backend & Cloud",
+  "domain": "1. Dasar & Pengenalan Shell",
+  "title": "Bash / CLI ? Apa Itu Bash Shell, Navigasi Direktori & Variabel",
+  "summary": "Mengenal antarmuka baris perintah Linux (Bash), shebang #!/usr/bin/env bash, perintah navigasi dasar, dan variabel lingkungan.",
+  "explanation": "Bash (Bourne Again SHell) adalah penerjemah perintah standar pada sistem operasi Linux dan macOS. Menguasai Bash sangat krusial bagi Backend Engineer, DevOps, maupun Cyber Security karena hampir seluruh server cloud dan pipeline deployment dikendalikan lewat terminal.",
+  "keyTakeaways": [
+    "Baris pertama #!/usr/bin/env bash memberi tahu sistem untuk menjalankan skrip memakai Bash.",
+    "Saat memberi nilai variabel di Bash, tidak boleh ada spasi di sekitar tanda sama dengan (NAMA=\"Budi\").",
+    "Gunakan tanda dolar ($NAMA) untuk membaca isi variabel."
+  ],
+  "language": "bash",
+  "cli": "bash dasar.sh",
+  "mode": "terminal_run",
+  "stackInfo": "Bash 5.2 ? POSIX Linux CLI",
+  "tags": [
+    "bash",
+    "cli",
+    "linux",
+    "dasar",
+    "pemula"
+  ],
+  "code": "#!/usr/bin/env bash\n\nPLATFORM=\"Snippet.Hub\"\nUSER_AKTIF=$(whoami)\nDIREKTORI_SAAT_INI=$(pwd)\n\necho \"=== Selamat Datang di $PLATFORM ===\"\necho \"User Terminal : $USER_AKTIF\"\necho \"Lokasi Folder : $DIREKTORI_SAAT_INI\"",
+  "annotations": {
+    "1": "Shebang: menginstruksikan sistem operasi menjalankan file ini menggunakan interpreter Bash.",
+    "3": "Mendefinisikan variabel string tanpa spasi di sekitar tanda =.",
+    "4": "Command substitution $(whoami) menangkap output perintah whoami ke dalam variabel.",
+    "5": "Perintah pwd (Print Working Directory) menampilkan jalur direktori aktif.",
+    "7": "Perintah echo mencetak teks dan nilai variabel ke layar terminal."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-BASH-02",
+  "slug": "bash-percabangan-test-dan-perulangan",
+  "track": "Backend & Cloud",
+  "domain": "2. Logika Skrip & Otomatisasi",
+  "title": "Bash / CLI ? Kondisi File/Teks ([[ ]]) & Perulangan Loop",
+  "summary": "Mengecek keberadaan file/direktori secara otomatis dan melakukan iterasi daftar item menggunakan sintaks kondisi [[ ... ]] di Bash.",
+  "explanation": "Skrip Bash sering dipakai untuk memeriksa apakah file konfigurasi (.env) sudah ada sebelum aplikasi dijalankan, atau memproses banyak file sekaligus dalam satu perulangan.",
+  "keyTakeaways": [
+    "Gunakan kurung siku ganda [[ ... ]] untuk pengujian kondisi yang lebih aman di Bash.",
+    "Wajib beri spasi setelah [[ dan sebelum ]].",
+    "Flag -f mengecek apakah file reguler ada, sedangkan -d mengecek direktori."
+  ],
+  "language": "bash",
+  "cli": "bash cek_env.sh",
+  "mode": "terminal_run",
+  "stackInfo": "Bash 5.2 ? Shell Scripting",
+  "tags": [
+    "bash",
+    "cli",
+    "if-else",
+    "loop",
+    "pemula"
+  ],
+  "code": "#!/usr/bin/env bash\n\nTARGET_FILE=\"package.json\"\n\nif [[ -f \"$TARGET_FILE\" ]]; then\n  echo \"[OK] File $TARGET_FILE ditemukan.\"\nelse\n  echo \"[INFO] File $TARGET_FILE belum ada di direktori ini.\"\nfi\n\nfor BAHASA in html tsx python go cpp; do\n  echo \"Memeriksa modul bahasa: $BAHASA\"\ndone",
+  "annotations": {
+    "5": "Operator -f memeriksa apakah TARGET_FILE ada dan merupakan file reguler; blok if ditutup dengan fi.",
+    "11": "Perulangan for mengiterasi setiap kata yang dipisahkan spasi dan ditutup dengan done."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-BASH-03",
+  "slug": "bash-pipe-grep-awk-dan-redirection",
+  "track": "Cyber Security",
+  "domain": "3. Pemrosesan Teks & Analisis Log",
+  "title": "Bash / CLI ? Pipeline (|), Pencarian Log (grep) & Ekstraksi Kolom (awk)",
+  "summary": "Menggabungkan perintah kecil menggunakan operator pipe (|) untuk menyaring log server dan mengekstrak informasi penting secara instan.",
+  "explanation": "Filosofi Unix adalah membuat alat kecil yang melakukan satu tugas dengan sangat baik lalu menyambungkannya menggunakan pipe (|). Operator | mengalirkan output perintah pertama langsung menjadi input perintah berikutnya.",
+  "keyTakeaways": [
+    "Operator | (pipe) menghubungkan stdout perintah kiri ke stdin perintah kanan.",
+    "grep menyaring baris yang cocok dengan pola teks atau regex.",
+    "awk memotong setiap baris menjadi kolom ($1, $2, dst.) berdasarkan pemisah spasi."
+  ],
+  "language": "bash",
+  "cli": "bash log_parser.sh",
+  "mode": "terminal_run",
+  "stackInfo": "Bash ? grep, awk & Pipes",
+  "tags": [
+    "bash",
+    "grep",
+    "awk",
+    "pipe",
+    "menengah"
+  ],
+  "code": "#!/usr/bin/env bash\n\nLOG_DATA=\"2026-12-29 INFO Auth_OTP_Terkirim\n2026-12-29 ERROR Koneksi_DB_Timeout\n2026-12-29 INFO Tiket_CS_Tersimpan\n2026-12-29 ERROR Token_Expired\"\n\necho \"--- Daftar Log ERROR Saja ---\"\necho \"$LOG_DATA\" | grep \"ERROR\" | awk '{print \"Tanggal:\", $1, \"| Pesan:\", $3}'",
+  "annotations": {
+    "3": "Simulasi beberapa baris log aplikasi dengan kolom tanggal, level, dan pesan.",
+    "9": "Output LOG_DATA dialirkan ke grep \"ERROR\" untuk mengambil baris error saja, lalu awk mencetak kolom ke-1 ($1) dan ke-3 ($3)."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-BASH-04",
+  "slug": "bash-strict-mode-dan-skrip-deploy-aman",
+  "track": "Backend & Cloud",
+  "domain": "4. Standar Produksi & Keamanan Skrip",
+  "title": "Bash / CLI ? Strict Mode (set -euo pipefail) & Otomatisasi Deploy Aman",
+  "summary": "Menulis skrip otomatisasi yang anti-gagal diam-diam menggunakan strict mode dan pembersihan otomatis dengan trap.",
+  "explanation": "Secara default, Bash tetap melanjutkan baris berikutnya meskipun perintah sebelumnya gagal?yang bisa berbahaya saat melakukan deployment atau backup database. Menambahkan set -euo pipefail memaksa skrip langsung berhenti begitu ada satu langkah yang error.",
+  "keyTakeaways": [
+    "set -e menghentikan skrip seketika jika ada perintah yang mengembalikan exit code bukan 0.",
+    "set -u memicu error jika ada variabel yang belum didefinisikan.",
+    "set -o pipefail memastikan kegagalan di tengah rangkaian pipe (|) tetap terdeteksi."
+  ],
+  "language": "bash",
+  "cli": "bash deploy_safe.sh",
+  "mode": "terminal_run",
+  "stackInfo": "Bash ? Production Strict Mode",
+  "tags": [
+    "bash",
+    "devops",
+    "strict-mode",
+    "security",
+    "mahir"
+  ],
+  "code": "#!/usr/bin/env bash\nset -euo pipefail\n\ncleanup() {\n  echo \"Membersihkan file sementara sebelum keluar...\"\n}\ntrap cleanup EXIT\n\ndeploy_app() {\n  local env_target=\"${1:-production}\"\n  echo \"Memulai validasi build untuk environment: $env_target\"\n  echo \"Deploy berhasil dengan status aman!\"\n}\n\ndeploy_app \"production\"",
+  "annotations": {
+    "2": "Mengaktifkan mode ketat Bash (-e: stop on error, -u: error on unset var, -o pipefail: catch pipe error).",
+    "7": "Perintah trap menjamin fungsi cleanup selalu dijalankan saat skrip selesai atau berhenti mendadak.",
+    "10": "Parameter ${1:-production} mengambil argumen pertama fungsi atau memakai \"production\" jika kosong."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-SQL-01",
+  "slug": "sql-pengenalan-ddl-create-table-dan-tipe-data",
+  "track": "Database & System",
+  "domain": "1. Dasar & Pengenalan Database",
+  "title": "PostgreSQL / SQL ? Apa Itu SQL, DDL (CREATE TABLE) & Primary Key",
+  "summary": "Mengenal bahasa SQL untuk mengelola basis data relasional, membuat tabel dengan CREATE TABLE, tipe data PostgreSQL, serta Primary Key.",
+  "explanation": "SQL (Structured Query Language) adalah bahasa standar untuk berinteraksi dengan sistem manajemen basis data relasional (RDBMS) seperti PostgreSQL, MySQL, dan Supabase. Perintah kelompok DDL (Data Definition Language) digunakan untuk mendefinisikan struktur tabel.",
+  "keyTakeaways": [
+    "Setiap tabel sebaiknya memiliki PRIMARY KEY sebagai identitas unik tiap baris.",
+    "Gunakan tipe TIMESTAMPTZ di PostgreSQL agar zona waktu tercatat akurat.",
+    "Constraint NOT NULL mencegah kolom penting dibiarkan kosong."
+  ],
+  "language": "sql",
+  "cli": "psql -f schema.sql",
+  "mode": "terminal_run",
+  "stackInfo": "PostgreSQL 16 ? DDL Schema",
+  "tags": [
+    "sql",
+    "postgresql",
+    "dasar",
+    "create-table",
+    "pemula"
+  ],
+  "code": "CREATE TABLE IF NOT EXISTS bahasa_pemrograman (\n  id SERIAL PRIMARY KEY,\n  kode VARCHAR(20) UNIQUE NOT NULL,\n  nama VARCHAR(100) NOT NULL,\n  kategori VARCHAR(50) DEFAULT 'Umum',\n  dibuat_pada TIMESTAMPTZ NOT NULL DEFAULT NOW()\n);",
+  "annotations": {
+    "1": "Membuat tabel baru hanya jika tabel tersebut belum ada di database.",
+    "2": "SERIAL membuat angka urut otomatis (auto-increment) sebagai kunci utama (PRIMARY KEY).",
+    "3": "UNIQUE memastikan tidak ada dua baris dengan kode bahasa yang kembar.",
+    "5": "DEFAULT memberi nilai bawaan otomatis jika kolom tidak diisi saat INSERT.",
+    "6": "TIMESTAMPTZ menyimpan tanggal dan jam lengkap beserta zona waktu."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-SQL-02",
+  "slug": "sql-crud-insert-select-update-delete",
+  "track": "Database & System",
+  "domain": "2. Manipulasi Data Dasar (CRUD)",
+  "title": "PostgreSQL / SQL ? Operasi Dasar CRUD (INSERT, SELECT, UPDATE, DELETE)",
+  "summary": "Menguasai empat operasi dasar pengelolaan data: menambah baris baru, menyaring data dengan WHERE, memperbarui, dan menghapus secara aman.",
+  "explanation": "Hampir seluruh interaksi aplikasi dengan database berputar pada empat operasi CRUD: Create (INSERT), Read (SELECT), Update (UPDATE), dan Delete (DELETE). Aturan emasnya: jangan pernah menjalankan UPDATE atau DELETE tanpa klausa WHERE.",
+  "keyTakeaways": [
+    "Gunakan klausa WHERE pada SELECT, UPDATE, dan DELETE untuk menargetkan baris spesifik.",
+    "Gunakan ORDER BY dan LIMIT untuk mengurutkan serta membatasi jumlah hasil.",
+    "Klausa RETURNING * di PostgreSQL langsung mengembalikan baris yang baru diubah tanpa perlu SELECT ulang."
+  ],
+  "language": "sql",
+  "cli": "psql -f crud.sql",
+  "mode": "terminal_run",
+  "stackInfo": "PostgreSQL 16 ? DML & CRUD",
+  "tags": [
+    "sql",
+    "crud",
+    "select",
+    "insert",
+    "pemula"
+  ],
+  "code": "-- 1. Menambah data baru (Create)\nINSERT INTO bahasa_pemrograman (kode, nama, kategori)\nVALUES ('go', 'Go (Golang)', 'Backend & Cloud');\n\n-- 2. Membaca dan menyaring data (Read)\nSELECT id, kode, nama\nFROM bahasa_pemrograman\nWHERE kategori = 'Backend & Cloud'\nORDER BY nama ASC\nLIMIT 10;\n\n-- 3. Memperbarui data spesifik (Update)\nUPDATE bahasa_pemrograman\nSET nama = 'Go Language'\nWHERE kode = 'go';",
+  "annotations": {
+    "2": "Menentukan tabel dan kolom tujuan penyisipan data.",
+    "3": "Nilai yang dimasukkan harus sesuai urutan kolom pada baris sebelumnya.",
+    "6": "Memilih kolom spesifik agar query lebih ringan dibanding SELECT *.",
+    "8": "Menyaring baris yang hanya memiliki kategori Backend & Cloud.",
+    "13": "Memperbarui kolom nama khusus pada baris yang memiliki kode = go."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-SQL-03",
+  "slug": "sql-join-agregasi-group-by-dan-having",
+  "track": "Database & System",
+  "domain": "3. Relasi Tabel & Analisis Data",
+  "title": "PostgreSQL / SQL ? Menggabungkan Tabel (INNER/LEFT JOIN) & Agregasi GROUP BY",
+  "summary": "Menghubungkan data antar tabel menggunakan Foreign Key dan JOIN, serta menghitung statistik menggunakan COUNT, SUM, dan GROUP BY.",
+  "explanation": "Kekuatan utama database relasional terletak pada kemampuannya memecah data ke beberapa tabel terpisah lalu menggabungkannya kembali saat dibaca menggunakan JOIN.",
+  "keyTakeaways": [
+    "INNER JOIN hanya menampilkan baris yang memiliki pasangan cocok di kedua tabel.",
+    "LEFT JOIN tetap menampilkan seluruh baris dari tabel kiri meskipun belum punya pasangan di tabel kanan.",
+    "Gunakan HAVING untuk menyaring hasil fungsi agregasi (seperti COUNT), bukan WHERE."
+  ],
+  "language": "sql",
+  "cli": "psql -f analytics.sql",
+  "mode": "terminal_run",
+  "stackInfo": "PostgreSQL ? Joins & Aggregation",
+  "tags": [
+    "sql",
+    "join",
+    "group-by",
+    "agregasi",
+    "menengah"
+  ],
+  "code": "SELECT\n  b.nama AS nama_bahasa,\n  COUNT(m.id) AS total_modul\nFROM bahasa_pemrograman b\nLEFT JOIN modul_belajar m ON m.bahasa_kode = b.kode\nGROUP BY b.id, b.nama\nHAVING COUNT(m.id) >= 1\nORDER BY total_modul DESC;",
+  "annotations": {
+    "3": "Fungsi agregasi COUNT menghitung jumlah modul yang terkait pada setiap bahasa.",
+    "5": "LEFT JOIN menggabungkan tabel bahasa_pemrograman dengan modul_belajar berdasarkan kecocokan kode.",
+    "6": "GROUP BY mengelompokkan baris berdasarkan identitas bahasa sebelum dihitung dengan COUNT.",
+    "7": "HAVING menyaring kelompok yang memiliki minimal 1 modul."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-SQL-04",
+  "slug": "sql-indexing-transaksi-acid-dan-rls",
+  "track": "Cyber Security",
+  "domain": "4. Performa, Transaksi & Keamanan Baris",
+  "title": "PostgreSQL / SQL ? B-Tree Index, Transaksi BEGIN/COMMIT & Row Level Security (RLS)",
+  "summary": "Mempercepat pencarian jutaan baris dengan Index, menjaga konsistensi data dengan Transaksi ACID, dan mengunci akses per user via RLS.",
+  "explanation": "Pada sistem produksi seperti Supabase, keamanan data tingkat baris diatur langsung di PostgreSQL menggunakan Row Level Security (RLS), sementara kecepatan query dijaga dengan Index dan integritas saldo/stok dijamin dengan Transaksi.",
+  "keyTakeaways": [
+    "Index mempercepat query WHERE dan JOIN secara drastis pada kolom yang sering dicari.",
+    "Blok BEGIN ... COMMIT memastikan seluruh perubahan berhasil bersama atau dibatalkan semua (ROLLBACK).",
+    "RLS memastikan setiap user hanya dapat membaca atau mengubah baris milik user_id-nya sendiri."
+  ],
+  "language": "sql",
+  "cli": "psql -f security_perf.sql",
+  "mode": "terminal_run",
+  "stackInfo": "PostgreSQL ? Index, ACID & RLS",
+  "tags": [
+    "sql",
+    "index",
+    "transaction",
+    "rls",
+    "mahir"
+  ],
+  "code": "-- 1. Membuat Index untuk mempercepat pencarian berdasarkan user_id\nCREATE INDEX IF NOT EXISTS idx_snippets_user_id ON public.snippets(user_id);\n\n-- 2. Transaksi Atomik (ACID)\nBEGIN;\n  UPDATE akun_poin SET saldo = saldo - 50 WHERE user_id = 'u-101';\n  INSERT INTO riwayat_poin (user_id, perubahan, keterangan) VALUES ('u-101', -50, 'Tukar Sertifikat');\nCOMMIT;\n\n-- 3. Mengaktifkan isolasi data per pengguna (RLS)\nALTER TABLE public.snippets ENABLE ROW LEVEL SECURITY;\nCREATE POLICY \"Isolasi_Milik_Sendiri\"\n  ON public.snippets FOR ALL\n  USING (auth.uid() = user_id);",
+  "annotations": {
+    "2": "Membuat struktur indeks B-Tree pada kolom user_id agar pencarian tidak memindai seluruh tabel.",
+    "5": "Memulai transaksi database; perubahan belum permanen sampai COMMIT dipanggil.",
+    "8": "Menyimpan seluruh rangkaian transaksi secara atomik dan permanen.",
+    "11": "Mengaktifkan Row Level Security pada tabel snippets.",
+    "14": "Kebijakan RLS yang membatasi akses hanya jika ID user login (auth.uid()) sama dengan pemilik baris."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-DBML-01",
+  "slug": "dbml-pengenalan-dasar-dan-definisi-tabel",
+  "track": "Database & System",
+  "domain": "1. Dasar & Pengenalan Pemodelan Data",
+  "title": "DBML Schema ? Apa Itu DBML & Cara Mendefinisikan Tabel ERD",
+  "summary": "Mengenal DBML (Database Markup Language) untuk merancang skema database dan diagram ERD secara cepat, bersih, dan mudah dibaca.",
+  "explanation": "DBML (Database Markup Language) adalah bahasa DSL (Domain-Specific Language) sumber terbuka yang dirancang khusus untuk mendefinisikan struktur skema database secara ringkas dan menghasilkan diagram ERD (Entity-Relationship Diagram) secara otomatis tanpa perlu menarik garis manual.",
+  "keyTakeaways": [
+    "Sintaks DBML jauh lebih singkat dan mudah dibaca manusia dibanding skrip SQL CREATE TABLE.",
+    "Pengaturan kolom ditulis di dalam tanda kurung siku [pk, not null, unique].",
+    "Catatan dokumentasi kolom dapat ditambahkan langsung memakai atribut note."
+  ],
+  "language": "dbml",
+  "cli": "dbml2sql schema.dbml --postgres",
+  "mode": "diagram_erd",
+  "stackInfo": "DBML ? ERD Modeling",
+  "tags": [
+    "dbml",
+    "erd",
+    "database",
+    "dasar",
+    "pemula"
+  ],
+  "code": "Table users {\n  id uuid [pk, not null]\n  email varchar(255) [unique, not null]\n  full_name varchar(120) [not null]\n  role varchar(30) [default: 'member', note: 'admin atau member']\n  created_at timestamptz [default: `now()`]\n}",
+  "annotations": {
+    "1": "Mendeklarasikan entitas tabel bernama users.",
+    "2": "Kolom id bertipe uuid ditandai sebagai Primary Key [pk] dan wajib diisi [not null].",
+    "3": "Atribut [unique] menjamin tidak ada dua pengguna dengan alamat email yang sama.",
+    "5": "Atribut note menambahkan keterangan dokumentasi langsung pada diagram ERD."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-DBML-02",
+  "slug": "dbml-relasi-one-to-many-dan-foreign-key",
+  "track": "Database & System",
+  "domain": "2. Relasi Antar Entitas",
+  "title": "DBML Schema ? Relasi One-to-Many (1:N) & One-to-One (1:1)",
+  "summary": "Menghubungkan tabel induk dan tabel anak menggunakan sintaks Ref: di DBML untuk memvisualisasikan alur Foreign Key.",
+  "explanation": "Dalam perancangan database relasional, satu pengguna dapat memiliki banyak snippet kode (One-to-Many). Di DBML, hubungan ini ditulis memakai kata kunci Ref: dengan simbol > (many-to-one), < (one-to-many), atau - (one-to-one).",
+  "keyTakeaways": [
+    "Simbol > berarti sisi kiri adalah \"Banyak\" (Foreign Key) dan sisi kanan adalah \"Satu\" (Primary Key).",
+    "Relasi bisa ditulis sebaris di dalam kolom [ref: > users.id] atau terpisah dengan blok Ref:.",
+    "Diagram ERD otomatis menggambar garis penghubung beserta simbol kardinalitasnya."
+  ],
+  "language": "dbml",
+  "cli": "dbml2sql relations.dbml",
+  "mode": "diagram_erd",
+  "stackInfo": "DBML ? Foreign Keys",
+  "tags": [
+    "dbml",
+    "relasi",
+    "one-to-many",
+    "erd",
+    "pemula"
+  ],
+  "code": "Table users {\n  id uuid [pk]\n  username varchar(50) [unique, not null]\n}\n\nTable snippets {\n  id uuid [pk]\n  user_id uuid [not null]\n  title varchar(150) [not null]\n  language varchar(30) [not null]\n  is_public boolean [default: false]\n}\n\nRef: snippets.user_id > users.id",
+  "annotations": {
+    "1": "Tabel induk users yang menyimpan profil pembuat.",
+    "6": "Tabel anak snippets yang menyimpan kode milik pengguna.",
+    "8": "Kolom user_id menjadi Foreign Key yang merujuk ke pemilik snippet.",
+    "14": "Mendefinisikan relasi Many-to-One (>): banyak snippets dimiliki oleh satu users."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-DBML-03",
+  "slug": "dbml-enum-dan-relasi-many-to-many",
+  "track": "Database & System",
+  "domain": "3. Pemodelan Lanjut & Junction Table",
+  "title": "DBML Schema ? Tipe Enum & Relasi Many-to-Many (M:N) dengan Tabel Penghubung",
+  "summary": "Membatasi nilai status menggunakan Enum dan memecah relasi Many-to-Many (seperti Snippet dan Tag) memakai tabel perantara.",
+  "explanation": "Database relasional tidak mendukung relasi Many-to-Many secara langsung tanpa tabel perantara (junction/pivot table). Di DBML, pola ini dipadukan dengan blok Enum agar nilai status atau kategori tetap konsisten.",
+  "keyTakeaways": [
+    "Blok Enum mendefinisikan daftar pilihan nilai yang sah untuk sebuah kolom.",
+    "Relasi Many-to-Many selalu dipecah menjadi dua relasi One-to-Many melalui tabel penghubung.",
+    "Composite Primary Key pada tabel penghubung ditulis sebagai (kolom_a, kolom_b) [pk]."
+  ],
+  "language": "dbml",
+  "cli": "dbml2sql many_to_many.dbml",
+  "mode": "diagram_erd",
+  "stackInfo": "DBML ? Enums & Pivot Tables",
+  "tags": [
+    "dbml",
+    "enum",
+    "many-to-many",
+    "erd",
+    "menengah"
+  ],
+  "code": "Enum ticket_status {\n  open\n  in_progress\n  resolved\n}\n\nTable support_tickets {\n  id uuid [pk]\n  ticket_id varchar(20) [unique, not null]\n  status ticket_status [default: 'open']\n}\n\nTable tags {\n  id int [pk, increment]\n  name varchar(40) [unique, not null]\n}\n\nTable ticket_tags {\n  ticket_id uuid [ref: > support_tickets.id]\n  tag_id int [ref: > tags.id]\n\n  indexes {\n    (ticket_id, tag_id) [pk]\n  }\n}",
+  "annotations": {
+    "1": "Mendefinisikan tipe Enum ticket_status dengan 3 nilai yang diizinkan.",
+    "10": "Kolom status menggunakan tipe Enum ticket_status yang sudah dibuat di atas.",
+    "18": "Tabel perantara (junction table) untuk menghubungkan tiket dan tag secara Many-to-Many.",
+    "23": "Composite Primary Key mencegah pasangan tiket dan tag yang sama tercatat ganda."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-DBML-04",
+  "slug": "dbml-arsitektur-multi-tenant-dan-indexing",
+  "track": "Database & System",
+  "domain": "4. Arsitektur Skema Produksi",
+  "title": "DBML Schema ? Arsitektur Sistem SaaS Lengkap, Indexes & TableGroup",
+  "summary": "Mengelompokkan puluhan tabel menjadi domain bisnis yang rapi menggunakan TableGroup serta merancang indeks performa.",
+  "explanation": "Ketika skema database berkembang menjadi belasan hingga puluhan tabel, fitur TableGroup pada DBML memungkinkan arsitek sistem mengelompokkan tabel berdasarkan domain (misalnya Modul Auth, Modul Katalog, dan Modul Support) lengkap dengan spesifikasi indeks komposit.",
+  "keyTakeaways": [
+    "Gunakan TableGroup untuk memberi warna dan batas visual per domain layanan pada ERD.",
+    "Blok indexes mendokumentasikan indeks pencarian dan constraint unik gabungan.",
+    "Skema DBML ini dapat langsung dikonversi ke migrasi SQL PostgreSQL melalui CLI."
+  ],
+  "language": "dbml",
+  "cli": "dbml2sql architecture.dbml --postgres",
+  "mode": "diagram_erd",
+  "stackInfo": "DBML ? Enterprise Architecture",
+  "tags": [
+    "dbml",
+    "tablegroup",
+    "indexes",
+    "arsitektur",
+    "mahir"
+  ],
+  "code": "Table users {\n  id uuid [pk]\n  email varchar(255) [unique, not null]\n}\n\nTable workspaces {\n  id uuid [pk]\n  owner_id uuid [ref: > users.id]\n  slug varchar(80) [unique, not null]\n}\n\nTable modules {\n  id varchar(40) [pk]\n  workspace_id uuid [ref: > workspaces.id]\n  language varchar(30) [not null]\n  created_at timestamptz\n\n  indexes {\n    (workspace_id, language) [name: 'idx_ws_lang']\n  }\n}\n\nTableGroup Core_Platform {\n  users\n  workspaces\n  modules\n}",
+  "annotations": {
+    "18": "Mendefinisikan composite index pada kombinasi kolom workspace_id dan language.",
+    "23": "TableGroup mengelompokkan tabel-tabel inti ke dalam satu klaster visual pada diagram ERD."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-MMD-01",
+  "slug": "mermaid-pengenalan-dasar-dan-flowchart",
+  "track": "Database & System",
+  "domain": "1. Dasar & Pengenalan Diagram Kode",
+  "title": "Mermaid Diagram ? Apa Itu Diagram-as-Code & Sintaks Flowchart Dasar",
+  "summary": "Mengenal Mermaid.js untuk membuat diagram alur (flowchart) langsung dari teks kode yang mudah disimpan di Git.",
+  "explanation": "Mermaid adalah bahasa berbasis teks (Diagram-as-Code) yang merender berbagai jenis diagram teknis langsung di browser. Karena berbentuk teks biasa, diagram Mermaid sangat mudah di-versioning di Git, diperbarui cepat, dan ditanamkan di dokumentasi teknis.",
+  "keyTakeaways": [
+    "Baris pertama menentukan jenis diagram dan arahnya: flowchart TD (Top-Down) atau LR (Left-Right).",
+    "Bentuk simpul (node) ditentukan oleh tanda kurung: [Kotak], (Sudut Membulat), dan {Belah Ketupat Keputusan}.",
+    "Tanda panah --> menghubungkan satu langkah ke langkah berikutnya."
+  ],
+  "language": "mermaid",
+  "cli": "mmdc -i flow.mmd -o flow.svg",
+  "mode": "diagram_mermaid",
+  "stackInfo": "Mermaid.js ? Flowchart",
+  "tags": [
+    "mermaid",
+    "flowchart",
+    "diagram",
+    "dasar",
+    "pemula"
+  ],
+  "code": "flowchart TD\n  Mulai([Pengunjung Buka Snippet.Hub]) --> CekLogin{Sudah Login?}\n  CekLogin -- Ya --> Dashboard[Masuk ke Dashboard & Sandbox]\n  CekLogin -- Tidak --> Katalog[Jelajahi Katalog Publik]\n  Katalog --> Daftar[Daftar & Verifikasi OTP]\n  Daftar --> Dashboard",
+  "annotations": {
+    "1": "Mendeklarasikan diagram alur (flowchart) dengan arah dari atas ke bawah (Top-Down).",
+    "2": "Simpul ([...]) berbentuk kapsul untuk titik mulai, dihubungkan ke simpul keputusan {...}.",
+    "3": "Teks di antara -- Ya --> menambahkan label keterangan pada garis panah."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-MMD-02",
+  "slug": "mermaid-sequence-diagram-alur-api",
+  "track": "Backend & Cloud",
+  "domain": "2. Diagram Interaksi Sistem",
+  "title": "Mermaid Diagram ? Sequence Diagram untuk Alur Request API & Autentikasi OTP",
+  "summary": "Memvisualisasikan urutan komunikasi waktu-nyata antar User, Frontend Next.js, API Server, dan Database Supabase.",
+  "explanation": "Sequence Diagram menggambarkan bagaimana aktor dan layanan saling bertukar pesan secara kronologis dari atas ke bawah. Diagram ini sangat berguna untuk mendokumentasikan alur autentikasi OTP atau transaksi pembayaran.",
+  "keyTakeaways": [
+    "Gunakan participant untuk mendaftarkan urutan kolom layanan dari kiri ke kanan.",
+    "Panah penuh (->>) menandakan pengiriman request, sedangkan panah putus-putus (-->>) menandakan respons.",
+    "Blok alt/else memvisualisasikan percabangan skenario sukses vs gagal."
+  ],
+  "language": "mermaid",
+  "cli": "mmdc -i sequence.mmd -o sequence.svg",
+  "mode": "diagram_mermaid",
+  "stackInfo": "Mermaid.js ? Sequence Diagram",
+  "tags": [
+    "mermaid",
+    "sequence",
+    "api",
+    "otp",
+    "menengah"
+  ],
+  "code": "sequenceDiagram\n  autonumber\n  actor User\n  participant Web as Next.js UI\n  participant API as /api/verify-otp\n  participant DB as Supabase Auth\n\n  User->>Web: Masukkan 6 Digit Kode OTP\n  Web->>API: POST { email, otpCode }\n  API->>DB: Validasi Token & Buat User\n  alt OTP Valid\n    DB-->>API: User Created (200 OK)\n    API-->>Web: Sukses -> Arahkan ke Sign In\n  else OTP Salah / Kedaluwarsa\n    DB-->>API: Invalid Token (400)\n    API-->>Web: Tampilkan Pesan Error\n  end",
+  "annotations": {
+    "1": "Memulai diagram urutan interaksi (sequenceDiagram).",
+    "2": "autonumber otomatis memberi nomor urut pada setiap langkah komunikasi.",
+    "3": "actor menampilkan ikon manusia untuk pengguna akhir.",
+    "8": "Panah solid ->> menggambarkan panggilan request sinkron.",
+    "11": "Blok alt memisahkan cabang alur jika kondisi berhasil maupun gagal."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-MMD-03",
+  "slug": "mermaid-state-diagram-siklus-hidup",
+  "track": "Database & System",
+  "domain": "3. Pemodelan Status & State Machine",
+  "title": "Mermaid Diagram ? State Diagram untuk Siklus Status Tiket & Sesi User",
+  "summary": "Memetakan perubahan status (state transition) sebuah entitas dari awal dibuat hingga selesai atau kedaluwarsa.",
+  "explanation": "State Diagram memodelkan seluruh kemungkinan status yang dapat dialami sebuah objek (misalnya tiket Customer Support atau sesi login) beserta pemicu perpindahan antar status tersebut.",
+  "keyTakeaways": [
+    "Simbol [*] merepresentasikan titik awal pembuatan status maupun titik akhir siklus hidup.",
+    "Tanda titik dua (:) setelah panah digunakan untuk menulis nama event pemicu transisi.",
+    "State Diagram membantu mencegah bug status yang melompat secara tidak sah."
+  ],
+  "language": "mermaid",
+  "cli": "mmdc -i state.mmd -o state.svg",
+  "mode": "diagram_mermaid",
+  "stackInfo": "Mermaid.js ? State Machine",
+  "tags": [
+    "mermaid",
+    "state",
+    "lifecycle",
+    "diagram",
+    "menengah"
+  ],
+  "code": "stateDiagram-v2\n  [*] --> Open : User Kirim Tiket CS\n  Open --> InProgress : Admin Meninjau Keluhan\n  InProgress --> WaitingUser : Admin Minta Detail Tambahan\n  WaitingUser --> InProgress : User Membalas\n  InProgress --> Resolved : Masalah Selesai Diperbaiki\n  Resolved --> [*]",
+  "annotations": {
+    "1": "Menggunakan sintaks stateDiagram generasi ke-2 yang mendukung tata letak lebih rapi.",
+    "2": "Transisi awal dari [*] menuju status Open ketika tiket dikirim.",
+    "6": "Status Resolved menjadi tahap akhir sebelum siklus tiket ditutup ([*])."
+  },
+  "isCustom": false
+},
+{
+  "id": "LEARN-MMD-04",
+  "slug": "mermaid-arsitektur-cloud-subgraph",
+  "track": "Backend & Cloud",
+  "domain": "4. Cetak Biru Arsitektur Sistem",
+  "title": "Mermaid Diagram ? Cetak Biru Arsitektur Full-Stack dengan Subgraph",
+  "summary": "Mengelompokkan komponen Frontend, Serverless API, dan Cloud Database ke dalam zona batas keamanan menggunakan subgraph.",
+  "explanation": "Untuk mempresentasikan arsitektur sistem secara menyeluruh kepada tim atau klien, gunakan blok subgraph untuk memisahkan batas jaringan (misalnya zona Browser Klien, Vercel Edge/Serverless, dan layanan eksternal seperti Supabase serta Resend).",
+  "keyTakeaways": [
+    "Blok subgraph membungkus beberapa layanan dalam satu kotak zona infrastruktur.",
+    "Setiap subgraph dapat memiliki arah tata letak internal sendiri.",
+    "Sangat efektif dijadikan dokumentasi README repositori proyek."
+  ],
+  "language": "mermaid",
+  "cli": "mmdc -i arch.mmd -o arch.svg",
+  "mode": "diagram_mermaid",
+  "stackInfo": "Mermaid.js ? Cloud Architecture",
+  "tags": [
+    "mermaid",
+    "architecture",
+    "subgraph",
+    "cloud",
+    "mahir"
+  ],
+  "code": "flowchart LR\n  subgraph Client [\"Browser Pengguna\"]\n    UI[Next.js App Router]\n    Local[(LocalStorage Sandbox)]\n    UI <--> Local\n  end\n\n  subgraph Cloud [\"Vercel Serverless API\"]\n    AuthAPI[/api/auth/verify-signup/]\n    SupportAPI[/api/support/]\n    SandboxAPI[/api/execute/]\n  end\n\n  subgraph External [\"Managed Services\"]\n    Supa[(Supabase Auth & DB)]\n    Resend[[Resend Email SMTP]]\n  end\n\n  UI --> AuthAPI\n  UI --> SupportAPI\n  UI --> SandboxAPI\n  AuthAPI --> Supa\n  AuthAPI --> Resend\n  SupportAPI --> Supa\n  SupportAPI --> Resend",
+  "annotations": {
+    "1": "Mengatur alur arsitektur dari kiri ke kanan (Left-to-Right).",
+    "2": "Membuat zona pengelompokan bernama Browser Pengguna.",
+    "4": "Sintaks [(...)] menggambar ikon silinder penyimpanan data.",
+    "16": "Sintaks [[...]] menggambar ikon sub-rutin atau layanan eksternal."
+  },
+  "isCustom": false
+},
+// === END_COMPREHENSIVE_CURRICULUM ===
+
   {
     "id": "WEB-01",
     "slug": "html5-tailwind-telemetry-card",
