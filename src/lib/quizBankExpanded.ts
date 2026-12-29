@@ -48466,4 +48466,4 @@ export const EXPANDED_QUIZ_BANK = ([
     "codeSnippet": "// Topik: Caching & Distributed Systems | Konteks: menelusuri anomali latensi\nSET lock:job:42 \"worker-1\" NX PX 10000",
     "simpleExplanation": "undefined (Konteks penerapan: Sistem Audit Log & Observabilitas saat menelusuri anomali latensi)."
   }
-]) as unknown as ExpandedQuizQuestion[]) as unknown as ExpandedQuizQuestion[];
+]) as unknown as ExpandedQuizQuestion[];
