@@ -3,7 +3,7 @@
 import React, { useState, useEffect, Suspense } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Code2, Database, Box, LayoutTemplate, Gamepad2, GitBranch, Layers, Download, HelpCircle, Terminal } from 'lucide-react';
+import { Database, Box, LayoutTemplate, Gamepad2, GitBranch, Layers, Download, HelpCircle, Terminal } from 'lucide-react';
 
 function FooterContent() {
   const pathname = usePathname();
@@ -23,13 +23,12 @@ function FooterContent() {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 pb-8 border-b border-zinc-100">
           {/* Brand & Deskripsi */}
           <div className="md:col-span-5 space-y-3">
-            <Link href="/" className="inline-flex items-center gap-2.5">
-              <span className="w-7 h-7 rounded-lg bg-zinc-900 text-white flex items-center justify-center shadow-xs">
-                <Code2 className="w-4 h-4 stroke-[2.2]" />
-              </span>
-              <span className="font-semibold tracking-tight text-zinc-950 text-[15px]">
-                SnippetHub
-              </span>
+            <Link href="/" className="inline-flex items-center gap-3">
+              <img
+                src="/logo-full.jpeg"
+                alt="Snippet.Hub - Code Vault & Sandbox"
+                className="h-11 w-auto object-contain rounded-lg border border-zinc-200/70"
+              />
               <span className="text-[11px] font-mono font-medium text-zinc-500 bg-zinc-100 border border-zinc-200 px-1.5 py-0.5 rounded-md">
                 v2.1
               </span>
@@ -138,7 +137,7 @@ function FooterContent() {
         {/* Bottom Bar */}
         <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-zinc-500">
           <p>
-            &copy; {year} <span className="font-medium text-zinc-800">SnippetHub</span> by Wiji Prianto. All rights reserved.
+            &copy; {year} <span className="font-medium text-zinc-800">Snippet.Hub</span> by Wiji Prianto. All rights reserved.
           </p>
         </div>
       </div>

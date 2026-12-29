@@ -15,9 +15,13 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'SnippetHub — Multi-Language Code Vault & Live Playground',
+  title: 'Snippet.Hub ? Multi-Language Code Vault & Live Playground',
   description:
     'Repositori pembelajaran pemrograman, arsitektur sistem, dan sandbox eksekusi kode multi-bahasa.',
+  icons: {
+    icon: '/logo-icon.jpeg',
+    apple: '/logo-icon.jpeg',
+  },
 };
 
 export default function RootLayout({

@@ -5,7 +5,6 @@ import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import type { User } from '@supabase/supabase-js';
 import {
-  Code2,
   Search,
   Database,
   Box,
@@ -233,11 +232,13 @@ export default function TopNavbar() {
     <header className="sticky top-0 z-40 h-14 bg-white/95 backdrop-blur border-b border-zinc-200 px-4 lg:px-6 flex items-center justify-between gap-4">
       <div className="flex items-center gap-6">
         <Link href="/" className="flex items-center gap-2.5 shrink-0">
-          <span className="w-7 h-7 rounded-lg bg-zinc-900 text-white flex items-center justify-center shadow-xs">
-            <Code2 className="w-4 h-4 stroke-[2.2]" />
-          </span>
-          <span className="font-semibold tracking-tight text-zinc-950 text-[15px]">
-            SnippetHub
+          <img
+            src="/logo-icon.jpeg"
+            alt="Snippet.Hub Logo"
+            className="w-7 h-7 rounded-lg object-cover border border-zinc-200/80 shadow-2xs"
+          />
+          <span className="font-bold tracking-tight text-zinc-950 text-[15px]">
+            Snippet<span className="text-emerald-600">.Hub</span>
           </span>
           <span className="text-[11px] font-mono font-medium text-zinc-500 bg-zinc-100 border border-zinc-200 px-1.5 py-0.5 rounded-md">
             v2.1
