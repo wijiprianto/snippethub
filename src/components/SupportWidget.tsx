@@ -5,7 +5,6 @@ import { MascotAvatarFace } from '@/components/MascotAvatarFace';
 import React, { useState, useRef, useEffect } from 'react';
 import { usePathname } from 'next/navigation';
 import {
-  Headset,
   X,
   Send,
   Sparkles,
@@ -493,7 +492,7 @@ export default function SupportWidget() {
           <div className="shrink-0 px-4 py-3.5 bg-[#0F172A] text-white flex items-center justify-between">
             <div className="flex items-center gap-2.5">
               <div className="w-8 h-8 rounded-full bg-emerald-500/15 border border-emerald-400/30 flex items-center justify-center relative">
-                <Headset className="w-4 h-4 text-emerald-400" />
+                <MascotAvatarFace size={40} className="ring-1 ring-emerald-400/40" />
                 <span className="w-2 h-2 rounded-full bg-emerald-400 ring-2 ring-[#0F172A] absolute -bottom-0.5 -right-0.5" />
               </div>
               <div>
@@ -673,10 +672,10 @@ export default function SupportWidget() {
         {open ? (
           <X className="w-5 h-5 text-white" />
         ) : (
-          <Headset className="w-5 h-5 text-emerald-400" />
+          <MascotAvatarFace size={40} className="ring-1 ring-emerald-400/40" />
         )}
         {!open && (
-          <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 ring-2 ring-white absolute top-0.5 right-0.5" />
+          <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 ring-2 ring-zinc-900 absolute -top-0.5 -right-0.5" />
         )}
       </button>
     </div>
