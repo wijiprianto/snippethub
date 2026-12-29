@@ -72,15 +72,23 @@ export default function LiveMascot() {
   };
 
   // Hanya garis struktur besar (bukan divider kecil di tengah kartu)
-  const scanStructuralLines = (): SurfaceLine[] => {
-    const els = Array.from(document.querySelectorAll('header, nav, [data-mascot-perch]'));
+    const scanStructuralLines = (): SurfaceLine[] => {
+    const els = Array.from(
+      document.querySelectorAll('header, nav, article, [data-mascot-perch], [class*="border-t"], [class*="border-b"], [class*="divide-y"] > *')
+    );
     const lines: SurfaceLine[] = [];
 
     for (const el of els) {
       if (el.closest('[data-mascot-ui]') || el.closest('footer')) continue;
       const rect = el.getBoundingClientRect();
-      if (rect.width < 120 || rect.height < 28) continue;
-      if (rect.top < 0 || rect.top > window.innerHeight - 36) continue;
+      // Harus horizontal & cukup lebar (hindari garis vertikal sidebar)
+      if (rect.width < 140 || rect.height < 16 || rect.height > 900) continue;
+      if (rect.top < 56 || rect.top > window.innerHeight - 36) continue;
+
+      const cs = window.getComputedStyle(el);
+      const hasLine = parseFloat(cs.borderTopWidth) > 0 || parseFloat(cs.borderBottomWidth) > 0 || el.tagName === 'HEADER' || el.tagName === 'NAV';
+      if (!hasLine) continue;
+
       lines.push({ el, top: rect.top, left: rect.left, right: rect.right });
     }
     return lines;
@@ -450,7 +458,18 @@ export default function LiveMascot() {
         if (activeSurf) {
           y = activeSurf.top - SIZE + STAND_OFFSET;
           if (x + SIZE / 2 <= activeSurf.left + 14) { x = activeSurf.left + 14 - SIZE / 2; dirRef.current = 1; }
-          if (x + SIZE / 2 >= activeSurf.right - 14) { x = activeSurf.right - 14 - SIZE / 2; dirRef.current = -1; }
+          if (x + SIZE / 2 >= activeSurf.right - 14) {
+            const nextBelow = scanStructuralLines().find(
+              (l) => l.el !== activeSurf.el && l.top > activeSurf.top + 24 && centerX >= l.left + 16 && centerX <= l.right - 16
+            );
+            if (nextBelow) {
+              surfaceElRef.current = nextBelow.el;
+              y = nextBelow.top - SIZE + STAND_OFFSET;
+            } else {
+              x = activeSurf.right - 14 - SIZE / 2;
+              dirRef.current = -1;
+            }
+          }
         } else {
           y = floorY;
           if (x <= 6) { x = 6; dirRef.current = 1; }
@@ -493,7 +512,19 @@ export default function LiveMascot() {
         }
       } else if (act === 'FALL') {
         y += 380 * dt;
-        if (y >= floorY) {
+        
+        const footY = y + SIZE - STAND_OFFSET;
+        const candidateLine = scanStructuralLines()
+          .filter((l) => centerX >= l.left + 12 && centerX <= l.right - 12 && l.top >= footY - 12 && l.top <= footY + 26)
+          .sort((a, b) => a.top - b.top)[0];
+
+        if (candidateLine) {
+          y = candidateLine.top - SIZE + SIT_OFFSET;
+          surfaceElRef.current = candidateLine.el;
+          actionRef.current = 'SIT';
+          moodRef.current = 'SMILE';
+          stateTimerRef.current = 0;
+        } else if (y >= floorY) {
           const fallDist = y - fallStartYRef.current;
           y = floorY + (SIT_OFFSET - STAND_OFFSET);
           teasingLockRef.current = 4.0;
