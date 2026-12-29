@@ -109,5 +109,5 @@ export default function CommandPalette() {
           )}
         </div>
       </div>
-    </div>, document.body) : null;
+    </div>, document.body);
 }
