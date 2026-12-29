@@ -26,26 +26,9 @@ const SEARCH_ITEMS = [
   { title: 'Full-Stack Export & ZIP Hub', category: 'Export', href: '/export/ecommerce-stack', icon: Download },
 ];
 
-export default function CommandPalette() {
+export default function CommandPalette({ open, query, onClose }: { open: boolean; query: string; onClose: () => void }) {
   const [mounted, setMounted] = useState(false);
-  useEffect(() => { setMounted(true); }, []);
-  const [open, setOpen] = useState(false);
-  const [query, setQuery] = useState('');
-  const router = useRouter();
-
-  useEffect(() => {
-    const onKeyDown = (e: KeyboardEvent) => {
-      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
-        e.preventDefault();
-        setOpen((prev) => !prev);
-      } else if (e.key === 'Escape') {
-        setOpen(false);
-      }
-    };
-    window.addEventListener('keydown', onKeyDown);
-    return () => window.removeEventListener('keydown', onKeyDown);
-  }, []);
-
+  
   if (!open) return null;
 
   const filtered = SEARCH_ITEMS.filter(
@@ -60,24 +43,6 @@ export default function CommandPalette() {
       className="absolute left-0 top-full mt-2 w-[26rem] max-w-[calc(100vw-2rem)] z-50 rounded-xl bg-white border border-zinc-200 shadow-xl overflow-hidden"
       onClick={(e) => e.stopPropagation()}
     >
-      <div className="flex items-center gap-2.5 px-3.5 py-2.5 border-b border-zinc-200 bg-zinc-50/70">
-        <Search className="w-4 h-4 text-zinc-400 shrink-0" />
-        <input
-          autoFocus
-          type="text"
-          value={query}
-          onChange={(e) => setQuery(e.target.value)}
-          placeholder="Search snippets, modules, docs..."
-          className="w-full bg-transparent text-xs text-zinc-900 placeholder:text-zinc-400 focus:outline-none"
-        />
-        <button
-          type="button"
-          onClick={() => setOpen(false)}
-          className="font-mono text-[10px] font-medium text-zinc-500 bg-white border border-zinc-200 px-1.5 py-0.5 rounded hover:bg-zinc-100 cursor-pointer"
-        >
-          ESC
-        </button>
-      </div>
       <div className="max-h-80 overflow-y-auto divide-y divide-zinc-100">
         {filtered.length === 0 ? (
           <div className="px-4 py-6 text-center text-xs text-zinc-400">
@@ -91,7 +56,7 @@ export default function CommandPalette() {
                 key={item.href}
                 type="button"
                 onClick={() => {
-                  setOpen(false);
+                  onClose();
                   router.push(item.href);
                 }}
                 className="w-full flex items-center justify-between gap-3 px-3.5 py-2.5 text-left hover:bg-zinc-50 transition cursor-pointer"

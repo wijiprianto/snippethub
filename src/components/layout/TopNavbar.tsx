@@ -227,11 +227,34 @@ export default function TopNavbar() {
     router.refresh();
   };
 
-  const openCommandPalette = () => {
-    window.dispatchEvent(
-      new KeyboardEvent('keydown', { key: 'k', ctrlKey: true, metaKey: true })
-    );
-  };
+  const [searchOpen, setSearchOpen] = useState(false);
+  const [searchQuery, setSearchQuery] = useState('');
+  const searchWrapperRef = React.useRef<HTMLDivElement>(null);
+  const searchInputRef = React.useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        setSearchOpen(true);
+        searchInputRef.current?.focus();
+      } else if (e.key === 'Escape') {
+        setSearchOpen(false);
+        searchInputRef.current?.blur();
+      }
+    };
+    const onClickOutside = (e: MouseEvent) => {
+      if (searchWrapperRef.current && !searchWrapperRef.current.contains(e.target as Node)) {
+        setSearchOpen(false);
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    document.addEventListener('mousedown', onClickOutside);
+    return () => {
+      window.removeEventListener('keydown', onKeyDown);
+      document.removeEventListener('mousedown', onClickOutside);
+    };
+  }, []);
 
   const displayName =
     (user?.user_metadata?.full_name as string | undefined) ||
@@ -267,19 +290,43 @@ export default function TopNavbar() {
         <div className="hidden lg:block h-5 w-px bg-zinc-200" />
 
         <div className="flex items-center gap-3">
-          <div className="relative">
-            <button
-            type="button"
-            onClick={openCommandPalette}
-            className="flex items-center justify-between gap-6 h-8 w-56 sm:w-64 px-3 rounded-lg bg-zinc-50 hover:bg-zinc-100/80 border border-zinc-200 text-xs text-zinc-400 transition cursor-pointer"
-          >
-            <span className="flex items-center gap-2 truncate">
+          <div ref={searchWrapperRef} className="relative">
+            <div className="flex items-center justify-between gap-2 h-8 w-56 sm:w-64 px-3 rounded-lg bg-zinc-50 focus-within:bg-white focus-within:ring-2 focus-within:ring-blue-500/20 focus-within:border-blue-500 border border-zinc-200 text-xs transition">
               <Search className="w-3.5 h-3.5 text-zinc-400 shrink-0" />
-              <span className="truncate">Search snippets, modules, docs...</span>
-            </span>
-            <kbd className="font-mono text-[10px] font-medium text-zinc-500 bg-white border border-zinc-200 px-1.5 py-0.5 rounded">{'\u2318K'}</kbd>
-          </button>
-            <CommandPalette />
+              <input
+                ref={searchInputRef}
+                type="text"
+                value={searchQuery}
+                onFocus={() => setSearchOpen(true)}
+                onChange={(e) => {
+                  setSearchQuery(e.target.value);
+                  setSearchOpen(true);
+                }}
+                placeholder="Search snippets, modules..."
+                className="w-full bg-transparent text-xs text-zinc-900 placeholder:text-zinc-400 focus:outline-none"
+              />
+              {searchOpen ? (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setSearchOpen(false);
+                    setSearchQuery('');
+                  }}
+                  className="font-mono text-[10px] font-medium text-zinc-500 bg-white border border-zinc-200 px-1.5 py-0.5 rounded hover:bg-zinc-100 cursor-pointer shrink-0"
+                >
+                  ESC
+                </button>
+              ) : (
+                <kbd className="font-mono text-[10px] font-medium text-zinc-500 bg-white border border-zinc-200 px-1.5 py-0.5 rounded shrink-0">
+                  {'\u2318K'}
+                </kbd>
+              )}
+            </div>
+            <CommandPalette
+              open={searchOpen}
+              query={searchQuery}
+              onClose={() => setSearchOpen(false)}
+            />
           </div>
 
           <Suspense fallback={null}>
