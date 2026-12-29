@@ -79,12 +79,12 @@ export default function CommandPalette() {
         </button>
       </div>
       <div className="max-h-80 overflow-y-auto divide-y divide-zinc-100">
-        {filteredItems.length === 0 ? (
+        {filtered.length === 0 ? (
           <div className="px-4 py-6 text-center text-xs text-zinc-400">
             No matching results found.
           </div>
         ) : (
-          filteredItems.map((item) => {
+          filtered.map((item) => {
             const Icon = item.icon;
             return (
               <button
