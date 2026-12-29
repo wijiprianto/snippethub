@@ -8,6 +8,7 @@ import Footer from '@/components/layout/Footer';
 import CommandPalette from '@/components/layout/CommandPalette';
 
 import SupportWidget from '@/components/SupportWidget';
+import LiveMascot from '@/components/LiveMascot';
 import PageTransition from '@/components/PageTransition';
 const inter = Inter({ subsets: ['latin'], variable: '--font-sans' });
 const jetbrainsMono = JetBrains_Mono({
@@ -42,6 +43,7 @@ export default function RootLayout({
         <Footer /></div>
               <Suspense fallback={null}>
           <SupportWidget />
+          <LiveMascot />
         </Suspense>
       </body>
     </html>
