@@ -22,15 +22,6 @@ import ErdCanvasRenderer from '@/components/renderers/ErdCanvasRenderer';
 import { LanguageLogo } from '@/components/LanguageLogo';
 import { CsModuleItem, INITIAL_CS_MODULES } from '@/lib/csVaultData';
 
-const SIDEBAR_LANGUAGES = [
-  { name: 'Go' },
-  { name: 'Python' },
-  { name: 'PHP' },
-  { name: 'JavaScript' },
-  { name: 'TypeScript' },
-  { name: 'Rust' },
-];
-
 function getFileExtension(language: string): string {
   const map: Record<string, string> = {
     go: 'go',
@@ -64,6 +55,7 @@ function WorkspaceContent() {
     return v;
   };
 
+  const [allModules, setAllModules] = useState<CsModuleItem[]>(INITIAL_CS_MODULES);
   const [modules, setModules] = useState<CsModuleItem[]>(INITIAL_CS_MODULES);
   const [activeBlock, setActiveBlock] = useState<CsModuleItem>(INITIAL_CS_MODULES[0]);
   const [visualTab, setVisualTab] = useState<'code' | 'preview'>('code');
@@ -85,6 +77,7 @@ function WorkspaceContent() {
         const all: CsModuleItem[] = Array.isArray(data.modules)
           ? data.modules
           : INITIAL_CS_MODULES;
+        setAllModules(all);
         const found = all.find((m) => m.slug === params?.slug) || all[0];
         const scopedModules = all.filter((m) => {
           const okTrack = !trackFilter || m.track === trackFilter;
@@ -99,6 +92,7 @@ function WorkspaceContent() {
         setVisualTab('code');
       })
       .catch(() => {
+        setAllModules(INITIAL_CS_MODULES);
         const found =
           INITIAL_CS_MODULES.find((m) => m.slug === params?.slug) || INITIAL_CS_MODULES[0];
         const scopedModules = INITIAL_CS_MODULES.filter((m) => {
@@ -270,19 +264,51 @@ function WorkspaceContent() {
 
           <div className="space-y-1">
             <p className="px-2.5 text-[10px] font-semibold uppercase tracking-wider text-zinc-400">
-              Languages
+              Languages{trackFilter ? ` (${trackFilter})` : ''}
             </p>
             <div className="space-y-0.5 pt-1">
-              {SIDEBAR_LANGUAGES.map((lang) => (
-                <Link
-                  key={lang.name}
-                  href={trackFilter ? `/dashboard?track=${encodeURIComponent(trackFilter)}&lang=${encodeURIComponent(lang.name)}` : `/dashboard?lang=${encodeURIComponent(lang.name)}`}
-                  className="flex items-center gap-2.5 px-2.5 py-1.5 rounded-lg text-xs text-zinc-600 hover:bg-zinc-100/80 hover:text-zinc-950 transition"
-                >
-                  <LanguageLogo language={lang.name} className="w-4 h-4" />
-                  <span>{lang.name}</span>
-                </Link>
-              ))}
+              {(() => {
+                const effectiveTrack = trackFilter || activeBlock.track;
+                const trackPool = effectiveTrack
+                  ? allModules.filter((m) => m.track === effectiveTrack)
+                  : allModules;
+
+                const langMap = new Map<string, { label: string; firstSlug: string; count: number }>();
+                for (const m of trackPool) {
+                  const key = normLang(m.language);
+                  const existing = langMap.get(key);
+                  if (!existing) {
+                    langMap.set(key, { label: m.language, firstSlug: m.slug, count: 1 });
+                  } else {
+                    existing.count += 1;
+                  }
+                }
+
+                return Array.from(langMap.entries()).map(([key, item]) => {
+                  const isCurrentLang = normLang(activeBlock.language) === key;
+                  const qs = new URLSearchParams();
+                  if (effectiveTrack) qs.set('track', effectiveTrack);
+                  qs.set('lang', item.label);
+
+                  return (
+                    <Link
+                      key={key}
+                      href={`/workspace/${item.firstSlug}?${qs.toString()}`}
+                      className={`flex items-center justify-between px-2.5 py-1.5 rounded-lg text-xs transition ${
+                        isCurrentLang
+                          ? 'bg-blue-50 text-blue-700 font-semibold'
+                          : 'text-zinc-600 hover:bg-zinc-100/80 hover:text-zinc-950'
+                      }`}
+                    >
+                      <span className="flex items-center gap-2.5 min-w-0">
+                        <LanguageLogo language={item.label} className="w-4 h-4 shrink-0" />
+                        <span className="truncate">{item.label}</span>
+                      </span>
+                      <span className="text-[10px] font-mono text-zinc-400">{item.count}</span>
+                    </Link>
+                  );
+                });
+              })()}
             </div>
           </div>
         </div>
