@@ -1,4 +1,5 @@
 'use client';
+import { createPortal } from 'react-dom';
 
 import React, { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
@@ -52,13 +53,12 @@ export default function CommandPalette() {
       item.category.toLowerCase().includes(query.toLowerCase())
   );
 
-  return (
-    <div
-      className="fixed inset-0 z-50 bg-zinc-950/30 backdrop-blur-xs flex items-start justify-center pt-24 px-4"
+  return typeof document !== 'undefined' ? createPortal(<div
+      className="fixed inset-0 z-[90] bg-zinc-950/35 backdrop-blur-xs flex items-start justify-center pt-24 px-4"
       onClick={() => setOpen(false)}
     >
       <div
-        className="w-full max-w-lg bg-white rounded-xl border border-zinc-200 shadow-xl overflow-hidden"
+        className="w-full max-w-lg rounded-2xl bg-white border border-zinc-200 shadow-2xl overflow-hidden"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-center gap-3 px-4 py-3 border-b border-zinc-200">
@@ -106,6 +106,5 @@ export default function CommandPalette() {
           )}
         </div>
       </div>
-    </div>
-  );
+    </div>, document.body) : null;
 }
