@@ -60,6 +60,8 @@ export default function LiveMascot() {
   const userLastActiveRef = useRef<number>(Date.now());
   const mouseRef = useRef({ x: 400, y: 300, active: false, lastMove: 0 });
   const stateTimerRef = useRef(0);
+  const moodTimerRef = useRef(0);
+  const cursorMoodLockRef = useRef(0);
   const glanceTimerRef = useRef(0);
   const isGlancingRef = useRef(false);
   const clickCountRef = useRef(0);
@@ -69,6 +71,13 @@ export default function LiveMascot() {
   const SIZE = 74;
   const STAND_OFFSET = 8;
   const SIT_OFFSET = 16;
+
+  const rollRandomMood = (withBubble = false) => {
+    const pool: MascotMood[] = ['SMILE', 'CURIOUS', 'PLAYFUL', 'MATURE', 'CRY', 'ANGRY'];
+    const next = pool[Math.floor(Math.random() * pool.length)];
+    moodRef.current = next;
+    if (withBubble && Math.random() < 0.55) say(next, 2400);
+  };
 
   const say = (mood: MascotMood, duration = 2800) => {
     const pool = SPEECH_LINES[mood];
@@ -463,7 +472,7 @@ export default function LiveMascot() {
       // Jika sedang tidur dan pengguna kembali bergerak/mengetik/scroll, dia bangun!
       if (actionRef.current === 'SLEEP' && stateTimerRef.current > 2.5) {
         actionRef.current = 'SIT';
-        moodRef.current = 'CURIOUS';
+        // mood tetap acak
         stateTimerRef.current = 0;
         say('CURIOUS', 2200);
       }
@@ -528,7 +537,7 @@ export default function LiveMascot() {
       if (roll < 0.24) {
         // Kepo mengamati sekitar
         actionRef.current = 'SIT';
-        moodRef.current = 'CURIOUS';
+        // mood tetap acak
         say('CURIOUS', 2600);
       } else if (roll < 0.44) {
         // Mode kekanak-kanakan / iseng nyopot ikon!
@@ -536,17 +545,17 @@ export default function LiveMascot() {
         if (nearbySvg) {
           tinkerIconRef.current = nearbySvg;
           actionRef.current = 'TINKER_ICON';
-          moodRef.current = 'PLAYFUL';
+          // mood tetap acak
           say('PLAYFUL', 2800);
         } else {
           actionRef.current = 'WALK';
-          moodRef.current = 'PLAYFUL';
+          // mood tetap acak
           say('PLAYFUL', 2400);
         }
       } else if (roll < 0.64) {
         // Mode dewasa kalem
         actionRef.current = 'SIT';
-        moodRef.current = 'MATURE';
+        // mood tetap acak
         say('MATURE', 3200);
       } else if (roll < 0.88) {
         // Jalan-jalan eksplorasi atau panjat ke garis lain (navbar / button / card)
@@ -555,7 +564,7 @@ export default function LiveMascot() {
           if (nextLine && nextLine.el !== surfaceElRef.current) {
             surfaceElRef.current = nextLine.el;
             actionRef.current = 'CLIMB';
-            moodRef.current = 'CURIOUS';
+            // mood tetap acak
             return;
           }
         }
@@ -573,7 +582,7 @@ export default function LiveMascot() {
           );
           posRef.current.y = jumpTo.top - SIZE + SIT_OFFSET;
           actionRef.current = 'SIT';
-          moodRef.current = 'PLAYFUL';
+          // mood tetap acak
           say('CURIOUS', 2400);
         } else {
           actionRef.current = 'WALK';
@@ -597,6 +606,13 @@ export default function LiveMascot() {
       lastTime = now;
       clock += dt;
       stateTimerRef.current += dt;
+      moodTimerRef.current += dt;
+      if (cursorMoodLockRef.current > 0) {
+        cursorMoodLockRef.current = Math.max(0, cursorMoodLockRef.current - dt);
+      } else if (actionRef.current !== 'SLEEP' && moodTimerRef.current > 3.2 + Math.random() * 4.5) {
+        rollRandomMood(true);
+        moodTimerRef.current = 0;
+      }
       glanceTimerRef.current += dt;
 
       const maxX = window.innerWidth - SIZE - 6;
@@ -701,7 +717,7 @@ export default function LiveMascot() {
           if (Math.abs(dy) < 3) {
             y = targetY;
             actionRef.current = 'SIT';
-            moodRef.current = 'CURIOUS';
+            // mood tetap acak
             stateTimerRef.current = 0;
             say('CURIOUS', 2400);
           }
@@ -985,6 +1001,7 @@ export default function LiveMascot() {
 
     if (clickCountRef.current >= 3) {
       moodRef.current = 'ANGRY';
+      cursorMoodLockRef.current = 3.5;
       actionRef.current = 'SIT';
       stateTimerRef.current = 0;
       say('ANGRY', 3000);
@@ -993,6 +1010,7 @@ export default function LiveMascot() {
 
     actionRef.current = 'DRAG';
     moodRef.current = 'SURPRISED';
+    cursorMoodLockRef.current = 2.5;
     surfaceElRef.current = null;
     dragOffsetRef.current = {
       x: e.clientX - posRef.current.x,
