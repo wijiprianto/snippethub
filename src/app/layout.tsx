@@ -19,8 +19,8 @@ export const metadata: Metadata = {
   description:
     'Repositori pembelajaran pemrograman, arsitektur sistem, dan sandbox eksekusi kode multi-bahasa.',
   icons: {
-    icon: '/logo-icon.jpeg',
-    apple: '/logo-icon.jpeg',
+    icon: '/logo-icon.png',
+    apple: '/logo-icon.png',
   },
 };
 

@@ -25,9 +25,9 @@ function FooterContent() {
           <div className="md:col-span-5 space-y-3">
             <Link href="/" className="inline-flex items-center">
               <img
-                src="/logo-full.jpeg"
+                src="/logo-full.png"
                 alt="Snippet.Hub - Code Vault & Sandbox"
-                className="h-16 w-auto object-contain mix-blend-multiply"
+                className="h-12 w-auto object-contain"
               />
             </Link>
             <p className="text-xs text-zinc-500 leading-relaxed max-w-sm">
