@@ -320,7 +320,7 @@ const uniqueLanguages = languageFacets.map((item) => item.key);
           </div>
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
-            {filteredModules.map((mod) => {
+            {filteredModules.map((mod, idx) => {
               const workspaceHref =
                 (() => {
                   const qs = new URLSearchParams();
