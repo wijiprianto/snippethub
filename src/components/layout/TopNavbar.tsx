@@ -1,5 +1,7 @@
 'use client';
 
+import { PetToggleButton } from '@/components/PetToggleButton';
+
 import React, { Suspense, useState, useRef, useEffect } from 'react';
 import Link from 'next/link';
 import { AnimatePresence, motion } from 'framer-motion';
@@ -292,6 +294,7 @@ export default function TopNavbar() {
           <HelpCircle className="w-3.5 h-3.5" />
           <span>Help</span>
         </Link>
+        <PetToggleButton />
 
         {!authReady ? (
           <div className="w-8 h-8 rounded-full bg-zinc-100 border border-zinc-200 animate-pulse" />

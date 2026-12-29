@@ -1,5 +1,7 @@
 'use client';
 
+import { PetToggleButton } from '@/components/PetToggleButton';
+
 import React, { useState, useEffect, Suspense } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
@@ -116,6 +118,7 @@ function FooterContent() {
                   <HelpCircle className="w-3.5 h-3.5 text-zinc-400" />
                   <span>Help Center</span>
                 </Link>
+        <PetToggleButton />
               </li>
               <li>
                 <Link href="/onboarding" className="hover:text-zinc-950 transition">

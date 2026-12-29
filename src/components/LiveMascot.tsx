@@ -91,6 +91,19 @@ export default function LiveMascot() {
   };
 
   useEffect(() => {
+    window.dispatchEvent(new CustomEvent('snippethub:pet-visibility', { detail: { visible } }));
+  }, [visible]);
+
+  useEffect(() => {
+    const onToggle = (e: Event) => {
+      const ce = e as CustomEvent<{ visible?: boolean }>;
+      setVisible((prev) => (typeof ce.detail?.visible === 'boolean' ? ce.detail.visible : !prev));
+    };
+    window.addEventListener('snippethub:pet-toggle', onToggle);
+    return () => window.removeEventListener('snippethub:pet-toggle', onToggle);
+  }, []);
+
+  useEffect(() => {
     setMounted(true);
     const floorY = window.innerHeight - SIZE + STAND_OFFSET;
     posRef.current = { x: Math.min(140, window.innerWidth - SIZE - 24), y: floorY };
@@ -658,17 +671,7 @@ export default function LiveMascot() {
 
   return (
     <>
-      <button
-        type="button"
-        data-mascot-ui="true"
-        onClick={() => setVisible((v) => !v)}
-        className="fixed bottom-3 left-3 z-50 h-7 px-2.5 rounded-full bg-white/90 hover:bg-white border border-zinc-200 shadow-xs text-[11px] font-medium text-zinc-600 hover:text-zinc-950 inline-flex items-center gap-1.5 backdrop-blur cursor-pointer"
-      >
-        <span className={visible ? 'w-2 h-2 rounded-full bg-emerald-500 animate-pulse' : 'w-2 h-2 rounded-full bg-zinc-300'} />
-        <span>{visible ? '3D Pet: On' : '3D Pet: Off'}</span>
-      </button>
-
-      {visible && (
+{visible && (
         <div
           data-mascot-ui="true"
           onPointerDown={handlePointerDown}
