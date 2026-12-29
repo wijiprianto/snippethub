@@ -27,8 +27,7 @@ const SEARCH_ITEMS = [
 ];
 
 export default function CommandPalette({ open, query, onClose }: { open: boolean; query: string; onClose: () => void }) {
-  const [mounted, setMounted] = useState(false);
-  
+  const router = useRouter();
   if (!open) return null;
 
   const filtered = SEARCH_ITEMS.filter(
