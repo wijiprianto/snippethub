@@ -40,8 +40,11 @@ function DashboardContent() {
     fetch('/api/modules')
       .then((res) => res.json())
       .then((data) => {
-        if (active && Array.isArray(data.modules)) {
-          setModules(data.modules);
+        if (active && Array.isArray(data.modules) && data.modules.length > 0) {
+          const mergedMap = new Map<string, CsModuleItem>();
+          for (const item of INITIAL_CS_MODULES) mergedMap.set(item.slug || item.id, item);
+          for (const item of data.modules) mergedMap.set(item.slug || item.id, item);
+          setModules(Array.from(mergedMap.values()));
         }
       })
       .catch(() => {
@@ -140,9 +143,9 @@ function formatLangLabel(key: string): string {
 const uniqueLanguages = languageFacets.map((item) => item.key);
 
   return (
-    <div className="max-w-[1440px] mx-auto w-full flex flex-col lg:flex-row min-h-[calc(100vh-56px)]">
+    <div className="max-w-[1440px] mx-auto w-full flex flex-col lg:flex-row min-h-[calc(100vh-56px)] lg:h-[calc(100vh-56px)] lg:overflow-hidden">
       {/* Left Sidebar Filter */}
-      <aside className="w-full lg:w-[270px] shrink-0 bg-white border-b lg:border-b-0 lg:border-r border-zinc-200 p-4 space-y-6">
+      <aside className="w-full lg:w-[270px] shrink-0 bg-white border-b lg:border-b-0 lg:border-r border-zinc-200 p-4 space-y-6 lg:h-full lg:overflow-y-auto">
         <div className="relative">
           <Search className="w-3.5 h-3.5 text-zinc-400 absolute left-3 top-1/2 -translate-y-1/2" />
           <input
@@ -238,7 +241,7 @@ const uniqueLanguages = languageFacets.map((item) => item.key);
       </aside>
 
       {/* Main Catalog Area */}
-      <main className="flex-1 p-5 sm:p-8 space-y-6">
+      <main className="flex-1 min-w-0 p-4 sm:p-6 lg:h-full lg:overflow-y-auto scroll-smooth">
         <header className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-5 border-b border-zinc-200">
           <div className="space-y-1.5">
             <nav className="flex items-center gap-1.5 text-xs text-zinc-400">
