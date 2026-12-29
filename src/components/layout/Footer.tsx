@@ -23,15 +23,12 @@ function FooterContent() {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 pb-8 border-b border-zinc-100">
           {/* Brand & Deskripsi */}
           <div className="md:col-span-5 space-y-3">
-            <Link href="/" className="inline-flex items-center gap-3">
+            <Link href="/" className="inline-flex items-center">
               <img
                 src="/logo-full.jpeg"
                 alt="Snippet.Hub - Code Vault & Sandbox"
-                className="h-11 w-auto object-contain rounded-lg border border-zinc-200/70"
+                className="h-16 w-auto object-contain mix-blend-multiply"
               />
-              <span className="text-[11px] font-mono font-medium text-zinc-500 bg-zinc-100 border border-zinc-200 px-1.5 py-0.5 rounded-md">
-                v2.1
-              </span>
             </Link>
             <p className="text-xs text-zinc-500 leading-relaxed max-w-sm">
               Multi-Language Code Vault, Live Execution Sandbox, serta visualizer interaktif untuk algoritma Mermaid, alur full-stack, dan skema relasi DBML.
