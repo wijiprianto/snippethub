@@ -468,28 +468,12 @@ export default function LiveMascot() {
             }
           } else {
             // Kadang (jarang) panjat ke header/nav kalau ada
-            const lines = scanStructuralLines();
-            if (lines.length > 0 && Math.random() < 0.25) {
-              const chosen = lines[0];
-              surfaceElRef.current = chosen.el;
-              actionRef.current = 'CLIMB';
-            }
+            // Terbang/panjat dimatikan: maskot hanya jalan di garis aktif
           }
         }
       } else if (act === 'CLIMB') {
-        const surfRect = surfaceElRef.current?.getBoundingClientRect();
-        if (!surfRect) {
-          actionRef.current = 'FALL';
-          fallStartYRef.current = y;
-        } else {
-          const targetY = Math.max(6, Math.min(floorY, surfRect.top - SIZE + SIT_OFFSET));
-          y += Math.sign(targetY - y) * Math.min(Math.abs(targetY - y), 85 * dt);
-          if (Math.abs(targetY - y) < 3) {
-            y = targetY;
-            actionRef.current = 'SIT';
-            stateTimerRef.current = 0;
-          }
-        }
+        actionRef.current = 'WALK';
+        y = activeSurf ? activeSurf.top - SIZE + STAND_OFFSET : floorY;
       } else if (act === 'SIT') {
         y = activeSurf ? activeSurf.top - SIZE + SIT_OFFSET : floorY + (SIT_OFFSET - STAND_OFFSET);
         if (stateTimerRef.current > 7.5 && teasingLockRef.current === 0) {
@@ -512,7 +496,6 @@ export default function LiveMascot() {
         if (y >= floorY) {
           const fallDist = y - fallStartYRef.current;
           y = floorY + (SIT_OFFSET - STAND_OFFSET);
-          surfaceElRef.current = null;
           teasingLockRef.current = 4.0;
           if (fallDist > 160) {
             actionRef.current = 'RECOVER_PAIN';
@@ -629,7 +612,7 @@ export default function LiveMascot() {
     const onMove = (ev: PointerEvent) => {
       posRef.current = {
         x: Math.max(0, Math.min(window.innerWidth - SIZE, ev.clientX - dragOffsetRef.current.x)),
-        y: Math.max(0, Math.min(window.innerHeight - SIZE, ev.clientY - dragOffsetRef.current.y)),
+        y: Math.max(72, Math.min(window.innerHeight - SIZE + STAND_OFFSET, ev.clientY - dragOffsetRef.current.y)),
       };
     };
     const onUp = () => {
