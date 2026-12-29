@@ -28,6 +28,8 @@ const SEARCH_ITEMS = [
 ];
 
 export default function CommandPalette() {
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => { setMounted(true); }, []);
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState('');
   const router = useRouter();
@@ -53,8 +55,9 @@ export default function CommandPalette() {
       item.category.toLowerCase().includes(query.toLowerCase())
   );
 
-  return typeof document !== 'undefined' ? createPortal(<div
-      className="fixed inset-0 z-[90] bg-zinc-950/35 backdrop-blur-xs flex items-start justify-center pt-24 px-4"
+  if (!mounted || !open) return null;
+  return createPortal(<div
+      className="fixed inset-0 z-[200] bg-zinc-950/45 backdrop-blur-xs flex items-start justify-center pt-[12vh] px-4"
       onClick={() => setOpen(false)}
     >
       <div
