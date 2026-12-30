@@ -1,6 +1,6 @@
 ﻿'use client';
 
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import {
   CheckCircle2,
@@ -15,6 +15,8 @@ import {
   BookOpenCheck,
   UserCheck,
   Sparkles,
+  CloudCheck,
+  AlertCircle,
 } from 'lucide-react';
 import { QUIZ_QUESTIONS } from '@/lib/csVaultData';
 import { createClient } from '@/lib/supabase/client';
@@ -42,15 +44,17 @@ interface SavedAnswerRecord {
   updated_at: string;
 }
 
-const LOCAL_STORAGE_KEY = 'snippethub_quiz_progress_v1';
 const PAGE_SIZE = 50;
 
 export default function QuizArenaPage() {
   const supabase = useMemo(() => createClient(), []);
+  const activeItemRef = useRef<HTMLButtonElement | null>(null);
 
   const [userId, setUserId] = useState<string | null>(null);
   const [userEmail, setUserEmail] = useState<string | null>(null);
   const [loadingProgress, setLoadingProgress] = useState(true);
+  const [syncStatus, setSyncStatus] = useState<'idle' | 'saving' | 'saved' | 'error'>('idle');
+  const [syncError, setSyncError] = useState<string | null>(null);
   const [savedMap, setSavedMap] = useState<Record<string, SavedAnswerRecord>>({});
 
   const [activeTab, setActiveTab] = useState<'arena' | 'review'>('arena');
@@ -64,82 +68,131 @@ export default function QuizArenaPage() {
   const [sessionPoints, setSessionPoints] = useState(0);
   const [sessionCorrect, setSessionCorrect] = useState(0);
   const [finished, setFinished] = useState(false);
+  const [isRetrying, setIsRetrying] = useState(false);
+  const [resetNotice, setResetNotice] = useState(false);
+  const [sessionCleared, setSessionCleared] = useState(false);
 
   useEffect(() => {
     let mounted = true;
 
-    const loadUserAndProgress = async () => {
-      setLoadingProgress(true);
-      const {
-        data: { user },
-      } = await supabase.auth.getUser();
-
+    const syncUserProgress = async (uid: string | null, email: string | null) => {
       if (!mounted) return;
+      setLoadingProgress(true);
+      setSyncError(null);
 
-      if (user) {
-        setUserId(user.id);
-        setUserEmail(user.email ?? null);
+      if (uid) {
+        setUserId(uid);
+        setUserEmail(email);
 
         const { data, error } = await supabase
           .from('quiz_progress')
-          .select('*')
-          .eq('user_id', user.id);
+          .select('*').eq('user_id', uid);
 
-        if (!error && data && mounted) {
-          const map: Record<string, SavedAnswerRecord> = {};
-          for (const row of data) {
-            map[row.question_id] = row as SavedAnswerRecord;
+        if (!mounted) return;
+
+        if (error) {
+          setSyncStatus('error');
+          setSyncError(
+            'Tabel quiz_progress di Supabase belum siap. Jalankan supabase/schema.sql di SQL Editor Supabase.'
+          );
+          setSavedMap({});
+        } else {
+          const remoteMap: Record<string, SavedAnswerRecord> = {};
+          for (const row of data ?? []) {
+            remoteMap[row.question_id] = row as SavedAnswerRecord;
           }
-          setSavedMap(map);
+          setSavedMap(remoteMap);
+          setSyncStatus('saved');
         }
       } else {
         setUserId(null);
         setUserEmail(null);
-        try {
-          const raw = localStorage.getItem(LOCAL_STORAGE_KEY);
-          if (raw) setSavedMap(JSON.parse(raw));
-        } catch {
-          // ignore localStorage error
-        }
+        setSavedMap({});
+        setSyncStatus('idle');
       }
 
       if (mounted) setLoadingProgress(false);
     };
 
-    loadUserAndProgress();
+    supabase.auth.getUser().then(({ data: { user } }) => {
+      syncUserProgress(user?.id ?? null, user?.email ?? null);
+    });
+
+    const {
+      data: { subscription },
+    } = supabase.auth.onAuthStateChange((_event, session) => {
+      syncUserProgress(session?.user?.id ?? null, session?.user?.email ?? null);
+    });
+
     return () => {
       mounted = false;
+      subscription.unsubscribe();
     };
   }, [supabase]);
 
   const persistAnswer = async (record: SavedAnswerRecord) => {
-    setSavedMap((prev) => {
-      const next = { ...prev, [record.question_id]: record };
-      if (!userId) {
-        try {
-          localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(next));
-        } catch {
-          // ignore quota error
-        }
-      }
-      return next;
-    });
+    if (!userId) {
+      setSyncStatus('idle');
+      return;
+    }
 
-    if (userId) {
-      await supabase.from('quiz_progress').upsert(
+    setSyncStatus('saving');
+    setSyncError(null);
+
+    if (!record.is_correct) {
+      const retryRecord: SavedAnswerRecord = {
+        ...record,
+        selected_option: -1,
+        points_earned: 0,
+      };
+      setSavedMap((prev) => ({ ...prev, [record.question_id]: retryRecord }));
+
+      const { error: retryErr } = await supabase.from('quiz_progress').upsert(
         {
           user_id: userId,
-          question_id: record.question_id,
-          track: record.track,
-          language: record.language,
-          level: record.level,
-          selected_option: record.selected_option,
-          is_correct: record.is_correct,
-          points_earned: record.points_earned,
-          updated_at: record.updated_at,
+          question_id: retryRecord.question_id,
+          track: retryRecord.track,
+          language: retryRecord.language,
+          level: retryRecord.level,
+          selected_option: -1,
+          is_correct: false,
+          points_earned: 0,
+          updated_at: retryRecord.updated_at,
         },
         { onConflict: 'user_id,question_id' }
       );
+
+      if (retryErr) {
+        setSyncStatus('error');
+        setSyncError('Gagal menyimpan status Ulangi: ' + retryErr.message);
+      } else {
+        setSyncStatus('saved');
+      }
+      return;
+    }
+
+    setSavedMap((prev) => ({ ...prev, [record.question_id]: record }));
+
+    const { error } = await supabase.from('quiz_progress').upsert(
+      {
+        user_id: userId,
+        question_id: record.question_id,
+        track: record.track,
+        language: record.language,
+        level: record.level,
+        selected_option: record.selected_option,
+        is_correct: true,
+        points_earned: record.points_earned,
+        updated_at: record.updated_at,
+      },
+      { onConflict: 'user_id,question_id' }
+    );
+
+    if (error) {
+      setSyncStatus('error');
+      setSyncError('Gagal menyimpan ke akun: ' + error.message);
+    } else {
+      setSyncStatus('saved');
     }
   };
 
@@ -177,10 +230,30 @@ export default function QuizArenaPage() {
     });
   }, [selectedTrack, selectedLang, selectedLevel, onlyUnfinished, savedMap]);
 
+  const safeIdx =
+    filteredQuestions.length === 0 ? 0 : Math.min(currentIdx, filteredQuestions.length - 1);
+
+  useEffect(() => {
+    if (safeIdx !== currentIdx) {
+      setCurrentIdx(safeIdx);
+    }
+  }, [safeIdx, currentIdx]);
+
+  useEffect(() => {
+    if (activeItemRef.current) {
+      activeItemRef.current.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    }
+  }, [safeIdx, activeTab]);
+
+  const correctSavedCount = useMemo(
+    () => Object.values(savedMap).filter((r) => r.is_correct).length,
+    [savedMap]
+  );
+
   const reviewedItems = useMemo(() => {
     return QUIZ_QUESTIONS.filter((q) => {
       const saved = savedMap[q.id];
-      if (!saved) return false;
+      if (!saved || !saved.is_correct) return false;
       const matchTrack = selectedTrack === 'Semua Bidang' || q.track === selectedTrack;
       const matchLang = selectedLang === 'Semua Bahasa' || q.language === selectedLang;
       const matchLevel = selectedLevel === 'Semua Level' || q.level === selectedLevel;
@@ -196,12 +269,34 @@ export default function QuizArenaPage() {
     [filteredQuestions]
   );
 
-  const resetSession = () => {
+  const resetSession = async () => {
+    setActiveTab('arena');
     setCurrentIdx(0);
     setSelectedOption(null);
     setSessionPoints(0);
     setSessionCorrect(0);
     setFinished(false);
+    setIsRetrying(false);
+    setSessionCleared(true);
+    setSavedMap({});
+    setResetNotice(true);
+    window.setTimeout(() => setResetNotice(false), 1500);
+
+    if (userId) {
+      setSyncStatus('saving');
+      setSyncError(null);
+      const { error } = await supabase
+        .from('quiz_progress')
+        .delete()
+        .eq('user_id', userId);
+
+      if (error) {
+        setSyncStatus('error');
+        setSyncError('Gagal mereset progres akun: ' + error.message);
+      } else {
+        setSyncStatus('saved');
+      }
+    }
   };
 
   const handleTrackChange = (val: string) => {
@@ -221,13 +316,19 @@ export default function QuizArenaPage() {
   };
 
   const totalPages = Math.max(1, Math.ceil(filteredQuestions.length / PAGE_SIZE));
-  const currentPage = Math.floor(currentIdx / PAGE_SIZE);
+  const currentPage = Math.floor(safeIdx / PAGE_SIZE);
   const pageStart = currentPage * PAGE_SIZE;
   const paginatedSidebarQuestions = filteredQuestions.slice(pageStart, pageStart + PAGE_SIZE);
-  const currentQuestion = filteredQuestions[currentIdx];
+  const currentQuestion = filteredQuestions[safeIdx];
+  const currentSavedRecord = currentQuestion ? savedMap[currentQuestion.id] : undefined;
+  const displaySelectedOption: number | null =
+    selectedOption !== null
+      ? selectedOption
+      : !sessionCleared && !isRetrying && currentSavedRecord?.is_correct && currentSavedRecord.selected_option >= 0 ? currentSavedRecord.selected_option : null;
 
-  const handleChooseOption = async (idx: number) => {
-    if (selectedOption !== null || !currentQuestion) return;
+    const handleChooseOption = async (idx: number) => {
+    if (displaySelectedOption !== null || !currentQuestion) return;
+    setSessionCleared(false);
     setSelectedOption(idx);
 
     const isCorrect = idx === currentQuestion.correctIndex;
@@ -251,8 +352,8 @@ export default function QuizArenaPage() {
   };
 
   const handleNextQuestion = () => {
-    if (currentIdx + 1 < filteredQuestions.length) {
-      setCurrentIdx((i) => i + 1);
+    if (safeIdx + 1 < filteredQuestions.length) {
+      setCurrentIdx(safeIdx + 1);
       setSelectedOption(null);
     } else {
       setFinished(true);
@@ -269,6 +370,7 @@ export default function QuizArenaPage() {
       setCurrentIdx(idx);
       setSelectedOption(null);
       setFinished(false);
+                    setIsRetrying(false);
       setActiveTab('arena');
     }
   };
@@ -280,12 +382,25 @@ export default function QuizArenaPage() {
 
   return (
     <div className="max-w-[1440px] mx-auto w-full flex flex-col lg:flex-row min-h-[calc(100vh-56px)]">
-      <aside className="w-full lg:w-[290px] shrink-0 bg-white border-b lg:border-b-0 lg:border-r border-zinc-200 p-4 space-y-5">
+      <aside className="w-full lg:w-[300px] shrink-0 bg-white border-b lg:border-b-0 lg:border-r border-zinc-200 p-4 space-y-5">
         <div className="rounded-xl bg-zinc-50 border border-zinc-200 p-3 space-y-2">
           <div className="flex items-center justify-between text-[11px]">
             <span className="inline-flex items-center gap-1.5 font-semibold text-zinc-800">
-              <UserCheck className="w-3.5 h-3.5 text-emerald-600" />
-              {userId ? 'Tersinkron ke Akun' : 'Mode Tamu (Lokal)'}
+              {userId ? (
+                <>
+                  <CloudCheck className="w-3.5 h-3.5 text-emerald-600" />
+                  {syncStatus === 'saving'
+                    ? 'Menyimpan...'
+                    : syncStatus === 'error'
+                    ? 'Gagal Sinkron'
+                    : 'Tersinkron ke Akun'}
+                </>
+              ) : (
+                <>
+                  <UserCheck className="w-3.5 h-3.5 text-amber-600" />
+                  Mode Tamu (Lokal)
+                </>
+              )}
             </span>
             <span className="font-mono font-semibold text-amber-700">
               {accountStats.earnedXP} XP
@@ -306,6 +421,13 @@ export default function QuizArenaPage() {
             <span>Benar: {accountStats.correctTotal}</span>
           </p>
 
+          {syncError && (
+            <p className="text-[10px] text-rose-600 bg-rose-50 border border-rose-200 rounded-md p-1.5 flex items-start gap-1">
+              <AlertCircle className="w-3.5 h-3.5 shrink-0 mt-0.5" />
+              <span>{syncError}</span>
+            </p>
+          )}
+
           {!userId && !loadingProgress && (
             <Link
               href="/login"
@@ -314,9 +436,7 @@ export default function QuizArenaPage() {
               Masuk akun agar poin tersimpan permanen
             </Link>
           )}
-          {userEmail && (
-            <p className="text-[10px] text-zinc-400 truncate">{userEmail}</p>
-          )}
+          {userEmail && <p className="text-[10px] text-zinc-400 truncate">{userEmail}</p>}
         </div>
 
         <div className="space-y-2">
@@ -352,6 +472,7 @@ export default function QuizArenaPage() {
                     setCurrentIdx(Math.max(0, (currentPage - 1) * PAGE_SIZE));
                     setSelectedOption(null);
                     setFinished(false);
+                    setIsRetrying(false);
                   }}
                   className="px-1.5 py-0.5 rounded border border-zinc-200 bg-zinc-50 disabled:opacity-40 cursor-pointer"
                 >
@@ -361,9 +482,12 @@ export default function QuizArenaPage() {
                   type="button"
                   disabled={currentPage + 1 >= totalPages}
                   onClick={() => {
-                    setCurrentIdx(Math.min(filteredQuestions.length - 1, (currentPage + 1) * PAGE_SIZE));
+                    setCurrentIdx(
+                      Math.min(filteredQuestions.length - 1, (currentPage + 1) * PAGE_SIZE)
+                    );
                     setSelectedOption(null);
                     setFinished(false);
+                    setIsRetrying(false);
                   }}
                   className="px-1.5 py-0.5 rounded border border-zinc-200 bg-zinc-50 disabled:opacity-40 cursor-pointer"
                 >
@@ -373,40 +497,60 @@ export default function QuizArenaPage() {
             </div>
           )}
 
-          <div className="max-h-64 overflow-y-auto space-y-1 pr-1">
+          <div className="max-h-72 overflow-y-auto space-y-1 pr-1">
             {paginatedSidebarQuestions.map((q, localIdx) => {
-              const idx = pageStart + localIdx;
-              const active = idx === currentIdx && !finished && activeTab === 'arena';
+              const globalIdx = pageStart + localIdx;
+              const isActive = globalIdx === safeIdx && !finished && activeTab === 'arena';
               const saved = savedMap[q.id];
+
               return (
                 <button
-                  key={q.id}
+                  key={`${q.id}-${globalIdx}`}
+                  ref={isActive ? activeItemRef : null}
+                  type="button"
                   onClick={() => {
                     setActiveTab('arena');
-                    setCurrentIdx(idx);
+                    setCurrentIdx(globalIdx);
                     setSelectedOption(null);
                     setFinished(false);
+                    setIsRetrying(false);
                   }}
-                  className={`w-full text-left px-2.5 py-2 rounded-r-lg border-l-2 transition cursor-pointer ${
-                    active
-                      ? 'border-blue-600 bg-blue-50/70 text-blue-950'
-                      : 'border-transparent text-zinc-600 hover:bg-zinc-50'
+                  className={`w-full text-left px-2.5 py-2 rounded-lg border-l-4 transition cursor-pointer ${
+                    isActive
+                      ? 'border-blue-600 bg-blue-50 text-blue-950 shadow-2xs ring-1 ring-blue-200'
+                      : 'border-transparent text-zinc-600 hover:bg-blue-50/40 hover:text-zinc-900'
                   }`}
                 >
-                  <div className="flex items-center justify-between gap-1">
-                    <span
-                      className={`text-[11px] font-semibold ${
-                        active ? 'text-blue-700' : 'text-zinc-800'
-                      }`}
-                    >
-                      {q.id} (+{q.points} XP)
-                    </span>
-                    {saved && (
+                  <div className="flex items-center justify-between gap-1.5">
+                    <span className="inline-flex items-center gap-1.5 min-w-0">
                       <span
-                        className={`inline-flex items-center gap-0.5 text-[10px] font-medium px-1.5 py-0.5 rounded ${
+                        className={`inline-flex items-center justify-center min-w-[24px] h-5 px-1 rounded text-[10px] font-mono font-bold transition ${
+                          isActive
+                            ? 'bg-blue-600 text-white'
+                            : saved?.is_correct
+                            ? 'bg-emerald-100 text-emerald-800'
+                            : saved
+                            ? 'bg-amber-100 text-amber-800'
+                            : 'bg-zinc-100 text-zinc-600'
+                        }`}
+                      >
+                        {globalIdx + 1}
+                      </span>
+                      <span
+                        className={`text-[11px] font-semibold truncate ${
+                          isActive ? 'text-blue-700' : 'text-zinc-800'
+                        }`}
+                      >
+                        {q.id} (+{q.points} XP)
+                      </span>
+                    </span>
+
+                    {saved ? (
+                      <span
+                        className={`shrink-0 inline-flex items-center gap-0.5 text-[10px] font-semibold px-1.5 py-0.5 rounded ${
                           saved.is_correct
-                            ? 'bg-emerald-50 text-emerald-700'
-                            : 'bg-amber-50 text-amber-700'
+                            ? 'bg-emerald-100 text-emerald-800'
+                            : 'bg-amber-100 text-amber-800'
                         }`}
                       >
                         {saved.is_correct ? (
@@ -417,9 +561,15 @@ export default function QuizArenaPage() {
                           'Ulangi'
                         )}
                       </span>
+                    ) : (
+                      <span className="shrink-0 text-[10px] font-medium px-1.5 py-0.5 rounded bg-zinc-100 text-zinc-500">
+                        Belum
+                      </span>
                     )}
                   </div>
-                  <span className="block text-[11px] text-zinc-500 truncate">{q.question}</span>
+                  <span className="block text-[11px] text-zinc-500 truncate mt-0.5">
+                    {q.question}
+                  </span>
                 </button>
               );
             })}
@@ -534,7 +684,7 @@ export default function QuizArenaPage() {
                 }`}
               >
                 <History className="w-3.5 h-3.5 text-emerald-600" />
-                Review Selesai ({accountStats.completedCount})
+                Review Selesai ({correctSavedCount})
               </button>
             </div>
 
@@ -554,7 +704,7 @@ export default function QuizArenaPage() {
                 className="h-9 px-3 rounded-lg bg-white hover:bg-zinc-50 border border-zinc-200 text-xs font-medium text-zinc-700 inline-flex items-center gap-1.5 transition cursor-pointer shrink-0 whitespace-nowrap"
               >
                 <RotateCcw className="w-3.5 h-3.5 text-zinc-500" />
-                Reset Sesi
+                {resetNotice ? 'Sesi Direset' : 'Reset Sesi'}
               </button>
             )}
           </div>
@@ -569,15 +719,15 @@ export default function QuizArenaPage() {
                   Review Jawaban &amp; Progres Bagian yang Sudah Selesai
                 </h2>
                 <p className="text-xs text-zinc-500 mt-0.5">
-                  Menampilkan {reviewedItems.length} soal yang sudah dikerjakan sesuai filter aktif.
+                  Menampilkan {reviewedItems.length} soal yang sudah lulus (jawaban salah tidak masuk ke daftar review).
                 </p>
               </div>
               <div className="flex items-center gap-3 text-xs">
                 <span className="px-2.5 py-1 rounded-md bg-emerald-50 text-emerald-700 font-medium">
                   Benar: {reviewedItems.filter((r) => r.record.is_correct).length}
                 </span>
-                <span className="px-2.5 py-1 rounded-md bg-rose-50 text-rose-700 font-medium">
-                  Perlu Ulang: {reviewedItems.filter((r) => !r.record.is_correct).length}
+                <span className="px-2.5 py-1 rounded-md bg-amber-50 text-amber-700 font-medium">
+                  Perlu Ulang (di Arena): {Object.values(savedMap).filter((r) => !r.is_correct).length}
                 </span>
               </div>
             </div>
@@ -617,11 +767,11 @@ export default function QuizArenaPage() {
                       >
                         {record.is_correct ? (
                           <>
-                            <CheckCircle2 className="w-3 h-3" /> +{record.points_earned} XP
+                            <CheckCircle2 className="w-3 h-3" /> Lulus (+{record.points_earned} XP)
                           </>
                         ) : (
                           <>
-                            <XCircle className="w-3 h-3" /> 0 / {q.points} XP
+                            <XCircle className="w-3 h-3" /> Ulangi (0 / {q.points} XP)
                           </>
                         )}
                       </span>
@@ -640,7 +790,7 @@ export default function QuizArenaPage() {
                         }`}
                       >
                         <span className="font-semibold">Jawaban Anda: </span>
-                        {q.options[record.selected_option] ?? '-'}
+                        {record.selected_option >= 0 ? (q.options[record.selected_option] ?? '-') : 'Belum ada jawaban benar tersimpan'}
                       </div>
 
                       {!record.is_correct && (
@@ -736,12 +886,35 @@ export default function QuizArenaPage() {
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div className="flex items-center gap-2">
                   <span className="text-[11px] font-mono font-semibold uppercase tracking-wider text-blue-600">
-                    Challenge #{String(currentIdx + 1).padStart(2, '0')} of {filteredQuestions.length}
+                    Challenge #{String(safeIdx + 1).padStart(2, '0')} of {filteredQuestions.length}
                   </span>
-                  {savedMap[currentQuestion.id] && (
-                    <span className="px-2 py-0.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-[10px] font-semibold">
-                      Sudah Pernah Dijawab
-                    </span>
+                  {currentSavedRecord && (
+                    <>
+                      <span
+                        className={`px-2 py-0.5 rounded-full border text-[10px] font-semibold inline-flex items-center gap-1 ${
+                          currentSavedRecord.is_correct
+                            ? 'bg-emerald-50 border-emerald-200 text-emerald-700'
+                            : 'bg-amber-50 border-amber-200 text-amber-700'
+                        }`}
+                      >
+                        {currentSavedRecord.is_correct ? (
+                          <>
+                            <CheckCircle2 className="w-3 h-3" /> Lulus
+                          </>
+                        ) : (
+                          <>
+                            <RotateCcw className="w-3 h-3" /> Ulangi
+                          </>
+                        )}
+                      </span>
+                      <button
+                        type="button"
+                        onClick={() => { setIsRetrying(true); setSessionCleared(false); setSelectedOption(null); }}
+                        className="text-[10px] font-medium text-blue-600 hover:underline cursor-pointer"
+                      >
+                        Ulangi Soal
+                      </button>
+                    </>
                   )}
                 </div>
 
@@ -764,12 +937,12 @@ export default function QuizArenaPage() {
 
               <div className="space-y-2.5">
                 {currentQuestion.options.map((opt: string, idx: number) => {
-                  const isAnswered = selectedOption !== null;
+                  const isAnswered = displaySelectedOption !== null;
                   const isCorrect = idx === currentQuestion.correctIndex;
-                  const isSelected = idx === selectedOption;
+                  const isSelected = idx === displaySelectedOption;
 
                   let cardStyle =
-                    'bg-white text-zinc-800 border-zinc-200 hover:border-zinc-300 hover:bg-zinc-50';
+                    'bg-white text-zinc-800 border-zinc-200 hover:border-blue-300 hover:bg-blue-50/30';
                   if (isAnswered) {
                     if (isCorrect) {
                       cardStyle =
@@ -805,14 +978,14 @@ export default function QuizArenaPage() {
                 })}
               </div>
 
-              {selectedOption !== null && (
+              {displaySelectedOption !== null && (
                 <div className="rounded-xl bg-blue-50/60 border border-blue-200 p-4 space-y-3">
                   <div className="flex items-center gap-2 text-xs font-semibold text-blue-900">
                     <Lightbulb className="w-4 h-4 text-blue-600" />
                     Pembahasan Konsep (
                     {selectedOption === currentQuestion.correctIndex
-                      ? `+${currentQuestion.points} XP`
-                      : '+0 XP'}
+                      ? `+${currentQuestion.points} XP - Lulus`
+                      : '+0 XP - Ulangi'}
                     )
                   </div>
                   <p className="text-xs text-zinc-700 leading-relaxed">
@@ -823,7 +996,7 @@ export default function QuizArenaPage() {
                       onClick={handleNextQuestion}
                       className="inline-flex items-center gap-1.5 h-8 px-4 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-xs font-medium transition cursor-pointer shrink-0 whitespace-nowrap"
                     >
-                      {currentIdx + 1 < filteredQuestions.length
+                      {safeIdx + 1 < filteredQuestions.length
                         ? 'Pertanyaan Berikutnya'
                         : 'Lihat Rekap Skor'}
                       <ArrowRight className="w-3.5 h-3.5" />

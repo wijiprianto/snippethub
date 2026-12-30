@@ -518,12 +518,13 @@ for (const trackSpec of SPECS) {
       for (let i = 1; i <= 50; i++) {
         const seed = langSpec.seeds[(i - 1) % langSpec.seeds.length];
         const ctx = SCENARIO_CONTEXTS[(i - 1) % SCENARIO_CONTEXTS.length];
-        const [topic, snippet, qText, correctOpt, wrongOpts, explanation] =
-          lvl.key === 'Pemula'
-            ? [seed[0], seed[1], ...seed[2]]
-            : lvl.key === 'Menengah'
-            ? [seed[0], seed[1], ...seed[3]]
-            : [seed[0], seed[1], ...seed[4]];
+        const offset = lvl.key === 'Pemula' ? 2 : lvl.key === 'Menengah' ? 6 : 10;
+        const topic = seed[0];
+        const snippet = seed[1];
+        const qText = seed[offset];
+        const correctOpt = seed[offset + 1];
+        const wrongOpts = seed[offset + 2];
+        const explanation = seed[offset + 3];
 
         // Rotasi posisi jawaban benar (0..3) secara deterministik agar seimbang A, B, C, D
         const correctPos = (i + lvl.points) % 4;
@@ -563,7 +564,7 @@ const fileBody = [
   '// Auto-generated expanded quiz bank: 50 questions per (Track x Language x Level)',
   `// Total questions: ${output.length}`,
   '',
-  "import type { CareerTrack } from './csVaultData';", '', 'export interface ExpandedQuizQuestion {'
+  "import type { CareerTrack } from './csVaultData';", '', 'export interface ExpandedQuizQuestion {',
   '  id: string;',
   '  track: CareerTrack;',
   '  language: string;',
@@ -582,3 +583,4 @@ const fileBody = [
 
 fs.writeFileSync('src/lib/quizBankExpanded.ts', fileBody, 'utf8');
 console.log('Generated src/lib/quizBankExpanded.ts with', output.length, 'questions!');
+
